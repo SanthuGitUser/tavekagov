@@ -3,7 +3,7 @@
     "https://assembly.tn.gov.in/17thassembly_members.php",
     "https://assembly.tn.gov.in/17thassembly/members.php"
   ],
-  "fetchedAt": "2026-10-07T17:13:19.346569+05:30",
+  "fetchedAt": "2026-11-05T16:04:00.818823+05:30",
   "count": 234,
   "constituencies": [
     {
@@ -562,7 +562,7 @@
       "phone": null,
       "photo_url": null,
       "is_minister": false,
-      "reserved_category": null,
+      "reserved_category": "SC",
       "profile_url": "https://assembly.tn.gov.in/17thassembly/members.php",
       "display_order": 35
     },
@@ -1618,7 +1618,7 @@
       "phone": null,
       "photo_url": null,
       "is_minister": false,
-      "reserved_category": null,
+      "reserved_category": "SC",
       "profile_url": "https://assembly.tn.gov.in/17thassembly/members.php",
       "display_order": 101
     },
