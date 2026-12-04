@@ -34,11 +34,15 @@ jobs:
           cache-dependency-path: requirements-sync.txt
 
       - name: Install dependencies
-        run: python -m pip install -r requirements-sync.txt pytest
+        run: python -m pip install -r requirements-sync.txt pytest jsonschema
 
       # Catches syntax errors in every scraper, including ones CI never runs.
       - name: Compile all Python scripts
         run: git ls-files -z '*.py' | xargs -0 python -m py_compile
+
+      # TODO: enable ruff lint once the 88 pre-existing lint issues
+      # (import sorting, unused imports, blind excepts, etc.) are cleaned up.
+      # See SWOT weakness W6 / Phase 2 in the review.
 
       - name: Check PowerShell scripts parse
         shell: pwsh
@@ -60,3 +64,8 @@ jobs:
       - name: Run tests (helpers + committed data checks)
         working-directory: Sync-Config
         run: python -m pytest -q
+
+      # Alert when any feed is stale or empty. Exits 2 -> CI fails red.
+      - name: Fail if any sync feed is stale or empty
+        working-directory: Sync-Config
+        run: python sync_health.py --fail-on-stale

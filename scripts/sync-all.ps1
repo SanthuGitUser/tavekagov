@@ -262,28 +262,25 @@ if ($Stage -or $Commit -or $Push) {
   Write-Host "Staging outputs..."
   git add "Sync-Config/last-sync.json" | Out-Null
   git add "Sync-Config/data-version.json" | Out-Null
-  git add "TN-DIPR-Press-Release/Response-JSON/" | Out-Null
-  git add "TN-GOV-Press-Release/Response-JSON/" | Out-Null
-  git add "TN-DVAC-Press-Release/Response-JSON/" | Out-Null
-  git add "TN-Finance-Notifications/manifests/" | Out-Null
-  git add "TN-Government-Orders/Response-JSON/" | Out-Null
-  git add "TN-IAS_Transfers-Postings/Response-JSON/" | Out-Null
-  git add "TN-TVA-Magazine/manifests/magazine.json" | Out-Null
-  git add "TN-TVA-Magazine/Response-JSON/" | Out-Null
-  git add "TN-GOV_Departments/manifests/" | Out-Null
-  git add "TN-GOV_Council-Of-Ministers/manifests/" | Out-Null
-  git add "TN-GOV_Districts/manifests/" | Out-Null
-  git add "TN-Constituencies/manifests/" | Out-Null
-  git add "TN-Govt-Schemes/manifests/" | Out-Null
-  git add "TN-TVK-Manifesto/manifests/" | Out-Null
+
+  # Stage all data outputs under TN-* feeds (Response-JSON, manifests, archive).
+  # Kept dynamic so newly added feeds are picked up automatically.
+  # TN-Election-Results is excluded: it is managed by scripts/sync-election.ps1.
+  $excludedFeeds = @("TN-Election-Results")
+  foreach ($feedDir in Get-ChildItem -Path "TN-*" -Directory) {
+    if ($excludedFeeds -contains $feedDir.Name) { continue }
+    foreach ($sub in @("Response-JSON", "manifests", "archive")) {
+      $target = Join-Path $feedDir.FullName $sub
+      if (Test-Path -LiteralPath $target) {
+        git add "$target" | Out-Null
+      }
+    }
+  }
+
+  # Stage geo/manifest assets that live outside Response-JSON/manifests/archive.
   git add "TN-Map/tamil-nadu-constituencies.geojson" | Out-Null
   git add "TN-Map/constituency-boundaries-manifest.json" | Out-Null
-  git add "TN-News/Response-JSON/" | Out-Null
-  # Daily files moved out by data_retention.py
-  foreach ($feed in @("TN-DIPR-Press-Release", "TN-GOV-Press-Release", "TN-DVAC-Press-Release", "TN-IAS_Transfers-Postings", "TN-News", "TN-TVA-Magazine")) {
-    $archive = Join-Path $feed "archive"
-    if (Test-Path -LiteralPath $archive) { git add "$archive/" | Out-Null }
-  }
+  git add "TN-Constituencies/constituency-boundaries-manifest.json" | Out-Null
 }
 
 git diff --staged --quiet

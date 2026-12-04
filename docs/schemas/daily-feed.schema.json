@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/daily-feed.schema.json",
+  "title": "TavekaGov daily feed",
+  "description": "Schema for Response-JSON/YYYY-MM-DD.json daily files produced by date-range scrapers.",
+  "type": "object",
+  "required": ["date", "fetchedAt", "lastFetchedAt", "fetchCount", "count", "source_url"],
+  "properties": {
+    "date": { "type": "string", "format": "date" },
+    "fetchedAt": { "type": "string" },
+    "lastFetchedAt": { "type": "string" },
+    "fetchCount": { "type": "integer", "minimum": 1 },
+    "count": { "type": "integer", "minimum": 0 },
+    "source_url": { "type": "string", "format": "uri" }
+  },
+  "additionalProperties": true
+}

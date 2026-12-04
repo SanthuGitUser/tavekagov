@@ -1,5 +1,8 @@
-requests
-python-dotenv
+# Core HTTP/env (pinned to match Sync-Config/requirements-sync.txt):
+requests==2.34.2
+python-dotenv==1.2.2
+# OCR / PDF parsing are environment-specific (Tesseract binary, paddlepaddle wheel).
+# Pin these manually per machine; CI skips the PDF path with -SkipTransfersPdfParse.
 pymupdf
 pillow
 pytesseract
