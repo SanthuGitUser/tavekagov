@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-15",
+  "fetchedAt": "2026-11-24T23:02:09.607197+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:09.607197+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-15"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23006,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1064_-_Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity_Press_Release_-_Inaugurating_the_Tamil_Nadu_Day_celebrations_-_Date.15.11.202.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-16",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1064 - Hon'ble Minister for School Education, Tamil Development, Information and Publicity Press Release - Inaugurating the Tamil Nadu Day celebrations - Date.15.11.202.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-15",
+        "language": "en"
+      }
+    ]
+  }
+}

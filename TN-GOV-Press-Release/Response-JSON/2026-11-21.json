@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-21",
+  "fetchedAt": "2026-11-24T23:02:13.185517+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:13.185517+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.tn.gov.in/press_release.php",
+  "count": 2,
+  "releases": [
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211126_3.jpeg",
+      "release_date": "2026-11-21",
+      "title": "Hon’ble Minister of Artificial Intelligence, Information Technology and Digital Services Welcomes Hon’ble Vice President of India at Chennai Airport",
+      "file_name": "pr211126_3.jpeg",
+      "minister_name": "Dr Kumar. R",
+      "department_name": "Artificial Intelligence, Information Technology and Digital Services Department",
+      "minister_id": 32,
+      "department_id": 17,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "medium",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": true
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211126_1.jpeg",
+      "release_date": "2026-11-21",
+      "title": "Hon’ble Minister Releases Logo for Chennai International Book Fair 2027 and Announces Thailand as Guest of Honour",
+      "file_name": "pr211126_1.jpeg",
+      "minister_name": null,
+      "department_name": null,
+      "minister_id": null,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": false,
+      "parse_confidence": "low",
+      "minister_match_confidence": null,
+      "department_match_confidence": null,
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    }
+  ],
+  "ministers": [
+    {
+      "id": 32,
+      "name": "Dr Kumar. R",
+      "designation": "Minister for Artificial Intelligence, Information Technology and Digital Services",
+      "portfolios": [
+        "Artificial Intelligence, Information Technology and Digital Services"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/026_Kumar.png",
+      "display_order": 32,
+      "is_chief_minister": false
+    }
+  ],
+  "departments": [
+    {
+      "id": 17,
+      "name": "Artificial Intelligence, Information Technology and Digital Services Department",
+      "dep_id_encoded": "MTc=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MTc=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Dr Kumar. R",
+      "display_order": 3
+    }
+  ]
+}

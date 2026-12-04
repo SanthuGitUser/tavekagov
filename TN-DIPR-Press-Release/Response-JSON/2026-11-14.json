@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-14",
+  "fetchedAt": "2026-11-24T23:02:09.376641+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:09.376641+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-14"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 22998,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR._P.R.No.1059_-_TN_Government_Press_Release_-_Paddy__Rice___Pulses_and_Sugar_Control_Order-_Date_14.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR. P.R.No.1059 - TN Government Press Release - Paddy, Rice,  Pulses and Sugar Control Order- Date 14.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-14",
+        "language": "en"
+      },
+      {
+        "id": 23002,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.P.R.No._1061-Hon_ble_CM_Social_Media_Message_-_Former_Prime_Minister_Jawaharlal_Nehru_Birthday_-_Childrens_Day_-Date_14.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR.P.R.No. 1061-Hon'ble CM Social Media Message - Former Prime Minister Jawaharlal Nehru Birthday - Childrens Day -Date 14.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-14",
+        "language": "en"
+      },
+      {
+        "id": 23003,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.NO-1062-Animal_Husbandry___Veterinary_Department_Press_Release-CONTROL_AND_CONTAINMENT_MEASURES_-Date_14.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.NO-1062-Animal Husbandry & Veterinary Department Press Release-CONTROL AND CONTAINMENT MEASURES -Date 14.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-14",
+        "language": "en"
+      },
+      {
+        "id": 23004,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.NO-1063-Hon_ble_Ministers_Press_Release-Jawaharlal_Nehru_Birthday_function-Date_14.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.NO-1063-Hon'ble Ministers Press Release-Jawaharlal Nehru Birthday function-Date 14.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-14",
+        "language": "en"
+      },
+      {
+        "id": 23005,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.P.R.No.1060_-_CS_Press_Release_-_Industries_Dept_-_TNIPC_Review_Meeting_-_14.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR.P.R.No.1060 - CS Press Release - Industries Dept - TNIPC Review Meeting - 14.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-14",
+        "language": "en"
+      }
+    ]
+  }
+}

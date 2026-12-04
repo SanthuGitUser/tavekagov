@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-24",
+  "fetchedAt": "2026-11-24T23:02:11.796193+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:11.796193+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-24"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23062,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1116-Social_Justice_Dept_Press_Release-Date_24.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-24",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1116-Social Justice Dept Press Release-Date 24.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "id": 23063,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1117_-_Hon_ble_Agriculture_-_Farmers_Welfare_Minister_Press_Release_-_Date.24.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-24",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1117 - Hon'ble Agriculture - Farmers Welfare Minister Press Release - Date.24.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-24",
+        "language": "en"
+      }
+    ]
+  }
+}

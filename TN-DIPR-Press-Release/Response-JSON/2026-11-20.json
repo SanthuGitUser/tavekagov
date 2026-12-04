@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-20",
+  "fetchedAt": "2026-11-24T23:02:10.819551+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:10.819551+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-20"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23041,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1098__-_DMA_-_Press_Release_-Date.20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1098  - DMA - Press Release -Date.20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23042,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1099-WRD_Dept-Virudhunagar_dst-Sasthakovil_Reservoir-Water_Release-Press_Release-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1099-WRD Dept-Virudhunagar dst-Sasthakovil Reservoir-Water Release-Press Release-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23043,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1100-TN_Skill_Development_Corporation-Press_Release-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1100-TN Skill Development Corporation-Press Release-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23044,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1101-WRD_Dept-Virudhunagar_Dst-Water_Release-Press_Release-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1101-WRD Dept-Virudhunagar Dst-Water Release-Press Release-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23045,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1102-ICDS-Appointment_of_Member_for_Child_Welfare_Committee-Tiruvannamalai_Dst-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1102-ICDS-Appointment of Member for Child Welfare Committee-Tiruvannamalai Dst-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23046,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1103-ICDS-Appointment_of_Member_for_Child_Welfare_Committee-Ariyalur_Dst-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1103-ICDS-Appointment of Member for Child Welfare Committee-Ariyalur Dst-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23047,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1104-ICDS-Appointment_of_Social_Worker_Members_for_Juvenile_Justice_Board-Kallakurichi_Dst-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1104-ICDS-Appointment of Social Worker Members for Juvenile Justice Board-Kallakurichi Dst-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23048,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1106-Indian_Medicine___Homeopathy-Admission_to_UG_AUSH_Courses-Press_Release-English-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-21",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1106-Indian Medicine & Homeopathy-Admission to UG AUSH Courses-Press Release-English-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23049,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1106-Indian_Medicine___Homeopathy-Admission_to_UG_AUSH_Courses-Press_Release-Tamil-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-21",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1106-Indian Medicine & Homeopathy-Admission to UG AUSH Courses-Press Release-Tamil-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23050,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1107-Indian_Medicine___Homeopathy-Admission_to_BYNS_Medical_Degree_Courses-Press_Release-English-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-21",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1107-Indian Medicine & Homeopathy-Admission to BYNS Medical Degree Courses-Press Release-English-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      },
+      {
+        "id": 23051,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1107-Indian_Medicine___Homeopathy-Admission_to_BYNS_Medical_Degree_Courses-Press_Release-Tamil-Date_20.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-21",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1107-Indian Medicine & Homeopathy-Admission to BYNS Medical Degree Courses-Press Release-Tamil-Date 20.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-20",
+        "language": "en"
+      }
+    ]
+  }
+}

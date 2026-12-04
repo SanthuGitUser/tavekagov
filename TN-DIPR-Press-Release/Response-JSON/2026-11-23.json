@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-23",
+  "fetchedAt": "2026-11-24T23:02:11.538995+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:11.538995+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-23"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23055,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1111_-_Hon_ble_Ministers_Press_Release_-_Birth_Anniversary_Of_Poet_Surada_-_Date-23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-23",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1111 - Hon'ble Ministers Press Release - Birth Anniversary Of Poet Surada - Date-23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      },
+      {
+        "id": 23056,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1112_-_Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity_Press_Release_-_Skill_Development_Training_for_Graduate_Teachers_-_Date.23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-23",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1112 - Hon'ble Minister for School Education, Tamil Development, Information and Publicity Press Release - Skill Development Training for Graduate Teachers - Date.23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      },
+      {
+        "id": 23057,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1113_-_Child_Welfare_And_Special_Services_Dept_Press_Release_-_English_-_Date.23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1113 - Child Welfare And Special Services Dept Press Release - English - Date.23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      },
+      {
+        "id": 23058,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1113_-_Child_Welfare_And_Special_Services_Dept_Press_Release_-_Tamil_-_Date_23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1113 - Child Welfare And Special Services Dept Press Release - Tamil - Date 23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      },
+      {
+        "id": 23059,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1114_-_Election_Dept_Press_Release_-_English_-_Date.23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1114 - Election Dept Press Release - English - Date.23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      },
+      {
+        "id": 23060,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1114_-_Election_Dept_Press_Release_-_Tamil_-_Date.23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1114 - Election Dept Press Release - Tamil - Date.23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      },
+      {
+        "id": 23061,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1115_-_Agriculture_-_Farmers_Welfare_Dept_Press_Release_-_Date.23.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-24",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1115 - Agriculture - Farmers Welfare Dept Press Release - Date.23.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-23",
+        "language": "en"
+      }
+    ]
+  }
+}

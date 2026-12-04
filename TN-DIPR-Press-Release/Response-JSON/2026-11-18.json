@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-18",
+  "fetchedAt": "2026-11-24T23:02:10.326491+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:10.326491+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-18"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23019,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1079_-_Hon_ble_CM_Social_Media_Message_-_Death_Anniversary_of_V.O.C._-_Date_-_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1079 - Hon'ble CM Social Media Message - Death Anniversary of V.O.C. - Date - 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23020,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1080_-_Hon_ble_CM_Press_Release_-_MAWS_Dept_-_Buildings_Inauguration_and_Foundation_-_Date_-_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1080 - Hon'ble CM Press Release - MAWS Dept - Buildings Inauguration and Foundation - Date - 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23021,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1081_-_Hon_ble_CM_Press_Release_-_Health_Dept_-_Buildings_Inauguration_-_Date_-_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1081 - Hon'ble CM Press Release - Health Dept - Buildings Inauguration - Date - 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23022,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1082_-_Hon_ble_CM_Press_Release_-_Higher_Education_Dept_-_Buildings_Inauguration_and_Laying_foundation_-_Date_-_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1082 - Hon'ble CM Press Release - Higher Education Dept - Buildings Inauguration and Laying foundation - Date - 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23023,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1083_-_Hon_ble_Food_Minister_Press_Release_-__VOC_Memorial_day_-_Date_-_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1083 - Hon'ble Food Minister Press Release -  VOC Memorial day - Date - 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23024,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1084-Handloom_Dept_Press_Release-Date-18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1084-Handloom Dept Press Release-Date-18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23025,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1085-Hon_ble_Public_Works___Sports_Development_Minister_Press_Release-Date_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1085-Hon'ble Public Works & Sports Development Minister Press Release-Date 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23026,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1086-Hon_ble_Ministers_Press_Release-Delhi_Visit_-Date_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1086-Hon'ble Ministers Press Release-Delhi Visit -Date 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23027,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1087-Hon_ble_PWD___Sports_Development_Minister_-Date_18.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1087-Hon'ble PWD & Sports Development Minister -Date 18.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      },
+      {
+        "id": 23028,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1088_-Social_Security_Scheme_Press_Release-Date_18.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-18",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1088 -Social Security Scheme Press Release-Date 18.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-18",
+        "language": "en"
+      }
+    ]
+  }
+}

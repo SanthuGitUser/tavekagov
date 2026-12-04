@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-12",
+  "fetchedAt": "2026-11-24T23:02:14.544600+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:14.544600+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.dvac.tn.gov.in/Press_Release.html",
+  "count": 2,
+  "releases": [
+    {
+      "pdf_url": "https://www.dvac.tn.gov.in/pdf/Press_Release/2026/12-11-2026-Judgement - Press Release-129 - Tr.Vedamoorthy, Forest Watcher, FRO, Kodiyakkadu, Vedaraniyam, Nagapattinam.pdf",
+      "release_date": "2026-11-12",
+      "title": "V&AC - Press Release-129 - Judgement - PDJ Court, Nagapattinam sentences Tr.Vedamoorthy, Forest Watcher, Forest Range Office, Kodiyakkadu Section, Vedaraniyam Range, Nagapattinam District to undergo 2 years Simple Imprisonment with fine of Rs.10,000/- in a bribe case on 12.11.2026.",
+      "file_name": "12-11-2026-Judgement - Press Release-129 - Tr.Vedamoorthy, Forest Watcher, FRO, Kodiyakkadu, Vedaraniyam, Nagapattinam.pdf"
+    },
+    {
+      "pdf_url": "https://www.dvac.tn.gov.in/pdf/Press_Release/2026/12-11-2026-Trap - Press Release-128 - Tr.Hentry David, Revenue Assistant, Virudhunagar Municipality Office, Virudhunagar.pdf",
+      "release_date": "2026-11-12",
+      "title": "V&AC - Press Release-128 - Trapped and arrested, Tr.Hentry David, Revenue Assistant, Virudhunagar Municipality Office, Virudhunagar District for demand and acceptance of bribe Rs.3000/- from the complainant for changing house tax assessment receipt to his name on 12-11-2026.",
+      "file_name": "12-11-2026-Trap - Press Release-128 - Tr.Hentry David, Revenue Assistant, Virudhunagar Municipality Office, Virudhunagar.pdf"
+    }
+  ]
+}

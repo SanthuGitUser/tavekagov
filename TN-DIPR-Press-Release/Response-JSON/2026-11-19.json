@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-19",
+  "fetchedAt": "2026-11-24T23:02:10.569045+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:10.569045+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-19"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23029,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1089-Hon_ble_CM_Social_media_message_-_Condolence_for_Kolathur_MLA_Thiru._V.S._Babu_-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1089-Hon'ble CM Social media message - Condolence for Kolathur MLA Thiru. V.S. Babu -Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23030,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1090-WRD_Dept_Press_Release-Erode-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1090-WRD Dept Press Release-Erode-Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23031,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1091_-_OMCL_Recruitment____Press_Release_-_Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1091 - OMCL Recruitment    Press Release - Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23032,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No_-1092-_All_India_Civil_Services_Coaching_centre_Press_Release-English__-Date._19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No -1092- All India Civil Services Coaching centre Press Release-English  -Date. 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23033,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No_-1092-_All_India_Civil_Services_Coaching_centre_Press_Release-Tamil_-Date._19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No -1092- All India Civil Services Coaching centre Press Release-Tamil -Date. 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23034,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1093-Public_Health___Preventive_Medicine_Press_Release-English__-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1093-Public Health & Preventive Medicine Press Release-English  -Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23035,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1093-Public_Health___Preventive_Medicine_Press_Release-Tamil_-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1093-Public Health & Preventive Medicine Press Release-Tamil -Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23036,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1094-Sports_Dept_Press_Release-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1094-Sports Dept Press Release-Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23037,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1095-Finance_Dept_Press_Release-_-OML_-English_-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1095-Finance Dept Press Release- -OML -English -Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23038,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1095-Finance_Dept_Press_Release-_-OML_-Tamil_-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1095-Finance Dept Press Release- -OML -Tamil -Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23039,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1096-Hon_ble_Agriculture___Farmers_Welfare_Minister_Press_Release-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-19",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1096-Hon'ble Agriculture & Farmers Welfare Minister Press Release-Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      },
+      {
+        "id": 23040,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1097_-Hon_ble_Social_Welfare_Minister_Press_Release-_Delhi-Date_19.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-20",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1097 -Hon'ble Social Welfare Minister Press Release- Delhi-Date 19.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-19",
+        "language": "en"
+      }
+    ]
+  }
+}

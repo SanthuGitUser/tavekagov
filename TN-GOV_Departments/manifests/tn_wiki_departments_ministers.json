@@ -1,6 +1,6 @@
 {
   "source_url": "https://en.wikipedia.org/wiki/List_of_departments_of_the_government_of_Tamil_Nadu",
-  "fetchedAt": "2026-11-10T16:03:21.583892+05:30",
+  "fetchedAt": "2026-11-24T23:03:09.332644+05:30",
   "count": 43,
   "departments": [
     {
@@ -14,6 +14,12 @@
       "minister": "Tmt C. Vijayalakshmi",
       "minister_source": "tn.gov.in dept_profile",
       "department_profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=Mw=="
+    },
+    {
+      "department": "Department of Artificial Intelligence, Information Technology and Digital Services",
+      "minister": "Dr Kumar. R",
+      "minister_source": "tn.gov.in dept_profile",
+      "department_profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MTc="
     },
     {
       "department": "Department of Backward Classes, Most Backward Classes and Minorities Welfare",
@@ -98,12 +104,6 @@
       "minister": "Selvi S. Keerthana",
       "minister_source": "tn.gov.in dept_profile",
       "department_profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MTY="
-    },
-    {
-      "department": "Department of Information Technology and Digital Services",
-      "minister": "Dr Kumar. R",
-      "minister_source": "tn.gov.in dept_profile",
-      "department_profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MTc="
     },
     {
       "department": "Department of Labour and Employment",

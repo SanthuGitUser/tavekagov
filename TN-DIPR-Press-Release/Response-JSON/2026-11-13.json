@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-13",
+  "fetchedAt": "2026-11-24T23:02:09.117211+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:09.117211+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-13"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 22984,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1048_-_Hon_ble_CM_Press_Release_-_School_Educ_Dept_-_Distribution_of_Cakes_to_Students_for_Childrens_Day_-_Date_-_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1048 - Hon'ble CM Press Release - School Educ Dept - Distribution of Cakes to Students for Childrens Day - Date - 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22985,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR__-_PR.NO.1049_-_Social_Justice_Department_-_Press_Release_-_Annal_Ambedkar_Scholarship_Status_2026-27_-_Date_-_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR  - PR.NO.1049 - Social Justice Department - Press Release - Annal Ambedkar Scholarship Status 2026-27 - Date - 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22986,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1050_-_Hon_ble_CM_Press_Release_-_Fishermen_Safety_Review_Meeting_-_Date.13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1050 - Hon'ble CM Press Release - Fishermen Safety Review Meeting - Date.13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22987,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1051-Hon_ble_CM_Press_Release_-_Higher_Education_Department_-_Hike_in_Guest_Lectures_Salary-Date_13.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1051-Hon'ble CM Press Release - Higher Education Department - Hike in Guest Lectures Salary-Date 13.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22988,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1052_-Hon_ble_Agriculture___Farmers_Welfare_Minister_Press_Release-OTP_EXEMPTION-Date_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1052 -Hon'ble Agriculture & Farmers Welfare Minister Press Release-OTP EXEMPTION-Date 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22989,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1053-Ancient_Tamil_Etymology__Press_Release-Date_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1053-Ancient Tamil Etymology  Press Release-Date 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22990,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1054-I___PR_Dept_Press_Release-Tamil_Nadu_Day_-Date_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1054-I & PR Dept Press Release-Tamil Nadu Day -Date 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22991,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1055-WRD_Dept_Press_Release-Periyar_Dam_-Date_13.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1055-WRD Dept Press Release-Periyar Dam -Date 13.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22992,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1056-WRD_Dept_Press_Release-__Adavinainarkoil_Dam_Water_Release-Date_13.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1056-WRD Dept Press Release-  Adavinainarkoil Dam Water Release-Date 13.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22994,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1057-Finance_Dept_Press_Release_-English_-Date_13.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1057-Finance Dept Press Release -English -Date 13.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22996,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1057-Finance_Dept_Press_Release_-Tamil-Date_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1057-Finance Dept Press Release -Tamil-Date 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      },
+      {
+        "id": 22997,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1058-Agriculture_Dept_Press_Release-_PMFBY_FARMER_MEET-Date_13.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-14",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1058-Agriculture Dept Press Release- PMFBY FARMER MEET-Date 13.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-13",
+        "language": "en"
+      }
+    ]
+  }
+}

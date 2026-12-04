@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-11",
+  "fetchedAt": "2026-11-24T23:02:08.615514+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:08.615514+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-11"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 22954,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.P.R-No.1021-Fisheries_and_Fishermen_Welfare_Dept_Press_Release_Weather_warning_-Date-11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR.P.R-No.1021-Fisheries and Fishermen Welfare Dept Press Release Weather warning -Date-11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22955,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1022_-_Hon_ble_CM_Press_Release_-_Industries_Dept_-_RAPTEE.HV_Flagship_Experience_Centre_Inauguration_-_Date.11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1022 - Hon'ble CM Press Release - Industries Dept - RAPTEE.HV Flagship Experience Centre Inauguration - Date.11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22956,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.1023_-_Hon_ble_CM_Press_Release_-_Additional_Relief_Funds_to_Victims_of_Sterlite_Agitation_-_Date_-_11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.1023 - Hon'ble CM Press Release - Additional Relief Funds to Victims of Sterlite Agitation - Date - 11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22957,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1024_-_Hon_ble_Minister_for_Agriculture_-_Farmers_Welfare_Press_Release-Date-11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1024 - Hon'ble Minister for Agriculture - Farmers Welfare Press Release-Date-11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22958,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1025_-_Tamil_Development_Dept_Press_Release_-_Tamil_Virtual_Academy__-_Date-11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1025 - Tamil Development Dept Press Release - Tamil Virtual Academy  - Date-11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22959,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR__-_P.R.NO.1026_-_Handloom_Department_Press_Release_-_Date_-_11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR  - P.R.NO.1026 - Handloom Department Press Release - Date - 11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22960,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR__-_P.R.NO.1027_-_Handlooms_Department_Press_Release_-_Date_-_11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR  - P.R.NO.1027 - Handlooms Department Press Release - Date - 11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22961,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1028-_Hon_ble_Industries_Minister__Press_Release_-_Hwashin_Automotive_India_Pvt._Ltd.___Seoyon_E-Hwa_Summit_Automotive_India_Pvt._Ltd._-_Date_-_11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1028- Hon'ble Industries Minister  Press Release - Hwashin Automotive India Pvt. Ltd. & Seoyon E-Hwa Summit Automotive India Pvt. Ltd. - Date - 11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22962,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-P.R.NO.1029_-__Food_and_Consumer_Protection_Department_-_GDC_Press_Release_-_Date_-_11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-11",
+        "press_release_no": null,
+        "press_name": "DIPR -P.R.NO.1029 -  Food and Consumer Protection Department - GDC Press Release - Date - 11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      },
+      {
+        "id": 22963,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No._1030_School_education_Department_Children_s_Day_Celebration_Press_Release_-Date_-11.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No. 1030 School education Department Children's Day Celebration Press Release -Date -11.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-11",
+        "language": "en"
+      }
+    ]
+  }
+}

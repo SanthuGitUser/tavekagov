@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-23",
+  "fetchedAt": "2026-11-24T23:03:50.062036+05:30",
+  "lastFetchedAt": "2026-11-24T23:03:50.062036+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://newsdata.io/api/1/news",
+    "params": {
+      "q": "Tamil Nadu",
+      "country": "in",
+      "language": "en",
+      "domainurl": "news9live.com,frontline.thehindu.com,thenewsminute.com,timesnownews.com",
+      "category": "crime,business,politics,education,environment"
+    }
+  },
+  "response": {
+    "status": "success",
+    "totalResults": 5,
+    "apiReportedTotalResults": 9,
+    "results": [
+      {
+        "article_id": "f4808d64aaf6c4d2dbde1994a60f3d20",
+        "link": "https://www.timesnownews.com/videos/times-now/nation-wants-to-know/supreme-court-allows-lighting-of-lamp-at-deepa-thun-amid-political-tensions-in-tamil-nadu-video-156555925",
+        "title": "Deepam Row: Politics Rages As Countdown Begins For Deepathoon Lighting| Will Vijay 'Let In Light'?",
+        "description": "The war of words between Congress & BJP leaders escalated after Vijay-led Tamil Nadu govt filed a review petition challenging the SC order permitting the lighting of the Deepathoon on November 24. The question here arises is - Will CM Vijay 'Let In The Light'? Watch Times Now's show, Nation Wants To Know with Shreya Dhoundial.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "deepam row",
+          "deepathoon controversy",
+          "deepathoon lamp lighting",
+          "deepam lighting controversy",
+          "deepathoon lighting",
+          "tamil nadu deepam row",
+          "thirupparankundram hill",
+          "thirupparankundram temple",
+          "thirupparankundram deepam"
+        ],
+        "creator": [
+          "times now"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "politics"
+        ],
+        "datatype": "multimedia",
+        "pubDate": "2026-11-23 15:50:42",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-11-23 16:04:32",
+        "image_url": "https://images.timesnownews.com/thumb/msid-156555925,thumbsize-84156,width-1280,height-720,resizemode-75/156555925.jpg",
+        "video_url": "https://sw-a.akamaized.net/amd/n1yoozgguo_w/1x/b1/3f/1xb13fjhbz_w/a9a8719_F40_360p_800.mp4",
+        "source_id": "timesnownews",
+        "source_name": "Times Now News",
+        "source_priority": 2243,
+        "source_url": "https://www.timesnownews.com",
+        "source_icon": "https://i.newsdata.io/timesnownews.png",
+        "sentiment": "negative",
+        "sentiment_stats": {
+          "negative": 86.19,
+          "neutral": 12.8,
+          "positive": 1.01
+        },
+        "ai_tag": [
+          "government",
+          "elections"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      },
+      {
+        "article_id": "4beb45e431ec8c3e410f0fef104b9113",
+        "link": "https://www.timesnownews.com/india/supreme-court-illegal-constructions-municipal-authorities-collusion-article-156555269",
+        "title": "'Don't Be Hand-In-Glove': SC's Rap On The Knuckles For States Over Illegal Constructions",
+        "description": "The Supreme Court has questioned municipal authorities across the country over alleged collusion in illegal constructions, asking what price is paid to secure approvals and avoid demolition.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "unauthorised buildings",
+          "justice bv nagarathna",
+          "building plan violations",
+          "unauthorised construction demolition",
+          "building bye laws",
+          "municipal corruption",
+          "municipal authorities",
+          "supreme court",
+          "illegal constructions",
+          "illegal construction india"
+        ],
+        "creator": [
+          "diana george"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "crime",
+          "politics",
+          "top"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-11-23 13:20:51",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-11-23 13:32:39",
+        "image_url": "https://images.timesnownews.com/thumb/msid-156555285,thumbsize-140631,width-1280,height-720,resizemode-75/156555285.jpg",
+        "video_url": null,
+        "source_id": "timesnownews",
+        "source_name": "Times Now News",
+        "source_priority": 2243,
+        "source_url": "https://www.timesnownews.com",
+        "source_icon": "https://i.newsdata.io/timesnownews.png",
+        "sentiment": "negative",
+        "sentiment_stats": {
+          "negative": 83.89,
+          "neutral": 15.18,
+          "positive": 0.93
+        },
+        "ai_tag": [
+          "politics",
+          "law and justice"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      },
+      {
+        "article_id": "26817834a83f664c3706a2aaccc7bc33",
+        "link": "https://www.timesnownews.com/lifestyle/books/a-book-on-basavanna-has-sparked-police-cases-protests-and-a-debate-over-literary-freedom-article-156553427",
+        "title": "A Book On Basavanna Has Sparked Police Cases, Protests and a Debate Over Literary Freedom",
+        "description": "Seized copies, police cases and an author stopped at Kochi airport. The storm over Basava Mantapa asks where reinterpretation of a revered saint ends, and where religious offence truly begins.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "book on basavanna has sparked police cases",
+          "vishweshwar bhat",
+          "priyank kharge",
+          "perumal murugan",
+          "premium",
+          "karnataka",
+          "premium book feature",
+          "basavanna",
+          "premium book features",
+          "tamil nadu"
+        ],
+        "creator": [
+          "girish shukla"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "top",
+          "politics"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-11-23 08:30:00",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-11-23 08:34:10",
+        "image_url": "https://images.timesnownews.com/thumb/msid-156553479,thumbsize-1554419,width-1280,height-720,resizemode-75/156553479.jpg",
+        "video_url": null,
+        "source_id": "timesnownews",
+        "source_name": "Times Now News",
+        "source_priority": 2243,
+        "source_url": "https://www.timesnownews.com",
+        "source_icon": "https://i.newsdata.io/timesnownews.png",
+        "sentiment": "negative",
+        "sentiment_stats": {
+          "negative": 51.7,
+          "neutral": 46.71,
+          "positive": 1.59
+        },
+        "ai_tag": [
+          "politics",
+          "human rights"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      },
+      {
+        "article_id": "c33c3aec42284b4bd5cfc0a7d769a2c9",
+        "link": "https://www.timesnownews.com/india/tamil-nadu-kolathur-bypoll-mk-stalin-unlikely-to-contest-vs-babu-tvk-death-article-156553690",
+        "title": "Stalin's Kolathur Comeback Unlikely? DMK Chief May Skip Bypoll: Sources",
+        "description": "DMK chief MK Stalin is unlikely to contest the Kolathur bypoll despite demands within the party to reclaim the seat he lost to TVK's VS Babu in the 2026 Tamil Nadu elections. The seat had fallen vacant after Babu's death on November 19 due to cardiac arrest.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "tamil nadu assembly elections 2026",
+          "kolathur assembly constituency",
+          "dmk",
+          "dmk first family",
+          "mk stalin",
+          "kolathur bypoll",
+          "vs babu death",
+          "vijay",
+          "tamil nadu politics",
+          "tvk"
+        ],
+        "creator": [
+          "diana george"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "top",
+          "politics"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-11-23 07:50:55",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-11-23 08:02:44",
+        "image_url": "https://images.timesnownews.com/thumb/msid-156553709,thumbsize-52286,width-1280,height-720,resizemode-75/156553709.jpg",
+        "video_url": null,
+        "source_id": "timesnownews",
+        "source_name": "Times Now News",
+        "source_priority": 2243,
+        "source_url": "https://www.timesnownews.com",
+        "source_icon": "https://i.newsdata.io/timesnownews.png",
+        "sentiment": "neutral",
+        "sentiment_stats": {
+          "negative": 7.91,
+          "neutral": 91.28,
+          "positive": 0.81
+        },
+        "ai_tag": [
+          "elections",
+          "government"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      },
+      {
+        "article_id": "9d3f3f2998dfd0de5ff0f165ad51efa5",
+        "link": "https://www.thenewsminute.com/tamil-nadu/muslim-federation-welcomes-tn-govt-review-petition-urges-following-tradition-at-thiruparankundram",
+        "title": "Muslim federation welcomes TN govt review petition, urges following tradition at Thiruparankundram",
+        "description": "The Federation of All Muslim Organisations and Political Parties urged the state government to ensure that the long-standing practice of lighting the lamp at the Uchi Pillaiyar temple in Thiruparankundram continues this year, instead of allowing it at \"the survey stone\" near the dargah.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "tamil nadu"
+        ],
+        "creator": [
+          "tnm staff"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "top",
+          "politics",
+          "lifestyle"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-11-23 03:47:33",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-11-23 04:07:20",
+        "image_url": "https://cf-images.assettype.com/thenewsminute/2026-11-23/jv965lr2/WhatsApp-Image-2026-11-23-at-8.22.52-AM.jpeg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
+        "video_url": null,
+        "source_id": "thenewsminute",
+        "source_name": "The News Minute",
+        "source_priority": 51417,
+        "source_url": "https://www.thenewsminute.com",
+        "source_icon": "https://i.newsdata.io/thenewsminute.png",
+        "sentiment": "positive",
+        "sentiment_stats": {
+          "negative": 0.94,
+          "neutral": 18.1,
+          "positive": 80.96
+        },
+        "ai_tag": [
+          "politics",
+          "religion"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      }
+    ],
+    "pagesFetched": 1
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "date": "2026-11-12",
+  "fetchedAt": "2026-11-24T23:02:08.872304+05:30",
+  "lastFetchedAt": "2026-11-24T23:02:08.872304+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-12"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 22964,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1031-Hon_ble_CM_Press_Release_-_TNUHDB_-_Construction_of_9_New_Housing_Projects_-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1031-Hon'ble CM Press Release - TNUHDB - Construction of 9 New Housing Projects -Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22965,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1032-Hon_ble_CM_Press_Release_-_Revenue_Dept_-_12_Mini_Taluk_Offices__Date__-_12.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1032-Hon'ble CM Press Release - Revenue Dept - 12 Mini Taluk Offices  Date  - 12.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22966,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1033-Hon_ble_CM_Press_Release_-_TNHB_Waiver_of_Interest_and_other_benefits_to_allottees_-Date__12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1033-Hon'ble CM Press Release - TNHB Waiver of Interest and other benefits to allottees -Date  12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22967,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1034-Environment___Climate_Change_Dept_Press_Release-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1034-Environment & Climate Change Dept Press Release-Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22968,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1035-Handlooms_Dept_Press_Release-Karur-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1035-Handlooms Dept Press Release-Karur-Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22969,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1036-Handlooms_Dept_Press_Release-Tiruppur_-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1036-Handlooms Dept Press Release-Tiruppur -Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22970,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1037-International_Institute_of_Tamil_Studies-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1037-International Institute of Tamil Studies-Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22971,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1038-Industries_Dept_Press_Release-WEG_-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1038-Industries Dept Press Release-WEG -Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22972,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1039-School_Education_Dept_Press_Release-_Cake_-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1039-School Education Dept Press Release- Cake -Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22973,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1040-Hon_ble_PWD_Sports_Minister_Press_Release-Meeting_Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1040-Hon'ble PWD,Sports Minister Press Release-Meeting Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22974,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1041_Election_Dept_Press_Release__Draft_Roll_Publication-__English-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1041 Election Dept Press Release  Draft Roll Publication-  English-Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22975,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1041_-Election_Dept_Press_Release__Draft_Roll_Publication-_Tamil_-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1041 -Election Dept Press Release  Draft Roll Publication- Tamil -Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22976,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1042-Hon_ble_HRM_Minister_Press_Release-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1042-Hon'ble HRM Minister Press Release-Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22977,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1043_-Hon_ble_Ministers_Press_Release__-Site_inspection_-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1043 -Hon'ble Ministers Press Release  -Site inspection -Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22978,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1044-Differently_Abled_Persons_Dept_Press_Release-Additional_Homes_-Date_12.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1044-Differently Abled Persons Dept Press Release-Additional Homes -Date 12.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22979,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1045_-Differently_Abled_Persons_Dept_Press_Release-Virtual_Reality_Training__-Date_12.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1045 -Differently Abled Persons Dept Press Release-Virtual Reality Training  -Date 12.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22980,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1046_-Differently_Abled_Persons_Dept_Press_Release-Vocational_Training_-Date_12.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1046 -Differently Abled Persons Dept Press Release-Vocational Training -Date 12.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22981,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1047-Treasuries___Accounts_Dept_Press_Release-English_-Date_12.11.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-12",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1047-Treasuries & Accounts Dept Press Release-English -Date 12.11.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      },
+      {
+        "id": 22983,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1047-Treasuries___Accounts_Dept_Press_Release-Tamil-Date_12.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-13",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1047-Treasuries & Accounts Dept Press Release-Tamil-Date 12.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-12",
+        "language": "en"
+      }
+    ]
+  }
+}

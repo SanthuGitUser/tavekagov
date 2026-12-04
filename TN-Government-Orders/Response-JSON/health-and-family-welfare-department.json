@@ -5,13 +5,37 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "29-08-2026",
+  "start_date": "10-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:33.263798+05:30",
-  "lastFetchedAt": "2026-10-07T17:11:59.892107+05:30",
-  "fetchCount": 14,
-  "count": 29,
+  "lastFetchedAt": "2026-11-24T23:02:19.645349+05:30",
+  "fetchCount": 15,
+  "count": 32,
   "orders": [
+    {
+      "go_date": "2026-11-16",
+      "go_number": "G.O.(MS)No.425",
+      "go_name": "Chief Ministers Comprehensive Health Insurance Scheme – Administrative Sanction to continue to implement the Chief Ministers Comprehensive Health Insurance Scheme integrated with Ayushman Bharat Pradhan Mantri Jan Arogya Yojana from 11.01.2027 for a period of 5 years by selecing Insurance Company through an open-tender and constitution of State Empowered Committee and Tender Scrutiny Committee – Amendment – Orders – Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/hfw_e_425_MS_2026.pdf",
+      "department_name": "Health and Family Welfare Department",
+      "dep_id_encoded": "MTE="
+    },
+    {
+      "go_date": "2026-11-16",
+      "go_number": "G.O.(MS)No.424",
+      "go_name": "Announcement - Health and Family Welfare Department - Announcement made by the Honble Minister - On the floor of the Legislative Assembly for 2026-2027 - Tamil Nadu State Nurses Excellence Award for the Nurses and Auxiliary Nurses awarded annually - Orders Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/hfw_e_424_MS_2026.pdf",
+      "department_name": "Health and Family Welfare Department",
+      "dep_id_encoded": "MTE="
+    },
+    {
+      "go_date": "2026-11-10",
+      "go_number": "G.O.(D)No.1232",
+      "go_name": "Health and Family Welfare Department – Tamil Nadu Health Systems Project – Emergency Medical Services - Procurement of 100 Basic Life Support (BLS) Ambulances, One Free Hearse (Mortuary Van) with In-built Freezer Box (Pilot Project) and Medical Equipment for replacement of Condemned Vehicles at a cost of Rs.24,85,34,990 under NHM funds - Sanctioned - Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/hfw_e_1232_D_2026.pdf",
+      "department_name": "Health and Family Welfare Department",
+      "dep_id_encoded": "MTE="
+    },
     {
       "go_date": "2026-09-17",
       "go_number": "G.O.(MS)No.265",
