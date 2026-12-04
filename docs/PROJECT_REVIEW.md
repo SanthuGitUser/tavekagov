@@ -1,4 +1,4 @@
-# Project review and improvement log
+﻿# Project review and improvement log
 
 A record of the project-wide review (SWOT and gap analysis), what was changed because of it, and what is still open. Update the **Status** and **Open items** sections as work lands.
 
@@ -36,7 +36,7 @@ Cause: the workflow ran `sync-all.ps1 -SkipInstall` on a fresh GitHub runner. Wi
 ### Opportunities
 
 - **Publish the data as an open API or dataset:** stable JSON endpoints, CSV exports, RSS per source, or a Kaggle/HuggingFace dataset.
-- **Cross-linking:** G.O.s ↔ departments ↔ ministers, press releases ↔ districts, MLAs ↔ constituency results.
+- **Cross-linking:** G.O.s â†” departments â†” ministers, press releases â†” districts, MLAs â†” constituency results.
 - **Alerts:** "new G.O. from department X" by RSS, email or Telegram.
 - **Full Tamil support:** the language toggle covered only ~15 labels.
 - **Search engines and sharing:** no meta descriptions, Open Graph tags or sitemap.
@@ -73,7 +73,7 @@ Cause: the workflow ran `sync-all.ps1 -SkipInstall` on a fresh GitHub runner. Wi
 
 ## 3. Changes made
 
-### Round 1 — sync reliability, website fixes, CI
+### Round 1 â€” sync reliability, website fixes, CI
 
 **Sync**
 - `sync-all.ps1` runs every scraper even if one fails, then lists the failures (`-FailOnError` exits 1). Python output is no longer swallowed.
@@ -92,13 +92,13 @@ Cause: the workflow ran `sync-all.ps1 -SkipInstall` on a fresh GitHub runner. Wi
 **CI**
 - `ci-sync.yml`: compiles every Python script, parse-checks PowerShell, runs Python tests plus checks on all committed JSON, and verifies the election final-round copy is current.
 - `ci-web.yml` also runs when data folders change, since the build bundles them.
-- Tests: Python 1 → 1,055; web 5 → 17.
+- Tests: Python 1 â†’ 1,055; web 5 â†’ 17.
 
-### Round 2 — manual sync, PDFs, refactor, renames, retention
+### Round 2 â€” manual sync, PDFs, refactor, renames, retention
 
 - **Nightly workflow removed** (`.github/workflows/sync-data.yml`). `sync-all.ps1` now runs `git pull --ff-only` first (skipped with a warning when you have local changes; `-NoPull` to skip) and no longer stages its own code files when used with `-Stage`/`-Commit`.
 - **PDFs:** `TN-Finance-Notifications/PDFs/` removed and git-ignored; the finance sync only records titles and source links; the UI's "Saved" marker removed.
-- **Folder renames** (spaces → hyphens, history kept with `git mv`):
+- **Folder renames** (spaces â†’ hyphens, history kept with `git mv`):
 
   | Before | After |
   |--------|-------|
@@ -112,20 +112,20 @@ Cause: the workflow ran `sync-all.ps1 -SkipInstall` on a fresh GitHub runner. Wi
   All scripts, web imports and docs updated.
 - **Data retention automated:** `Sync-Config/data_retention.py` moves daily files older than N months (default 12, `DATA_RETENTION_MONTHS` in `.env`) to `<feed>/archive/YYYY/`. Runs on every `sync-all.ps1` (`-SkipRetention` to skip). With data starting May 2026, nothing is archived until mid-2027.
 - **Shared code:**
-  - `web/src/lib/lazyDailyJsonFeed.ts` → `createLazyFeed()`: the load-once cache used by the six daily feeds (DIPR, tn.gov.in press releases, DVAC, IAS transfers, G.O.s, magazine). Bonus fix: a failed load is no longer cached forever, so pages can retry.
+  - `web/src/lib/lazyDailyJsonFeed.ts` â†’ `createLazyFeed()`: the load-once cache used by the six daily feeds (DIPR, tn.gov.in press releases, DVAC, IAS transfers, G.O.s, magazine). Bonus fix: a failed load is no longer cached forever, so pages can retry.
   - `web/src/context/createStateContext.tsx`: one factory replacing eight hand-written providers (DVAC, G.O. search and view, transfers, DIPR and tn.gov.in press-release views, MLA, constituencies). Consumer code unchanged.
 
-### Round 3 — English-only interface
+### Round 3 â€” English-only interface
 
-- Removed the English/தமிழ் toggle from the top navigation, the `LocaleContext` provider and the Tamil labels. `web/src/i18n/messages.ts` is now a plain English label list (`t(key)`), used by the navigation and search page.
+- Removed the English/à®¤à®®à®¿à®´à¯ toggle from the top navigation, the `LocaleContext` provider and the Tamil labels. `web/src/i18n/messages.ts` is now a plain English label list (`t(key)`), used by the navigation and search page.
 
-### Round 4 — navigation quick wins
+### Round 4 â€” navigation quick wins
 
 - **Bug fix:** six page search contexts (Press Releases, tn.gov.in images, Magazine, Districts, Ministers, Departments) were aliases of one shared context, so those pages showed the **TVK manifesto** search bar and counts instead of their own controls (live since 5 Nov 2026). Each now has its own context.
 - **Persistent top bar:** the top bar is rendered once (`RootLayout`) instead of being rebuilt on every page change; the content area is the scroll container.
 - **Fixed heights:** top bar (48 px) and section strip (36 px) never change height; page headers have a minimum height, so content doesn't jump between sections.
 - **Three distinct styles:** main menu = text tabs with an underline; section links = small plain text, active in primary colour; view switches = boxed segmented control (`web/src/lib/navStyles.ts`).
-- **Shorter menu:** 8 → 6 items; Search and About moved to icons on the right.
+- **Shorter menu:** 8 â†’ 6 items; Search and About moved to icons on the right.
 - **Merged tabs:** "Press Releases" covers DIPR releases and tn.gov.in images; "Constituencies & MLAs" covers both pages. A segmented switch next to the page title moves between them (`VariantSwitch`).
 - **No loading flash:** one Suspense boundary at the root keeps the current page visible while the next page's code loads; pages with cached data skip the spinner; hovering a menu link preloads that page's code and data (`web/src/lib/routePrefetch.ts`).
 
@@ -137,7 +137,7 @@ Cause: the workflow ran `sync-all.ps1 -SkipInstall` on a fresh GitHub runner. Wi
 
 Manual sync works but depends on someone remembering to run it. Free or cheap options, all running from an Indian IP:
 
-1. **Windows Task Scheduler on your PC** (free, simplest): run `scripts\sync-all.ps1 -Push` nightly. Only runs while the PC is on.
+1. **Windows Task Scheduler on your PC** (free, simplest): run `scripts\setup-scheduled-sync.ps1` (as Administrator) to register a nightly task that runs `scripts\sync-all.ps1 -SkipInstall -FailOnError -Stage -Commit` and optionally `-Push`. Only runs while the PC is on. Logs to `logs/sync-scheduled.log`
 2. **Self-hosted GitHub runner on your PC** (free; self-hosted runners use no paid minutes): restores a workflow and run history, but the PC must be on and it's more setup than option 1.
 3. **Always-free cloud VM in an Indian region** (e.g. Oracle Cloud's Mumbai/Hyderabad regions) with a cron job: always on, but cloud IPs may also be blocked, so test with `check_reachable.py` first.
 
@@ -147,9 +147,11 @@ Option A + B from the UI review: a left sidebar replacing the two top rows, and 
 
 ### Other backlog
 
-- Fixture tests for each parser (saved HTML page → expected JSON).
+- Fixture tests for each parser (saved HTML page â†’ expected JSON).
 - Per-feed JSON Schemas (only `manifest-base.schema.json` exists).
 - Constituencies page (920 KB, mostly GeoJSON) and main bundle (670 KB) could be split further.
 - Lighthouse/axe checks in CI.
 - Open data exports (CSV/RSS), cross-entity links, alerts.
 - Decide on `curl_cffi` browser impersonation in the election importers.
+
+

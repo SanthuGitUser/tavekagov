@@ -22,3 +22,6 @@ dist-ssr/
 # Local scratch / scrape debug artifacts (repo root)
 /_tmp_*
 /_go_list_snippet.html
+
+# Scheduled sync logs
+logs/
