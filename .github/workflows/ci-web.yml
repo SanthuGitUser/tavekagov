@@ -49,3 +49,29 @@ jobs:
 
       - name: Test
         run: npm run test
+
+      - name: Lighthouse audit
+        run: |
+          npm run preview -- --port 5173 &
+          PREVIEW_PID=$!
+          sleep 5
+          lighthouse http://localhost:5173 \
+            --preset=perf \
+            --output=json \
+            --output-path=./lighthouse-result.json \
+            --chrome-flags="--no-sandbox --headless"
+          kill $PREVIEW_PID 2>/dev/null || true
+          node -e "
+            const r = require('./lighthouse-result.json');
+            const cats = r.categories;
+            const minScore = 0.80;
+            let failed = false;
+            for (const [name, cat] of Object.entries(cats)) {
+              if (cat.score === null || cat.score < minScore) {
+                console.error('FAIL: Lighthouse ' + name + ' score ' + (cat.score ?? 'N/A') + ' < ' + minScore);
+                failed = true;
+              }
+            }
+            if (failed) process.exit(1);
+            console.log('Lighthouse audit passed.');
+          "
