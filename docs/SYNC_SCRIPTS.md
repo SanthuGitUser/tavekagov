@@ -196,6 +196,7 @@ python fetch_tamil_nadu_news.py --max-pages 2
 | `TN-DIPR-Press-Release/dipr_press_release_download.py` | Download PDFs locally (Windows helper) |
 | `TN-GOV-Press-Release/tn_gov_press_release_parse_titles.py` | Title parsing audit CLI |
 | `TN-*/migrate_manifests_to_daily_json.py` | One-off manifest â†’ daily JSON migration (where present) |
+| `scripts/export_csv.py` | Export committed JSON data to CSV for open-data consumption |
 
 ## Environment variables
 

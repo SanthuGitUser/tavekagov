@@ -151,7 +151,8 @@ Option A + B from the UI review: a left sidebar replacing the two top rows, and 
 - Per-feed JSON Schemas (only `manifest-base.schema.json` exists).
 - Constituencies page (920 KB, mostly GeoJSON) and main bundle (670 KB) could be split further.
 - Lighthouse/axe checks in CI.
-- Open data exports (CSV/RSS), cross-entity links, alerts.
+- Open data exports: CSV via `scripts/export_csv.py` (+ CI check), cross-entity links, alerts.
 - Decide on `curl_cffi` browser impersonation in the election importers.
+
 
 

@@ -25,3 +25,6 @@ dist-ssr/
 
 # Scheduled sync logs
 logs/
+
+# Generated open-data exports (CSV)
+exports/
