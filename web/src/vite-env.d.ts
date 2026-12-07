@@ -21,6 +21,12 @@ declare module "*.json?json-asset" {
   export default url;
 }
 
+// GeoJSON emitted as a separate asset; the import is its URL (see vite.config.ts).
+declare module "*.geojson?json-asset" {
+  const url: string;
+  export default url;
+}
+
 interface ImportMetaEnv {
   readonly VITE_BASE_PATH?: string;
 }

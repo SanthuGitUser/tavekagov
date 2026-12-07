@@ -11,10 +11,7 @@ import {
   projectConstituencyFeatures,
 } from "@/lib/constituencyMapUtils";
 import { getPartyFillColor, getPartyFillColorMuted } from "@/lib/partyColorUtils";
-import {
-  buildConstituencyByAcNumber,
-  tamilNaduConstituencyMapFeed,
-} from "@/lib/tamilNaduConstituencyMapFeed";
+import { buildConstituencyByAcNumber, loadConstituencyMapFeed } from "@/lib/tamilNaduConstituencyMapFeed";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { cn } from "@/lib/utils";
 
@@ -54,11 +51,36 @@ export function TamilNaduConstituencyMap2D({
   const [tooltipPosition, setTooltipPosition] = useState<{ x: number; y: number } | null>(
     null,
   );
+  const [geoFeatures, setGeoFeatures] = useState<{ acNumber: number; path: string }[] | null>(null);
+  const [geoError, setGeoError] = useState<string | null>(null);
 
   const constituencyByAc = useMemo(
     () => buildConstituencyByAcNumber(tamilNaduAssemblyConstituenciesFeed.constituencies),
     [],
   );
+
+  // Load GeoJSON boundaries on demand (separate asset, not bundled in JS).
+  useEffect(() => {
+    let cancelled = false;
+    loadConstituencyMapFeed()
+      .then(() => {
+        if (cancelled) return;
+        const { pathGenerator } = buildConstituencyMapProjection(
+          mapSize.width,
+          mapSize.height,
+          null,
+        );
+        const projected = projectConstituencyFeatures(pathGenerator);
+        setGeoFeatures(projected);
+      })
+      .catch((error) => {
+        if (cancelled) return;
+        setGeoError(error.message);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [mapSize.width, mapSize.height]);
 
   useEffect(() => {
     const node = mapAreaRef.current;
@@ -83,11 +105,6 @@ export function TamilNaduConstituencyMap2D({
     [mapSize.height, mapSize.width],
   );
 
-  const constituencyShapes = useMemo(
-    () => projectConstituencyFeatures(pathGenerator),
-    [pathGenerator],
-  );
-
   useEffect(() => {
     const svgNode = svgRef.current;
     const zoomLayer = zoomLayerRef.current;
@@ -110,7 +127,7 @@ export function TamilNaduConstituencyMap2D({
       svg.on(".zoom", null);
       zoomBehaviorRef.current = null;
     };
-  }, [constituencyShapes.length, pathGenerator, viewBox.height, viewBox.width]);
+  }, [geoFeatures?.length, pathGenerator, viewBox.height, viewBox.width]);
 
   const resetZoom = useCallback(() => {
     const svgNode = svgRef.current;
@@ -188,7 +205,7 @@ export function TamilNaduConstituencyMap2D({
           <p className="truncate text-xs text-muted-foreground">
             {focusConstituency?.member_name
               ? `${focusConstituency.member_name}${focusConstituency.party ? ` · ${focusConstituency.party}` : ""}`
-              : `${tamilNaduConstituencyMapFeed.features.length} assembly constituencies · party colors`}
+              : `${geoFeatures?.length ?? 0} assembly constituencies · party colors`}
           </p>
         </div>
         <div className="flex shrink-0 items-center gap-1">
@@ -223,46 +240,65 @@ export function TamilNaduConstituencyMap2D({
         </div>
       ) : null}
 
-      <div
-        ref={mapAreaRef}
-        className="relative min-h-[180px] w-full flex-1 overflow-hidden"
-      >
-        <svg
-          ref={svgRef}
-          viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.width} ${viewBox.height}`}
-          preserveAspectRatio="xMidYMid slice"
-          className="block h-full w-full touch-none rounded-md border border-border bg-[#f4f4f5]"
-          role="img"
-          aria-label="Interactive map of Tamil Nadu assembly constituencies"
+      {geoError ? (
+        <div className="rounded-lg border border-border bg-card p-4 text-center text-sm text-muted-foreground">
+          {geoError}
+        </div>
+      ) : null}
+      {geoFeatures === null ? (
+        <div className="relative min-h-[180px] w-full flex-1 overflow-hidden">
+          <div className="absolute inset-0 flex items-center justify-center text-xs text-muted-foreground">
+            Loading map boundaries…
+          </div>
+        </div>
+      ) : null}
+      {geoFeatures !== null && !geoError ? (
+        <div
+          ref={mapAreaRef}
+          className="relative min-h-[180px] w-full flex-1 overflow-hidden"
         >
-          <rect
-            x={viewBox.x}
-            y={viewBox.y}
-            width={viewBox.width}
-            height={viewBox.height}
-            fill={MAP_BACKGROUND}
-          />
-          <g ref={zoomLayerRef}>
-            {constituencyShapes.map(({ acNumber, path }) => (
-              <path
-                key={acNumber}
-                id={constituencyPathId(acNumber)}
-                d={path}
-                fill={constituencyFill(acNumber)}
-                fillOpacity={constituencyOpacity(acNumber)}
-                stroke={constituencyStroke(acNumber)}
-                strokeWidth={selectedAcNumber === acNumber || hoveredAcNumber === acNumber ? 1.2 : 0.35}
-                vectorEffect="non-scaling-stroke"
-                className="cursor-pointer transition-[fill-opacity,stroke-width] duration-150"
-                onMouseEnter={(event) => updateTooltip(event, acNumber)}
-                onMouseMove={(event) => updateTooltip(event, acNumber)}
-                onMouseLeave={clearTooltip}
-                onClick={() => handleSelect(acNumber)}
-              />
-            ))}
-          </g>
-        </svg>
-      </div>
+          <svg
+            ref={svgRef}
+            viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.width} ${viewBox.height}`}
+            preserveAspectRatio="xMidYMid slice"
+            className="block h-full w-full touch-none rounded-md border border-border bg-[#f4f4f5]"
+            role="img"
+            aria-label="Interactive map of Tamil Nadu assembly constituencies"
+          >
+            <rect
+              x={viewBox.x}
+              y={viewBox.y}
+              width={viewBox.width}
+              height={viewBox.height}
+              fill={MAP_BACKGROUND}
+            />
+            <g ref={zoomLayerRef}>
+              {geoFeatures.map(({ acNumber, path }) => (
+                <path
+                  key={acNumber}
+                  id={constituencyPathId(acNumber)}
+                  d={path}
+                  fill={constituencyFill(acNumber)}
+                  fillOpacity={constituencyOpacity(acNumber)}
+                  stroke={constituencyStroke(acNumber)}
+                  strokeWidth={
+                    selectedAcNumber === acNumber ||
+                    hoveredAcNumber === acNumber
+                      ? 1.2
+                      : 0.35
+                  }
+                  vectorEffect="non-scaling-stroke"
+                  className="cursor-pointer transition-[fill-opacity,stroke-width] duration-150"
+                  onMouseEnter={(event) => updateTooltip(event, acNumber)}
+                  onMouseMove={(event) => updateTooltip(event, acNumber)}
+                  onMouseLeave={clearTooltip}
+                  onClick={() => handleSelect(acNumber)}
+                />
+              ))}
+            </g>
+          </svg>
+        </div>
+      ) : null}
     </div>
   );
 }
