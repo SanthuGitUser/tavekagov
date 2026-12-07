@@ -37,6 +37,7 @@ export type TnDept = {
   profile_url?: string;
   icon_url?: string;
   minister_name: string | null;
+  minister_id?: number | null;
   display_order: number;
 };
 
@@ -86,6 +87,8 @@ export type TnGoDept = {
   department_name: string;
   dep_id_encoded: string;
   pdf_url: string;
+  department_id?: number | null;
+  minister_id?: number | null;
 };
 
 export type Magazine = {

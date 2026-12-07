@@ -1,6 +1,8 @@
 import { mergeUniqueByKey, normalizeToIsoDate, stableIdFromKey } from "@/lib/jsonFeedUtils";
 import { createLazyFeed, loadJsonModulesByKey } from "@/lib/lazyDailyJsonFeed";
-import type { TnGoDept } from "@/types/models";
+import { buildDepartmentsByEncoded, enrichOrdersWithLinks } from "@/lib/crossEntityLinks";
+import departmentsManifest from "../../../TN-GOV_Departments/manifests/tn_departments.json";
+import type { TnDept, TnGoDept } from "@/types/models";
 
 type DepartmentResponseFile = {
   source_url?: string;
@@ -13,6 +15,29 @@ const departmentJsonLoaders = import.meta.glob(
   "../../../TN-Government-Orders/Response-JSON/*.json",
   { import: "default" },
 ) as Record<string, () => Promise<DepartmentResponseFile>>;
+
+type DepartmentsManifest = {
+  source_url?: string;
+  count?: number;
+  departments: TnDept[];
+};
+
+const departmentsManifestData =
+  departmentsManifest as DepartmentsManifest;
+const departmentsByEncoded = buildDepartmentsByEncoded(
+  departmentsManifestData.departments.map(
+    (d) =>
+      ({
+        id: d.id,
+        name: d.name,
+        dep_id_encoded: d.dep_id_encoded,
+        profile_url: d.profile_url,
+        icon_url: d.icon_url,
+        minister_name: d.minister_name,
+        display_order: d.display_order,
+      }) as TnDept,
+  ),
+);
 
 function orderKey(order: TnGoDept): string {
   return `${order.go_number}|${order.dep_id_encoded}|${order.go_date}|${order.pdf_url}`;
@@ -88,12 +113,17 @@ async function buildFeedAsync(): Promise<GovernmentOrdersFeed> {
   const loaded = await loadJsonModulesByKey<DepartmentResponseFile>(departmentJsonLoaders);
   const files = loaded.map((entry) => entry.file);
 
-  const orders = mergeUniqueByKey(
-    collectRawOrders(files)
-      .map((raw) => parseOrder(raw))
-      .filter((order): order is TnGoDept => order !== null),
-    orderKey,
+  const parsedOrders = collectRawOrders(files)
+    .map((raw) => parseOrder(raw))
+    .filter((order): order is TnGoDept => order !== null);
+
+  const enrichedOrders = enrichOrdersWithLinks(
+    parsedOrders,
+    departmentsByEncoded,
+    {},
   );
+
+  const orders = mergeUniqueByKey(enrichedOrders, orderKey);
 
   orders.sort((left, right) => {
     const dateDiff = right.go_date.localeCompare(left.go_date);
