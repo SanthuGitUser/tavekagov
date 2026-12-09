@@ -28,3 +28,6 @@ logs/
 
 # Generated open-data exports (CSV)
 exports/
+
+# Generated RSS feeds
+web/public/rss/

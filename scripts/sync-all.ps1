@@ -19,7 +19,9 @@ param(
   # Don't `git pull` the latest code/data before syncing
   [switch]$NoPull,
   # Don't archive old daily JSON (see Sync-Config/data_retention.py)
-  [switch]$SkipRetention
+  [switch]$SkipRetention,
+  # Don't generate RSS feeds from synced data
+  [switch]$SkipRSS
 )
 
 $ErrorActionPreference = "Stop"
@@ -239,6 +241,10 @@ if (!$SkipRetention) {
 
 $null = Run-Py $pythonExe (Join-Path $repoRoot "Sync-Config/sync_health.py") @()
 
+if (!$SkipRSS) {
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "scripts/generate_rss.py") @()
+}
+
 function Exit-WithSummary {
   if ($script:FailedSteps.Count -gt 0) {
     Write-Host ""
@@ -281,6 +287,9 @@ if ($Stage -or $Commit -or $Push) {
   git add "TN-Map/tamil-nadu-constituencies.geojson" | Out-Null
   git add "TN-Map/constituency-boundaries-manifest.json" | Out-Null
   git add "TN-Constituencies/constituency-boundaries-manifest.json" | Out-Null
+
+  # Stage generated RSS feeds
+  git add "web/public/rss/" | Out-Null
 }
 
 git diff --staged --quiet
