@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-25",
+  "fetchedAt": "2026-12-09T19:15:05.446234+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:05.446234+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-25"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23064,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1118_-_Hon_ble_CM_Press_Release_-_Industries_Dept_-_Vettri_Tamil_Nadu_Investment_and_Conversion_Conclave_2026_-_Date_-_25.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-25",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1118 - Hon'ble CM Press Release - Industries Dept - Vettri Tamil Nadu Investment and Conversion Conclave 2026 - Date - 25.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-25",
+        "language": "en"
+      },
+      {
+        "id": 23065,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1119-OMCL_Press_Release-Date_25.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-25",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1119-OMCL Press Release-Date 25.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-25",
+        "language": "en"
+      },
+      {
+        "id": 23066,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1120-WRD-Porunthalaru_Dam-Water_Release-Press_Release-Date_25.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-25",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1120-WRD-Porunthalaru Dam-Water Release-Press Release-Date 25.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-25",
+        "language": "en"
+      }
+    ]
+  }
+}

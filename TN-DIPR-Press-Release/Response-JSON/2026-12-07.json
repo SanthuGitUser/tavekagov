@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-09T19:15:08.341614+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:08.341614+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-07"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23152,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1187-Hon_ble_CM_Press_Release_-_Flag_Day_Donation__-Date__7.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1187-Hon'ble CM Press Release - Flag Day Donation  -Date  7.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23153,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1188-Hon_ble_CM_Press_Release_-_Sports__Highways__Revenue__School_Educ_And_Dairy_Development_Depts_-Issue_of__Appt_orders_-Date__7.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1188-Hon'ble CM Press Release - Sports, Highways, Revenue, School Educ And Dairy Development Depts -Issue of  Appt orders -Date  7.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23154,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1189-OMCL_Press_Release_-_Date.07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1189-OMCL Press Release - Date.07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23155,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1190-Hon_ble_Minister_for_Rural_Development_and_Water_Resources_Press_Release-Date-07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1190-Hon'ble Minister for Rural Development and Water Resources Press Release-Date-07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23156,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1192_-_Hon_ble_CM_Press_Release_-_Review_Meeting_on_Drinking_Water_Supply_Preparedness_-_Date.07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1192 - Hon'ble CM Press Release - Review Meeting on Drinking Water Supply Preparedness - Date.07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23157,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1193-Tamil_Development_Dept_Press_Release_-_Date.07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1193-Tamil Development Dept Press Release - Date.07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23158,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1194-Tamil_Development_Dept_Press_Release_-_Date.07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1194-Tamil Development Dept Press Release - Date.07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23159,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR.No_-1195_-_SSS_Press_Release_-_Date.07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR-PR.No -1195 - SSS Press Release - Date.07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": 23160,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1196_-_Hon_ble_CM_Press_Release_-_HCM_visit_to_Norway_for_attending_Noble_Prize_Function_-_Date.07.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1196 - Hon'ble CM Press Release - HCM visit to Norway for attending Noble Prize Function - Date.07.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-07",
+        "language": "en"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-28",
+  "fetchedAt": "2026-12-09T19:15:06.165835+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:06.165835+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-28"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23083,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1133_-_Hon_ble_CM_Social_Media_Message_-_Greetings_to_FIDE_World_Junior_Under_18_Womens_champion_winner_-_Date_-_28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1133 - Hon'ble CM Social Media Message - Greetings to FIDE World Junior Under 18 Womens champion winner - Date - 28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23084,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.PR.NO.1134_-_Tamil_Development_Department_Press_Release_-Date_-_28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR.PR.NO.1134 - Tamil Development Department Press Release -Date - 28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23085,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR.NO.1135_-Department_of_Agriculture_-_Farmers_Welfare_Dept_Press_Release_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR-PR.NO.1135 -Department of Agriculture - Farmers Welfare Dept Press Release - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23086,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1137_-_Human_Resources_Management_Dept_Press_Release_-_AICSCC_-_English_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1137 - Human Resources Management Dept Press Release - AICSCC - English - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23087,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1137_-_Human_Resources_Management_Dept_Press_Release_-_AICSCC_-_Tamil_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1137 - Human Resources Management Dept Press Release - AICSCC - Tamil - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23088,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1138_-_Social_Justice_Dept_-_Arivup_Paalam_Scheme_-_English_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1138 - Social Justice Dept - Arivup Paalam Scheme - English - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23089,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1138_-_Social_Justice_Dept_-_Arivup_Paalam_Scheme_-_Tamil_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1138 - Social Justice Dept - Arivup Paalam Scheme - Tamil - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23090,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1139_-_Social_Justice_Dept_-_Green_Garden_-_English_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1139 - Social Justice Dept - Green Garden - English - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23091,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1139_-_Social_Justice_Dept_-_Green_Garden_-_Tamil_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1139 - Social Justice Dept - Green Garden - Tamil - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23092,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1140_-_Handlooms__Handicrafts__Textiles_and_Khadi_Dept_Press_Release_-_CEDP_-Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1140 - Handlooms, Handicrafts, Textiles and Khadi Dept Press Release - CEDP -Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23093,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1141_-_Welfare_of_Differently_Abled_Persons_Dept_Press_Release_-_State-level_sports_competitions_For_Differently_Abled_Students_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1141 - Welfare of Differently Abled Persons Dept Press Release - State-level sports competitions For Differently Abled Students - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      },
+      {
+        "id": 23094,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1142_-_Animal_Husbandry__Dairying_and_Fisheries_Dept_Press_Release_-_Date-28.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1142 - Animal Husbandry, Dairying and Fisheries Dept Press Release - Date-28.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-28",
+        "language": "en"
+      }
+    ]
+  }
+}

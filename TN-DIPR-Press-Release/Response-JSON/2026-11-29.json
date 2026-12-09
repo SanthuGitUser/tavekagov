@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": "2026-12-09T19:15:06.414619+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:06.414619+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-29"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23095,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1143-Hon_ble_Ministers-NSK_Birthday-Floral_Tribute-Press_Release-Date_29.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1143-Hon'ble Ministers-NSK Birthday-Floral Tribute-Press Release-Date 29.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-29",
+        "language": "en"
+      }
+    ]
+  }
+}

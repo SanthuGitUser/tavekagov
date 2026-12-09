@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-09T19:15:07.383725+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:07.383725+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-03"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23125,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1167_-_Hon_ble_CM_Press_Release_-_World__Differently_Abled_Persons_Day_-_Awards_and_Welfare_schemes_to_Diff_abled_persons_-_Date.03.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-03",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1167 - Hon'ble CM Press Release - World  Differently Abled Persons Day - Awards and Welfare schemes to Diff abled persons - Date.03.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": 23126,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1168_-_Co-Operation__Food_and_Consumer_Protection_Dept_Press_Release_-_Date_-03.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-03",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1168 - Co-Operation, Food and Consumer Protection Dept Press Release - Date -03.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": 23127,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1169_-_OMCL_Press_Release_-_Germany_Recruitment_-_Date_-03.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-03",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1169 - OMCL Press Release - Germany Recruitment - Date -03.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": 23128,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1170_-_Tamil_Development_Dept_Press_Release_-_Date_-_03.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1170 - Tamil Development Dept Press Release - Date - 03.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-03",
+        "language": "en"
+      }
+    ]
+  }
+}

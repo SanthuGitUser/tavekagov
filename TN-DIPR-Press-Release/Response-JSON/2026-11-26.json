@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-26",
+  "fetchedAt": "2026-12-09T19:15:05.695955+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:05.695955+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-26"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23067,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1121_-_Hon_ble_CM_Social_Media_Message_-_Constitution_Day_-_Date.26.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-26",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1121 - Hon'ble CM Social Media Message - Constitution Day - Date.26.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-26",
+        "language": "en"
+      },
+      {
+        "id": 23068,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1122_-_Hon_ble_CM_Social_Media_Message_-_National_Milk_Day_-_Date.26.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-26",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1122 - Hon'ble CM Social Media Message - National Milk Day - Date.26.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-26",
+        "language": "en"
+      },
+      {
+        "id": 23069,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1123_-_Hon_ble_CM_Press_Release-_Public_Rehab_Dept_-_Srilankan_Tamil_Camp_Bldgs_Inauguration_-_Date.26.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-26",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1123 - Hon'ble CM Press Release- Public Rehab Dept - Srilankan Tamil Camp Bldgs Inauguration - Date.26.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-26",
+        "language": "en"
+      },
+      {
+        "id": 23070,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1124_-_Hon_ble_CM_Press_Release__-_Paternity_Leave_for_Gents_Tamil_Nadu_Govt_Staff_-_Date.26.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-26",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1124 - Hon'ble CM Press Release  - Paternity Leave for Gents Tamil Nadu Govt Staff - Date.26.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-26",
+        "language": "en"
+      },
+      {
+        "id": 23071,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.NO-1125-I_PR_Dept_Press_Release_-ITPO_Award-Date_26.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-26",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.NO-1125-I&PR Dept Press Release -ITPO Award-Date 26.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-26",
+        "language": "en"
+      },
+      {
+        "id": 23072,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1126_-_Water_Resources_Dept_Press_Release_-_Date_26.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-26",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1126 - Water Resources Dept Press Release - Date 26.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-26",
+        "language": "en"
+      }
+    ]
+  }
+}

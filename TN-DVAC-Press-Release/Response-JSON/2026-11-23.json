@@ -1,16 +1,28 @@
 {
   "date": "2026-11-23",
   "fetchedAt": "2026-11-24T23:02:14.544600+05:30",
-  "lastFetchedAt": "2026-11-24T23:02:14.544600+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-09T19:15:12.039600+05:30",
+  "fetchCount": 2,
   "source_url": "https://www.dvac.tn.gov.in/Press_Release.html",
-  "count": 1,
+  "count": 3,
   "releases": [
     {
       "pdf_url": "https://www.dvac.tn.gov.in/pdf/Press_Release/2026/23-11-2026-Trap - Press Release-134 - Tr.Muthukumar, JA, O/o the RDO, Kodaikanal, Dindigul Dist.pdf",
       "release_date": "2026-11-23",
       "title": "V&AC - Press Release-134 - Trapped and arrested, Tr.Muthukumar, Junior Assistant, O/o the RDO, Kodaikanal, Dindigul District for demand and acceptance of bribe Rs.30,000/- from the complainant for processing digging a bore well in a agriculture land application on 23-11-2026.",
       "file_name": "o the RDO, Kodaikanal, Dindigul Dist.pdf"
+    },
+    {
+      "pdf_url": "https://www.dvac.tn.gov.in/pdf/Press_Release/2026/23-11-2026 - Search - Press Release-135 - Case Registered against Tmt.Arul Vanitha, RM, TNCSC, Kancheepuram.pdf",
+      "release_date": "2026-11-23",
+      "title": "V&AC - Press Release-135 - Searches were conducted at 11 places of residence and rice mills of TNCSC officials and 4 private mills at Chengalpattu, Kancheepuram and Thiruvallur districts on 23.11.2026.",
+      "file_name": "23-11-2026 - Search - Press Release-135 - Case Registered against Tmt.Arul Vanitha, RM, TNCSC, Kancheepuram.pdf"
+    },
+    {
+      "pdf_url": "https://www.dvac.tn.gov.in/pdf/Press_Release/2026/23-11-2026-Trap - Press Release-134 - Tr.Muthukumar, JA, Oo the RDO, Kodaikanal, Dindigul Dist.pdf",
+      "release_date": "2026-11-23",
+      "title": "V&AC - Press Release-134 - Trapped and arrested, Tr.Muthukumar, Junior Assistant, O/o the RDO, Kodaikanal, Dindigul District for demand and acceptance of bribe Rs.30,000/- from the complainant for processing digging a bore well in a agriculture land application on 23-11-2026.",
+      "file_name": "23-11-2026-Trap - Press Release-134 - Tr.Muthukumar, JA, Oo the RDO, Kodaikanal, Dindigul Dist.pdf"
     }
   ]
 }

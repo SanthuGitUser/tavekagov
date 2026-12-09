@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T19:15:08.795811+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:08.795811+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-09"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23167,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1202-Hon_ble_Minister_for_Handlooms__Textiles_and_Khadi-Press_Release-Date_09.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-09",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1202-Hon'ble Minister for Handlooms, Textiles and Khadi-Press Release-Date 09.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-09",
+        "language": "en"
+      },
+      {
+        "id": 23168,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1203-Hon_ble_Minister_for_Housing_and_Urban_Development-Press_Release-Date_09.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-09",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1203-Hon'ble Minister for Housing and Urban Development-Press Release-Date 09.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-09",
+        "language": "en"
+      },
+      {
+        "id": 23169,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1204-Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity-Press_Release-Date_09.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-09",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1204-Hon'ble Minister for School Education, Tamil Development, Information and Publicity-Press Release-Date 09.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-09",
+        "language": "en"
+      },
+      {
+        "id": 23170,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1205-WRD-Gomukhinadhi_Reservoir-Water_Release-Date_09.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-09",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1205-WRD-Gomukhinadhi Reservoir-Water Release-Date 09.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-09",
+        "language": "en"
+      }
+    ]
+  }
+}

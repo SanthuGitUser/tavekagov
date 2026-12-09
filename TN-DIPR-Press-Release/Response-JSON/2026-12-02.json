@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-02",
+  "fetchedAt": "2026-12-09T19:15:07.140201+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:07.140201+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-02"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23119,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1161-Hon_ble_CM_Press_Release_-_Four_Antique_Idols_repatriated_from_USA_and_Netherland_-_Date_2.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1161-Hon'ble CM Press Release - Four Antique Idols repatriated from USA and Netherland - Date 2.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-02",
+        "language": "en"
+      },
+      {
+        "id": 23120,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1162_-Hon_ble_Agriculture___Farmers_Welfare_Minister_Press_Release-Date_02.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1162 -Hon'ble Agriculture & Farmers Welfare Minister Press Release-Date 02.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-02",
+        "language": "en"
+      },
+      {
+        "id": 23121,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1163-Honble_RD_Minister__Press_Release-Date-02.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1163-Honble RD Minister  Press Release-Date-02.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-02",
+        "language": "en"
+      },
+      {
+        "id": 23122,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1164-Hon_ble_CM_Message_-_International_Day_for__Differently_Abled_Persons__2026-Date_02.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1164-Hon'ble CM Message - International Day for  Differently Abled Persons  2026-Date 02.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-02",
+        "language": "en"
+      },
+      {
+        "id": 23123,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1165-Hon_ble_Industries_Minister_Press_Release-Delhi_-Date_02.12.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1165-Hon'ble Industries Minister Press Release-Delhi -Date 02.12.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-02",
+        "language": "en"
+      },
+      {
+        "id": 23124,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.PR.No.1166-Hon_ble_CM_Press_Release_-_Journalist_Family_Benefit__Fund_to_Television__Journalist_-_Date-03.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-03",
+        "press_release_no": null,
+        "press_name": "DIPR.PR.No.1166-Hon'ble CM Press Release - Journalist Family Benefit  Fund to Television  Journalist - Date-03.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-02",
+        "language": "en"
+      }
+    ]
+  }
+}

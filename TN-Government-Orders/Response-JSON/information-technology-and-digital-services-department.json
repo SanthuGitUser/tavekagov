@@ -5,11 +5,20 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "18-08-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:35.652388+05:30",
-  "lastFetchedAt": "2026-08-18T10:12:16.180716+05:30",
-  "fetchCount": 13,
-  "count": 0,
-  "orders": []
+  "lastFetchedAt": "2026-12-09T19:15:19.430799+05:30",
+  "fetchCount": 14,
+  "count": 1,
+  "orders": [
+    {
+      "go_date": "2026-12-04",
+      "go_number": "G.O.(Ms).No.35",
+      "go_name": "Artificial Intelligence, Information Technology and Digital Services Department Tamil Nadu e-Governance Agency (TNeGA) – Procurement of extended Operation Maintenance for existing e-Sevai 1.0 project and new services development from the existing vendor under clause (b) of Section 16 of Tamil Nadu Transparency in Tenders Act 1998 for the period of one year from 01.09.2025 to 31.08.2026 – Administrative and Financial sanction of Rs.9,42,84,773 (Rupees Nine crore Forty two lakhs Eighty Four Thousand Seven hundred and seventy three only) – Accorded – Orders – Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/it_e_35_2026_Ms.pdf",
+      "department_name": "Information Technology and Digital Services Department",
+      "dep_id_encoded": "MTc="
+    }
+  ]
 }

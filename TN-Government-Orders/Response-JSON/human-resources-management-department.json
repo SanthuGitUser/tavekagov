@@ -5,11 +5,20 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "18-08-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:34.983153+05:30",
-  "lastFetchedAt": "2026-08-18T10:12:15.544682+05:30",
-  "fetchCount": 13,
-  "count": 0,
-  "orders": []
+  "lastFetchedAt": "2026-12-09T19:15:18.762064+05:30",
+  "fetchCount": 14,
+  "count": 1,
+  "orders": [
+    {
+      "go_date": "2026-11-26",
+      "go_number": "G.O.(Ms.) No.72",
+      "go_name": "Fundamental Rules - Paternity Leave - Grant of 15 days Paternity Leave to the married men Government servants- Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/hrm_e_72_2026.pdf",
+      "department_name": "Human Resources Management Department",
+      "dep_id_encoded": "MjI="
+    }
+  ]
 }

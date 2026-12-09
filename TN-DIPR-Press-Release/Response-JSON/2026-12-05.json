@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-09T19:15:07.880443+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:07.880443+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-05"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23144,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1180-Hon_ble_CM_Social_Media_Message_on_the_Death_Anniversary_of_former_CM_J_Jayalalitha_-Date__05.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1180-Hon'ble CM Social Media Message on the Death Anniversary of former CM J Jayalalitha -Date  05.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-05",
+        "language": "en"
+      },
+      {
+        "id": 23145,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1181-Hon_ble__RD___WRD_Minister_Press_Release-__International_Volunteer_Day_-_Date_05.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1181-Hon'ble  RD & WRD Minister Press Release-  International Volunteer Day - Date 05.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-05",
+        "language": "en"
+      },
+      {
+        "id": 23146,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR_No.1182_-_Hon_ble__RD___WRD_Minister_Press_Release-__Village_Panchayat_Secretary_Job_-_Date_05.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR - PR No.1182 - Hon'ble  RD & WRD Minister Press Release-  Village Panchayat Secretary Job - Date 05.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-05",
+        "language": "en"
+      },
+      {
+        "id": 23147,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R_.No.1183_-_Forest_Dept_Press_Release_-Intensive_Search_Operations_Underway_to_Locate_the_Missing_Tiger_-_English_-_Date.05.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R .No.1183 - Forest Dept Press Release -Intensive Search Operations Underway to Locate the Missing Tiger - English - Date.05.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-05",
+        "language": "en"
+      },
+      {
+        "id": 23148,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R_.No.1183_-_Forest_Dept_Press_Release_-Intensive_Search_Operations_Underway_to_Locate_the_Missing_Tiger_-_Tamil_-_Date.05.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R .No.1183 - Forest Dept Press Release -Intensive Search Operations Underway to Locate the Missing Tiger - Tamil - Date.05.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-05",
+        "language": "en"
+      },
+      {
+        "id": 23149,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1184_-_Transport_Dept_Press_Release_-_Date.05.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-07",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1184 - Transport Dept Press Release - Date.05.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-05",
+        "language": "en"
+      }
+    ]
+  }
+}

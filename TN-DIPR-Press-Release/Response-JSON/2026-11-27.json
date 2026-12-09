@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-27",
+  "fetchedAt": "2026-12-09T19:15:05.935654+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:05.935654+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-27"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23073,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1128-Hon_ble_CM_Press_Release_-_Felicitation_to_Former_Ministers__Thiru_VV_Swaminathan_and_Dr_Hande_-Date_27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-27",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1128-Hon'ble CM Press Release - Felicitation to Former Ministers  Thiru VV Swaminathan and Dr Hande -Date 27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23074,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1129_-_Hon_ble_CM_Press_Release_-_Review_Meeting_on_Crop_situation_and_fodder_security_-_Date_-_27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-27",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1129 - Hon'ble CM Press Release - Review Meeting on Crop situation and fodder security - Date - 27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23075,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1127-Hon_ble_CM_Press_Release_-_Highways_Dept_-_Allocation_of_Fund_for_Upgradation_of_Rural_Roads-Date_27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-27",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1127-Hon'ble CM Press Release - Highways Dept - Allocation of Fund for Upgradation of Rural Roads-Date 27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23078,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1130_-_Handlooms__Handicrafts__Textiles_and_Khadi_Dept_Press_Release_-Date-27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1130 - Handlooms, Handicrafts, Textiles and Khadi Dept Press Release -Date-27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23079,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1131_-_Dept_of_Agricultural_Marketing___Agri_Business_Press_Release_-_Equity_Grant_To_Form_200_New_Farmer_Producer_Companies_-_English_-_Date.27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1131 - Dept of Agricultural Marketing & Agri Business Press Release - Equity Grant To Form 200 New Farmer Producer Companies - English - Date.27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23080,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1131_-_Dept_of_Agricultural_Marketing___Agri_Business_Press_Release_-_Equity_Grant_To_Form_200_New_Farmer_Producer_Companies_-_Tamil_-_Date.27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1131 - Dept of Agricultural Marketing & Agri Business Press Release - Equity Grant To Form 200 New Farmer Producer Companies - Tamil - Date.27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23081,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1132_-_Dept_of_Agricultural_Marketing___Agri_Business_Press_Release_-_Subsidy_for_Electric_Refrigerated_Vehicles_-_English_-_Date.27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1132 - Dept of Agricultural Marketing & Agri Business Press Release - Subsidy for Electric Refrigerated Vehicles - English - Date.27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      },
+      {
+        "id": 23082,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1132_-_Dept_of_Agricultural_Marketing___Agri_Business_Press_Release_-_Subsidy_for_Electric_Refrigerated_Vehicles_-_Tamil_-_Date.27.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-28",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1132 - Dept of Agricultural Marketing & Agri Business Press Release - Subsidy for Electric Refrigerated Vehicles - Tamil - Date.27.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-27",
+        "language": "en"
+      }
+    ]
+  }
+}

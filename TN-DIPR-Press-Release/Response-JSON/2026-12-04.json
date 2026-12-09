@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-09T19:15:07.637042+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:07.637042+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-04"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23129,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1171-TNSCST_Press_Release-English-Date-04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1171-TNSCST Press Release-English-Date-04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23130,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1171-TNSCST_Press_Release-Tamil-Date-04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1171-TNSCST Press Release-Tamil-Date-04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23131,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1172_-_Hon_ble_CM_Press_Release_-_HCM_Visit_to_Cheyyar_SEZ_-_Lotus_Footwear_Company_-_Date_-_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1172 - Hon'ble CM Press Release - HCM Visit to Cheyyar SEZ - Lotus Footwear Company - Date - 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23132,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1173-Public_Dept-Kabir_Puraskar_Award-English-Press_Release-Date_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1173-Public Dept-Kabir Puraskar Award-English-Press Release-Date 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23133,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1173-Public_Dept-Kabir_Puraskar_Award-Tamil-Press_Release-Date_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1173-Public Dept-Kabir Puraskar Award-Tamil-Press Release-Date 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23134,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1174-Art___Culture_Dept-Press_Release-Date.04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1174-Art & Culture Dept-Press Release-Date.04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23135,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1175-Finance_Dept-English-Press_Release-Date_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1175-Finance Dept-English-Press Release-Date 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23136,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1175-Finance_Dept-Tamil-Press_Release-Date_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1175-Finance Dept-Tamil-Press Release-Date 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23137,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1176_-_Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity_-_Press_Release_-Date_-04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1176 - Hon'ble Minister for School Education, Tamil Development, Information and Publicity - Press Release -Date -04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23138,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1177_-_Directorate_of_Sugar_Dept_-_Press_Release_-_Date-_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-04",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1177 - Directorate of Sugar Dept - Press Release - Date- 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23142,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1178_-_Hon_ble_Minister_for_Micro__Small_and_Medium_Enterprises_-_Press_Release_-_Date_-_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1178 - Hon'ble Minister for Micro, Small and Medium Enterprises - Press Release - Date - 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": 23143,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1179-Hon_ble_Minister_for_Forests-Press_Release-Date_04.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-05",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1179-Hon'ble Minister for Forests-Press Release-Date 04.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-04",
+        "language": "en"
+      }
+    ]
+  }
+}

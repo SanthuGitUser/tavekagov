@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-30",
+  "fetchedAt": "2026-12-09T19:15:06.655743+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:06.655743+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-11-30"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23096,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1144-Hon_ble_CM_Press_Release_-_Industries_Dept_-_Intuitive_Company_MoU_-English__Date_30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1144-Hon'ble CM Press Release - Industries Dept - Intuitive Company MoU -English  Date 30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23097,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1144-Hon_ble_CM_Press_Release_-_Industries_Dept_-_Intuitive_Company_MoU_Tamil-_Date_30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1144-Hon'ble CM Press Release - Industries Dept - Intuitive Company MoU Tamil- Date 30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23098,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1145-Differently_Abled_Dept_Press_Release-Date_30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1145-Differently Abled Dept Press Release-Date 30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23099,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1146_-_Hon_ble_CM_Message_-_World_AIDS_Day_2026_-_Date.30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1146 - Hon'ble CM Message - World AIDS Day 2026 - Date.30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23100,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1147-TNHB_-_Press_Release-English-Date-30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1147-TNHB - Press Release-English-Date-30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23101,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1147-TNHB_-_Press_Release-Tamil-Date-30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1147-TNHB - Press Release-Tamil-Date-30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23102,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1148_-_Water_Resources_Dept_Press_Release_-_Date.30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1148 - Water Resources Dept Press Release - Date.30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23103,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1149-Election_Dept_Press_Release_English-Date-30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1149-Election Dept Press Release English-Date-30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23104,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1149-Election_Dept_Press_Release_Tamil-Date-30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-11-30",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1149-Election Dept Press Release Tamil-Date-30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23105,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1150-All_India_Civil_Service_Coaching_Centre_Press_Release_-English-Date.30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1150-All India Civil Service Coaching Centre Press Release -English-Date.30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      },
+      {
+        "id": 23106,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1150-All_India_Civil_Service_Coaching_Centre_Press_Release_-Tamil-Date.30.11.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1150-All India Civil Service Coaching Centre Press Release -Tamil-Date.30.11.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-11-30",
+        "language": "en"
+      }
+    ]
+  }
+}

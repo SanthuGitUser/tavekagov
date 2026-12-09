@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-08",
+  "fetchedAt": "2026-12-09T19:15:08.567300+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:08.567300+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-08"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23161,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1197-Tamilnadu_Housing_Board-Press_Release-English-Date_08.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1197-Tamilnadu Housing Board-Press Release-English-Date 08.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "id": 23162,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1197-Tamilnadu_Housing_Board-Press_Release-Tamil-Date_08.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1197-Tamilnadu Housing Board-Press Release-Tamil-Date 08.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "id": 23163,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-P.R.NO.1198_-_Hon_ble_Minister_for_Social_Justice_Press_Release_-Date-08.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR -P.R.NO.1198 - Hon'ble Minister for Social Justice Press Release -Date-08.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "id": 23164,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR.NO.1199_-_Food_and_Consumer_Protection_Department_Press_Release_-_Date-08.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR-PR.NO.1199 - Food and Consumer Protection Department Press Release - Date-08.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "id": 23165,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1200_-_Hon_ble_CM_Press_Release_-_Condolence_and_Relief_-_Cuddalore_Dist_Explosives_Accident_-_Date_-_08.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1200 - Hon'ble CM Press Release - Condolence and Relief - Cuddalore Dist Explosives Accident - Date - 08.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "id": 23166,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.1201_-_Hon_ble_Minister_for_Fisheries_-_Fishermen_Welfare_-_Press_Release_-_Date_-_08.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-08",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.1201 - Hon'ble Minister for Fisheries - Fishermen Welfare - Press Release - Date - 08.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-08",
+        "language": "en"
+      }
+    ]
+  }
+}

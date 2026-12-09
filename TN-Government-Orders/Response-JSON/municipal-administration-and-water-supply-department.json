@@ -5,13 +5,69 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "10-11-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:37.026354+05:30",
-  "lastFetchedAt": "2026-11-24T23:02:23.388770+05:30",
-  "fetchCount": 16,
-  "count": 8,
+  "lastFetchedAt": "2026-12-09T19:15:20.828142+05:30",
+  "fetchCount": 17,
+  "count": 15,
   "orders": [
+    {
+      "go_date": "2026-11-28",
+      "go_number": "G.O MS.No .211",
+      "go_name": "Municipal Administration and Water Supply Department - Revamping of the 33 Combined Water Supply Scheme in 20 Districts - Administrative and Financial sanction – Accorded - Orders – Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/maws- e 211- 2026.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.(4D) No.34",
+      "go_name": "‘Chief Minister’s Integrated Urban Development Mission (CMIUDM), 2026-2031’ - Financial year 2026-27 – Approval to take up 179 projects in various Town Panchayats at a total approved project cost of Rs.22.481 crore - By the Common Project Sanctioning and Monitoring Committee at its 4th meeting under CMIUDM held on 10.11.2026 - Administrative sanction – Accorded – Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/34.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.(4D) No. 32",
+      "go_name": "‘Chief Minister’s Integrated Urban Development Mission (CMIUDM), 2026-31’ - Financial year 2026-27 – Approval to take up two School Infrastructure Development Projects in Greater Chennai Corporation at a total project cost of Rs.6.70 crore - By the Common Project Sanctioning and Monitoring Committee at its 4th meeting under CMIUDM held on 10.11.2026 - Administrative Sanction – Accorded – Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/32.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.(4D) No.33",
+      "go_name": "‘Chief Minister’s Integrated Urban Development Mission (CMIUDM), 2026-31’ -Financial year 2026-27 – Approval to take up 114 projects in various Municipalities and Corporations at a total project cost of Rs.8.869 crore - By the Common Project Sanctioning and Monitoring Committee at its 4th meeting under CMIUDM held on 10.11.2026 - Administrative Sanction – Accorded – Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/33.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.(4D) No.30",
+      "go_name": "‘Chief Minister’s Integrated Urban Development Mission (CMIUDM), 2026-31’ - Financial year 2026-27 – Approval to take up 123 projects in various Municipalities and Corporations at a total project cost of Rs.27.275 crore - By the Common Project Sanctioning and Monitoring Committee at its 3rd meeting under CMIUDM held on 03.11.2026 - Administrative Sanction – Accorded – Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/30.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.(4D) No.29",
+      "go_name": "Chief Ministers Integrated Urban Development Mission (CMIUDM) 2026-31 - Financial year 2026-27 and 2027-28 – Approval to take up 122 projects in Greater Chennai Corporation at a total project cost of Rs.1459.722 crores with revised funding pattern and Approval to take up 15 Road Improvement / Development Projects in Greater Chennai Corporation at a total project cost of Rs.8.844 crore - By the Common Project Sanctioning and Monitoring Committee at its 3rd meeting under CMIUDM held on 03.11.2026 – Administrative Sanction - Accorded – Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/29.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.(4D) No.31",
+      "go_name": "‘Chief Minister’s Integrated Urban Development Mission (CMIUDM), 2026-2031’ - Financial year 2026-27 – Approval to take up 195 projects in various Town Panchayats at a total approved project cost of Rs.102.68 crore - By the Common Project Sanctioning and Monitoring Committee at its 3rd meeting under CMIUDM held on 03.11.2026 - Administrative sanction – Accorded – Orders - Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/31.pdf",
+      "department_name": "Municipal Administration and Water Supply Department",
+      "dep_id_encoded": "MjE="
+    },
     {
       "go_date": "2026-11-19",
       "go_number": "G.O.(Ms)No.199",

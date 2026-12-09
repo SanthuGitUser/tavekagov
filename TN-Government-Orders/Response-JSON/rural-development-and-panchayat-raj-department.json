@@ -5,13 +5,21 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "18-08-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:39.462461+05:30",
-  "lastFetchedAt": "2026-08-18T10:12:19.803210+05:30",
-  "fetchCount": 13,
-  "count": 6,
+  "lastFetchedAt": "2026-12-09T19:15:23.084236+05:30",
+  "fetchCount": 14,
+  "count": 7,
   "orders": [
+    {
+      "go_date": "2026-11-26",
+      "go_number": "G.O (Ms) No.189",
+      "go_name": "Rural Development and Panchayat Raj Department – Announcement made by the Hon’ble Chief Minister on the floor of the Legislative Assembly on 19.08.2026 – “Vetri Pengal Self Help Group Award” to the best-performing Mathi Self Help Groups in Rural and Urban areas - Rs.1.00 Lakh Incentive to each Mathi Self Help Groups – Orders – Issued",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/rd_e_ms_189_2026.pdf",
+      "department_name": "Rural Development and Panchayat Raj Department",
+      "dep_id_encoded": "Mjc="
+    },
     {
       "go_date": "2026-07-30",
       "go_number": "G.O.(Ms) No.133",

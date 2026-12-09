@@ -5,11 +5,20 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "18-08-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:33.593978+05:30",
-  "lastFetchedAt": "2026-08-18T10:12:14.122495+05:30",
-  "fetchCount": 13,
-  "count": 0,
-  "orders": []
+  "lastFetchedAt": "2026-12-09T19:15:17.344753+05:30",
+  "fetchCount": 14,
+  "count": 1,
+  "orders": [
+    {
+      "go_date": "2026-11-24",
+      "go_number": "G.O.(Ms) No. 175",
+      "go_name": "Higher Education – Hon’ble Minister (Higher Education) Announcement for 2026-2027 - Sanction of Academic Grade Pay under Career Advancement Scheme to eligible Teachers in Government Aided Arts and Science Colleges – Orders – Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/GO Ms 175(E).pdf",
+      "department_name": "Higher Education Department",
+      "dep_id_encoded": "MTI="
+    }
+  ]
 }

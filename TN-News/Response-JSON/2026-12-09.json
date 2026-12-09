@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T19:17:05.419472+05:30",
+  "lastFetchedAt": "2026-12-09T19:17:05.419472+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://newsdata.io/api/1/news",
+    "params": {
+      "q": "Tamil Nadu",
+      "country": "in",
+      "language": "en",
+      "domainurl": "news9live.com,frontline.thehindu.com,thenewsminute.com,timesnownews.com",
+      "category": "crime,business,politics,education,environment"
+    }
+  },
+  "response": {
+    "status": "success",
+    "totalResults": 2,
+    "apiReportedTotalResults": 13,
+    "results": [
+      {
+        "article_id": "ce8af82e3cd47ecfd6804db198043ee9",
+        "link": "https://www.timesnownews.com/education/school-assembly-news-headlines-today-dec-9-top-national-international-sports-updates-thought-of-the-day-article-156637501",
+        "title": "School Assembly News Headlines Today (Dec 9): Top National, International & Sports Updates + Thought of the Day",
+        "description": "Take a look at the major national, international, and sports highlights of the day. You may use it in the school assembly on December 9, 2026.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "amit shah",
+          "news headlines",
+          "trending news",
+          "school assembly news headlines",
+          "school assembly"
+        ],
+        "creator": [
+          "deepali samaniya"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "education"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-12-09 00:14:24",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-12-09 00:31:02",
+        "image_url": "https://images.timesnownews.com/thumb/msid-156637503,thumbsize-102351,width-1280,height-720,resizemode-75/156637503.jpg",
+        "video_url": null,
+        "source_id": "timesnownews",
+        "source_name": "Times Now News",
+        "source_priority": 2243,
+        "source_url": "https://www.timesnownews.com",
+        "source_icon": "https://i.newsdata.io/timesnownews.png",
+        "sentiment": "neutral",
+        "sentiment_stats": {
+          "negative": 0.58,
+          "neutral": 91.23,
+          "positive": 8.19
+        },
+        "ai_tag": [
+          "sports",
+          "education"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      },
+      {
+        "article_id": "28df8f5d3795e17b9f6b97a2da3ef7f1",
+        "link": "https://www.timesnownews.com/videos/times-now/newshour/mandir-politics-dominates-up-polls-debate-video-156637176",
+        "title": "Mandir Politics Dominates UP Polls Debate",
+        "description": "The upcoming Uttar Pradesh elections have brought religious symbolism and temple visits to the forefront of political discourse. Leaders from major parties, including the BJP, Congress, and Samajwadi Party (SP), are leveraging temple visits to appeal to voters. The focus on mandir politics has sparked debates about the role of religion in electoral strategies. Mandir Politics in Uttar Pradesh Prime Minister Narendra Modi recently visited a temple dedicated to Lord Murugan in Tamil Nadu, while Congress leader Rahul Gandhi prayed at Mata Khir Bhawani in Kashmir. Gandhi's campaign itinerary has shifted to include Mathura's Krishna Janmabhoomi, replacing Saharanpur as the initial stop. Meanwhile, SP leader Akhilesh Yadav announced plans to visit the Ram Mandir in Ayodhya but later postponed the visit. Uttar Pradesh Chief Minister Yogi Adityanath criticized the SP, pointing out that no previous SP chief minister had visited Ayodhya during their tenure. The BJP has positioned itself as the custodian of Hindu faith, while opposition parties like Congress and SP are attempting to challenge this narrative without alienating their voter base. Religious Outreach and Electoral Implications The emphasis on temple visits has raised questions about their impact on voter sentiment. Critics argue that such actions are politically motivated, aimed at consolidating the Hindu vote bank. BJP leaders have accused opposition parties of being \"election-time Hindus,\" while Congress and SP leaders counter that their religious visits are genuine expressions of faith. As the elections approach, the debate over mandir politics highlights the intersection of religion and politics in India. The question remains whether these strategies will translate into electoral gains or if voters will prioritize other issues such as development and governance.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "mandir politics",
+          "up elections",
+          "akhilesh yadav",
+          "rahul gandhi",
+          "yogi adityanath"
+        ],
+        "creator": [
+          "times now digital"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "politics"
+        ],
+        "datatype": "multimedia",
+        "pubDate": "2026-12-08 18:40:26",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-12-08 19:01:05",
+        "image_url": "https://images.timesnownews.com/thumb/msid-156637176,thumbsize-215116,width-1280,height-720,resizemode-75/156637176.jpg",
+        "video_url": "https://sw-a.akamaized.net/amd/47/4s/1v474s9ll6/360p_600.mp4",
+        "source_id": "timesnownews",
+        "source_name": "Times Now News",
+        "source_priority": 2243,
+        "source_url": "https://www.timesnownews.com",
+        "source_icon": "https://i.newsdata.io/timesnownews.png",
+        "sentiment": "neutral",
+        "sentiment_stats": {
+          "negative": 0.87,
+          "neutral": 88.59,
+          "positive": 10.54
+        },
+        "ai_tag": [
+          "elections",
+          "politics"
+        ],
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false
+      }
+    ],
+    "pagesFetched": 2
+  }
+}

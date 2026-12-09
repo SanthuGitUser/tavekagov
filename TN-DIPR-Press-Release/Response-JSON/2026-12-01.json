@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-09T19:15:06.895989+05:30",
+  "lastFetchedAt": "2026-12-09T19:15:06.895989+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-01"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23107,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1151_-_Hon_ble_CM_Press_Release_-_Inauguration_of_Chief_Ministers_Elders_Health_Insurance_Scheme_-_Date-01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1151 - Hon'ble CM Press Release - Inauguration of Chief Ministers Elders Health Insurance Scheme - Date-01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23108,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1152_-_Hon_ble_CM_Press_Release_-_Inauguration_of__Trichy_MGMGMH_General_Speciality_Treatment_Bldg_and_Equipements_-_Date-01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1152 - Hon'ble CM Press Release - Inauguration of  Trichy MGMGMH General Speciality Treatment Bldg and Equipements - Date-01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23109,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1153_-_EDII_Press_Release_-_English_-_Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1153 - EDII Press Release - English - Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23110,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1153_-_EDII_Press_Release_-_Tamil_-_Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1153 - EDII Press Release - Tamil - Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23111,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1156_-_Hon_ble_Minister_for_Higher_Education_Press_Release_-_Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1156 - Hon'ble Minister for Higher Education Press Release - Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23112,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1157_-_Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity_Press_Release_-_Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1157 - Hon'ble Minister for School Education, Tamil Development, Information and Publicity Press Release - Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23113,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1154_-_Hon_ble_CM_Press_Release_-_Trichy_Dist_Govt._Function_-_Inauguration__Laying_Foundation_and_Welfare_Schemes_-_Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1154 - Hon'ble CM Press Release - Trichy Dist Govt. Function - Inauguration, Laying Foundation and Welfare Schemes - Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23114,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1155_-_Transport_Dept_Press_Release_-_Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-01",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1155 - Transport Dept Press Release - Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23115,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1158-Micro_Small_and_Medium_Enterprises_Dept_Press_Release-English-Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1158-Micro Small and Medium Enterprises Dept Press Release-English-Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23116,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1158-Micro_Small_and_Medium_Enterprises_Dept_Press_Release-Tamil-Date.01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1158-Micro Small and Medium Enterprises Dept Press Release-Tamil-Date.01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23117,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1159-Agriculture_-_Farmers_Welfare_Dept_Press_Release-Date-01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1159-Agriculture - Farmers Welfare Dept Press Release-Date-01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "id": 23118,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1160-Competitive_Examinations_Coaching_Centre_Press_Release-Date-01.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-02",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1160-Competitive Examinations Coaching Centre Press Release-Date-01.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-01",
+        "language": "en"
+      }
+    ]
+  }
+}

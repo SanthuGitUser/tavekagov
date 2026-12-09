@@ -5,13 +5,29 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "27-10-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:32.497505+05:30",
-  "lastFetchedAt": "2026-11-03T19:25:51.346264+05:30",
-  "fetchCount": 16,
-  "count": 12,
+  "lastFetchedAt": "2026-12-09T19:15:16.243765+05:30",
+  "fetchCount": 17,
+  "count": 14,
   "orders": [
+    {
+      "go_date": "2026-11-27",
+      "go_number": "G.O.Ms.No.256",
+      "go_name": "PENSION — Dearness Relief to Ex-gratia beneficiaries — Enhanced rate admissible from 1st July 2026 — Sanctioned — Orders — Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/fin_e_256_2026.pdf",
+      "department_name": "Finance Department",
+      "dep_id_encoded": "OQ=="
+    },
+    {
+      "go_date": "2026-11-24",
+      "go_number": "G.O.(Ms).No.254",
+      "go_name": "Pension - Interim Monthly Payout / Family Payout to eligible Government servants retired or died in harness on or after 01.01.2026 till notification and operationalisation of Tamil Nadu Assured Pension Scheme (TAPS) - Dearness Relief at the enhanced rate of 63 percent admissible from 01.07.2026 - Orders - Issued",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/fin_e_254_2026.pdf",
+      "department_name": "Finance Department",
+      "dep_id_encoded": "OQ=="
+    },
     {
       "go_date": "2026-10-31",
       "go_number": "Letter No.16042026-A/Pension/2026",

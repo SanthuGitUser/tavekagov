@@ -5,11 +5,20 @@
   "years_fetched": [
     2026
   ],
-  "start_date": "18-08-2026",
+  "start_date": "24-11-2026",
   "source_url": "https://www.tn.gov.in/godept_list.php",
   "fetchedAt": "2026-08-02T00:34:39.791184+05:30",
-  "lastFetchedAt": "2026-08-18T10:12:20.116003+05:30",
-  "fetchCount": 13,
-  "count": 0,
-  "orders": []
+  "lastFetchedAt": "2026-12-09T19:15:23.470662+05:30",
+  "fetchCount": 14,
+  "count": 1,
+  "orders": [
+    {
+      "go_date": "2026-11-25",
+      "go_number": "G.O. (Ms.) No.201",
+      "go_name": "School Education – Public Libraries – Chennai International Book Fair (CIBF), 2027 – Constitution of Procurement Committee – Orders – Issued.",
+      "pdf_url": "https://cms.tn.gov.in/cms_migrated/document/GO/schedu_e_201_2026.pdf",
+      "department_name": "School Education Department",
+      "dep_id_encoded": "Mjg="
+    }
+  ]
 }
