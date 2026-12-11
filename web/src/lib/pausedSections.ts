@@ -17,6 +17,12 @@ export const PAUSED_PATHS: readonly string[] = [
   "/constituencies",
   "/mla",
   "/tvk-manifesto",
+  // Publications sub-tabs
+  "/finance-notifications",
+  "/government-orders",
+  "/transfers-postings",
+  "/govt-schemes",
+  "/magazine",
 ];
 
 export function isPausedPath(pathname: string): boolean {

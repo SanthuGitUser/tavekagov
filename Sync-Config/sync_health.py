@@ -325,7 +325,16 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
 # Feeds whose sync is paused (scripts/sync-all.ps1 skips them unless -IncludePaused).
 # They are expected to go stale, so they don't count as failures. Remove a job here
 # when its section is brought back (see web/src/lib/pausedSections.ts).
-PAUSED_JOBS: frozenset[str] = frozenset({JOB_NEWS})
+PAUSED_JOBS: frozenset[str] = frozenset(
+    {
+        JOB_NEWS,
+        JOB_FINANCE_NOTIFICATIONS,
+        JOB_GOVERNMENT_ORDERS,
+        JOB_IAS_TRANSFERS_POSTINGS,
+        JOB_TVA_MAGAZINE,
+        JOB_GOVT_SCHEMES,
+    }
+)
 
 
 def unhealthy_jobs(jobs: dict[str, Any]) -> dict[str, str]:

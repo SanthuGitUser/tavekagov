@@ -24,7 +24,7 @@ param(
   [switch]$SkipRSS,
   # Skip fetching news data (News tab)
   [switch]$SkipNews,
-  # Also sync the paused sections (News, Government administration), which are skipped by default
+  # Also sync the paused sections (News, Government administration, Finance, Government Orders, IAS Transfers, Magazines, Schemes), which are skipped by default
   [switch]$IncludePaused
 )
 
@@ -203,31 +203,29 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV-Press-Release/tn_gov_pres
 
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-DVAC-Press-Release/tn_dvac_press_release_sync.py") $dateOverrideArgs
 
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Finance-Notifications/tn_finance_notifications_sync.py") @()
-
-$goArgs = @("--from-existing") + $dateOverrideArgs
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Government-Orders/tn_government_orders_sync.py") $goArgs
-
-$iasScript = Join-Path $repoRoot "TN-IAS_Transfers-Postings/tn_transfers_postings_sync.py"
-$iasArgs = @() + $dateOverrideArgs
-if ($SkipTransfersPdfParse) {
-  $null = Run-Py $pythonExe $iasScript ($iasArgs + "--skip-pdf-parse")
-} else {
-  $ok = Run-Py $pythonExe $iasScript $iasArgs -Optional
-  if (!$ok) {
-    Write-Host "Transfers PDF parse failed; retrying with --skip-pdf-parse ..."
-    $null = Run-Py $pythonExe $iasScript ($iasArgs + "--skip-pdf-parse")
-  }
-}
-
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-TVA-Magazine/tn_magazine_sync.py") $magazineOverrideArgs
-
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Govt-Schemes/tn_govt_schemes_sync.py") @()
-
 # Paused sections: these tabs are hidden on the site (web/src/lib/pausedSections.ts),
 # so their data is not refreshed unless -IncludePaused is given. The Dashboard has no
 # fetcher of its own, and the TVK manifesto is a fixed file with no fetcher.
 if ($IncludePaused) {
+  # Publications: Finance, Government Orders, IAS Transfers, Magazines, Schemes
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Finance-Notifications/tn_finance_notifications_sync.py") @()
+  $goArgs = @("--from-existing") + $dateOverrideArgs
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Government-Orders/tn_government_orders_sync.py") $goArgs
+  $iasScript = Join-Path $repoRoot "TN-IAS_Transfers-Postings/tn_transfers_postings_sync.py"
+  $iasArgs = @() + $dateOverrideArgs
+  if ($SkipTransfersPdfParse) {
+    $null = Run-Py $pythonExe $iasScript ($iasArgs + "--skip-pdf-parse")
+  } else {
+    $ok = Run-Py $pythonExe $iasScript $iasArgs -Optional
+    if (!$ok) {
+      Write-Host "Transfers PDF parse failed; retrying with --skip-pdf-parse ..."
+      $null = Run-Py $pythonExe $iasScript ($iasArgs + "--skip-pdf-parse")
+    }
+  }
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-TVA-Magazine/tn_magazine_sync.py") $magazineOverrideArgs
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Govt-Schemes/tn_govt_schemes_sync.py") @()
+
+  # Government administration
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_dept_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_wiki_departments_ministers_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_sync.py") @()
@@ -237,7 +235,7 @@ if ($IncludePaused) {
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/tn_constituencies_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
 } else {
-  Write-Host "Paused: Government administration sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
+  Write-Host "Paused: Finance, Government Orders, IAS Transfers, Magazines, Schemes and Government administration sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
 }
 
 $newsScript = Join-Path $repoRoot "TN-News/Code/fetch_tamil_nadu_news.py"
