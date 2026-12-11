@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-11T20:52:56.666659+05:30",
+  "lastFetchedAt": "2026-12-11T20:52:56.666659+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-11"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23179,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1213-Hon_ble_CM_Social_Media_Message_on_the_Birth_anniversary_of_Mahakavi_Bharathiyar-Date_11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1213-Hon'ble CM Social Media Message on the Birth anniversary of Mahakavi Bharathiyar-Date 11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23180,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1214-Honble_Minister_Press_Release-_Birth_Anniversary_Mahakavi_Bharathiyar_Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1214-Honble Minister Press Release- Birth Anniversary Mahakavi Bharathiyar Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23181,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1215_-Hon_ble_MSME_Minister_Press_Release-EDII_-English_-Date_11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1215 -Hon'ble MSME Minister Press Release-EDII -English -Date 11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23182,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-1215_-Hon_ble_MSME_Minister_Press_Release-EDII_-Tamil-Date_11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-1215 -Hon'ble MSME Minister Press Release-EDII -Tamil-Date 11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23183,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1216-Hon_ble_Minister_for_Energy_Resources_and_Law_Press_Release_-_Date.11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1216-Hon'ble Minister for Energy Resources and Law Press Release - Date.11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23184,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1217-Indian_Medicine_and_Homoeopathy_Dept_Press_Release_English-Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1217-Indian Medicine and Homoeopathy Dept Press Release English-Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23185,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1217-Indian_Medicine_and_Homoeopathy_Dept_Press_Release_Tamil-Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1217-Indian Medicine and Homoeopathy Dept Press Release Tamil-Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23186,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1218-Indian_Medicine_and_Homoeopathy_Dept_Press_Release-English-Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1218-Indian Medicine and Homoeopathy Dept Press Release-English-Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23187,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1218-Indian_Medicine_and_Homoeopathy_Dept_Press_Release-Tamil-Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1218-Indian Medicine and Homoeopathy Dept Press Release-Tamil-Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23188,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1219-Finance_Dept_Press_Release-English-Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1219-Finance Dept Press Release-English-Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23189,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1219-Finance_Dept_Press_Release-Tamil-Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1219-Finance Dept Press Release-Tamil-Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23190,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1220-Water_Resources_Dept_Press_Release_-_Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1220-Water Resources Dept Press Release - Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23191,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1221_-_Hon_ble_Minister_for_Public_Works_and_Sports_Development_Press_Release_-_Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-11",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1221 - Hon'ble Minister for Public Works and Sports Development Press Release - Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      }
+    ]
+  }
+}

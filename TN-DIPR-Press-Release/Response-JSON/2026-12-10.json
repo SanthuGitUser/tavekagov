@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-10",
+  "fetchedAt": "2026-12-11T20:52:50.117908+05:30",
+  "lastFetchedAt": "2026-12-11T20:52:50.117908+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-10"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23172,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.1207_-_Hon_ble_CM_Social_Media_Message_-Rajaji_Birthday_Greetings_-_Date_-_10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.1207 - Hon'ble CM Social Media Message -Rajaji Birthday Greetings - Date - 10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      },
+      {
+        "id": 23173,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR.NO.1208_-_Hon_ble_Ministers_Press_Release_-_Rajaji_Birthday_Greetings_Function_-_Date-10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR-PR.NO.1208 - Hon'ble Ministers Press Release - Rajaji Birthday Greetings Function - Date-10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      },
+      {
+        "id": 23174,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1209-Hon_ble_Minister_for_Labour_Welfare_and_Skill_Development-Press_Release-Date_10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1209-Hon'ble Minister for Labour Welfare and Skill Development-Press Release-Date 10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      },
+      {
+        "id": 23175,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1210-Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity-Press_Release-Date_10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1210-Hon'ble Minister for School Education, Tamil Development, Information and Publicity-Press Release-Date 10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      },
+      {
+        "id": 23176,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1211-Hon_ble_CM_Social_Media_Message_-_Sulur_Girl_Child_death_case_judgement_-Date_10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1211-Hon'ble CM Social Media Message - Sulur Girl Child death case judgement -Date 10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      },
+      {
+        "id": 23177,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1212-MSME_Dept-Press_Release-English-Date_10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1212-MSME Dept-Press Release-English-Date 10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      },
+      {
+        "id": 23178,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1212-MSME_Dept-Press_Release-Tamil-Date_10.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-10",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1212-MSME Dept-Press Release-Tamil-Date 10.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-10",
+        "language": "en"
+      }
+    ]
+  }
+}

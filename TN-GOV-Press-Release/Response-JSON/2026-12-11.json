@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-11T20:52:59.342452+05:30",
+  "lastFetchedAt": "2026-12-11T20:52:59.342452+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.tn.gov.in/press_release.php",
+  "count": 3,
+  "releases": [
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr111226_3.jpeg",
+      "release_date": "2026-12-11",
+      "title": "Hon’ble Housing and Urban Development Minister handed over appointment orders to Surveyors and Assistant Draughtsmen in the Town and Country Planning Department.",
+      "file_name": "pr111226_3.jpeg",
+      "minister_name": "Thiru B. Rajkumar",
+      "department_name": "Housing and Urban Development Department",
+      "minister_id": 16,
+      "department_id": 15,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "medium",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": true
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr111226_4.jpeg",
+      "release_date": "2026-12-11",
+      "title": "A review meeting was held with all the District Sports Officers in Tamil Nadu, chaired by the Hon’ble Minister for Public Works and Sports Development.",
+      "file_name": "pr111226_4.jpeg",
+      "minister_name": "Thiru Aadhav Arjuna",
+      "department_name": "Youth Welfare and Sports Development Department",
+      "minister_id": 3,
+      "department_id": 34,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "medium",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": true,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr111226_1.jpeg",
+      "release_date": "2026-12-11",
+      "title": "Hon’ble ministers paid tribute by garlanding statue and showering flowers upon Mahakavi Bharathiyar portrait On the occasion of the birth anniversary",
+      "file_name": "pr111226_1.jpeg",
+      "minister_name": null,
+      "department_name": null,
+      "minister_id": null,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": false,
+      "parse_confidence": "low",
+      "minister_match_confidence": null,
+      "department_match_confidence": null,
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    }
+  ],
+  "ministers": [
+    {
+      "id": 3,
+      "name": "Thiru Aadhav Arjuna",
+      "designation": "Minister for Public Works and Sports Development",
+      "portfolios": [
+        "Public Works (Buildings)",
+        "Highways and Minor Ports",
+        "Sports Development"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/014_Aadhav_Arjuna.png",
+      "display_order": 3,
+      "is_chief_minister": false
+    },
+    {
+      "id": 16,
+      "name": "Thiru B. Rajkumar",
+      "designation": "Minister for Housing and Urban Development",
+      "portfolios": [
+        "Housing, Rural Housing, Town Planning Projects and Housing Development, Accommodation Control, Tamil Nadu Urban Habitat Development Board, Urban Planning and Urban Development",
+        "CMDA"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/155_Rajkumar.png",
+      "display_order": 16,
+      "is_chief_minister": false
+    }
+  ],
+  "departments": [
+    {
+      "id": 15,
+      "name": "Housing and Urban Development Department",
+      "dep_id_encoded": "MTU=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MTU=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru B. Rajkumar",
+      "display_order": 16
+    },
+    {
+      "id": 34,
+      "name": "Youth Welfare and Sports Development Department",
+      "dep_id_encoded": "MzQ=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MzQ=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru Aadhav Arjuna",
+      "display_order": 42
+    }
+  ]
+}
