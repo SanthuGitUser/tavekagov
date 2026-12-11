@@ -13,7 +13,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import re
 import sys
@@ -37,30 +36,27 @@ def _escape_xml(value: str) -> str:
     )
 
 
-def _format_rfc2822(date_str: str | None) -> str:
-    """Convert a date string to RFC 2822 format for RSS pubDate."""
+def _parse_date(date_str: str | None) -> datetime | None:
+    """Parse the date formats used in the feeds; None if missing or unknown."""
     if not date_str:
-        return datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S %z")
-
+        return None
     try:
         dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
-        return dt.strftime("%a, %d %b %Y %H:%M:%S %z")
+        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
     except (ValueError, TypeError):
         pass
+    for fmt in ("%d-%m-%Y", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(date_str, fmt).replace(tzinfo=timezone.utc)
+        except (ValueError, TypeError):
+            pass
+    return None
 
-    try:
-        dt = datetime.strptime(date_str, "%d-%m-%Y").replace(tzinfo=timezone.utc)
-        return dt.strftime("%a, %d %b %Y %H:%M:%S %z")
-    except (ValueError, TypeError):
-        pass
 
-    try:
-        dt = datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
-        return dt.strftime("%a, %d %b %Y %H:%M:%S %z")
-    except (ValueError, TypeError):
-        pass
-
-    return datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S %z")
+def _format_rfc2822(date_str: str | None) -> str:
+    """Convert a date string to RFC 2822 format for RSS pubDate (always with a zone)."""
+    dt = _parse_date(date_str) or datetime.now(timezone.utc)
+    return dt.strftime("%a, %d %b %Y %H:%M:%S %z")
 
 
 def _items_from_payload(
@@ -92,9 +88,11 @@ def _build_rss_item(
 ) -> str:
     """Build a single RSS <item> element from a data item."""
     title = _clean_text(item.get(config["title_field"], ""))
-    link = _clean_text(item.get(config.get("link_field", ""), ""))
+    link = _clean_text(item.get(config.get("link_field") or "", ""))
     if link and not link.startswith(("http://", "https://")):
-        link = base_url.rstrip("/") + "/" + link.lstrip("/")
+        # Relative file paths belong to the source site, not to this site.
+        link_base = config.get("link_base") or base_url
+        link = link_base.rstrip("/") + "/" + link.lstrip("/")
 
     description_parts: list[str] = []
     desc_field = config.get("desc_field")
@@ -142,7 +140,8 @@ def generate_rss(feed_key: str) -> tuple[int, Path]:
     config = FEEDS[feed_key]
     out_path = _RSS_DIR / f"{feed_key}.xml"
 
-    items: list[str] = []
+    # (date, xml) pairs so items can be sorted newest first before rendering.
+    items: list[tuple[datetime, str]] = []
     matched = False
 
     for path in sorted(_REPO_ROOT.glob(config["glob"])):
@@ -157,8 +156,10 @@ def generate_rss(feed_key: str) -> tuple[int, Path]:
             continue
 
         feed_items = _items_from_payload(payload, config["pointer"])
+        date_field = config.get("date_field")
         for item in feed_items:
-            items.append(_build_rss_item(item, config, _SITE_URL))
+            when = _parse_date(_clean_text(item.get(date_field))) if date_field else None
+            items.append((when or _OLDEST, _build_rss_item(item, config, _SITE_URL)))
 
     if not matched:
         print(
@@ -167,8 +168,9 @@ def generate_rss(feed_key: str) -> tuple[int, Path]:
         )
         return 0, out_path
 
-    items.sort(reverse=True)
-    items = items[:50]
+    # Stable sort: undated items keep file order, after all dated ones.
+    items.sort(key=lambda pair: pair[0], reverse=True)
+    rendered = [xml for _, xml in items[:50]]
 
     last_build_date = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S %z")
 
@@ -180,27 +182,34 @@ def generate_rss(feed_key: str) -> tuple[int, Path]:
     <description>{_escape_xml(config["description"])}</description>
     <lastBuildDate>{_escape_xml(last_build_date)}</lastBuildDate>
     <atom:link href="{_SITE_URL}/rss/{feed_key}.xml" rel="self" type="application/rss+xml" />
-    {"".join(items)}
+    {"".join(rendered)}
   </channel>
 </rss>"""
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(rss, encoding="utf-8")
-    return len(items), out_path
+    return len(rendered), out_path
+_OLDEST = datetime.min.replace(tzinfo=timezone.utc)
+
+# Daily files of any year (not just 2026), e.g. 2027-01-05.json.
+_DAILY = "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"
+
 # Feed definitions: configuration for each RSS feed
 FEEDS: dict[str, dict[str, Any]] = {
     "dipr_press_releases": {
-        "glob": "TN-DIPR-Press-Release/Response-JSON/2026-*.json",
+        "glob": f"TN-DIPR-Press-Release/Response-JSON/{_DAILY}",
         "pointer": ["response", "data"],
         "title": "Tamil Nadu DIPR Press Releases",
         "description": "Tamil Nadu Department of Information and Public Relations press releases",
         "title_field": "press_name",
         "date_field": "pr_date",
         "link_field": "press_file_name",
+        # Same base the web app uses for these PDFs (pressReleaseParseUtils.ts).
+        "link_base": "https://dipr.tn.gov.in/dipr_api/v1",
         "desc_field": None,
     },
     "dvac_press_releases": {
-        "glob": "TN-DVAC-Press-Release/Response-JSON/2026-*.json",
+        "glob": f"TN-DVAC-Press-Release/Response-JSON/{_DAILY}",
         "pointer": ["releases"],
         "title": "Tamil Nadu DVAC Press Releases",
         "description": "Directorate of Vigilance and Anti-Corruption press releases",

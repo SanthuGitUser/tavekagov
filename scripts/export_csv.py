@@ -76,25 +76,28 @@ def _extract_common_metadata(payload: dict[str, Any]) -> dict[str, Any]:
 # Feed definitions: (output name, directory glob, JSON pointer to items array)
 # ---------------------------------------------------------------------------
 
-FEEDS: dict[str, tuple[str, str, list[str]]] = {
+# Daily files of any year (not just 2026), e.g. 2027-01-05.json.
+_DAILY = "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"
+
+FEEDS: dict[str, tuple[str, list[str]]] = {
     "dipr_press_releases": (
-        "TN-DIPR-Press-Release/Response-JSON/2026-*.json",
+        f"TN-DIPR-Press-Release/Response-JSON/{_DAILY}",
         ["response", "data"],
     ),
     "gov_press_release_images": (
-        "TN-GOV-Press-Release/Response-JSON/2026-*.json",
+        f"TN-GOV-Press-Release/Response-JSON/{_DAILY}",
         ["releases"],
     ),
     "dvac_press_releases": (
-        "TN-DVAC-Press-Release/Response-JSON/2026-*.json",
-        ["postings"],
+        f"TN-DVAC-Press-Release/Response-JSON/{_DAILY}",
+        ["releases"],
     ),
     "ias_transfers_postings": (
-        "TN-IAS_Transfers-Postings/Response-JSON/2026-*.json",
+        f"TN-IAS_Transfers-Postings/Response-JSON/{_DAILY}",
         ["postings"],
     ),
     "tva_magazine": (
-        "TN-TVA-Magazine/Response-JSON/2026-*.json",
+        f"TN-TVA-Magazine/Response-JSON/{_DAILY}",
         ["magazines"],
     ),
     "government_orders": (
@@ -122,7 +125,7 @@ FEEDS: dict[str, tuple[str, str, list[str]]] = {
         ["schemes"],
     ),
     "news": (
-        "TN-News/Response-JSON/2026-*.json",
+        f"TN-News/Response-JSON/{_DAILY}",
         ["response", "results"],
     ),
 }
@@ -163,7 +166,7 @@ def export_feed(key: str) -> tuple[int, Path]:
         return 0, out_path
 
     def _sort_key(row):
-        for date_field in ("date", "release_date", "go_date", "issue_date", "pub_date"):
+        for date_field in ("date", "pr_date", "release_date", "go_date", "issue_date", "pub_date"):
             if date_field in row and row[date_field]:
                 return str(row[date_field])
         return ""

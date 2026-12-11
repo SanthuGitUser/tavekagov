@@ -154,5 +154,60 @@ Option A + B from the UI review: a left sidebar replacing the two top rows, and 
 - Open data exports: CSV via `scripts/export_csv.py` (+ CI check), cross-entity links, alerts.
 - Decide on `curl_cffi` browser impersonation in the election importers.
 
+---
 
+## 5. Second review (11 Dec 2026)
+
+Scope: the whole repository, with a closer read of the newer code (RSS, CSV export, navigation) and the shared sync helpers. Checks run: Python tests (1,517 passing), web type-check (clean), web lint (0 errors, 10 warnings), web tests (34 passing).
+
+### Bugs found and fixed
+
+| # | Where | Problem | Fix |
+|---|-------|---------|-----|
+| 1 | `scripts/sync-all.ps1` | The news step's regex ended in a stray backslash, and its `if (!$SkipNews) {` block was never closed, so PowerShell could not parse the script and **no sync ran at all**. | Pattern back to `"^NEWSDATA_API_KEY=."`; block closed. |
+| 2 | `scripts/generate_rss.py` | Items were sorted as finished XML text, which in effect sorts by title, so the "latest 50" were not the latest. | Sort by parsed date, newest first; undated items last. |
+| 3 | `scripts/generate_rss.py` | DIPR links (`/uploads/...`) were joined to this site's GitHub Pages address, so every link was a 404. | Per-feed `link_base`; DIPR uses `https://dipr.tn.gov.in/dipr_api/v1`, as the web app does. |
+| 4 | `scripts/generate_rss.py` | Date-only values produced a `pubDate` without a time zone, which is invalid RSS. | Every `pubDate` now ends in a zone (`+0000`). |
+| 5 | `scripts/export_csv.py` | The DVAC export read `postings` instead of `releases`, so the CSV was always empty. | Pointer corrected (113 rows today). |
+| 6 | Both scripts | Daily feeds only matched `2026-*.json`, so exports would stop updating in 2027. | Match `YYYY-MM-DD.json` for any year. |
+| 7 | `scripts/export_csv.py` | Wrong type on the feed table; DIPR rows not sorted by `pr_date`. Unused `html` import in `generate_rss.py`. | Corrected. |
+
+Tests: `Sync-Config/test_exports.py` (9 tests). Seven of them fail on the old code.
+
+### Still open from this review
+
+- **Hidden pages are still live.** Dashboard, News, Administration and the TVK manifesto are hidden from the top menu (`TopNav.tsx`) but still open by direct link and appear in search. Remove their routes if they are meant to be gone.
+- **Lint warnings:** missing hook dependencies in `MlaPage.tsx:91` and `TVKManifestoPage.tsx:83` can show stale results; the other eight warnings are minor.
+- **Large components:** `Header.tsx` (1,014 lines) and several dashboard widgets (400–750 lines) should be split up.
+- **Python lint in CI** is still disabled (88 existing issues).
+
+### SWOT (Dec 2026)
+
+**Strengths**
+- About 16 Tamil Nadu government sources in one place.
+- Cheap to run: JSON in git and a static site, with no server or database.
+- Strong test base: 1.5k Python tests including parser fixtures and JSON schema checks; CI covers Python, PowerShell parsing, lint, build, Lighthouse and data freshness.
+- Solid shared helpers: HTTP retries, files written only when content changes, resume checkpoints, retention, health report.
+- The project keeps its own review log (this document).
+
+**Weaknesses**
+- Sync depends on the maintainer's PC (manual or Task Scheduler).
+- New code arrives with less testing than the old code; that is how the RSS and CSV bugs above got in.
+- Very large React components.
+- Python lint not enforced in CI.
+- Every data change needs a full site rebuild.
+- One maintainer.
+
+**Opportunities**
+- Offer the fixed RSS and CSV output as an open dataset (Kaggle, Hugging Face) and use the RSS for alerts (for example "new G.O. from department X").
+- Fetch JSON at runtime so data updates don't need a rebuild.
+- Carry out the planned sidebar and combined publications timeline.
+- A free cloud VM hosted in India could run the sync without the maintainer's PC.
+
+**Threats**
+- Source sites change without notice; a parser can return valid-looking empty data.
+- Neutrality: the TVK-only manifesto page is hidden from the menu but still live.
+- Legal and terms-of-use risk: the `curl_cffi` browser impersonation in the election importers is still undecided.
+- Growth toward the 1 GB GitHub Pages cap; the newsdata.io free plan is rate-limited.
+- Key-person risk.
 
