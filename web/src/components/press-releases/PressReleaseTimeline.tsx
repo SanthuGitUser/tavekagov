@@ -1,5 +1,5 @@
 import { format, parseISO } from "date-fns";
-import { ExternalLink } from "lucide-react";
+import { Landmark } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
 import { GovPressReleaseSideFilters } from "@/components/gov-press-releases/GovPressReleaseSideFilters";
@@ -11,9 +11,9 @@ import {
   formatPrNumber,
   getLatestValidDate,
 } from "@/components/shared/VerticalDatePicker";
-import { Badge } from "@/components/ui/badge";
 import { usePressReleaseSearch } from "@/context/PressReleaseSearchContext";
 import { usePressReleaseView } from "@/context/PressReleaseViewContext";
+import { PdfLink, releaseCardClassName } from "@/components/shared/PdfLink";
 import { useLatestDateRange } from "@/hooks/useLatestDateRange";
 import type { PressRelease, TnDept, TnMinister } from "@/types/models";
 
@@ -66,27 +66,24 @@ function ReleaseCard({ release }: { release: PressRelease }) {
   const prNumber = formatPrNumber(release.dipr_pr_no);
 
   return (
-    <article className="rounded-lg border border-border bg-card px-3 py-2.5 transition-colors hover:border-primary/25 hover:bg-accent/60">
-      <div className="flex items-start gap-3">
-        <div className="min-w-0 flex-1">
-          <h3 className="text-sm font-medium leading-snug text-foreground">{release.name}</h3>
-        </div>
-        <div className="flex shrink-0 items-center gap-2">
+    <article className={releaseCardClassName}>
+      <div className="min-w-0 flex-1 space-y-1.5">
+        <h3 className="text-sm font-medium leading-snug text-foreground">{release.name}</h3>
+        <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
           {prNumber ? (
-            <Badge variant="outline" className="px-1.5 py-0 text-[11px]">
-              {prNumber}
-            </Badge>
+            <span className="rounded-md bg-muted px-1.5 py-0.5 font-mono text-[11px] tabular-nums text-foreground/80">
+              PR {prNumber}
+            </span>
           ) : null}
-          <a
-            href={release.pdf_url}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-medium text-primary hover:underline"
-          >
-            Open PDF <ExternalLink className="h-3 w-3" />
-          </a>
+          {release.department_name ? (
+            <span className="inline-flex items-center gap-1 rounded-md bg-blue-50 px-1.5 py-0.5 text-blue-800 dark:bg-blue-950/50 dark:text-blue-200">
+              <Landmark className="h-3 w-3 shrink-0" />
+              {release.department_name}
+            </span>
+          ) : null}
         </div>
       </div>
+      <PdfLink href={release.pdf_url} title={release.name} />
     </article>
   );
 }

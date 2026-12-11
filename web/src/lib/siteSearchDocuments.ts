@@ -42,7 +42,9 @@ export async function loadSiteSearchDocuments(): Promise<SearchDocument[]> {
       });
     }
 
-    for (const order of tamilNaduGovernmentOrdersFeed.orders.slice(0, 500)) {
+    // G.O. results link to PDFs, so the href filter below can't catch them.
+    const orders = isPausedPath("/government-orders") ? [] : tamilNaduGovernmentOrdersFeed.orders;
+    for (const order of orders.slice(0, 500)) {
       docs.push({
         id: `go-${order.id}`,
         title: order.go_name || order.go_number,
@@ -102,9 +104,11 @@ export async function loadSiteSearchDocuments(): Promise<SearchDocument[]> {
       });
     }
 
-    buildSearchIndex(docs);
-    // Paused sections stay out of search results (see pausedSections.ts).
-    return docs.filter((doc) => !isPausedPath(doc.href));
+    // Paused sections stay out of search (see pausedSections.ts). Filter before
+    // indexing, since results come from the index, not from this list.
+    const visible = docs.filter((doc) => !isPausedPath(doc.href));
+    buildSearchIndex(visible);
+    return visible;
   })();
 
   return loadPromise;

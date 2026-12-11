@@ -1,3 +1,4 @@
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
   CalendarDays,
@@ -19,7 +20,11 @@ import { useTheme } from "@/context/ThemeContext";
 import { t } from "@/i18n/messages";
 import { prefetchRoute } from "@/lib/routePrefetch";
 import { isPausedPath } from "@/lib/pausedSections";
+import { OPEN_COMMAND_PALETTE_EVENT } from "@/lib/commandPalette";
 import { cn } from "@/lib/utils";
+
+// Loaded on first open: it pulls in the search index and its data.
+const CommandPalette = lazy(() => import("@/components/layout/CommandPalette"));
 
 /** Alternative pages shown under one section tab, switched with a segmented control. */
 export type NavVariant = {
@@ -233,6 +238,31 @@ const iconLinkClass =
   "inline-flex h-8 items-center gap-1.5 rounded-full px-2 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
 
 export function TopNav() {
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  // Mounted once opened, so closing keeps it ready and reopening is instant.
+  const [paletteMounted, setPaletteMounted] = useState(false);
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        setPaletteMounted(true);
+        setPaletteOpen((open) => !open);
+      }
+    }
+    // Other parts of the page (e.g. the home page search box) open it with this event.
+    function onOpenRequest() {
+      setPaletteMounted(true);
+      setPaletteOpen(true);
+    }
+    window.addEventListener("keydown", onKeyDown);
+    window.addEventListener(OPEN_COMMAND_PALETTE_EVENT, onOpenRequest);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener(OPEN_COMMAND_PALETTE_EVENT, onOpenRequest);
+    };
+  }, []);
+
   const { theme, toggleTheme } = useTheme();
   const location = useLocation();
   const activePrimaryId = resolvePrimaryId(location.pathname);
@@ -271,6 +301,7 @@ export function TopNav() {
                 <Link
                   to={linkTo}
                   {...prefetchHandlers(linkTo)}
+                  viewTransition
                   className={cn(
                     tabClass,
                     "font-semibold",
@@ -305,6 +336,7 @@ export function TopNav() {
                           key={`${item.id}-${sub.label}`}
                           to={subLinkTo}
                           {...prefetchHandlers(subLinkTo)}
+                          viewTransition
                           className={cn(
                             "flex h-6 items-center gap-1 whitespace-nowrap rounded-full px-2 text-xs font-medium transition-colors",
                             tone
@@ -316,9 +348,13 @@ export function TopNav() {
                                 : "text-muted-foreground hover:text-foreground",
                           )}
                           aria-current={isSubActive ? "page" : undefined}
+                          title={`${item.label}: ${sub.label}`}
                         >
                           {SubIcon ? <SubIcon className="h-3 w-3 shrink-0" /> : null}
-                          {sub.label}
+                          {/* Other sections' sub-tabs are icon-only until there is room. */}
+                          <span className={cn(!isActive && SubIcon && "sr-only 2xl:not-sr-only")}>
+                            {sub.label}
+                          </span>
                         </Link>
                       );
                     })}
@@ -330,15 +366,28 @@ export function TopNav() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-0.5">
-          <Link
-            to="/search"
-            className={cn(iconLinkClass, location.pathname === "/search" && "bg-muted text-foreground")}
-            aria-label={t("nav.search")}
-            title={t("nav.search")}
+          <button
+            type="button"
+            onClick={() => {
+              setPaletteMounted(true);
+              setPaletteOpen(true);
+            }}
+            className={cn(iconLinkClass, "border border-border/70 bg-background")}
+            aria-label={`${t("nav.search")} (Ctrl+K)`}
+            title={`${t("nav.search")} (Ctrl+K)`}
+            aria-haspopup="dialog"
           >
             <Search className="h-4 w-4" />
-            <span className="hidden lg:inline">{t("nav.search")}</span>
-          </Link>
+            <span className="hidden xl:inline">{t("nav.search")}</span>
+            <kbd className="ml-1 hidden rounded border border-border bg-muted px-1 font-sans text-[10px] font-medium text-muted-foreground 2xl:inline">
+              Ctrl K
+            </kbd>
+          </button>
+          {paletteMounted ? (
+            <Suspense fallback={null}>
+              <CommandPalette open={paletteOpen} onOpenChange={setPaletteOpen} />
+            </Suspense>
+          ) : null}
           <Link
             to="/about"
             className={cn(iconLinkClass, "w-8 justify-center px-0", location.pathname === "/about" && "bg-muted text-foreground")}
@@ -376,6 +425,7 @@ export function TopNav() {
                 key={`${sub.to}-${sub.matchCategory ?? sub.label}`}
                 to={linkTo}
                 {...prefetchHandlers(linkTo)}
+                  viewTransition
                 className={cn(
                   "shrink-0 whitespace-nowrap rounded px-2 py-1 text-xs transition-colors",
                   isSubActive

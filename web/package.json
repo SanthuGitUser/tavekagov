@@ -13,6 +13,7 @@
     "analyze": "vite build --mode analyze"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
     "@radix-ui/react-dialog": "^1.1.20",
     "@radix-ui/react-slot": "^1.3.0",
     "@tanstack/react-table": "^8.21.3",
@@ -30,9 +31,9 @@
     "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.1.0",
-    "@tailwindcss/vite": "^4.3.3",
     "@types/d3-geo": "^3.1.1",
     "@types/d3-selection": "^3.0.11",
     "@types/d3-zoom": "^3.0.8",
@@ -41,15 +42,15 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
-    "oxlint": "^1.71.0",
+    "axe-core": "^4.9.1",
     "jsdom": "^24.0.0",
     "lighthouse": "^12.4.0",
+    "oxlint": "^1.71.0",
     "rollup-plugin-visualizer": "^6.0.5",
     "tailwindcss": "^4.3.3",
     "typescript": "~6.0.2",
     "vite": "^8.1.1",
     "vite-plugin-pwa": "^1.3.0",
-    "vitest": "^4.0.18",
-    "axe-core": "^4.9.1"
+    "vitest": "^4.0.18"
   }
 }

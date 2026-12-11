@@ -1,7 +1,7 @@
 import { format, parseISO } from "date-fns";
-import { ExternalLink } from "lucide-react";
 import { useEffect, useMemo } from "react";
 
+import { PdfLink, releaseCardClassName } from "@/components/shared/PdfLink";
 import { useDvacPressReleaseSearch } from "@/context/DvacPressReleaseSearchContext";
 import type { DvacPressRelease } from "@/types/models";
 
@@ -23,23 +23,12 @@ function parseIsoDate(value: string): Date {
 
 function ReleaseCard({ release }: { release: DvacPressRelease }) {
   return (
-    <article className="rounded-lg border border-border bg-card px-3 py-2.5 transition-colors hover:border-primary/25 hover:bg-accent/60">
-      <div className="flex items-start gap-3">
-        <div className="min-w-0 flex-1">
-          <h3 className="text-sm font-medium leading-snug text-foreground">{release.title}</h3>
-          {release.file_name ? (
-            <p className="mt-1 truncate text-xs text-muted-foreground">{release.file_name}</p>
-          ) : null}
-        </div>
-        <a
-          href={release.pdf_url}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-medium text-primary hover:underline"
-        >
-          Open PDF <ExternalLink className="h-3 w-3" />
-        </a>
+    <article className={releaseCardClassName}>
+      <div className="min-w-0 flex-1">
+        {/* The date is the group heading above, so the card shows just the title. */}
+        <h3 className="text-sm font-medium leading-snug text-foreground">{release.title}</h3>
       </div>
+      <PdfLink href={release.pdf_url} title={release.title} />
     </article>
   );
 }
@@ -64,14 +53,13 @@ export function DvacPressReleaseTimeline({ releases }: DvacPressReleaseTimelineP
 
   useEffect(() => {
     if (!dvacSearch) return;
-    if (!dvacSearch.selectedMonth && latestMonth) {
+    if (!latestMonth) return;
+    // Start on the latest month, and fall back to it if the chosen month has no
+    // releases. Any other month the user picks (older ones too) is kept.
+    if (!dvacSearch.selectedMonth || !availableMonths.includes(dvacSearch.selectedMonth)) {
       dvacSearch.setSelectedMonth(latestMonth);
-      return;
     }
-    if (dvacSearch.selectedMonth && latestMonth && dvacSearch.selectedMonth < latestMonth) {
-      dvacSearch.setSelectedMonth(latestMonth);
-    }
-  }, [dvacSearch, latestMonth]);
+  }, [dvacSearch, latestMonth, availableMonths]);
 
   const query = normalizeQuery(search);
 
