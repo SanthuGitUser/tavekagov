@@ -10,6 +10,7 @@ import {
   tamilNaduPressReleaseFeed,
 } from "@/lib/dashboardWidgetData";
 import { buildSearchIndex, type SearchDocument } from "@/lib/siteSearchIndex";
+import { isPausedPath } from "@/lib/pausedSections";
 
 let loadPromise: Promise<SearchDocument[]> | null = null;
 
@@ -102,7 +103,8 @@ export async function loadSiteSearchDocuments(): Promise<SearchDocument[]> {
     }
 
     buildSearchIndex(docs);
-    return docs;
+    // Paused sections stay out of search results (see pausedSections.ts).
+    return docs.filter((doc) => !isPausedPath(doc.href));
   })();
 
   return loadPromise;

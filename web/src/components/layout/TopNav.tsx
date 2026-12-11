@@ -25,11 +25,12 @@ export type NavPrimaryItem = {
   label: string;
   to?: string;
   items?: NavItem[];
+  hidden?: boolean;
 };
 
 export const primaryNav: NavPrimaryItem[] = [
-  { id: "dashboard", label: t("nav.dashboard"), to: "/dashboard" },
-  { id: "news", label: t("nav.news"), to: "/news" },
+  { id: "dashboard", label: t("nav.dashboard"), to: "/dashboard", hidden: true },
+  { id: "news", label: t("nav.news"), to: "/news", hidden: true },
   {
     id: "publications",
     label: t("nav.publications"),
@@ -53,6 +54,7 @@ export const primaryNav: NavPrimaryItem[] = [
   {
     id: "administration",
     label: t("nav.administration"),
+    hidden: true,
     items: [
       { to: "/ministers", label: "Ministers" },
       { to: "/departments", label: "Departments" },
@@ -68,7 +70,7 @@ export const primaryNav: NavPrimaryItem[] = [
     ],
   },
   { id: "election-results", label: t("nav.electionResults"), to: "/election-results" },
-  { id: "tvk-manifesto", label: t("nav.tvkManifesto"), to: "/tvk-manifesto" },
+  { id: "tvk-manifesto", label: t("nav.tvkManifesto"), to: "/tvk-manifesto", hidden: true },
 ];
 
 export const tvkManifestoSubNav: NavItem[] = [
@@ -163,7 +165,7 @@ export function TopNav() {
           aria-label="Main navigation"
           className="flex min-w-0 flex-1 items-stretch justify-start overflow-x-auto [scrollbar-width:none] md:justify-center [&::-webkit-scrollbar]:hidden"
         >
-          {primaryNav.map((item) => {
+          {primaryNav.filter((item) => !item.hidden).map((item) => {
             const isActive = item.id === activePrimaryId;
             const linkTo = primaryLinkTo(item);
             return (

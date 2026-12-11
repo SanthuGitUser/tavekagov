@@ -21,7 +21,11 @@ param(
   # Don't archive old daily JSON (see Sync-Config/data_retention.py)
   [switch]$SkipRetention,
   # Don't generate RSS feeds from synced data
-  [switch]$SkipRSS
+  [switch]$SkipRSS,
+  # Skip fetching news data (News tab)
+  [switch]$SkipNews,
+  # Also sync the paused sections (News, Government administration), which are skipped by default
+  [switch]$IncludePaused
 )
 
 $ErrorActionPreference = "Stop"
@@ -218,21 +222,33 @@ if ($SkipTransfersPdfParse) {
 
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-TVA-Magazine/tn_magazine_sync.py") $magazineOverrideArgs
 
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_dept_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_wiki_departments_ministers_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_wikipedia_portfolios_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_merge_wiki_portfolios.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/tn_constituencies_sync.py") @()
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Govt-Schemes/tn_govt_schemes_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
+
+# Paused sections: these tabs are hidden on the site (web/src/lib/pausedSections.ts),
+# so their data is not refreshed unless -IncludePaused is given. The Dashboard has no
+# fetcher of its own, and the TVK manifesto is a fixed file with no fetcher.
+if ($IncludePaused) {
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_dept_sync.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_wiki_departments_ministers_sync.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_sync.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_wikipedia_portfolios_sync.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_merge_wiki_portfolios.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/tn_constituencies_sync.py") @()
+  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
+} else {
+  Write-Host "Paused: Government administration sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
+}
 
 $newsScript = Join-Path $repoRoot "TN-News/Code/fetch_tamil_nadu_news.py"
-if ($env:NEWSDATA_API_KEY -or (Select-String -Quiet -Pattern "^NEWSDATA_API_KEY=." -Path (Join-Path $repoRoot "Sync-Config/.env") -ErrorAction SilentlyContinue)) {
-  $null = Run-Py $pythonExe $newsScript @()
-} else {
-  Write-Host "WARNING: News sync skipped: NEWSDATA_API_KEY is not set (add it to Sync-Config/.env)." -ForegroundColor Yellow
+if (!$IncludePaused) {
+  Write-Host "Paused: News sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
+} elseif (!$SkipNews) {
+  if ($env:NEWSDATA_API_KEY -or (Select-String -Quiet -Pattern "^NEWSDATA_API_KEY=." -Path (Join-Path $repoRoot "Sync-Config/.env") -ErrorAction SilentlyContinue)) {
+    $null = Run-Py $pythonExe $newsScript @()
+  } else {
+    Write-Host "WARNING: News sync skipped: NEWSDATA_API_KEY is not set (add it to Sync-Config/.env)." -ForegroundColor Yellow
+  }
 }
 
 if (!$SkipRetention) {

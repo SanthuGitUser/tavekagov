@@ -12,19 +12,19 @@ export function HomePage() {
           <div>
             <h1 className="text-xl font-semibold text-foreground">Tamil Nadu</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Browse government open data, districts, departments, and releases
+              Browse government open data, releases, orders, and election results
               across the portal.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
             <Button asChild size="sm">
-              <Link to="/dashboard">
-                Dashboard
+              <Link to="/press-releases">
+                Press releases
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </Button>
             <Button asChild variant="outline" size="sm">
-              <Link to="/districts">Districts</Link>
+              <Link to="/election-results">Election results</Link>
             </Button>
           </div>
         </CardContent>

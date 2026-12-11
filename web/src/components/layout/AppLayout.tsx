@@ -1,9 +1,10 @@
 import { Suspense, useEffect, useRef } from "react";
-import { Outlet, useLocation } from "react-router-dom";
+import { Navigate, Outlet, useLocation } from "react-router-dom";
 
 import { Header } from "@/components/layout/Header";
 import { TopNav } from "@/components/layout/TopNav";
 import { PageLoading } from "@/components/shared/PageLoading";
+import { isPausedPath } from "@/lib/pausedSections";
 import { cn } from "@/lib/utils";
 
 import type { ReactNode } from "react";
@@ -23,6 +24,8 @@ export function RootLayout() {
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: 0 });
   }, [pathname]);
+
+  if (isPausedPath(pathname)) return <Navigate to="/" replace />;
 
   return (
     <div className="flex h-dvh flex-col bg-background">
