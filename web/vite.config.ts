@@ -6,6 +6,8 @@ import { visualizer } from "rollup-plugin-visualizer";
 import { VitePWA } from "vite-plugin-pwa";
 import { defineConfig, loadEnv, type Plugin } from "vite";
 
+import { dailyJsonBundlePlugin, homeSummaryPlugin } from "./build/dailyJsonBundlePlugin.ts";
+
 function geojsonPlugin(): Plugin {
   return {
     name: "geojson-loader",
@@ -64,6 +66,8 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
       geojsonPlugin(),
       jsonAssetPlugin(),
+      dailyJsonBundlePlugin(),
+      homeSummaryPlugin(),
       VitePWA({
         registerType: "autoUpdate",
         includeAssets: ["favicon.svg"],

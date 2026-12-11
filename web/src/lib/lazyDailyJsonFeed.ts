@@ -20,6 +20,19 @@ export async function loadJsonModules<T>(
   return entries.sort((left, right) => left.path.localeCompare(right.path));
 }
 
+/**
+ * Like loadJsonModules, for a merged daily bundle (`virtual:daily-json/...`):
+ * one request returns every file, keyed by path.
+ */
+export async function loadDailyBundle<T>(
+  load: () => Promise<Record<string, unknown>>,
+): Promise<{ path: string; date: string | null; file: T }[]> {
+  const files = await load();
+  return Object.entries(files)
+    .map(([path, file]) => ({ path, date: extractIsoDateFromPath(path), file: file as T }))
+    .sort((left, right) => left.path.localeCompare(right.path));
+}
+
 export async function loadJsonModulesByKey<T>(
   loaders: Record<string, JsonFileLoader>,
 ): Promise<{ path: string; file: T }[]> {

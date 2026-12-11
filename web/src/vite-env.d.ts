@@ -34,3 +34,16 @@ interface ImportMetaEnv {
 interface ImportMeta {
   readonly env: ImportMetaEnv;
 }
+
+// All YYYY-MM-DD.json files of a repo folder, merged into one asset (see vite.config.ts).
+declare module "virtual:daily-json/*" {
+  export function loadDailyFiles(): Promise<Record<string, unknown>>;
+}
+
+// Build-time home page summary: totals and latest items per feed (see build/dailyJsonBundlePlugin.ts).
+declare module "virtual:home-summary" {
+  type SummaryItem = { title: string; date: string; href: string; image?: string; tag?: string };
+  type FeedSummary = { total: number; days: number; latestDate: string; firstDate: string; latest: SummaryItem[] };
+  const summary: { dipr: FeedSummary; gov: FeedSummary; dvac: FeedSummary };
+  export default summary;
+}

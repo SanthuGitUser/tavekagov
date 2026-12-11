@@ -1,6 +1,8 @@
 import { enrichPressReleases } from "@/lib/pressReleaseNameParser";
 import { parseRawPressReleaseItems } from "@/lib/pressReleaseParseUtils";
-import { createLazyFeed, loadJsonModules } from "@/lib/lazyDailyJsonFeed";
+import { createLazyFeed, loadDailyBundle } from "@/lib/lazyDailyJsonFeed";
+// Every TN-DIPR-Press-Release/Response-JSON/YYYY-MM-DD.json, merged into one request at build time.
+import { loadDailyFiles } from "virtual:daily-json/TN-DIPR-Press-Release/Response-JSON";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import type { PressRelease } from "@/types/models";
@@ -27,11 +29,6 @@ export type PressReleaseFeedResponse = {
   results: PressRelease[];
 };
 
-// One JSON file per API date: TN-DIPR-Press-Release/Response-JSON/YYYY-MM-DD.json
-const responseJsonLoaders = import.meta.glob(
-  "../../../TN-DIPR-Press-Release/Response-JSON/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json",
-  { import: "default" },
-) as Record<string, () => Promise<PressReleaseResponseFile>>;
 
 const enrichmentContext = {
   departments: tamilNaduDepartmentsFeed.departments,
@@ -50,7 +47,7 @@ function emptyFeed(): PressReleaseFeedResponse {
 export let tamilNaduPressReleaseFeed: PressReleaseFeedResponse = emptyFeed();
 
 async function buildFeedAsync(): Promise<PressReleaseFeedResponse> {
-  const loadedFiles = await loadJsonModules<PressReleaseResponseFile>(responseJsonLoaders);
+  const loadedFiles = await loadDailyBundle<PressReleaseResponseFile>(loadDailyFiles);
   const files = loadedFiles.map((entry) => entry.file);
 
   const seen = new Set<number>();

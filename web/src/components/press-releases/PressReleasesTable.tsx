@@ -1,10 +1,11 @@
 import { type ColumnDef, flexRender, getCoreRowModel, useReactTable } from "@tanstack/react-table";
 import { ExternalLink } from "lucide-react";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 import { comparePressReleases } from "@/components/press-releases/pressReleaseUtils";
 import { formatPrNumber } from "@/components/shared/VerticalDatePicker";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import {
   Table,
   TableBody,
@@ -15,6 +16,9 @@ import {
 } from "@/components/ui/table";
 import { formatDate } from "@/lib/utils";
 import type { PressRelease } from "@/types/models";
+
+// Rows drawn at first; long lists (all releases of a busy department) grow on demand.
+const ROW_BATCH = 100;
 
 const columns: ColumnDef<PressRelease>[] = [
   {
@@ -66,6 +70,11 @@ export function PressReleasesTable({
     [releases],
   );
 
+  // Start again from the first batch whenever the list changes (new filter or search).
+  const [rowLimit, setRowLimit] = useState(ROW_BATCH);
+  useEffect(() => setRowLimit(ROW_BATCH), [releases]);
+  const hiddenRows = Math.max(0, sortedReleases.length - rowLimit);
+
   const table = useReactTable({
     data: sortedReleases,
     columns,
@@ -97,7 +106,7 @@ export function PressReleasesTable({
           ))}
         </TableHeader>
         <TableBody>
-          {table.getRowModel().rows.map((row) => {
+          {table.getRowModel().rows.slice(0, rowLimit).map((row) => {
             const prNumber = formatPrNumber(row.original.dipr_pr_no);
             return (
               <TableRow key={row.id}>
@@ -117,6 +126,18 @@ export function PressReleasesTable({
           })}
         </TableBody>
       </Table>
+      {hiddenRows > 0 ? (
+        <div className="flex justify-center py-3">
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => setRowLimit((limit) => limit + ROW_BATCH)}
+          >
+            Show {Math.min(ROW_BATCH, hiddenRows)} more ({hiddenRows} not shown)
+          </Button>
+        </div>
+      ) : null}
     </div>
   );
 }

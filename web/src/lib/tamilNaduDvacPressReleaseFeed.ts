@@ -1,5 +1,7 @@
 import { normalizeToIsoDate, stableIdFromKey } from "@/lib/jsonFeedUtils";
-import { createLazyFeed, loadJsonModules } from "@/lib/lazyDailyJsonFeed";
+import { createLazyFeed, loadDailyBundle } from "@/lib/lazyDailyJsonFeed";
+// Every TN-DVAC-Press-Release/Response-JSON/YYYY-MM-DD.json, merged into one request at build time.
+import { loadDailyFiles } from "virtual:daily-json/TN-DVAC-Press-Release/Response-JSON";
 import type { DvacPressRelease } from "@/types/models";
 
 type DailyResponseFile = {
@@ -14,10 +16,6 @@ export type DvacPressReleaseFeedResponse = {
   results: DvacPressRelease[];
 };
 
-const dailyJsonLoaders = import.meta.glob(
-  "../../../TN-DVAC-Press-Release/Response-JSON/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json",
-  { import: "default" },
-) as Record<string, () => Promise<DailyResponseFile>>;
 
 function parseRelease(raw: Record<string, unknown>): DvacPressRelease | null {
   const pdfUrl = typeof raw.pdf_url === "string" ? raw.pdf_url.trim() : "";
@@ -50,7 +48,7 @@ async function buildFeedAsync(): Promise<DvacPressReleaseFeedResponse> {
   const releasesByUrl = new Map<string, DvacPressRelease>();
   let sourceUrl = "https://www.dvac.tn.gov.in/Press_Release.html";
 
-  const sortedDailyFiles = await loadJsonModules<DailyResponseFile>(dailyJsonLoaders);
+  const sortedDailyFiles = await loadDailyBundle<DailyResponseFile>(loadDailyFiles);
 
   for (const { file } of sortedDailyFiles) {
     sourceUrl = file.source_url ?? sourceUrl;

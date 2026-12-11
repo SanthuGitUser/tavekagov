@@ -21,12 +21,18 @@ import { PressReleaseSearchProvider } from "@/context/PressReleaseSearchContext"
 import { PressReleaseViewProvider } from "@/context/PressReleaseViewContext";
 import { TVKManifestoSearchProvider } from "@/context/TVKManifestoSearchContext";
 import { TransfersPostingsSearchProvider } from "@/context/TransfersPostingsSearchContext";
-import { AboutPage } from "@/pages/AboutPage";
-import { DashboardPage } from "@/pages/DashboardPage";
 import { HomePage } from "@/pages/HomePage";
 import { NotFoundPage } from "@/pages/NotFoundPage";
-import { SearchPage } from "@/pages/SearchPage";
 
+const DashboardPage = lazy(() =>
+  import("@/pages/DashboardPage").then((module) => ({ default: module.DashboardPage })),
+);
+const SearchPage = lazy(() =>
+  import("@/pages/SearchPage").then((module) => ({ default: module.SearchPage })),
+);
+const AboutPage = lazy(() =>
+  import("@/pages/AboutPage").then((module) => ({ default: module.AboutPage })),
+);
 const NewsPage = lazy(() =>
   import("@/pages/NewsPage").then((module) => ({ default: module.NewsPage })),
 );
