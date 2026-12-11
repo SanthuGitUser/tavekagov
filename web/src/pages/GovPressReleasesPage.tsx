@@ -1,3 +1,5 @@
+import { useGovPressReleaseView } from "@/context/GovPressReleaseViewContext";
+import { useViewModeFromUrl } from "@/hooks/useViewModeFromUrl";
 import { GovPressReleaseTimeline } from "@/components/gov-press-releases/GovPressReleaseTimeline";
 import {
   PublicationFeedGate,
@@ -9,6 +11,7 @@ import { getGovPressReleases } from "@/lib/tamilNaduGovPressReleaseFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 
 export function GovPressReleasesPage() {
+  useViewModeFromUrl(["all", "department", "minister"] as const, useGovPressReleaseView()?.setViewMode);
   const feed = usePublicationFeed({
     load: ensureGovPressReleasePageFeedsLoaded,
     select: () => getGovPressReleases(),

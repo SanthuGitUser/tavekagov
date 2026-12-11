@@ -1,10 +1,24 @@
 import { Link, useLocation } from "react-router-dom";
-import { Info, Moon, Search, Sun } from "lucide-react";
+import {
+  CalendarDays,
+  FileText,
+  Image,
+  Info,
+  Landmark,
+  Moon,
+  Search,
+  ShieldCheck,
+  Sun,
+  User,
+  Vote,
+  type LucideIcon,
+} from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/context/ThemeContext";
 import { t } from "@/i18n/messages";
 import { prefetchRoute } from "@/lib/routePrefetch";
+import { isPausedPath } from "@/lib/pausedSections";
 import { cn } from "@/lib/utils";
 
 /** Alternative pages shown under one section tab, switched with a segmented control. */
@@ -17,6 +31,9 @@ export type NavItem = {
   to: string;
   label: string;
   matchCategory?: string;
+  /** Sub-tab for a page view, linked as `?view=` (see useViewModeFromUrl). "all" is the default view. */
+  matchView?: string;
+  icon?: LucideIcon;
   variants?: NavVariant[];
 };
 
@@ -26,24 +43,74 @@ export type NavPrimaryItem = {
   to?: string;
   items?: NavItem[];
   hidden?: boolean;
+  icon?: LucideIcon;
+  /** Colour of the section's tab and its sub-tabs (see NAV_TONES). */
+  tone?: NavTone;
 };
+
+type NavTone = "blue" | "emerald" | "amber" | "violet";
+
+/**
+ * Per-section colours. Class names are written out in full so Tailwind keeps them.
+ * - tab / tabActive: the main tab text and its underline
+ * - group: the tinted box holding the sub-tab pills
+ * - pill / pillActive: sub-tab pills
+ */
+const NAV_TONES: Record<
+  NavTone,
+  { tab: string; tabActive: string; group: string; pill: string; pillActive: string }
+> = {
+  blue: {
+    tab: "text-blue-700/80 hover:text-blue-700 dark:text-blue-300/80 dark:hover:text-blue-200",
+    tabActive: "text-blue-700 after:bg-blue-600 dark:text-blue-200 dark:after:bg-blue-400",
+    group: "bg-blue-50 ring-blue-100 dark:bg-blue-950/40 dark:ring-blue-900/60",
+    pill: "text-blue-800/70 hover:bg-blue-100 hover:text-blue-900 dark:text-blue-200/70 dark:hover:bg-blue-900/50",
+    pillActive: "bg-blue-600 text-white shadow-sm dark:bg-blue-500",
+  },
+  emerald: {
+    tab: "text-emerald-700/80 hover:text-emerald-700 dark:text-emerald-300/80 dark:hover:text-emerald-200",
+    tabActive: "text-emerald-700 after:bg-emerald-600 dark:text-emerald-200 dark:after:bg-emerald-400",
+    group: "bg-emerald-50 ring-emerald-100 dark:bg-emerald-950/40 dark:ring-emerald-900/60",
+    pill: "text-emerald-800/70 hover:bg-emerald-100 hover:text-emerald-900 dark:text-emerald-200/70 dark:hover:bg-emerald-900/50",
+    pillActive: "bg-emerald-600 text-white shadow-sm dark:bg-emerald-500",
+  },
+  amber: {
+    tab: "text-amber-700/80 hover:text-amber-700 dark:text-amber-300/80 dark:hover:text-amber-200",
+    tabActive: "text-amber-700 after:bg-amber-600 dark:text-amber-200 dark:after:bg-amber-400",
+    group: "bg-amber-50 ring-amber-100 dark:bg-amber-950/40 dark:ring-amber-900/60",
+    pill: "text-amber-800/70 hover:bg-amber-100 hover:text-amber-900 dark:text-amber-200/70 dark:hover:bg-amber-900/50",
+    pillActive: "bg-amber-600 text-white shadow-sm dark:bg-amber-500",
+  },
+  violet: {
+    tab: "text-violet-700/80 hover:text-violet-700 dark:text-violet-300/80 dark:hover:text-violet-200",
+    tabActive: "text-violet-700 after:bg-violet-600 dark:text-violet-200 dark:after:bg-violet-400",
+    group: "bg-violet-50 ring-violet-100 dark:bg-violet-950/40 dark:ring-violet-900/60",
+    pill: "text-violet-800/70 hover:bg-violet-100 hover:text-violet-900 dark:text-violet-200/70 dark:hover:bg-violet-900/50",
+    pillActive: "bg-violet-600 text-white shadow-sm dark:bg-violet-500",
+  },
+};
+
+/** Calendar / Department / Minister sub-tabs for the press-release pages. */
+function browseViews(to: string): NavItem[] {
+  return [
+    { to, label: "Calendar", matchView: "all", icon: CalendarDays },
+    { to, label: "Department", matchView: "department", icon: Landmark },
+    { to, label: "Minister", matchView: "minister", icon: User },
+  ];
+}
 
 export const primaryNav: NavPrimaryItem[] = [
   { id: "dashboard", label: t("nav.dashboard"), to: "/dashboard", hidden: true },
   { id: "news", label: t("nav.news"), to: "/news", hidden: true },
+  { id: "dipr-releases", label: "DIPR Releases", icon: FileText, tone: "blue", to: "/press-releases", items: browseViews("/press-releases") },
+  { id: "gov-press-images", label: "tn.gov.in Images", icon: Image, tone: "emerald", to: "/gov-press-releases", items: browseViews("/gov-press-releases") },
+  { id: "dvac", label: "DVAC", icon: ShieldCheck, tone: "amber", to: "/dvac-press-releases" },
+  // Paused publications (web/src/lib/pausedSections.ts); kept so they are easy to bring back.
   {
     id: "publications",
     label: t("nav.publications"),
+    hidden: true,
     items: [
-      {
-        to: "/press-releases",
-        label: "Press Releases",
-        variants: [
-          { to: "/press-releases", label: "DIPR releases" },
-          { to: "/gov-press-releases", label: "tn.gov.in images" },
-        ],
-      },
-      { to: "/dvac-press-releases", label: "DVAC" },
       { to: "/finance-notifications", label: "Finance" },
       { to: "/government-orders", label: "Government Orders" },
       { to: "/transfers-postings", label: "IAS Transfers" },
@@ -69,7 +136,7 @@ export const primaryNav: NavPrimaryItem[] = [
       },
     ],
   },
-  { id: "election-results", label: t("nav.electionResults"), to: "/election-results" },
+  { id: "election-results", label: t("nav.electionResults"), icon: Vote, tone: "violet", to: "/election-results" },
   { id: "tvk-manifesto", label: t("nav.tvkManifesto"), to: "/tvk-manifesto", hidden: true },
 ];
 
@@ -105,10 +172,18 @@ function isSubNavItemActive(pathname: string, search: string, sub: NavItem): boo
     const currentCategory = new URLSearchParams(search).get("category") ?? "all";
     return currentCategory === sub.matchCategory;
   }
+  if (sub.matchView !== undefined) {
+    if (!isActivePath(pathname, basePath)) return false;
+    const currentView = new URLSearchParams(search).get("view") ?? "all";
+    return currentView === sub.matchView;
+  }
   return itemPaths(sub).some((to) => isActivePath(pathname, to));
 }
 
 function subNavLinkTo(sub: NavItem): string {
+  if (sub.matchView !== undefined) {
+    return sub.matchView === "all" ? sub.to : `${sub.to}?view=${encodeURIComponent(sub.matchView)}`;
+  }
   if (sub.matchCategory === undefined || sub.matchCategory === "all") return sub.to;
   return `${sub.to}?category=${encodeURIComponent(sub.matchCategory)}`;
 }
@@ -117,7 +192,8 @@ function resolveSubItems(pathname: string, activePrimaryId: string | null): NavI
   if (activePrimaryId === "tvk-manifesto" && isActivePath(pathname, "/tvk-manifesto")) {
     return tvkManifestoSubNav;
   }
-  return primaryNav.find((item) => item.id === activePrimaryId)?.items ?? [];
+  const items = primaryNav.find((item) => item.id === activePrimaryId)?.items ?? [];
+  return items.filter((sub) => !isPausedPath(sub.to.split("?")[0] ?? sub.to));
 }
 
 /** Variants (e.g. Constituencies | MLAs) for the page currently open, if any. */
@@ -141,6 +217,18 @@ function prefetchHandlers(to: string) {
   return { onMouseEnter: warm, onFocus: warm, onTouchStart: warm };
 }
 
+const tabClass =
+  "relative flex shrink-0 items-center gap-1.5 whitespace-nowrap px-2 text-sm transition-colors xl:px-2.5 " +
+  "after:absolute after:inset-x-2 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors";
+const tabActiveClass = "font-semibold text-primary after:bg-primary";
+const tabIdleClass = "font-medium text-muted-foreground after:bg-transparent hover:text-foreground";
+
+/** Sub-tabs shown inline after a section's tab (paused pages left out). */
+function inlineSubItems(item: NavPrimaryItem): NavItem[] {
+  if (!item.to) return [];
+  return (item.items ?? []).filter((sub) => !isPausedPath(sub.to.split("?")[0] ?? sub.to));
+}
+
 const iconLinkClass =
   "inline-flex h-8 items-center gap-1.5 rounded-full px-2 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
 
@@ -148,12 +236,16 @@ export function TopNav() {
   const { theme, toggleTheme } = useTheme();
   const location = useLocation();
   const activePrimaryId = resolvePrimaryId(location.pathname);
-  const subItems = resolveSubItems(location.pathname, activePrimaryId);
+  const visiblePrimary = primaryNav.filter((item) => !item.hidden);
+  // Sub-tabs of visible sections sit inline in row 1, so row 2 only serves hidden ones.
+  const subItems = visiblePrimary.some((item) => item.id === activePrimaryId)
+    ? []
+    : resolveSubItems(location.pathname, activePrimaryId);
 
   return (
     <header className="z-40 shrink-0 border-b border-border/60 bg-background/95 backdrop-blur-xl supports-[backdrop-filter]:bg-background/80">
       {/* Row 1: fixed height; the menu scrolls sideways on narrow screens instead of wrapping. */}
-      <div className="mx-auto flex h-12 max-w-7xl items-stretch gap-3 px-3 sm:px-4">
+      <div className="flex h-12 w-full items-stretch gap-3 px-3 sm:px-4">
         <Link to="/" className="group flex shrink-0 flex-col justify-center">
           <span className="text-sm font-bold tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-base">
             TavekaGov
@@ -163,27 +255,76 @@ export function TopNav() {
 
         <nav
           aria-label="Main navigation"
-          className="flex min-w-0 flex-1 items-stretch justify-start overflow-x-auto [scrollbar-width:none] md:justify-center [&::-webkit-scrollbar]:hidden"
+          className="flex min-w-0 flex-1 items-stretch justify-start overflow-x-auto [scrollbar-width:none] md:[justify-content:safe_center] [&::-webkit-scrollbar]:hidden"
         >
-          {primaryNav.filter((item) => !item.hidden).map((item) => {
+          {visiblePrimary.map((item, index) => {
             const isActive = item.id === activePrimaryId;
             const linkTo = primaryLinkTo(item);
+            const inlineSubs = inlineSubItems(item);
+            const tone = item.tone ? NAV_TONES[item.tone] : null;
+            const Icon = item.icon;
             return (
-              <Link
-                key={item.id}
-                to={linkTo}
-                {...prefetchHandlers(linkTo)}
-                className={cn(
-                  "relative flex shrink-0 items-center whitespace-nowrap px-2.5 text-sm transition-colors sm:px-3",
-                  "after:absolute after:inset-x-2 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors",
-                  isActive
-                    ? "font-semibold text-foreground after:bg-primary"
-                    : "font-medium text-muted-foreground after:bg-transparent hover:text-foreground",
-                )}
-                aria-current={isActive ? "page" : undefined}
-              >
-                {item.label}
-              </Link>
+              <div key={item.id} className="flex shrink-0 items-stretch">
+                {index > 0 ? (
+                  <span aria-hidden className="mx-1 my-3 w-px shrink-0 bg-border" />
+                ) : null}
+                <Link
+                  to={linkTo}
+                  {...prefetchHandlers(linkTo)}
+                  className={cn(
+                    tabClass,
+                    "font-semibold",
+                    tone
+                      ? isActive
+                        ? tone.tabActive
+                        : cn(tone.tab, "after:bg-transparent")
+                      : isActive
+                        ? tabActiveClass
+                        : tabIdleClass,
+                  )}
+                  aria-current={isActive ? "page" : undefined}
+                >
+                  {Icon ? <Icon className="h-4 w-4 shrink-0" /> : null}
+                  {item.label}
+                </Link>
+                {inlineSubs.length > 0 ? (
+                  <div
+                    role="group"
+                    aria-label={`${item.label} views`}
+                    className={cn(
+                      "my-2 ml-0.5 mr-1 flex shrink-0 items-center gap-0.5 rounded-full p-0.5 ring-1 ring-inset",
+                      tone ? tone.group : "bg-muted ring-border",
+                    )}
+                  >
+                    {inlineSubs.map((sub) => {
+                      const isSubActive = isSubNavItemActive(location.pathname, location.search, sub);
+                      const subLinkTo = subNavLinkTo(sub);
+                      const SubIcon = sub.icon;
+                      return (
+                        <Link
+                          key={`${item.id}-${sub.label}`}
+                          to={subLinkTo}
+                          {...prefetchHandlers(subLinkTo)}
+                          className={cn(
+                            "flex h-6 items-center gap-1 whitespace-nowrap rounded-full px-2 text-xs font-medium transition-colors",
+                            tone
+                              ? isSubActive
+                                ? tone.pillActive
+                                : tone.pill
+                              : isSubActive
+                                ? "bg-primary text-primary-foreground"
+                                : "text-muted-foreground hover:text-foreground",
+                          )}
+                          aria-current={isSubActive ? "page" : undefined}
+                        >
+                          {SubIcon ? <SubIcon className="h-3 w-3 shrink-0" /> : null}
+                          {sub.label}
+                        </Link>
+                      );
+                    })}
+                  </div>
+                ) : null}
+              </div>
             );
           })}
         </nav>
@@ -220,10 +361,11 @@ export function TopNav() {
         </div>
       </div>
 
-      {/* Row 2: always present at a fixed height so pages never jump between sections. */}
+      {/* Row 2: only for sections whose sub-tabs are not shown inline in row 1 (none at the moment). */}
+      {subItems.length > 0 ? (
       <nav
         aria-label="Section navigation"
-        className={cn("h-9", subItems.length > 0 && "border-t border-border/40 bg-muted/30")}
+        className="h-9 border-t border-border/40 bg-muted/30"
       >
         <div className="mx-auto flex h-full max-w-7xl items-center gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:px-4 md:justify-center [&::-webkit-scrollbar]:hidden">
           {subItems.map((sub) => {
@@ -248,6 +390,7 @@ export function TopNav() {
           })}
         </div>
       </nav>
+      ) : null}
     </header>
   );
 }

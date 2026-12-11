@@ -1,3 +1,5 @@
+import { usePressReleaseView } from "@/context/PressReleaseViewContext";
+import { useViewModeFromUrl } from "@/hooks/useViewModeFromUrl";
 import { PressReleaseTimeline } from "@/components/press-releases/PressReleaseTimeline";
 import {
   PublicationFeedGate,
@@ -9,6 +11,7 @@ import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import { tamilNaduPressReleaseFeed } from "@/lib/tamilNaduPressReleaseFeed";
 
 export function PressReleasesPage() {
+  useViewModeFromUrl(["all", "department", "minister"] as const, usePressReleaseView()?.setViewMode);
   const feed = usePublicationFeed({
     label: "Loading press releases…",
     load: ensurePressReleasePageFeedsLoaded,

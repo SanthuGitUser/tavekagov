@@ -7,8 +7,6 @@ import { VariantSwitch } from "@/components/layout/VariantSwitch";
 import { NewsDatePicker } from "@/components/news/NewsDatePicker";
 import { GovernmentOrdersViewTabs } from "@/components/government-orders/GovernmentOrdersViewTabs";
 import { PartyFilterSelect } from "@/components/constituencies/PartyFilterSelect";
-import { GovPressReleaseViewTabs } from "@/components/gov-press-releases/GovPressReleaseViewTabs";
-import { PressReleaseViewTabs } from "@/components/press-releases/PressReleaseViewTabs";
 import { formatReleaseCount } from "@/components/press-releases/pressReleaseUtils";
 import { useGovernmentSearch } from "@/context/GovernmentSearchContext";
 import { useConstituencySearch } from "@/context/ConstituencySearchContext";
@@ -830,13 +828,7 @@ export function Header({ title, description }: HeaderProps) {
           <HeaderTitleWithTabs
             title={title}
             description={description}
-            tabs={
-              <PressReleaseViewTabs
-                viewMode={pressReleaseView.viewMode}
-                onViewModeChange={pressReleaseView.setViewMode}
-                className="shrink-0"
-              />
-            }
+            tabs={null}
           />
 
           <div className="flex w-full min-w-0 flex-wrap items-center gap-2 sm:w-auto sm:min-w-[20rem] sm:flex-1 sm:justify-end">
@@ -889,13 +881,7 @@ export function Header({ title, description }: HeaderProps) {
           <HeaderTitleWithTabs
             title={title}
             description={description}
-            tabs={
-              <GovPressReleaseViewTabs
-                viewMode={govPressReleaseView.viewMode}
-                onViewModeChange={govPressReleaseView.setViewMode}
-                className="shrink-0"
-              />
-            }
+            tabs={null}
           />
 
           <div className="flex w-full min-w-0 flex-wrap items-center gap-2 sm:w-auto sm:min-w-[20rem] sm:flex-1 sm:justify-end">
