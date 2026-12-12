@@ -36,7 +36,9 @@ export function RootLayout() {
         Skip to main content
       </a>
       <TopNav />
-      <div ref={scrollRef} className="flex min-h-0 flex-1 flex-col overflow-y-auto">
+      {/* relative: absolutely positioned descendants (sr-only text) stay inside the scroll area
+          instead of stretching the window and adding a second scrollbar. */}
+      <div ref={scrollRef} className="relative flex min-h-0 flex-1 flex-col overflow-y-auto">
         <Suspense fallback={<PageLoading className="m-3 flex-1 sm:m-4" />}>
           <Outlet />
         </Suspense>
