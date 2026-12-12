@@ -59,3 +59,8 @@ declare module "virtual:tn-stats-headline" {
   const headline: import("../build/tnStatsPlugin").TnStatsHeadline;
   export default headline;
 }
+
+declare module "virtual:tn-district-income" {
+  const districts: import("../build/tnStatsPlugin").DistrictIncome | null;
+  export default districts;
+}

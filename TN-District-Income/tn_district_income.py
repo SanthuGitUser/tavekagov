@@ -63,6 +63,8 @@ _ALIASES = {
     "sivagangai": "Sivaganga",
     "villupuram": "Viluppuram",
     "kanyakumari": "Kanniyakumari",
+    "trichy": "Tiruchirappalli",
+    "dindugul": "Dindigul",
 }
 
 # Table titles. The sector-wise tables say "THE SECTORWISE GROSS ...", so they don't match TOTAL_TITLE_RE.

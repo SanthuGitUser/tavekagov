@@ -97,3 +97,17 @@ describe("virtual:tn-stats, district income", () => {
     }
   });
 });
+
+describe("virtual:tn-stats, district inflation", () => {
+  it("has the latest month for the 32 older districts", () => {
+    const d = stats.districts!;
+    expect(d.inflationMonth).toMatch(/^\d{4}-\d{2}$/);
+    const withValue = d.rows.filter((r) => r.inflation !== null);
+    expect(withValue).toHaveLength(32);
+    for (const name of ["Chengalpattu", "Tirupathur", "Ranipet", "Kallakurichi", "Tenkasi", "Mayiladuthurai"]) {
+      expect(d.rows.find((r) => r.district === name)!.inflation).toBeNull();
+    }
+    expect(d.state.inflation).not.toBeNull();
+    for (const r of withValue) expect(Math.abs(r.inflation!)).toBeLessThan(30);
+  });
+});

@@ -30,6 +30,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import stats from "virtual:tn-stats";
 
 import { BarList, LineChart } from "@/components/stats/charts";
+import { DistrictMap } from "@/components/stats/DistrictMap";
 import { downloadCsv } from "@/lib/downloadCsv";
 import { cn } from "@/lib/utils";
 
@@ -381,6 +382,7 @@ const GENDER_SERIES = [
 type Districts = NonNullable<typeof stats.districts>;
 type DistrictRow = Districts["rows"][number];
 type DistrictKey =
+  | "inflation"
   | "district"
   | "gddp"
   | "share"
@@ -444,10 +446,19 @@ const DISTRICT_COLUMNS: {
     csv: "Tertiary sector (% of GVA)",
     show: (r) => percentFixed(r.tertiary),
   },
+  {
+    key: "inflation",
+    label: "Inflation",
+    csv: "Inflation, year on year (%)",
+    show: (r) => (r.inflation === null ? "–" : percentFixed(r.inflation)),
+  },
 ];
 
 /** All districts in one sortable table; the state row stays at the bottom. */
 function DistrictTable({ data }: { data: Districts }) {
+  const columns = DISTRICT_COLUMNS.filter(
+    (c) => c.key !== "inflation" || data.inflationMonth,
+  );
   const [sort, setSort] = useState<{ key: DistrictKey; desc: boolean }>({
     key: "gddp",
     desc: true,
@@ -474,9 +485,9 @@ function DistrictTable({ data }: { data: Districts }) {
           onClick={() =>
             downloadCsv({
               name: csvName,
-              head: DISTRICT_COLUMNS.map((c) => c.csv),
+              head: columns.map((c) => c.csv),
               rows: [...rows, data.state].map((r) =>
-                DISTRICT_COLUMNS.map((c) => r[c.key]),
+                columns.map((c) => r[c.key]),
               ),
             })
           }
@@ -496,7 +507,7 @@ function DistrictTable({ data }: { data: Districts }) {
           </caption>
           <thead className="sticky top-0 z-[1] bg-muted text-xs text-muted-foreground">
             <tr>
-              {DISTRICT_COLUMNS.map((c, i) => {
+              {columns.map((c, i) => {
                 const active = sort.key === c.key;
                 return (
                   <th
@@ -544,7 +555,7 @@ function DistrictTable({ data }: { data: Districts }) {
           <tbody>
             {rows.map((r) => (
               <tr key={r.district} className="border-t border-border/60">
-                {DISTRICT_COLUMNS.map((c, i) =>
+                {columns.map((c, i) =>
                   i === 0 ? (
                     <th
                       key={c.key}
@@ -567,7 +578,7 @@ function DistrictTable({ data }: { data: Districts }) {
           </tbody>
           <tfoot className="sticky bottom-0 bg-muted font-medium">
             <tr className="border-t border-border">
-              {DISTRICT_COLUMNS.map((c, i) =>
+              {columns.map((c, i) =>
                 i === 0 ? (
                   <th
                     key={c.key}
@@ -594,8 +605,15 @@ function DistrictTable({ data }: { data: Districts }) {
 }
 
 /** Pick a district and see what its economy is made of. */
-function DistrictMix({ data }: { data: Districts }) {
-  const [name, setName] = useState(data.rows[0]?.district ?? "");
+function DistrictMix({
+  data,
+  name,
+  setName,
+}: {
+  data: Districts;
+  name: string;
+  setName: (name: string) => void;
+}) {
   const id = useId();
   const row = data.rows.find((r) => r.district === name) ?? data.state;
   const names = useMemo(
@@ -635,6 +653,127 @@ function DistrictMix({ data }: { data: Districts }) {
         unit="₹ crore"
       />
     </div>
+  );
+}
+
+const MAP_METRICS = [
+  {
+    key: "perCapita",
+    label: "Income per person",
+    note: "Net district product per person, ₹ a year",
+    format: (v: number) => `₹${dec1.format(v / 100000)}L`,
+  },
+  {
+    key: "gddp",
+    label: "Size of economy",
+    note: "Gross district domestic product, current prices",
+    format: (v: number) => `₹${dec1.format(v / 1000)}k cr`,
+  },
+  {
+    key: "growth",
+    label: "Real growth",
+    note: "Change on the previous year at constant prices",
+    format: percent,
+  },
+  {
+    key: "tertiary",
+    label: "Services share",
+    note: "Services as a share of gross value added",
+    format: (v: number) => `${Math.round(v)}%`,
+  },
+  {
+    key: "inflation",
+    label: "Inflation",
+    note: "Consumer prices, year on year (state index, base 2019-20)",
+    format: percent,
+  },
+  {
+    key: "primary",
+    label: "Farming & mining share",
+    note: "Farming, fishing and mining as a share of gross value added",
+    format: (v: number) => `${Math.round(v)}%`,
+  },
+] as const;
+type MapMetric = (typeof MAP_METRICS)[number]["key"];
+
+/** The map and the sector breakdown share one selected district: click the map to see its mix. */
+function DistrictMapAndMix({ data }: { data: Districts }) {
+  const [searchParams] = useSearchParams();
+  const requested = searchParams.get("district");
+  const [name, setName] = useState(
+    data.rows.find((r) => r.district === requested)?.district ??
+      data.rows[0]?.district ??
+      "",
+  );
+  const [metricKey, setMetricKey] = useState<MapMetric>("perCapita");
+  const metrics = MAP_METRICS.filter(
+    (m) => m.key !== "inflation" || data.inflationMonth,
+  );
+  const metric = metrics.find((m) => m.key === metricKey) ?? metrics[0];
+  const period =
+    metric.key === "inflation" ? monthLabel(data.inflationMonth) : data.year;
+  const values = useMemo(
+    () => new Map(data.rows.map((r) => [r.district, r[metric.key]])),
+    [data.rows, metric.key],
+  );
+  const metricId = useId();
+  return (
+    <>
+      <ChartCard
+        title="District map"
+        note={`${metric.note}, ${period}. Click a district to see its economy.`}
+      >
+        <div
+          className="mb-3 flex flex-wrap gap-1"
+          role="group"
+          aria-labelledby={metricId}
+        >
+          <span id={metricId} className="sr-only">
+            Shade the map by
+          </span>
+          {metrics.map((m) => (
+            <button
+              key={m.key}
+              type="button"
+              aria-pressed={m.key === metricKey}
+              onClick={() => setMetricKey(m.key)}
+              className={cn(
+                "h-7 rounded-full px-2.5 text-xs font-medium transition-colors",
+                m.key === metricKey
+                  ? "bg-teal-600 text-white dark:bg-teal-500"
+                  : "bg-muted text-muted-foreground hover:text-foreground",
+              )}
+            >
+              {m.label}
+            </button>
+          ))}
+        </div>
+        <DistrictMap
+          label={`Tamil Nadu districts shaded by ${metric.label.toLowerCase()}, ${data.year}`}
+          values={values}
+          missingLabel={
+            metric.key === "inflation"
+              ? "not published separately (district formed in 2019-20)"
+              : "no data"
+          }
+          format={metric.format}
+          selected={name}
+          onSelect={setName}
+        />
+      </ChartCard>
+      <ChartCard
+        title="What a district's economy is made of"
+        note={`Gross value added by sector, ${data.year}, current prices, ₹ crore.`}
+      >
+        <DistrictMix data={data} name={name} setName={setName} />
+        <Link
+          to="/districts"
+          className="mt-3 inline-block text-xs font-medium text-teal-700 hover:underline dark:text-teal-400"
+        >
+          District profiles: population, area, constituencies, weather →
+        </Link>
+      </ChartCard>
+    </>
   );
 }
 
@@ -916,6 +1055,7 @@ export default function StatsPage() {
             title="Districts"
             source={`Department of Economics and Statistics, District Income Estimates, base year 2011-12${districts.provisional ? `; ${districts.year} is provisional` : ""}`}
           >
+            <DistrictMapAndMix data={districts} />
             <ChartCard
               title="Largest district economies"
               note={`Top 10 by gross district domestic product, ${districts.year}, current prices, ₹ crore. All 38 are in the table below.`}
@@ -944,20 +1084,44 @@ export default function StatsPage() {
                 unit="₹"
               />
             </ChartCard>
+            <ChartCard
+              title="Fastest-growing districts"
+              note={`Top 10 by real growth in ${districts.year} on ${districts.previousYear}, constant prices, per cent. State ${districts.state.growth != null ? percent(districts.state.growth) : "–"}.`}
+            >
+              <BarList
+                label={`Ten fastest-growing districts in Tamil Nadu, ${districts.year}`}
+                data={districts.rows
+                  .filter((r) => r.growth !== null)
+                  .sort((a, b) => b.growth! - a.growth!)
+                  .slice(0, 10)
+                  .map((r) => ({ label: r.district, value: r.growth! }))}
+                format={percent}
+                unit="%"
+              />
+            </ChartCard>
+            {districts.inflationMonth ? (
+              <ChartCard
+                title="Highest inflation"
+                note={`Top 10 by consumer price inflation, ${monthLabel(districts.inflationMonth)}, year on year (state index, base 2019-20). State ${districts.state.inflation != null ? percent(districts.state.inflation) : "–"}. Six districts formed in 2019-20 are not published separately.`}
+              >
+                <BarList
+                  label={`Ten districts with the highest inflation, ${monthLabel(districts.inflationMonth)}`}
+                  data={districts.rows
+                    .filter((r) => r.inflation !== null)
+                    .sort((a, b) => b.inflation! - a.inflation!)
+                    .slice(0, 10)
+                    .map((r) => ({ label: r.district, value: r.inflation! }))}
+                  format={percent}
+                  unit="%"
+                />
+              </ChartCard>
+            ) : null}
             <div className="lg:col-span-2">
               <ChartCard
                 title="All districts"
                 note={`${districts.year}. Output is gross district domestic product at current prices; real growth is at constant prices, on ${districts.previousYear}; the sector mix is a share of gross value added.`}
               >
                 <DistrictTable data={districts} />
-              </ChartCard>
-            </div>
-            <div className="lg:col-span-2">
-              <ChartCard
-                title="What each district's economy is made of"
-                note={`Gross value added by sector, ${districts.year}, current prices, ₹ crore.`}
-              >
-                <DistrictMix data={districts} />
               </ChartCard>
             </div>
           </Section>

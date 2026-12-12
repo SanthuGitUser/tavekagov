@@ -1,6 +1,7 @@
 import { ExternalLink, MapPin } from "lucide-react";
 import { useMemo, useState } from "react";
 
+import { DistrictEconomyCard } from "@/components/districts/DistrictEconomyCard";
 import { DistrictMapPanel } from "@/components/districts/DistrictMapPanel";
 import type { DistrictMapMode } from "@/components/districts/DistrictMapModeTabs";
 import { DistrictWeatherIcon } from "@/components/districts/DistrictWeatherIcon";
@@ -14,6 +15,7 @@ import {
 } from "@/lib/districtWeatherUtils";
 import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
 import { getDistrictImageUrl } from "@/lib/districtImageUtils";
+import { districtIncomeRow, shortRupees } from "@/lib/districtIncome";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
 import type { TnDistrict } from "@/types/models";
 
@@ -50,6 +52,7 @@ function DistrictTile({
   }
 
   const constituencyCount = getDistrictConstituencyCount(district.name);
+  const income = districtIncomeRow(district.name);
   const weatherColor = weather ? europeanAqiToColor(weather.europeanAqi) : "#64748b";
 
   const content = (
@@ -129,6 +132,12 @@ function DistrictTile({
           <span className="font-medium text-foreground/75">Constituencies:</span>{" "}
           {constituencyCount ?? "—"}
         </p>
+        {income?.perCapita != null ? (
+          <p className="line-clamp-1 text-[9px] text-muted-foreground sm:text-[10px]">
+            <span className="font-medium text-foreground/75">Income/person:</span>{" "}
+            {shortRupees(income.perCapita)}
+          </p>
+        ) : null}
       </div>
     </>
   );
@@ -275,6 +284,7 @@ export function DistrictsPage() {
       {mapColumn}
 
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain pr-1">
+        {selectedDistrictName ? <DistrictEconomyCard name={selectedDistrictName} /> : null}
         <DistrictTilesGrid
           districts={visibleDistricts}
           selectedDistrictName={selectedDistrictName}

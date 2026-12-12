@@ -217,6 +217,13 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-RBI-State-Finances/tn_rbi_sta
 # District income estimates (DES): no download (the PDF is linked from a Google Drive page).
 # Converts the report saved by hand in TN-District-Income/raw/<YYYY-YY>/.
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-District-Income/tn_district_income.py") @()
+# District inflation (DES): downloads the newest PDF from des.tn.gov.in when it changes;
+# if DES is down, the saved PDF is converted instead.
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-District-Income/tn_district_inflation.py") @()
+
+# Hand-downloaded sources (RBI, DES district income): print "NEW EDITION" with the download steps
+# when a newer edition is listed. Never fails the sync.
+$null = Run-Py $pythonExe (Join-Path $repoRoot "Sync-Config/check_new_editions.py") @()
 
 # Paused sections: these tabs are hidden on the site (web/src/lib/pausedSections.ts),
 # so their data is not refreshed unless -IncludePaused is given. The Dashboard has no

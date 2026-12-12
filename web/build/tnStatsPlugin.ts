@@ -6,6 +6,9 @@ import type { Plugin } from "vite";
 
 const TN_STATS_ID = "virtual:tn-stats";
 const TN_STATS_HEADLINE_ID = "virtual:tn-stats-headline";
+/** Only the district income summary, for the districts page. */
+const TN_DISTRICT_INCOME_ID = "virtual:tn-district-income";
+const TN_IDS = [TN_STATS_ID, TN_STATS_HEADLINE_ID, TN_DISTRICT_INCOME_ID];
 const MONTHS = [
   "January",
   "February",
@@ -101,6 +104,8 @@ export type DistrictRow = {
   tertiary: number;
   /** Gross value added by sector, ₹ crore, largest first. */
   sectors: Bar[];
+  /** Year-on-year consumer price inflation (DES state index, combined), per cent, in `inflationMonth`. */
+  inflation: number | null;
 };
 export type DistrictIncome = {
   edition: string;
@@ -110,6 +115,8 @@ export type DistrictIncome = {
   /** Largest economy first. */
   rows: DistrictRow[];
   state: DistrictRow;
+  /** Latest month of the DES district inflation tables ("" if not available). */
+  inflationMonth: string;
 };
 
 function num(value: unknown): number | null {
@@ -906,7 +913,18 @@ const DISTRICT_SECTOR_GROUPS: { label: string; columns: string[] }[] = [
   { label: "Other services", columns: ["Other services"] },
 ];
 
-export function summarizeDistricts(m: DistrictManifest): DistrictIncome | null {
+type InflationManifest = {
+  months?: string[];
+  series?: { combined?: Record<string, (number | null)[]> };
+};
+
+export function summarizeDistricts(
+  m: DistrictManifest,
+  inflation: InflationManifest | null = null,
+): DistrictIncome | null {
+  const inflationMonths = inflation?.months ?? [];
+  const latestInflation = (name: string) =>
+    inflation?.series?.combined?.[name]?.[inflationMonths.length - 1] ?? null;
   const years = m.years ?? [];
   const gddp = m.series?.gddp_current;
   const real = m.series?.gddp_constant;
@@ -941,6 +959,7 @@ export function summarizeDistricts(m: DistrictManifest): DistrictIncome | null {
           g.columns.reduce((sum, c) => sum + (values[col(c)] ?? 0), 0) / 100,
         ),
       })).sort((a, b) => b.value - a.value),
+      inflation: latestInflation(name),
     };
   };
   return {
@@ -950,6 +969,7 @@ export function summarizeDistricts(m: DistrictManifest): DistrictIncome | null {
     provisional: (m.provisional_years ?? []).includes(years[last]),
     rows: (m.districts ?? []).map(row).sort((a, b) => b.gddp - a.gddp),
     state: row("Tamil Nadu"),
+    inflationMonth: inflationMonths.at(-1) ?? "",
   };
 }
 
@@ -965,8 +985,22 @@ function readDistricts(
   );
   if (!existsSync(file)) return null; // the DES report is added by hand; the page works without it
   watch(file);
+  const inflationFile = path.join(
+    repoRoot,
+    "TN-District-Income",
+    "manifests",
+    "district_inflation.json",
+  );
+  let inflation: InflationManifest | null = null;
+  if (existsSync(inflationFile)) {
+    watch(inflationFile);
+    inflation = JSON.parse(
+      readFileSync(inflationFile, "utf-8"),
+    ) as InflationManifest;
+  }
   return summarizeDistricts(
     JSON.parse(readFileSync(file, "utf-8")) as DistrictManifest,
+    inflation,
   );
 }
 
@@ -1041,16 +1075,17 @@ export function tnStatsPlugin(): Plugin {
   return {
     name: "tn-stats",
     resolveId(id) {
-      return id === TN_STATS_ID || id === TN_STATS_HEADLINE_ID
-        ? `\0${id}`
-        : null;
+      return TN_IDS.includes(id) ? `\0${id}` : null;
     },
     load(id) {
-      if (id !== `\0${TN_STATS_ID}` && id !== `\0${TN_STATS_HEADLINE_ID}`)
-        return null;
+      if (!id.startsWith("\0") || !TN_IDS.includes(id.slice(1))) return null;
       const full = buildTnStats(repoRoot, (file) => this.addWatchFile(file));
       const stats =
-        id === `\0${TN_STATS_ID}` ? full : buildTnStatsHeadline(full);
+        id === `\0${TN_STATS_ID}`
+          ? full
+          : id === `\0${TN_DISTRICT_INCOME_ID}`
+            ? full.districts
+            : buildTnStatsHeadline(full);
       return `export default JSON.parse(${JSON.stringify(JSON.stringify(stats))});`;
     },
   };

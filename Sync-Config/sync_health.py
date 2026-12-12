@@ -17,6 +17,7 @@ from sync_state import (
     JOB_CONSTITUENCIES,
     JOB_DEPARTMENTS,
     JOB_DISTRICT_INCOME,
+    JOB_DISTRICT_INFLATION,
     JOB_DIPR_PRESS_RELEASES,
     JOB_DISTRICTS,
     JOB_DVAC_PRESS_RELEASES,
@@ -44,6 +45,9 @@ _IRREGULAR_FEED_STALE_DAYS = 14
 _MONTHLY_FEED_STALE_DAYS = 45
 # RBI's State Finances study comes out once a year (usually Dec-Feb); warn after about 13 months.
 _ANNUAL_EDITION_STALE_DAYS = 400
+# DES district inflation: published a few months after the latest month it covers; warn when
+# the newest month is more than about 8 months old.
+_DISTRICT_INFLATION_STALE_DAYS = 240
 _MOSPI_DATASETS = ("nas", "cpi", "asi", "plfs", "udise", "aishe", "hces", "nfhs", "mnre")
 _ISO_JSON_RE = __import__("re").compile(r"(?P<y>\d{4})-(?P<m>\d{2})-(?P<d>\d{2})\.json$")
 
@@ -359,6 +363,28 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
             if district_payload.get("years")
             else ["district_income.json has no years; save the DES report into raw/<YYYY-YY>/ and rerun"],
             stale_days=_ANNUAL_EDITION_STALE_DAYS,
+        )
+
+    inflation_manifest = _REPO_ROOT / "TN-District-Income" / "manifests" / "district_inflation.json"
+    if inflation_manifest.exists():
+        inflation_payload = _read_json(inflation_manifest) or {}
+        months = inflation_payload.get("months")
+        latest_month: date | None = None
+        if isinstance(months, list) and months:
+            try:
+                year, month = str(months[-1]).split("-")
+                latest_month = date(int(year), int(month), 1)
+            except ValueError:
+                latest_month = None
+        _merge_job_health(
+            jobs,
+            JOB_DISTRICT_INFLATION,
+            item_count=len(inflation_payload.get("districts") or []),
+            synced_through=latest_month,
+            warnings=None
+            if latest_month is not None
+            else ["district_inflation.json has no months; rerun TN-District-Income/tn_district_inflation.py"],
+            stale_days=_DISTRICT_INFLATION_STALE_DAYS,
         )
 
     news_dir = _REPO_ROOT / "TN-News" / "Response-JSON"

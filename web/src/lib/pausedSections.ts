@@ -13,7 +13,6 @@ export const PAUSED_PATHS: readonly string[] = [
   "/government",
   "/ministers",
   "/departments",
-  "/districts",
   "/constituencies",
   "/mla",
   "/tvk-manifesto",
