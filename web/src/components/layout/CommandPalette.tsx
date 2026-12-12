@@ -14,6 +14,7 @@ const QUICK_LINKS: SearchDocument[] = [
   { id: "go-dipr-min", title: "DIPR Releases", subtitle: "By minister", href: "/press-releases?view=minister", dataset: "Go to" },
   { id: "go-gov", title: "tn.gov.in Images", subtitle: "Calendar", href: "/gov-press-releases", dataset: "Go to" },
   { id: "go-dvac", title: "DVAC", subtitle: "Vigilance press releases", href: "/dvac-press-releases", dataset: "Go to" },
+  { id: "go-stats", title: "TN in Numbers", subtitle: "Economy, finances, prices, jobs", href: "/stats", dataset: "Go to" },
   { id: "go-election", title: "Election Results", subtitle: "2026 Assembly", href: "/election-results", dataset: "Go to" },
   { id: "go-about", title: "About", subtitle: "Sources and disclaimer", href: "/about", dataset: "Go to" },
 ];

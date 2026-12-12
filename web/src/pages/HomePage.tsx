@@ -1,6 +1,7 @@
 import { format, parseISO } from "date-fns";
 import {
   ArrowRight,
+  ChartLine,
   ExternalLink,
   FileText,
   Image as ImageIcon,
@@ -11,6 +12,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import summary from "virtual:home-summary";
+import headline from "virtual:tn-stats-headline";
 
 import { openCommandPalette } from "@/lib/commandPalette";
 import { cn } from "@/lib/utils";
@@ -48,6 +50,12 @@ const TONES = {
     soft: "bg-amber-50 text-amber-800 dark:bg-amber-950/50 dark:text-amber-200",
     link: "text-amber-700 hover:text-amber-800 dark:text-amber-300",
     ring: "hover:ring-amber-200 dark:hover:ring-amber-900",
+  },
+  teal: {
+    icon: "bg-teal-600 text-white",
+    soft: "bg-teal-50 text-teal-800 dark:bg-teal-950/50 dark:text-teal-200",
+    link: "text-teal-700 hover:text-teal-800 dark:text-teal-300",
+    ring: "hover:ring-teal-200 dark:hover:ring-teal-900",
   },
   violet: {
     icon: "bg-violet-600 text-white",
@@ -261,6 +269,63 @@ function SourceCard({ source }: { source: (typeof SOURCES)[number] }) {
   );
 }
 
+const decimal1 = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 1 });
+const decimal2 = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 2 });
+
+/** Headline state statistics, each linking to its tab on the stats page. */
+function NumbersStrip() {
+  const pct = (v: number | null) => (v === null ? "–" : `${decimal1.format(v)}%`);
+  const lakhCrore = (v: number | null) => (v === null ? "–" : `₹${decimal2.format(v)} lakh cr`);
+  const figures = [
+    { label: "State GDP", value: lakhCrore(headline.gsdp.value), note: headline.gsdp.year, tab: "economy" },
+    { label: "Real growth", value: pct(headline.growth.value), note: headline.growth.year, tab: "economy" },
+    ...(headline.debt
+      ? [{ label: "State debt", value: lakhCrore(headline.debt.value), note: `March ${headline.debt.year}`, tab: "finance" }]
+      : []),
+    {
+      label: "Inflation",
+      value: pct(headline.inflation.value),
+      note: headline.inflation.month ? formatDay(`${headline.inflation.month}-01`, "MMM yyyy") : "",
+      tab: "prices",
+    },
+    { label: "Unemployment", value: pct(headline.unemployment.value), note: `${headline.unemployment.year}, age 15+`, tab: "jobs" },
+  ];
+  return (
+    <section
+      aria-labelledby="tn-numbers-heading"
+      className="rounded-xl border border-teal-200/70 bg-gradient-to-r from-teal-50 to-card p-5 shadow-card dark:border-teal-900/60 dark:from-teal-950/40"
+    >
+      <div className="flex flex-wrap items-center gap-3">
+        <IconTile icon={ChartLine} tone="teal" />
+        <div className="min-w-0 flex-1">
+          <h2 id="tn-numbers-heading" className="font-semibold text-foreground">Tamil Nadu in numbers</h2>
+          <p className="text-sm text-muted-foreground">
+            Economy, state finances, prices, jobs, schools, health and energy, from MoSPI and the RBI.
+          </p>
+        </div>
+        <Link to="/stats" viewTransition className={cn("inline-flex items-center gap-1 text-sm font-semibold", TONES.teal.link)}>
+          All statistics
+          <ArrowRight className="h-4 w-4" />
+        </Link>
+      </div>
+      <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        {figures.map((f) => (
+          <Link
+            key={f.label}
+            to={`/stats?tab=${f.tab}`}
+            viewTransition
+            className="min-w-0 rounded-lg border border-border/70 bg-card px-3 py-2.5 transition-colors hover:border-teal-400/70"
+          >
+            <p className="text-xs text-muted-foreground">{f.label}</p>
+            <p className="text-lg font-bold tabular-nums tracking-tight text-foreground">{f.value}</p>
+            <p className="truncate text-[11px] text-muted-foreground">{f.note}</p>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function ElectionBanner() {
   return (
     <Link
@@ -293,6 +358,7 @@ export function HomePage() {
           <SourceCard key={source.key} source={source} />
         ))}
       </section>
+      <NumbersStrip />
       <ElectionBanner />
       <p className="text-center text-xs text-muted-foreground">
         Data is collected from official sources (dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in) and

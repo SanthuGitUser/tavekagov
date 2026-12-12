@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite";
 
 const TN_STATS_ID = "virtual:tn-stats";
+const TN_STATS_HEADLINE_ID = "virtual:tn-stats-headline";
 const MONTHS = [
   "January",
   "February",
@@ -863,6 +864,35 @@ export function buildTnStats(
   };
 }
 
+/** A few headline figures for the home page, so it doesn't load the whole stats summary. */
+export type TnStatsHeadline = {
+  gsdp: { value: number | null; year: string };
+  growth: { value: number | null; year: string };
+  debt: { value: number | null; year: string } | null;
+  inflation: { value: number | null; month: string };
+  unemployment: { value: number | null; year: string };
+};
+
+export function buildTnStatsHeadline(stats: TnStats): TnStatsHeadline {
+  const gsdp = stats.nas.gsdp.at(-1);
+  const growth = stats.nas.growth.at(-1);
+  const inflation = stats.cpi.inflation.at(-1);
+  const debt = stats.finance?.debt.at(-1);
+  return {
+    gsdp: { value: gsdp?.values.current ?? null, year: gsdp?.x ?? "" },
+    growth: { value: growth?.values.constant ?? null, year: growth?.x ?? "" },
+    debt: debt ? { value: debt.values.tn ?? null, year: debt.x } : null,
+    inflation: {
+      value: inflation?.values.base2024 ?? inflation?.values.base2012 ?? null,
+      month: inflation?.x ?? "",
+    },
+    unemployment: {
+      value: stats.plfs.latestCalendar.unemployment,
+      year: stats.plfs.latestCalendar.year,
+    },
+  };
+}
+
 /** `import stats from "virtual:tn-stats"`: chart-ready Tamil Nadu statistics from TN-MoSPI-Stats. */
 export function tnStatsPlugin(): Plugin {
   const repoRoot = path.resolve(
@@ -872,11 +902,16 @@ export function tnStatsPlugin(): Plugin {
   return {
     name: "tn-stats",
     resolveId(id) {
-      return id === TN_STATS_ID ? `\0${TN_STATS_ID}` : null;
+      return id === TN_STATS_ID || id === TN_STATS_HEADLINE_ID
+        ? `\0${id}`
+        : null;
     },
     load(id) {
-      if (id !== `\0${TN_STATS_ID}`) return null;
-      const stats = buildTnStats(repoRoot, (file) => this.addWatchFile(file));
+      if (id !== `\0${TN_STATS_ID}` && id !== `\0${TN_STATS_HEADLINE_ID}`)
+        return null;
+      const full = buildTnStats(repoRoot, (file) => this.addWatchFile(file));
+      const stats =
+        id === `\0${TN_STATS_ID}` ? full : buildTnStatsHeadline(full);
       return `export default JSON.parse(${JSON.stringify(JSON.stringify(stats))});`;
     },
   };

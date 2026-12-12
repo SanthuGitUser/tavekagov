@@ -12,6 +12,20 @@ import {
 import { buildSearchIndex, type SearchDocument } from "@/lib/siteSearchIndex";
 import { isPausedPath } from "@/lib/pausedSections";
 
+/** Topics of the "TN in Numbers" page; the subtitles carry the words people search for. */
+const STATS_TOPICS: [tab: string, title: string, subtitle: string][] = [
+  ["", "Tamil Nadu in numbers", "Statistics overview: GSDP, debt, inflation, unemployment"],
+  ["economy", "Economy: GSDP and growth", "State GDP, GSDP growth rate, per capita income, NSDP, output by sector"],
+  ["finance", "State finances: budget and debt", "Debt, outstanding liabilities, deficit, fiscal deficit, revenue, GST, tax, spending, interest, pensions, RBI budget"],
+  ["prices", "Prices: inflation", "Inflation, consumer price index, CPI, food prices"],
+  ["jobs", "Jobs: unemployment", "Unemployment rate, labour force participation, PLFS, employment"],
+  ["industries", "Industries: factories", "Factories, industrial workers, manufacturing, value added, ASI"],
+  ["education", "Education: schools and colleges", "Schools, students, teachers, dropout rate, enrolment ratio, colleges, universities, UDISE, AISHE"],
+  ["spending", "Household spending", "Monthly per capita consumption expenditure, MPCE, household spending, inequality, Gini, HCES"],
+  ["health", "Health and nutrition", "Infant mortality, stunting, anaemia, obesity, sanitation, health insurance, NFHS"],
+  ["energy", "Clean energy: renewable power", "Solar, wind, renewable energy capacity, MNRE"],
+];
+
 let loadPromise: Promise<SearchDocument[]> | null = null;
 
 export async function loadSiteSearchDocuments(): Promise<SearchDocument[]> {
@@ -102,6 +116,10 @@ export async function loadSiteSearchDocuments(): Promise<SearchDocument[]> {
         href: "/govt-schemes",
         dataset: "Government Schemes",
       });
+    }
+
+    for (const [tab, title, subtitle] of STATS_TOPICS) {
+      docs.push({ id: `stats-${tab || "overview"}`, title, subtitle, href: tab ? `/stats?tab=${tab}` : "/stats", dataset: "TN in Numbers" });
     }
 
     // Paused sections stay out of search (see pausedSections.ts). Filter before

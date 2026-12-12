@@ -53,3 +53,9 @@ declare module "virtual:tn-stats" {
   const stats: import("../build/tnStatsPlugin").TnStats;
   export default stats;
 }
+
+// Headline figures only, for the home page.
+declare module "virtual:tn-stats-headline" {
+  const headline: import("../build/tnStatsPlugin").TnStatsHeadline;
+  export default headline;
+}
