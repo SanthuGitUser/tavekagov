@@ -185,6 +185,7 @@ if (!$SkipInstall) {
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-DVAC-Press-Release/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-MoSPI-Stats/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-RBI-State-Finances/requirements.txt")
+  Pip-Install $pythonExe (Join-Path $repoRoot "TN-District-Income/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Finance-Notifications/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Government-Orders/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-IAS_Transfers-Postings/requirements.txt")
@@ -212,6 +213,10 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-MoSPI-Stats/tn_mospi_stats_sy
 # RBI State Finances: no download (RBI blocks automated access). Converts the Excel files saved
 # by hand in TN-RBI-State-Finances/raw/<YYYY-MM>/; unchanged files leave the JSON as it is.
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-RBI-State-Finances/tn_rbi_state_finances.py") @()
+
+# District income estimates (DES): no download (the PDF is linked from a Google Drive page).
+# Converts the report saved by hand in TN-District-Income/raw/<YYYY-YY>/.
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-District-Income/tn_district_income.py") @()
 
 # Paused sections: these tabs are hidden on the site (web/src/lib/pausedSections.ts),
 # so their data is not refreshed unless -IncludePaused is given. The Dashboard has no

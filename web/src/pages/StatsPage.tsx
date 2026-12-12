@@ -3,10 +3,12 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   BriefcaseBusiness,
+  Download,
   Factory,
   GraduationCap,
   HeartPulse,
   LayoutGrid,
+  MapPin,
   Landmark,
   IndianRupee,
   ShoppingBasket,
@@ -18,13 +20,17 @@ import {
   createContext,
   useContext,
   useEffect,
+  useId,
+  useMemo,
   useRef,
+  useState,
   type ReactNode,
 } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import stats from "virtual:tn-stats";
 
 import { BarList, LineChart } from "@/components/stats/charts";
+import { downloadCsv } from "@/lib/downloadCsv";
 import { cn } from "@/lib/utils";
 
 const inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
@@ -33,6 +39,12 @@ const dec2 = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 2 });
 
 const lakhCrore = (v: number) => `₹${dec2.format(v)}L cr`;
 const percent = (v: number) => `${dec1.format(v)}%`;
+const fixed1 = new Intl.NumberFormat("en-IN", {
+  minimumFractionDigits: 1,
+  maximumFractionDigits: 1,
+});
+/** Always one decimal, so a column of percentages lines up. */
+const percentFixed = (v: number) => `${fixed1.format(v)}%`;
 const rupees = (v: number) => `₹${inr.format(v)}`;
 const crore = (v: number) => `₹${inr.format(v)} cr`;
 
@@ -91,7 +103,8 @@ function ChartCard({
 const TABS = [
   { id: "overview", label: "Overview", icon: LayoutGrid },
   { id: "economy", label: "Economy", icon: IndianRupee },
-  { id: "finance", label: "State finances", icon: Landmark },
+  { id: "districts", label: "Districts", icon: MapPin },
+  { id: "finance", label: "Finances", icon: Landmark },
   { id: "prices", label: "Prices", icon: ShoppingCart },
   { id: "jobs", label: "Jobs", icon: BriefcaseBusiness },
   { id: "industries", label: "Industries", icon: Factory },
@@ -365,6 +378,266 @@ const GENDER_SERIES = [
   { key: "female", label: "Women" },
 ];
 
+type Districts = NonNullable<typeof stats.districts>;
+type DistrictRow = Districts["rows"][number];
+type DistrictKey =
+  | "district"
+  | "gddp"
+  | "share"
+  | "growth"
+  | "perCapita"
+  | "primary"
+  | "secondary"
+  | "tertiary";
+
+const DISTRICT_COLUMNS: {
+  key: DistrictKey;
+  label: string;
+  csv: string;
+  show: (r: DistrictRow) => string;
+}[] = [
+  {
+    key: "district",
+    label: "District",
+    csv: "District",
+    show: (r) => r.district,
+  },
+  {
+    key: "gddp",
+    label: "Output (₹ cr)",
+    csv: "GDDP (₹ crore)",
+    show: (r) => inr.format(r.gddp),
+  },
+  {
+    key: "share",
+    label: "Share",
+    csv: "Share of state (%)",
+    show: (r) => percentFixed(r.share),
+  },
+  {
+    key: "growth",
+    label: "Real growth",
+    csv: "Real growth (%)",
+    show: (r) => (r.growth === null ? "–" : percentFixed(r.growth)),
+  },
+  {
+    key: "perCapita",
+    label: "Income per person",
+    csv: "Income per person (₹)",
+    show: (r) => (r.perCapita === null ? "–" : rupees(r.perCapita)),
+  },
+  {
+    key: "primary",
+    label: "Farming & mining",
+    csv: "Primary sector (% of GVA)",
+    show: (r) => percentFixed(r.primary),
+  },
+  {
+    key: "secondary",
+    label: "Industry",
+    csv: "Secondary sector (% of GVA)",
+    show: (r) => percentFixed(r.secondary),
+  },
+  {
+    key: "tertiary",
+    label: "Services",
+    csv: "Tertiary sector (% of GVA)",
+    show: (r) => percentFixed(r.tertiary),
+  },
+];
+
+/** All districts in one sortable table; the state row stays at the bottom. */
+function DistrictTable({ data }: { data: Districts }) {
+  const [sort, setSort] = useState<{ key: DistrictKey; desc: boolean }>({
+    key: "gddp",
+    desc: true,
+  });
+  const rows = useMemo(() => {
+    const value = (r: DistrictRow) => r[sort.key];
+    return [...data.rows].sort((a, b) => {
+      const x = value(a);
+      const y = value(b);
+      if (x === null || y === null) return x === null ? 1 : -1; // missing values last
+      const order =
+        typeof x === "string"
+          ? x.localeCompare(y as string)
+          : x - (y as number);
+      return sort.desc ? -order : order;
+    });
+  }, [data.rows, sort]);
+  const csvName = `Tamil Nadu districts ${data.year}`;
+  return (
+    <div>
+      <div className="mb-2 flex justify-end">
+        <button
+          type="button"
+          onClick={() =>
+            downloadCsv({
+              name: csvName,
+              head: DISTRICT_COLUMNS.map((c) => c.csv),
+              rows: [...rows, data.state].map((r) =>
+                DISTRICT_COLUMNS.map((c) => r[c.key]),
+              ),
+            })
+          }
+          className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-xs font-medium text-teal-700 hover:bg-teal-50 hover:text-teal-800 dark:text-teal-400 dark:hover:bg-teal-950/50"
+          aria-label={`Download CSV: ${csvName}`}
+        >
+          <Download aria-hidden className="size-3.5" />
+          CSV
+        </button>
+      </div>
+      <div className="max-h-[32rem] overflow-auto rounded-md border border-border">
+        <table className="w-full text-sm">
+          <caption className="sr-only">
+            Tamil Nadu districts, {data.year}: output, share of the state, real
+            growth, income per person and sector mix. Select a column heading to
+            sort.
+          </caption>
+          <thead className="sticky top-0 z-[1] bg-muted text-xs text-muted-foreground">
+            <tr>
+              {DISTRICT_COLUMNS.map((c, i) => {
+                const active = sort.key === c.key;
+                return (
+                  <th
+                    key={c.key}
+                    scope="col"
+                    aria-sort={
+                      active
+                        ? sort.desc
+                          ? "descending"
+                          : "ascending"
+                        : undefined
+                    }
+                    className={cn(
+                      "whitespace-nowrap px-3 py-2 font-medium",
+                      i === 0 ? "text-left" : "text-right",
+                    )}
+                  >
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setSort((s) =>
+                          s.key === c.key
+                            ? { key: c.key, desc: !s.desc }
+                            : { key: c.key, desc: c.key !== "district" },
+                        )
+                      }
+                      className={cn(
+                        "inline-flex items-center gap-1 hover:text-foreground",
+                        active && "text-foreground",
+                      )}
+                    >
+                      {c.label}
+                      <span
+                        aria-hidden
+                        className={cn("text-[10px]", !active && "invisible")}
+                      >
+                        {sort.desc ? "▼" : "▲"}
+                      </span>
+                    </button>
+                  </th>
+                );
+              })}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.district} className="border-t border-border/60">
+                {DISTRICT_COLUMNS.map((c, i) =>
+                  i === 0 ? (
+                    <th
+                      key={c.key}
+                      scope="row"
+                      className="whitespace-nowrap px-3 py-1.5 text-left font-normal text-foreground"
+                    >
+                      {c.show(r)}
+                    </th>
+                  ) : (
+                    <td
+                      key={c.key}
+                      className="whitespace-nowrap px-3 py-1.5 text-right tabular-nums text-foreground"
+                    >
+                      {c.show(r)}
+                    </td>
+                  ),
+                )}
+              </tr>
+            ))}
+          </tbody>
+          <tfoot className="sticky bottom-0 bg-muted font-medium">
+            <tr className="border-t border-border">
+              {DISTRICT_COLUMNS.map((c, i) =>
+                i === 0 ? (
+                  <th
+                    key={c.key}
+                    scope="row"
+                    className="px-3 py-1.5 text-left font-medium text-foreground"
+                  >
+                    {data.state.district}
+                  </th>
+                ) : (
+                  <td
+                    key={c.key}
+                    className="whitespace-nowrap px-3 py-1.5 text-right tabular-nums text-foreground"
+                  >
+                    {c.show(data.state)}
+                  </td>
+                ),
+              )}
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  );
+}
+
+/** Pick a district and see what its economy is made of. */
+function DistrictMix({ data }: { data: Districts }) {
+  const [name, setName] = useState(data.rows[0]?.district ?? "");
+  const id = useId();
+  const row = data.rows.find((r) => r.district === name) ?? data.state;
+  const names = useMemo(
+    () => data.rows.map((r) => r.district).sort(),
+    [data.rows],
+  );
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center gap-2 text-sm">
+        <label htmlFor={id} className="text-muted-foreground">
+          District
+        </label>
+        <select
+          id={id}
+          value={row.district}
+          onChange={(e) => setName(e.target.value)}
+          className="h-8 rounded-md border border-input bg-background px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
+        >
+          <option value={data.state.district}>
+            {data.state.district} (whole state)
+          </option>
+          {names.map((n) => (
+            <option key={n} value={n}>
+              {n}
+            </option>
+          ))}
+        </select>
+        <span className="text-xs text-muted-foreground">
+          Farming & mining {percent(row.primary)} · industry{" "}
+          {percent(row.secondary)} · services {percent(row.tertiary)}
+        </span>
+      </div>
+      <BarList
+        label={`${row.district} gross value added by sector, ${data.year}`}
+        data={row.sectors}
+        format={crore}
+        unit="₹ crore"
+      />
+    </div>
+  );
+}
+
 export default function StatsPage() {
   const {
     nas,
@@ -377,6 +650,7 @@ export default function StatsPage() {
     health,
     energy,
     finance,
+    districts,
   } = stats;
   const gsdp = last(nas.gsdp);
   const growth = last(nas.growth);
@@ -493,11 +767,29 @@ export default function StatsPage() {
     },
   );
 
+  if (districts) {
+    const byIncome = districts.rows
+      .filter((r) => r.perCapita !== null)
+      .sort((a, b) => b.perCapita! - a.perCapita!);
+    const top = byIncome[0];
+    const bottom = byIncome.at(-1);
+    if (top && bottom)
+      tiles.splice(3, 0, {
+        label: "District incomes",
+        value: rupees(top.perCapita!),
+        note: `per person in ${top.district}; ${bottom.district} ${rupees(bottom.perCapita!)} (${districts.year})`,
+        tab: "districts",
+      });
+  }
+
+  // Tabs fed by files saved by hand (RBI, DES) are hidden until those files exist.
+  const hasData = (id: TabId) =>
+    (id !== "finance" || Boolean(finance)) &&
+    (id !== "districts" || Boolean(districts));
   const [searchParams] = useSearchParams();
   const requested = searchParams.get("tab");
   const active: TabId =
-    TABS.find((t) => t.id === requested && (t.id !== "finance" || finance))
-      ?.id ?? "overview";
+    TABS.find((t) => t.id === requested && hasData(t.id))?.id ?? "overview";
   const tabBarRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     // A new tab starts at the top of the page, not where the last one was scrolled to.
@@ -512,7 +804,8 @@ export default function StatsPage() {
         </h1>
         <p className="max-w-3xl text-sm text-muted-foreground">
           Official statistics on the state's economy, finances, people and
-          environment, from MoSPI and the RBI
+          environment, from MoSPI, the RBI and the state's Department of
+          Economics and Statistics
           {updated ? `. Last fetched ${updated}` : ""}.
         </p>
       </header>
@@ -523,9 +816,9 @@ export default function StatsPage() {
       >
         <nav
           aria-label="Topics"
-          className="flex gap-1 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex gap-0.5 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
-          {TABS.filter((t) => t.id !== "finance" || finance).map(
+          {TABS.filter((t) => hasData(t.id)).map(
             ({ id, label, icon: Icon }) => {
               const isActive = id === active;
               return (
@@ -534,7 +827,7 @@ export default function StatsPage() {
                   to={{ search: id === "overview" ? "" : `?tab=${id}` }}
                   aria-current={isActive ? "page" : undefined}
                   className={cn(
-                    "flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-sm font-medium transition-colors",
+                    "flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 text-sm font-medium transition-colors",
                     isActive
                       ? "bg-teal-600 text-white shadow-sm dark:bg-teal-500"
                       : "text-muted-foreground hover:bg-teal-50 hover:text-teal-800 dark:hover:bg-teal-950/50 dark:hover:text-teal-200",
@@ -615,6 +908,60 @@ export default function StatsPage() {
             />
           </ChartCard>
         </Section>
+
+        {districts && (
+          <Section
+            icon={MapPin}
+            id="districts"
+            title="Districts"
+            source={`Department of Economics and Statistics, District Income Estimates, base year 2011-12${districts.provisional ? `; ${districts.year} is provisional` : ""}`}
+          >
+            <ChartCard
+              title="Largest district economies"
+              note={`Top 10 by gross district domestic product, ${districts.year}, current prices, ₹ crore. All 38 are in the table below.`}
+            >
+              <BarList
+                label={`Ten largest district economies in Tamil Nadu, ${districts.year}`}
+                data={districts.rows
+                  .slice(0, 10)
+                  .map((r) => ({ label: r.district, value: r.gddp }))}
+                format={crore}
+                unit="₹ crore"
+              />
+            </ChartCard>
+            <ChartCard
+              title="Highest income per person"
+              note={`Top 10 by net district product per person, ${districts.year}, ₹ a year. State average ${districts.state.perCapita != null ? rupees(districts.state.perCapita) : "–"}.`}
+            >
+              <BarList
+                label={`Ten districts with the highest income per person, ${districts.year}`}
+                data={districts.rows
+                  .filter((r) => r.perCapita !== null)
+                  .sort((a, b) => b.perCapita! - a.perCapita!)
+                  .slice(0, 10)
+                  .map((r) => ({ label: r.district, value: r.perCapita! }))}
+                format={rupees}
+                unit="₹"
+              />
+            </ChartCard>
+            <div className="lg:col-span-2">
+              <ChartCard
+                title="All districts"
+                note={`${districts.year}. Output is gross district domestic product at current prices; real growth is at constant prices, on ${districts.previousYear}; the sector mix is a share of gross value added.`}
+              >
+                <DistrictTable data={districts} />
+              </ChartCard>
+            </div>
+            <div className="lg:col-span-2">
+              <ChartCard
+                title="What each district's economy is made of"
+                note={`Gross value added by sector, ${districts.year}, current prices, ₹ crore.`}
+              >
+                <DistrictMix data={districts} />
+              </ChartCard>
+            </div>
+          </Section>
+        )}
 
         {finance && (
           <Section
@@ -1025,7 +1372,7 @@ export default function StatsPage() {
         >
           MoSPI eSankhyiki
         </a>
-        , which republishes UDISE+, AISHE, NFHS and MNRE figures, and the{" "}
+        , which republishes UDISE+, AISHE, NFHS and MNRE figures, the{" "}
         <a
           className="underline hover:text-foreground"
           href="https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State%20Finances%20:%20A%20Study%20of%20Budgets"
@@ -1033,9 +1380,18 @@ export default function StatsPage() {
           rel="noreferrer"
         >
           Reserve Bank of India
-        </a>
-        . Figures are as published by MoSPI; recent years are often provisional
-        estimates and get revised.
+        </a>{" "}
+        and Tamil Nadu's{" "}
+        <a
+          className="underline hover:text-foreground"
+          href="https://des.tn.gov.in/node/346"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Department of Economics and Statistics
+        </a>{" "}
+        (district income). Figures are as published; recent years are often
+        provisional estimates and get revised.
       </p>
     </div>
   );

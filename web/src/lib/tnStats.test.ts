@@ -71,3 +71,29 @@ describe("virtual:tn-stats, RBI appendix breakdowns", () => {
     expect(finance.spendingHeads.at(-1)!.label).toBe("Everything else");
   });
 });
+
+describe("virtual:tn-stats, district income", () => {
+  it("covers all 38 districts, adding up to the state", () => {
+    const d = stats.districts!;
+    expect(d).not.toBeNull();
+    expect(d.rows).toHaveLength(38);
+    expect(new Set(d.rows.map((r) => r.district)).size).toBe(38);
+    const gddps = d.rows.map((r) => r.gddp);
+    expect(gddps).toEqual([...gddps].sort((a, b) => b - a)); // largest first
+    const total = gddps.reduce((a, b) => a + b, 0);
+    expect(Math.abs(total - d.state.gddp) / d.state.gddp).toBeLessThan(0.005);
+    // ₹ crore: the state is lakhs of crore, and close to the MoSPI GSDP for the same year.
+    const gsdp = stats.nas.gsdp.find((p) => p.x === d.year)?.values.current;
+    if (gsdp != null) expect(Math.abs(d.state.gddp / 1e5 - gsdp) / gsdp).toBeLessThan(0.05);
+    expect(d.rows.reduce((a, r) => a + r.share, 0)).toBeCloseTo(100, 0);
+  });
+
+  it("splits each district by sector", () => {
+    for (const r of [...stats.districts!.rows, stats.districts!.state]) {
+      expect(r.primary + r.secondary + r.tertiary).toBeCloseTo(100, 0);
+      expect(r.sectors).toHaveLength(11);
+      expect(r.perCapita).toBeGreaterThan(50_000);
+      expect(r.growth).not.toBeNull();
+    }
+  });
+});

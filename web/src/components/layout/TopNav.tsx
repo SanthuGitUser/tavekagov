@@ -115,6 +115,7 @@ function browseViews(to: string): NavItem[] {
 export const primaryNav: NavPrimaryItem[] = [
   { id: "dashboard", label: t("nav.dashboard"), to: "/dashboard", hidden: true },
   { id: "news", label: t("nav.news"), to: "/news", hidden: true },
+  { id: "stats", label: t("nav.stats"), icon: ChartLine, tone: "teal", to: "/stats" },
   { id: "dipr-releases", label: "DIPR Releases", icon: FileText, tone: "blue", to: "/press-releases", items: browseViews("/press-releases") },
   { id: "gov-press-images", label: "tn.gov.in Images", icon: Image, tone: "emerald", to: "/gov-press-releases", items: browseViews("/gov-press-releases") },
   { id: "dvac", label: "DVAC", icon: ShieldCheck, tone: "amber", to: "/dvac-press-releases" },
@@ -149,7 +150,6 @@ export const primaryNav: NavPrimaryItem[] = [
       },
     ],
   },
-  { id: "stats", label: t("nav.stats"), icon: ChartLine, tone: "teal", to: "/stats" },
   { id: "election-results", label: t("nav.electionResults"), icon: Vote, tone: "violet", to: "/election-results" },
   { id: "tvk-manifesto", label: t("nav.tvkManifesto"), to: "/tvk-manifesto", hidden: true },
 ];

@@ -82,6 +82,34 @@ export type TnStats = {
     revenueSources: Bar[];
     spendingHeads: Bar[];
   } | null;
+  districts: DistrictIncome | null;
+};
+
+export type DistrictRow = {
+  district: string;
+  /** Gross district domestic product, ₹ crore, current prices. */
+  gddp: number;
+  /** Share of the state's GSDP, per cent. */
+  share: number;
+  /** Real growth on the previous year (constant prices), per cent. */
+  growth: number | null;
+  /** Net district product per person, ₹. */
+  perCapita: number | null;
+  /** Shares of gross value added, per cent. */
+  primary: number;
+  secondary: number;
+  tertiary: number;
+  /** Gross value added by sector, ₹ crore, largest first. */
+  sectors: Bar[];
+};
+export type DistrictIncome = {
+  edition: string;
+  year: string;
+  previousYear: string;
+  provisional: boolean;
+  /** Largest economy first. */
+  rows: DistrictRow[];
+  state: DistrictRow;
 };
 
 function num(value: unknown): number | null {
@@ -832,6 +860,116 @@ function readFinance(
   );
 }
 
+type DistrictManifest = {
+  edition?: string;
+  years?: string[];
+  provisional_years?: string[];
+  districts?: string[];
+  series?: Record<string, Record<string, (number | null)[]>>;
+  per_capita_income?: Record<string, (number | null)[]>;
+  sectors?: {
+    year: string;
+    columns: string[];
+    values: Record<string, number[]>;
+  };
+};
+
+/** Sectors shown for a district, as groups of the DES report's sector columns. */
+const DISTRICT_SECTOR_GROUPS: { label: string; columns: string[] }[] = [
+  {
+    label: "Agriculture, livestock, forestry & fishing",
+    columns: ["Agriculture & allied"],
+  },
+  { label: "Mining & quarrying", columns: ["Mining & quarrying"] },
+  { label: "Manufacturing", columns: ["Manufacturing"] },
+  {
+    label: "Electricity, gas & water",
+    columns: ["Electricity, gas, water & utilities"],
+  },
+  { label: "Construction", columns: ["Construction"] },
+  {
+    label: "Trade, hotels & restaurants",
+    columns: ["Trade, repair, hotels & restaurants"],
+  },
+  {
+    label: "Transport, storage & communication",
+    columns: [
+      "Railways",
+      "Other transport",
+      "Storage",
+      "Communication & broadcasting",
+    ],
+  },
+  { label: "Financial services", columns: ["Financial services"] },
+  { label: "Real estate & housing", columns: ["Real estate & dwellings"] },
+  { label: "Public administration", columns: ["Public administration"] },
+  { label: "Other services", columns: ["Other services"] },
+];
+
+export function summarizeDistricts(m: DistrictManifest): DistrictIncome | null {
+  const years = m.years ?? [];
+  const gddp = m.series?.gddp_current;
+  const real = m.series?.gddp_constant;
+  const sectors = m.sectors;
+  if (!years.length || !gddp || !real || !sectors) return null;
+  const last = years.length - 1;
+  const col = (name: string) => {
+    const i = sectors.columns.indexOf(name);
+    if (i < 0) throw new Error(`district income: no sector column "${name}"`);
+    return i;
+  };
+  const stateTotal = gddp["Tamil Nadu"]?.[last] ?? 0;
+  const row = (name: string): DistrictRow => {
+    const values = sectors.values[name] ?? [];
+    const gva = values[col("Gross value added")] || 1;
+    const now = real[name]?.[last] ?? null;
+    const before = last > 0 ? (real[name]?.[last - 1] ?? null) : null;
+    const total = gddp[name]?.[last] ?? 0;
+    return {
+      district: name,
+      gddp: Math.round(total / 100), // ₹ lakh -> ₹ crore
+      share: round((total / (stateTotal || 1)) * 100, 1)!,
+      growth:
+        now !== null && before ? round((now / before - 1) * 100, 1) : null,
+      perCapita: m.per_capita_income?.[name]?.[last] ?? null,
+      primary: round((values[col("Primary")] / gva) * 100, 1)!,
+      secondary: round((values[col("Secondary")] / gva) * 100, 1)!,
+      tertiary: round((values[col("Tertiary")] / gva) * 100, 1)!,
+      sectors: DISTRICT_SECTOR_GROUPS.map((g) => ({
+        label: g.label,
+        value: Math.round(
+          g.columns.reduce((sum, c) => sum + (values[col(c)] ?? 0), 0) / 100,
+        ),
+      })).sort((a, b) => b.value - a.value),
+    };
+  };
+  return {
+    edition: m.edition ?? "",
+    year: years[last],
+    previousYear: years[last - 1] ?? "",
+    provisional: (m.provisional_years ?? []).includes(years[last]),
+    rows: (m.districts ?? []).map(row).sort((a, b) => b.gddp - a.gddp),
+    state: row("Tamil Nadu"),
+  };
+}
+
+function readDistricts(
+  repoRoot: string,
+  watch: (file: string) => void,
+): DistrictIncome | null {
+  const file = path.join(
+    repoRoot,
+    "TN-District-Income",
+    "manifests",
+    "district_income.json",
+  );
+  if (!existsSync(file)) return null; // the DES report is added by hand; the page works without it
+  watch(file);
+  return summarizeDistricts(
+    JSON.parse(readFileSync(file, "utf-8")) as DistrictManifest,
+  );
+}
+
 export function buildTnStats(
   repoRoot: string,
   watch: (file: string) => void = () => {},
@@ -861,6 +999,7 @@ export function buildTnStats(
     health: summarizeHealth(nfhs.rows),
     energy: summarizeEnergy(mnre.rows),
     finance: readFinance(repoRoot, watch),
+    districts: readDistricts(repoRoot, watch),
   };
 }
 

@@ -42,6 +42,7 @@ JOB_GOVT_SCHEMES = "govt_schemes"
 JOB_WIKI_DEPARTMENTS_MINISTERS = "wiki_departments_ministers"
 JOB_MOSPI_STATS = "mospi_stats"
 JOB_RBI_STATE_FINANCES = "rbi_state_finances"
+JOB_DISTRICT_INCOME = "district_income"
 
 _ALL_JOBS = (
     JOB_DIPR_PRESS_RELEASES,
@@ -59,6 +60,7 @@ _ALL_JOBS = (
     JOB_GOVT_SCHEMES,
     JOB_MOSPI_STATS,
     JOB_RBI_STATE_FINANCES,
+    JOB_DISTRICT_INCOME,
 )
 
 

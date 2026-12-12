@@ -16,6 +16,7 @@ from typing import Any
 from sync_state import (
     JOB_CONSTITUENCIES,
     JOB_DEPARTMENTS,
+    JOB_DISTRICT_INCOME,
     JOB_DIPR_PRESS_RELEASES,
     JOB_DISTRICTS,
     JOB_DVAC_PRESS_RELEASES,
@@ -341,6 +342,22 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
             warnings=None
             if rbi_edition is not None
             else ["statements.json has no edition; save the new RBI files into raw/<YYYY-MM>/ and rerun"],
+            stale_days=_ANNUAL_EDITION_STALE_DAYS,
+        )
+
+    # District income: a PDF saved by hand once a year (the data lags 1-2 years), so staleness is
+    # measured from the last conversion, not from the years it covers.
+    district_manifest = _REPO_ROOT / "TN-District-Income" / "manifests" / "district_income.json"
+    if district_manifest.exists():
+        district_payload = _read_json(district_manifest) or {}
+        _merge_job_health(
+            jobs,
+            JOB_DISTRICT_INCOME,
+            item_count=int(district_payload.get("value_count") or 0),
+            synced_through=_last_sync_date(jobs, JOB_DISTRICT_INCOME),
+            warnings=None
+            if district_payload.get("years")
+            else ["district_income.json has no years; save the DES report into raw/<YYYY-YY>/ and rerun"],
             stale_days=_ANNUAL_EDITION_STALE_DAYS,
         )
 

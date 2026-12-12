@@ -300,7 +300,7 @@ function NumbersStrip() {
         <div className="min-w-0 flex-1">
           <h2 id="tn-numbers-heading" className="font-semibold text-foreground">Tamil Nadu in numbers</h2>
           <p className="text-sm text-muted-foreground">
-            Economy, state finances, prices, jobs, schools, health and energy, from MoSPI and the RBI.
+            Economy, districts, state finances, prices, jobs, schools, health and energy, from MoSPI, the RBI and the state DES.
           </p>
         </div>
         <Link to="/stats" viewTransition className={cn("inline-flex items-center gap-1 text-sm font-semibold", TONES.teal.link)}>
@@ -352,13 +352,13 @@ export function HomePage() {
   return (
     <div className="mx-auto flex w-full max-w-7xl flex-col gap-5 pb-6">
       <Hero />
+      <NumbersStrip />
       <Stats />
       <section aria-label="Latest from each source" className="grid min-w-0 grid-cols-1 gap-4 lg:grid-cols-3">
         {SOURCES.map((source) => (
           <SourceCard key={source.key} source={source} />
         ))}
       </section>
-      <NumbersStrip />
       <ElectionBanner />
       <p className="text-center text-xs text-muted-foreground">
         Data is collected from official sources (dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in) and
