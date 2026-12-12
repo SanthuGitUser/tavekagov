@@ -1,3 +1,4 @@
+import { ChevronRight, Download } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
@@ -55,11 +56,50 @@ function Legend({ series }: { series: Series[] }) {
   );
 }
 
-function DataTable({ head, rows }: { head: string[]; rows: ReactNode[][] }) {
+export type CsvTable = { name: string; head: string[]; rows: (string | number | null)[][] };
+
+function csvCell(value: string | number | null): string {
+  if (value === null) return "";
+  const text = String(value);
+  return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+}
+
+function slug(text: string): string {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80) || "data";
+}
+
+/** Saves the table's raw numbers (not the formatted labels) as a CSV file. */
+function downloadCsv({ name, head, rows }: CsvTable) {
+  // BOM so Excel reads ₹ and other non-ASCII text as UTF-8.
+  const text = "\ufeff" + [head, ...rows].map((r) => r.map(csvCell).join(",")).join("\r\n") + "\r\n";
+  const url = URL.createObjectURL(new Blob([text], { type: "text/csv;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `${slug(name)}.csv`;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function DataTable({ head, rows, csv }: { head: string[]; rows: ReactNode[][]; csv: CsvTable }) {
   return (
     <details className="group mt-2 text-xs">
-      <summary className="cursor-pointer select-none text-muted-foreground hover:text-foreground">
-        Show data table
+      <summary className="flex cursor-pointer select-none list-none items-center gap-3 text-muted-foreground [&::-webkit-details-marker]:hidden">
+        <span className="inline-flex items-center gap-0.5 hover:text-foreground">
+          <ChevronRight aria-hidden className="size-3.5 transition-transform group-open:rotate-90" />
+          Show data table
+        </span>
+        <button
+          type="button"
+          onClick={(event) => {
+            event.preventDefault(); // don't toggle the table
+            downloadCsv(csv);
+          }}
+          className="ml-auto inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-medium text-teal-700 hover:bg-teal-50 hover:text-teal-800 dark:text-teal-400 dark:hover:bg-teal-950/50"
+          aria-label={`Download CSV: ${csv.name}`}
+        >
+          <Download aria-hidden className="size-3.5" />
+          CSV
+        </button>
       </summary>
       <div className="mt-2 max-h-64 overflow-auto rounded-md border border-border">
         <table className="w-full text-left tabular-nums">
@@ -94,9 +134,11 @@ type LineChartProps = {
   zero?: boolean;
   height?: number;
   label: string;
+  /** Unit of the values, for the CSV header, e.g. "₹ lakh crore" or "%". */
+  unit?: string;
 };
 
-export function LineChart({ data, series, format, formatX = (x) => x, zero = true, height = 220, label }: LineChartProps) {
+export function LineChart({ data, series, format, formatX = (x) => x, zero = true, height = 220, label, unit }: LineChartProps) {
   const [ref, width] = useWidth<HTMLDivElement>();
   const [active, setActive] = useState<number | null>(null);
   const clipId = useId();
@@ -244,15 +286,20 @@ export function LineChart({ data, series, format, formatX = (x) => x, zero = tru
           const v = p.values[s.key];
           return v === null || v === undefined ? "–" : format(v);
         })])}
+        csv={{
+          name: label,
+          head: ["Period", ...series.map((s) => (unit ? `${s.label} (${unit})` : s.label))],
+          rows: data.map((p) => [p.x, ...series.map((s) => p.values[s.key] ?? null)]),
+        }}
       />
     </figure>
   );
 }
 
-type BarListProps = { data: ChartBar[]; format: (v: number) => string; label: string };
+type BarListProps = { data: ChartBar[]; format: (v: number) => string; label: string; unit?: string };
 
 /** Horizontal bars, largest first, with the value printed beside each bar. */
-export function BarList({ data, format, label }: BarListProps) {
+export function BarList({ data, format, label, unit }: BarListProps) {
   const max = Math.max(...data.map((d) => Math.abs(d.value)), 0) || 1;
   return (
     <figure aria-label={label}>
@@ -272,7 +319,11 @@ export function BarList({ data, format, label }: BarListProps) {
           </li>
         ))}
       </ul>
-      <DataTable head={["", "Value"]} rows={data.map((d) => [d.label, format(d.value)])} />
+      <DataTable
+        head={["", "Value"]}
+        rows={data.map((d) => [d.label, format(d.value)])}
+        csv={{ name: label, head: ["Item", unit ? `Value (${unit})` : "Value"], rows: data.map((d) => [d.label, d.value]) }}
+      />
     </figure>
   );
 }

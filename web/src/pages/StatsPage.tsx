@@ -576,6 +576,7 @@ export default function StatsPage() {
               data={nas.gsdp}
               series={PRICE_SERIES}
               format={lakhCrore}
+              unit="₹ lakh crore"
             />
           </ChartCard>
           <ChartCard
@@ -587,6 +588,7 @@ export default function StatsPage() {
               data={nas.growth}
               series={PRICE_SERIES}
               format={percent}
+              unit="%"
             />
           </ChartCard>
           <ChartCard
@@ -598,6 +600,7 @@ export default function StatsPage() {
               data={nas.perCapita}
               series={PRICE_SERIES}
               format={rupees}
+              unit="₹"
             />
           </ChartCard>
           <ChartCard
@@ -608,6 +611,7 @@ export default function StatsPage() {
               label={`Tamil Nadu gross state value added by sector, ${nas.sectorsYear}`}
               data={nas.sectors}
               format={crore}
+              unit="₹ crore"
             />
           </ChartCard>
         </Section>
@@ -628,6 +632,7 @@ export default function StatsPage() {
                 data={finance.debt}
                 series={[{ key: "tn", label: "Tamil Nadu" }]}
                 format={lakhCrore}
+                unit="₹ lakh crore"
               />
             </ChartCard>
             <ChartCard
@@ -639,6 +644,7 @@ export default function StatsPage() {
                 data={finance.debtGsdp}
                 series={VS_ALL_STATES}
                 format={percent}
+                unit="%"
               />
             </ChartCard>
             <ChartCard
@@ -662,6 +668,7 @@ export default function StatsPage() {
                   label={`Tamil Nadu revenue receipts by source, ${finance.breakdownYear}`}
                   data={finance.revenueSources}
                   format={crore}
+                  unit="₹ crore"
                 />
               </ChartCard>
             )}
@@ -674,6 +681,7 @@ export default function StatsPage() {
                   label={`Tamil Nadu revenue spending by head, ${finance.breakdownYear}`}
                   data={finance.spendingHeads}
                   format={crore}
+                  unit="₹ crore"
                 />
               </ChartCard>
             )}
@@ -686,6 +694,7 @@ export default function StatsPage() {
                 data={finance.education}
                 series={VS_ALL_STATES}
                 format={percent}
+                unit="%"
                 zero={false}
               />
             </ChartCard>
@@ -698,6 +707,7 @@ export default function StatsPage() {
                 data={finance.health}
                 series={VS_ALL_STATES}
                 format={percent}
+                unit="%"
                 zero={false}
               />
             </ChartCard>
@@ -722,6 +732,7 @@ export default function StatsPage() {
                 { key: "base2024", label: "Base 2024" },
               ]}
               format={percent}
+              unit="%"
               formatX={monthLabel}
             />
           </ChartCard>
@@ -733,6 +744,7 @@ export default function StatsPage() {
               label={`Tamil Nadu inflation by category, ${monthLabel(cpi.divisionsMonth)}`}
               data={cpi.divisions}
               format={percent}
+              unit="%"
             />
           </ChartCard>
         </Section>
@@ -752,6 +764,7 @@ export default function StatsPage() {
               data={plfs.unemployment}
               series={GENDER_SERIES}
               format={percent}
+              unit="%"
             />
           </ChartCard>
           <ChartCard
@@ -763,6 +776,7 @@ export default function StatsPage() {
               data={plfs.participation}
               series={GENDER_SERIES}
               format={percent}
+              unit="%"
             />
           </ChartCard>
         </Section>
@@ -787,6 +801,7 @@ export default function StatsPage() {
               data={asi.persons}
               series={[{ key: "value", label: "Persons" }]}
               format={(v) => `${dec2.format(v)}L`}
+              unit="lakh persons"
             />
           </ChartCard>
           <ChartCard
@@ -798,6 +813,7 @@ export default function StatsPage() {
               data={asi.gva}
               series={[{ key: "value", label: "Value added" }]}
               format={lakhCrore}
+              unit="₹ lakh crore"
             />
           </ChartCard>
         </Section>
@@ -817,6 +833,7 @@ export default function StatsPage() {
               data={schools.counts}
               series={[{ key: "students", label: "Students" }]}
               format={lakh}
+              unit="lakh"
               zero={false}
             />
           </ChartCard>
@@ -853,6 +870,7 @@ export default function StatsPage() {
               label={`Tamil Nadu school gross enrolment ratio by level, ${schools.gerYear}`}
               data={schools.ger}
               format={percent}
+              unit="%"
             />
           </ChartCard>
           <ChartCard
@@ -863,6 +881,7 @@ export default function StatsPage() {
               label={`Tamil Nadu school dropout rate by level, ${schools.dropoutYear}`}
               data={schools.dropout}
               format={percent}
+              unit="%"
             />
           </ChartCard>
           <ChartCard
@@ -886,6 +905,7 @@ export default function StatsPage() {
               data={higher.ger}
               series={GENDER_SERIES}
               format={percent}
+              unit="%"
               zero={false}
             />
           </ChartCard>
@@ -948,6 +968,7 @@ export default function StatsPage() {
                   .sort((a, b) => b.value - a.value)
                   .slice(0, 10)}
                 format={percent}
+                unit="%"
               />
             </ChartCard>
           ))}
@@ -985,6 +1006,7 @@ export default function StatsPage() {
                 data={energy.capacity}
                 series={ENERGY_SERIES}
                 format={gw}
+                unit="GW"
                 formatX={monthLabel}
                 height={260}
               />
