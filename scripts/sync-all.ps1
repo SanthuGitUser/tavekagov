@@ -253,12 +253,14 @@ if ($IncludePaused) {
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_wikipedia_portfolios_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_merge_wiki_portfolios.py") @()
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/tn_constituencies_sync.py") @()
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
 } else {
   Write-Host "Paused: Finance, Government Orders, IAS Transfers, Magazines, Schemes and Government administration sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
 }
+
+# District profiles and constituencies (live again on the site)
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/tn_constituencies_sync.py") @()
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
 
 $newsScript = Join-Path $repoRoot "TN-News/Code/fetch_tamil_nadu_news.py"
 if (!$IncludePaused) {

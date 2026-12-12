@@ -1,5 +1,6 @@
 import { ChevronDown, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 
 import { ConstituencyMapPanel } from "@/components/constituencies/TamilNaduConstituencyMap2D";
 import { Badge } from "@/components/ui/badge";
@@ -174,6 +175,14 @@ export function ConstituenciesPage() {
   const selectedAcNumber = constituencySearch?.selectedAcNumber ?? null;
   const setSelectedAcNumber = constituencySearch?.setSelectedAcNumber;
   const scrollTargetRef = useRef<number | null>(null);
+
+  // `?district=Madurai` (from a district's economy card) opens with that district's seats.
+  const [searchParams] = useSearchParams();
+  const districtParam = searchParams.get("district");
+  const setDistrictFilter = constituencySearch?.setDistrictFilter;
+  useEffect(() => {
+    if (districtParam && setDistrictFilter) setDistrictFilter(districtParam);
+  }, [districtParam, setDistrictFilter]);
 
   const constituencies = useMemo(
     () => tamilNaduAssemblyConstituenciesFeed.constituencies,

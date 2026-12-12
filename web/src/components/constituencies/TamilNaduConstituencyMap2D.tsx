@@ -99,10 +99,14 @@ export function TamilNaduConstituencyMap2D({
     return () => observer.disconnect();
   }, []);
 
+  const geoLoaded = geoFeatures !== null;
   const { pathGenerator, viewBox } = useMemo(
     // Always render the full Tamil Nadu map (no auto-zoom on selection).
+    // Recomputed once the boundaries load: before that the feature set is empty
+    // and the bounds come out as Infinity.
     () => buildConstituencyMapProjection(mapSize.width, mapSize.height, null),
-    [mapSize.height, mapSize.width],
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- geoLoaded is the trigger, not an input
+    [mapSize.height, mapSize.width, geoLoaded],
   );
 
   useEffect(() => {

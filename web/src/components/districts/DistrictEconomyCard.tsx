@@ -1,10 +1,12 @@
-import { ChartLine } from "lucide-react";
+import { ChartLine, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { LineChart, type ChartPoint } from "@/components/stats/charts";
 import { Card, CardContent } from "@/components/ui/card";
+import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
 import {
   districtIncome,
+  districtHighlights,
   districtIncomeRow,
   shortRupees,
 } from "@/lib/districtIncome";
@@ -31,6 +33,8 @@ export function DistrictEconomyCard({ name }: { name: string }) {
       .filter((r) => r.perCapita !== null)
       .sort((a, b) => b.perCapita! - a.perCapita!)
       .findIndex((r) => r.district === name) + 1;
+  const highlights = districtHighlights(name);
+  const seats = getDistrictConstituencyCount(name);
   const facts = [
     {
       label: "Size of economy",
@@ -83,13 +87,26 @@ export function DistrictEconomyCard({ name }: { name: string }) {
             {name}'s economy, {data.year}
             {data.provisional ? " (provisional)" : ""}
           </h2>
-          <Link
-            to={`/stats?tab=districts&district=${encodeURIComponent(name)}`}
-            className="inline-flex items-center gap-1 text-xs font-medium text-teal-700 hover:underline dark:text-teal-400"
-          >
-            <ChartLine aria-hidden className="size-3.5" />
-            Compare all districts
-          </Link>
+          <div className="flex flex-wrap gap-x-4 gap-y-1">
+            <Link
+              to={`/constituencies?district=${encodeURIComponent(name)}`}
+              className="inline-flex items-center gap-1 text-xs font-medium text-teal-700 hover:underline dark:text-teal-400"
+            >
+              <Users aria-hidden className="size-3.5" />
+              {seats
+                ? `${name}'s ${seats} constituencies`
+                : `${name}'s constituencies`}
+              <span aria-hidden>→</span>
+            </Link>
+            <Link
+              to={`/stats?tab=districts&district=${encodeURIComponent(name)}`}
+              className="inline-flex items-center gap-1 text-xs font-medium text-teal-700 hover:underline dark:text-teal-400"
+            >
+              <ChartLine aria-hidden className="size-3.5" />
+              Compare with other districts
+              <span aria-hidden>→</span>
+            </Link>
+          </div>
         </div>
         <dl className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {facts.map((f) => (
@@ -102,6 +119,13 @@ export function DistrictEconomyCard({ name }: { name: string }) {
             </div>
           ))}
         </dl>
+        {highlights.length ? (
+          <ul className="list-disc space-y-0.5 pl-5 text-sm text-foreground">
+            {highlights.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        ) : null}
         <div className={hasInflationTrend ? "grid gap-4 lg:grid-cols-2" : ""}>
           <figure>
             <figcaption className="mb-1 text-xs font-medium text-foreground">

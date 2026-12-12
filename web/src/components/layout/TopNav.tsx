@@ -7,12 +7,14 @@ import {
   Image,
   Info,
   Landmark,
+  LandPlot,
   MapPinned,
   Moon,
   Search,
   ShieldCheck,
   Sun,
   User,
+  Users,
   Vote,
   type LucideIcon,
 } from "lucide-react";
@@ -32,6 +34,7 @@ const CommandPalette = lazy(() => import("@/components/layout/CommandPalette"));
 export type NavVariant = {
   to: string;
   label: string;
+  icon?: LucideIcon;
 };
 
 export type NavItem = {
@@ -53,9 +56,14 @@ export type NavPrimaryItem = {
   icon?: LucideIcon;
   /** Colour of the section's tab and its sub-tabs (see NAV_TONES). */
   tone?: NavTone;
+  /**
+   * Don't show the sub-tabs in the menu (keeps it narrow). The pages still belong to this
+   * section's tab, and their variants show as a switch in the page header (VariantSwitch).
+   */
+  subsInPageOnly?: boolean;
 };
 
-type NavTone = "blue" | "emerald" | "amber" | "violet" | "teal";
+export type NavTone = "blue" | "emerald" | "amber" | "violet" | "teal" | "rose";
 
 /**
  * Per-section colours. Class names are written out in full so Tailwind keeps them.
@@ -63,7 +71,7 @@ type NavTone = "blue" | "emerald" | "amber" | "violet" | "teal";
  * - group: the tinted box holding the sub-tab pills
  * - pill / pillActive: sub-tab pills
  */
-const NAV_TONES: Record<
+export const NAV_TONES: Record<
   NavTone,
   { tab: string; tabActive: string; group: string; pill: string; pillActive: string }
 > = {
@@ -95,6 +103,13 @@ const NAV_TONES: Record<
     pill: "text-violet-800/70 hover:bg-violet-100 hover:text-violet-900 dark:text-violet-200/70 dark:hover:bg-violet-900/50",
     pillActive: "bg-violet-600 text-white shadow-sm dark:bg-violet-500",
   },
+  rose: {
+    tab: "text-rose-700/80 hover:text-rose-700 dark:text-rose-300/80 dark:hover:text-rose-200",
+    tabActive: "text-rose-700 after:bg-rose-600 dark:text-rose-200 dark:after:bg-rose-400",
+    group: "bg-rose-50 ring-rose-100 dark:bg-rose-950/40 dark:ring-rose-900/60",
+    pill: "text-rose-800/70 hover:bg-rose-100 hover:text-rose-900 dark:text-rose-200/70 dark:hover:bg-rose-900/50",
+    pillActive: "bg-rose-600 text-white shadow-sm dark:bg-rose-500",
+  },
   teal: {
     tab: "text-teal-700/80 hover:text-teal-700 dark:text-teal-300/80 dark:hover:text-teal-200",
     tabActive: "text-teal-700 after:bg-teal-600 dark:text-teal-200 dark:after:bg-teal-400",
@@ -117,9 +132,27 @@ export const primaryNav: NavPrimaryItem[] = [
   { id: "dashboard", label: t("nav.dashboard"), to: "/dashboard", hidden: true },
   { id: "news", label: t("nav.news"), to: "/news", hidden: true },
   { id: "stats", label: t("nav.stats"), icon: ChartLine, tone: "teal", to: "/stats" },
-  { id: "districts", label: "Districts", icon: MapPinned, tone: "teal", to: "/districts" },
-  { id: "dipr-releases", label: "DIPR Releases", icon: FileText, tone: "blue", to: "/press-releases", items: browseViews("/press-releases") },
-  { id: "gov-press-images", label: "tn.gov.in Images", icon: Image, tone: "emerald", to: "/gov-press-releases", items: browseViews("/gov-press-releases") },
+  {
+    id: "districts",
+    label: "Districts",
+    icon: MapPinned,
+    tone: "rose",
+    to: "/districts",
+    subsInPageOnly: true,
+    items: [
+      {
+        to: "/districts",
+        label: "Districts",
+        variants: [
+          { to: "/districts", label: "Profiles", icon: MapPinned },
+          { to: "/constituencies", label: "Constituencies", icon: LandPlot },
+          { to: "/mla", label: "MLAs", icon: Users },
+        ],
+      },
+    ],
+  },
+  { id: "dipr-releases", label: "DIPR Releases", icon: FileText, tone: "blue", to: "/press-releases", subsInPageOnly: true, items: browseViews("/press-releases") },
+  { id: "gov-press-images", label: "tn.gov.in Images", icon: Image, tone: "emerald", to: "/gov-press-releases", subsInPageOnly: true, items: browseViews("/gov-press-releases") },
   { id: "dvac", label: "DVAC", icon: ShieldCheck, tone: "amber", to: "/dvac-press-releases" },
   // Paused publications (web/src/lib/pausedSections.ts); kept so they are easy to bring back.
   {
@@ -141,15 +174,6 @@ export const primaryNav: NavPrimaryItem[] = [
     items: [
       { to: "/ministers", label: "Ministers" },
       { to: "/departments", label: "Departments" },
-      { to: "/districts", label: "Districts" },
-      {
-        to: "/constituencies",
-        label: "Constituencies & MLAs",
-        variants: [
-          { to: "/constituencies", label: "Constituencies" },
-          { to: "/mla", label: "MLAs" },
-        ],
-      },
     ],
   },
   { id: "election-results", label: t("nav.electionResults"), icon: Vote, tone: "violet", to: "/election-results" },
@@ -213,11 +237,50 @@ function resolveSubItems(pathname: string, activePrimaryId: string | null): NavI
 }
 
 /** Variants (e.g. Constituencies | MLAs) for the page currently open, if any. */
-export function findActiveVariants(pathname: string): NavVariant[] | null {
+export type SectionSwitchOption = { to: string; label: string; icon?: LucideIcon; active: boolean };
+
+/**
+ * Options for the switch beside a page title: the page's variants (Profiles | Constituencies |
+ * MLAs), or the views of a section whose sub-tabs live in the page (Calendar | Department |
+ * Minister). Null when the page has none.
+ */
+export function findSectionSwitch(
+  pathname: string,
+  search: string,
+): { label: string; options: SectionSwitchOption[]; tone: NavTone | null } | null {
+  const found = findActiveVariants(pathname);
+  if (found) {
+    return {
+      label: "Switch view",
+      tone: found.tone,
+      options: found.variants.map((v) => ({ ...v, active: isActivePath(pathname, v.to) })),
+    };
+  }
+  const section = primaryNav.find(
+    (item) => item.subsInPageOnly && !item.hidden && item.to && isActivePath(pathname, item.to),
+  );
+  const views = (section?.items ?? []).filter((sub) => sub.matchView !== undefined);
+  if (!section || views.length < 2) return null;
+  return {
+    label: `${section.label} views`,
+    tone: section.tone ?? null,
+    options: views.map((sub) => ({
+      to: subNavLinkTo(sub),
+      label: sub.label,
+      icon: sub.icon,
+      active: isSubNavItemActive(pathname, search, sub),
+    })),
+  };
+}
+
+export function findActiveVariants(
+  pathname: string,
+): { variants: NavVariant[]; tone: NavTone | null } | null {
   for (const primary of primaryNav) {
     for (const item of primary.items ?? []) {
       if (item.variants?.some((variant) => isActivePath(pathname, variant.to))) {
-        return item.variants;
+        // The switch takes its section's colour only when that section is in the menu.
+        return { variants: item.variants, tone: primary.hidden ? null : (primary.tone ?? null) };
       }
     }
   }
@@ -241,7 +304,7 @@ const tabIdleClass = "font-medium text-muted-foreground after:bg-transparent hov
 
 /** Sub-tabs shown inline after a section's tab (paused pages left out). */
 function inlineSubItems(item: NavPrimaryItem): NavItem[] {
-  if (!item.to) return [];
+  if (!item.to || item.subsInPageOnly) return [];
   return (item.items ?? []).filter((sub) => !isPausedPath(sub.to.split("?")[0] ?? sub.to));
 }
 
