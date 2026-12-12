@@ -44,13 +44,6 @@ function DistrictTile({
   const [imageFailed, setImageFailed] = useState(false);
   const websiteHref = district.website_url ?? null;
 
-  function openWebsite(event: React.MouseEvent<HTMLButtonElement>) {
-    event.preventDefault();
-    event.stopPropagation();
-    if (!websiteHref) return;
-    window.open(websiteHref, "_blank", "noopener,noreferrer");
-  }
-
   const constituencyCount = getDistrictConstituencyCount(district.name);
   const income = districtIncomeRow(district.name);
   const weatherColor = weather ? europeanAqiToColor(weather.europeanAqi) : "#64748b";
@@ -76,17 +69,6 @@ function DistrictTile({
             </div>
           ) : null}
         </div>
-        {websiteHref ? (
-          <button
-            type="button"
-            onClick={openWebsite}
-            className="absolute right-1.5 top-1.5 z-10 inline-flex h-7 w-7 items-center justify-center rounded-md bg-background/85 text-muted-foreground shadow-sm backdrop-blur transition hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-            aria-label={`Visit ${district.name} website`}
-            title="Visit website"
-          >
-            <ExternalLink className="h-3.5 w-3.5" />
-          </button>
-        ) : null}
         {!imageFailed ? (
           <img
             src={getDistrictImageUrl(district.name)}
@@ -148,7 +130,7 @@ function DistrictTile({
         isSelected ? "ring-2 ring-[#9c4a32] ring-offset-2 ring-offset-background" : ""
       }`}
     >
-      <CardContent className="p-0">
+      <CardContent className="relative p-0">
         <button
           type="button"
           className="block w-full text-left"
@@ -157,6 +139,19 @@ function DistrictTile({
         >
           {content}
         </button>
+        {/* A sibling of the tile button, not inside it: a link can't sit in a button. */}
+        {websiteHref ? (
+          <a
+            href={websiteHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute right-1.5 top-1.5 z-10 inline-flex h-7 w-7 items-center justify-center rounded-md bg-background/85 text-muted-foreground shadow-sm backdrop-blur transition hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+            aria-label={`Visit ${district.name} website (opens in a new tab)`}
+            title="Visit website"
+          >
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+        ) : null}
       </CardContent>
     </Card>
   );
