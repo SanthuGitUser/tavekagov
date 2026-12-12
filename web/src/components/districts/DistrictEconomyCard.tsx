@@ -1,6 +1,7 @@
 import { ChartLine } from "lucide-react";
 import { Link } from "react-router-dom";
 
+import { LineChart, type ChartPoint } from "@/components/stats/charts";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   districtIncome,
@@ -10,6 +11,14 @@ import {
 
 const inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
 const dec1 = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 1 });
+
+function monthLabel(ym: string): string {
+  const [y, m] = ym.split("-").map(Number);
+  return new Date(y, m - 1).toLocaleString("en-IN", {
+    month: "short",
+    year: "numeric",
+  });
+}
 
 /** One district's economy: size, rank, growth, income per person and its three biggest sectors. */
 export function DistrictEconomyCard({ name }: { name: string }) {
@@ -39,12 +48,27 @@ export function DistrictEconomyCard({ name }: { name: string }) {
       note: `on ${data.previousYear}; state ${data.state.growth === null ? "–" : `${dec1.format(data.state.growth)}%`}`,
     },
   ];
+  const trendSeries = [
+    { key: "district", label: name },
+    { key: "state", label: "Tamil Nadu" },
+  ];
+  const incomeTrend: ChartPoint[] = data.years.map((x, i) => ({
+    x,
+    values: {
+      district: row.perCapitaTrend[i],
+      state: data.state.perCapitaTrend[i],
+    },
+  }));
+  const hasInflationTrend = row.inflationTrend.some((v) => v !== null);
+  const inflationTrend: ChartPoint[] = data.inflationMonths.map((x, i) => ({
+    x,
+    values: {
+      district: row.inflationTrend[i],
+      state: data.state.inflationTrend[i],
+    },
+  }));
   if (row.inflation !== null && data.inflationMonth) {
-    const [y, m] = data.inflationMonth.split("-").map(Number);
-    const month = new Date(y, m - 1).toLocaleString("en-IN", {
-      month: "short",
-      year: "numeric",
-    });
+    const month = monthLabel(data.inflationMonth);
     facts.push({
       label: "Inflation",
       value: `${dec1.format(row.inflation)}%`,
@@ -78,6 +102,38 @@ export function DistrictEconomyCard({ name }: { name: string }) {
             </div>
           ))}
         </dl>
+        <div className={hasInflationTrend ? "grid gap-4 lg:grid-cols-2" : ""}>
+          <figure>
+            <figcaption className="mb-1 text-xs font-medium text-foreground">
+              Income per person, {data.years[0]} to {data.year}
+            </figcaption>
+            <LineChart
+              label={`${name} and Tamil Nadu income per person by year`}
+              data={incomeTrend}
+              series={trendSeries}
+              format={(v) => `₹${inr.format(v)}`}
+              unit="₹"
+              height={180}
+            />
+          </figure>
+          {hasInflationTrend ? (
+            <figure>
+              <figcaption className="mb-1 text-xs font-medium text-foreground">
+                Inflation, year on year, {monthLabel(data.inflationMonths[0])}{" "}
+                to {monthLabel(data.inflationMonth)}
+              </figcaption>
+              <LineChart
+                label={`${name} and Tamil Nadu inflation by month`}
+                data={inflationTrend}
+                series={trendSeries}
+                format={(v) => `${dec1.format(v)}%`}
+                formatX={monthLabel}
+                unit="%"
+                height={180}
+              />
+            </figure>
+          ) : null}
+        </div>
         <p className="text-xs text-muted-foreground">
           Farming & mining {dec1.format(row.primary)}% · industry{" "}
           {dec1.format(row.secondary)}% · services {dec1.format(row.tertiary)}%.

@@ -106,6 +106,10 @@ export type DistrictRow = {
   sectors: Bar[];
   /** Year-on-year consumer price inflation (DES state index, combined), per cent, in `inflationMonth`. */
   inflation: number | null;
+  /** Net district product per person, ₹, one value per entry of `DistrictIncome.years`. */
+  perCapitaTrend: (number | null)[];
+  /** Year-on-year inflation, per cent, one value per entry of `DistrictIncome.inflationMonths`. */
+  inflationTrend: (number | null)[];
 };
 export type DistrictIncome = {
   edition: string;
@@ -117,6 +121,10 @@ export type DistrictIncome = {
   state: DistrictRow;
   /** Latest month of the DES district inflation tables ("" if not available). */
   inflationMonth: string;
+  /** Every year of the income series, oldest first. */
+  years: string[];
+  /** Every month of the inflation series ("YYYY-MM"), oldest first. */
+  inflationMonths: string[];
 };
 
 function num(value: unknown): number | null {
@@ -960,6 +968,12 @@ export function summarizeDistricts(
         ),
       })).sort((a, b) => b.value - a.value),
       inflation: latestInflation(name),
+      perCapitaTrend: years.map(
+        (_, i) => m.per_capita_income?.[name]?.[i] ?? null,
+      ),
+      inflationTrend: inflationMonths.map(
+        (_, i) => inflation?.series?.combined?.[name]?.[i] ?? null,
+      ),
     };
   };
   return {
@@ -970,6 +984,8 @@ export function summarizeDistricts(
     rows: (m.districts ?? []).map(row).sort((a, b) => b.gddp - a.gddp),
     state: row("Tamil Nadu"),
     inflationMonth: inflationMonths.at(-1) ?? "",
+    years,
+    inflationMonths,
   };
 }
 

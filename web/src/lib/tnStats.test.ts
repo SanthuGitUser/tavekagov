@@ -110,4 +110,16 @@ describe("virtual:tn-stats, district inflation", () => {
     expect(d.state.inflation).not.toBeNull();
     for (const r of withValue) expect(Math.abs(r.inflation!)).toBeLessThan(30);
   });
+
+  it("carries the full income and inflation series, ending on the latest values", () => {
+    const d = stats.districts!;
+    expect(d.years.at(-1)).toBe(d.year);
+    expect(d.inflationMonths.at(-1)).toBe(d.inflationMonth);
+    for (const r of [...d.rows, d.state]) {
+      expect(r.perCapitaTrend).toHaveLength(d.years.length);
+      expect(r.perCapitaTrend.at(-1)).toBe(r.perCapita);
+      expect(r.inflationTrend).toHaveLength(d.inflationMonths.length);
+      expect(r.inflationTrend.at(-1)).toBe(r.inflation);
+    }
+  });
 });

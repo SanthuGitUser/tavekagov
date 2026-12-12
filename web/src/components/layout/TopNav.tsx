@@ -7,6 +7,7 @@ import {
   Image,
   Info,
   Landmark,
+  MapPinned,
   Moon,
   Search,
   ShieldCheck,
@@ -116,6 +117,7 @@ export const primaryNav: NavPrimaryItem[] = [
   { id: "dashboard", label: t("nav.dashboard"), to: "/dashboard", hidden: true },
   { id: "news", label: t("nav.news"), to: "/news", hidden: true },
   { id: "stats", label: t("nav.stats"), icon: ChartLine, tone: "teal", to: "/stats" },
+  { id: "districts", label: "Districts", icon: MapPinned, tone: "teal", to: "/districts" },
   { id: "dipr-releases", label: "DIPR Releases", icon: FileText, tone: "blue", to: "/press-releases", items: browseViews("/press-releases") },
   { id: "gov-press-images", label: "tn.gov.in Images", icon: Image, tone: "emerald", to: "/gov-press-releases", items: browseViews("/gov-press-releases") },
   { id: "dvac", label: "DVAC", icon: ShieldCheck, tone: "amber", to: "/dvac-press-releases" },
@@ -232,7 +234,7 @@ function prefetchHandlers(to: string) {
 }
 
 const tabClass =
-  "relative flex shrink-0 items-center gap-1.5 whitespace-nowrap px-2 text-sm transition-colors xl:px-2.5 " +
+  "relative flex shrink-0 items-center gap-1.5 whitespace-nowrap px-1.5 text-sm transition-colors lg:px-2 xl:px-2.5 " +
   "after:absolute after:inset-x-2 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors";
 const tabActiveClass = "font-semibold text-primary after:bg-primary";
 const tabIdleClass = "font-medium text-muted-foreground after:bg-transparent hover:text-foreground";
@@ -305,7 +307,7 @@ export function TopNav() {
             return (
               <div key={item.id} className="flex shrink-0 items-stretch">
                 {index > 0 ? (
-                  <span aria-hidden className="mx-1 my-3 w-px shrink-0 bg-border" />
+                  <span aria-hidden className="mx-0.5 my-3 w-px shrink-0 bg-border lg:mx-1" />
                 ) : null}
                 <Link
                   to={linkTo}
@@ -364,7 +366,7 @@ export function TopNav() {
                         >
                           {SubIcon ? <SubIcon className="h-3 w-3 shrink-0" /> : null}
                           {/* Other sections' sub-tabs are icon-only until there is room; the open section's too on tablets. */}
-                          <span className={cn(SubIcon && (isActive ? "md:max-lg:sr-only" : "sr-only 2xl:not-sr-only"))}>
+                          <span className={cn(SubIcon && (isActive ? "md:max-lg:sr-only" : "sr-only min-[1760px]:not-sr-only"))}>
                             {sub.label}
                           </span>
                         </Link>
