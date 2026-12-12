@@ -653,6 +653,30 @@ export default function StatsPage() {
             >
               <RatiosTable finance={finance} />
             </ChartCard>
+            {finance.revenueSources.length > 0 && (
+              <ChartCard
+                title="Where the money comes from"
+                note={`Revenue receipts, ${shortYear(finance.breakdownYear)}, ₹ crore.`}
+              >
+                <BarList
+                  label={`Tamil Nadu revenue receipts by source, ${finance.breakdownYear}`}
+                  data={finance.revenueSources}
+                  format={crore}
+                />
+              </ChartCard>
+            )}
+            {finance.spendingHeads.length > 0 && (
+              <ChartCard
+                title="Where the money goes"
+                note={`Revenue spending, ${shortYear(finance.breakdownYear)}, ₹ crore. Capital spending on roads, buildings and irrigation is separate.`}
+              >
+                <BarList
+                  label={`Tamil Nadu revenue spending by head, ${finance.breakdownYear}`}
+                  data={finance.spendingHeads}
+                  format={crore}
+                />
+              </ChartCard>
+            )}
             <ChartCard
               title="Spending on education"
               note="Share of all state spending, per cent."

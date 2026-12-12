@@ -184,7 +184,56 @@ def parse_statement(path: Path, number: int) -> list[Sheet]:
     return sheets
 
 
-def build_manifest(edition: str, sheets: list[Sheet], converted_at: str) -> dict[str, Any]:
+APPENDIX_FILE_RE = re.compile(r"^\d+APPENDIX", re.IGNORECASE)
+APPENDIX_TITLE_RE = re.compile(r"^Appendix\s+([IVX]+)\s*:\s*(.+?)(\s*\((Contd|Concld)\.?\))?\.?$", re.IGNORECASE)
+
+
+def parse_appendix_files(edition_dir: Path) -> list[dict[str, Any]]:
+    """Tamil Nadu's line items from the state-wise appendix workbooks ("States: ... Tamil Nadu").
+
+    Each sheet: title "Appendix I : Revenue Receipts of States ...", unit "(₹ Lakh)", a row
+    "Item | STATE A | STATE B" with each state over four year columns, a year row, a column-number
+    row, then one row per budget line. Returns one entry per appendix, lines in sheet order.
+    """
+    appendices: dict[str, dict[str, Any]] = {}
+    for path in sorted(p for p in edition_dir.iterdir() if APPENDIX_FILE_RE.match(p.name) and "(1)" not in p.name):
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        try:
+            for ws in wb.worksheets:
+                grid = [list(r) for r in ws.iter_rows(values_only=True)]
+                item_row = next(
+                    (i for i, r in enumerate(grid[:10]) if any(_text(c).lower() == "item" for c in r)), None
+                )
+                if item_row is None:
+                    continue
+                header = grid[item_row]
+                tn_col = next((c for c, v in enumerate(header) if re.fullmatch(r"tamil\s*nadu", _text(v), re.IGNORECASE)), None)
+                if tn_col is None:
+                    continue
+                label_col = next(c for c, v in enumerate(header) if _text(v).lower() == "item")
+                texts = [_text(c) for r in grid[:item_row] for c in r if _text(c)]
+                title_match = next((APPENDIX_TITLE_RE.match(t) for t in texts if APPENDIX_TITLE_RE.match(t)), None)
+                if not title_match:
+                    continue
+                number = title_match.group(1).upper()
+                unit = next((t[1:-1] for t in texts if re.fullmatch(r"\(.*\)", t)), "")
+                years = [_text(grid[item_row + 1][c]) for c in range(tn_col, tn_col + 4)]
+                entry = appendices.setdefault(
+                    number, {"appendix": number, "title": _text(title_match.group(2)), "unit": unit, "years": years, "lines": []}
+                )
+                for row in grid[item_row + 3 :]:
+                    label = _text(row[label_col]) if label_col < len(row) else ""
+                    cells = row[tn_col : tn_col + 4]
+                    values = [_number(c) for c in cells]
+                    if not label or all(_text(c) == "" for c in cells):
+                        continue  # wrapped label lines and blank rows
+                    entry["lines"].append({"item": label, "values": values})
+        finally:
+            wb.close()
+    return [appendices[k] for k in sorted(appendices)]
+
+
+def build_manifest(edition: str, sheets: list[Sheet], converted_at: str, appendices: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     statements = [
         {
             "statement": s.number,
@@ -213,6 +262,8 @@ def build_manifest(edition: str, sheets: list[Sheet], converted_at: str) -> dict
         "statement_count": len({s.number for s in sheets}),
         "row_count": sum(len(s.rows) for s in sheets),
         "statements": statements,
+        # Tamil Nadu's budget lines from the state-wise appendices (empty if those files were not saved).
+        "appendices": appendices or [],
     }
 
 
@@ -237,12 +288,18 @@ def main(argv: list[str] | None = None) -> int:
             print(f"ERROR: RBI statement {number} ({path.name}): {exc}", file=sys.stderr)
             failed.append(str(number))
 
-    manifest = build_manifest(edition_dir.name, sheets, kolkata_now().isoformat(timespec="seconds"))
+    try:
+        appendices = parse_appendix_files(edition_dir)
+    except Exception as exc:  # optional extra; the statements are still written
+        print(f"ERROR: RBI appendix: {exc}", file=sys.stderr)
+        appendices, failed = [], [*failed, "appendix"]
+    manifest = build_manifest(edition_dir.name, sheets, kolkata_now().isoformat(timespec="seconds"), appendices)
     out = args.output_dir / "statements.json"
     changed = write_json_if_changed(out, manifest, volatile_top_level_keys={"converted_at"})
     print(
         f"RBI state finances {edition_dir.name}: {manifest['statement_count']} statements, "
-        f"{manifest['row_count']} values ({'updated' if changed else 'unchanged'}) -> {out.name}"
+        f"{manifest['row_count']} values, appendix {', '.join(a['appendix'] for a in appendices) or 'none'} "
+        f"({'updated' if changed else 'unchanged'}) -> {out.name}"
     )
     if failed:
         print(f"Statements not converted: {', '.join(failed)}", file=sys.stderr)

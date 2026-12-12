@@ -6,7 +6,7 @@
   "edition": "2026-01",
   "source": "Reserve Bank of India, State Finances: A Study of Budgets",
   "source_url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State%20Finances%20:%20A%20Study%20of%20Budgets",
-  "converted_at": "2026-12-12T16:48:47+05:30",
+  "converted_at": "2026-12-12T17:18:44+05:30",
   "statement_count": 35,
   "row_count": 1042,
   "statements": [
@@ -8233,6 +8233,3021 @@
             "2025-26 (BE)"
           ],
           "value": 575468.1
+        }
+      ]
+    }
+  ],
+  "appendices": [
+    {
+      "appendix": "I",
+      "title": "Revenue Receipts of States and Union Territories with Legislature",
+      "unit": "₹ Lakh",
+      "years": [
+        "2023-24 (Accounts)",
+        "2024-25 (Budget Estimates)",
+        "2024-25 (Revised Estimates)",
+        "2025-26 (Budget Estimates)"
+      ],
+      "lines": [
+        {
+          "item": "TOTAL REVENUE (I+II)",
+          "values": [
+            26459665.9,
+            29900998.4,
+            29390640.6,
+            33156875.6
+          ]
+        },
+        {
+          "item": "I. TAX REVENUE (A+B)",
+          "values": [
+            21335066.6,
+            24492794.5,
+            24524430.9,
+            27891607.1
+          ]
+        },
+        {
+          "item": "A. Own Tax Revenue (1 to 3)",
+          "values": [
+            16727839.1,
+            19517299.5,
+            19275242.9,
+            22089457.1
+          ]
+        },
+        {
+          "item": "1. Taxes on Income (i+ii)",
+          "values": [
+            12.3,
+            16.0,
+            9.8,
+            10.0
+          ]
+        },
+        {
+          "item": "i) Agricultural Income Tax",
+          "values": [
+            12.3,
+            16.0,
+            9.8,
+            10.0
+          ]
+        },
+        {
+          "item": "ii) Taxes on Professions, Trades, Callings and Employment",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "2. Taxes on Property and Capital Transactions (i to iii)",
+          "values": [
+            1927965.8,
+            2375362.9,
+            2314589.8,
+            2635700.5
+          ]
+        },
+        {
+          "item": "i) Land Revenue",
+          "values": [
+            25628.5,
+            37010.9,
+            31910.8,
+            23513.0
+          ]
+        },
+        {
+          "item": "ii) Stamps and Registration Fees",
+          "values": [
+            1901335.1,
+            2336987.0,
+            2281479.0,
+            2610987.5
+          ]
+        },
+        {
+          "item": "iii) Urban Immovable Property Tax",
+          "values": [
+            1002.2,
+            1365.0,
+            1200.0,
+            1200.0
+          ]
+        },
+        {
+          "item": "3. Taxes on Commodities and Services (i to viii)",
+          "values": [
+            14799861.1,
+            17141920.6,
+            16960643.4,
+            19453746.6
+          ]
+        },
+        {
+          "item": "i) Sales Tax (a to e)",
+          "values": [
+            6019979.6,
+            6958783.8,
+            6548578.8,
+            7030984.8
+          ]
+        },
+        {
+          "item": "a) Central Sales Tax",
+          "values": [
+            74032.4,
+            117898.5,
+            87804.5,
+            47005.5
+          ]
+        },
+        {
+          "item": "b) State Sales Tax/VAT",
+          "values": [
+            5945947.2,
+            6840885.4,
+            6460774.3,
+            6983979.3
+          ]
+        },
+        {
+          "item": "c) Surcharge on Sales Tax",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "d) Receipts of Turnover Tax",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "e) Other Receipts",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "ii) State Excise",
+          "values": [
+            1077428.7,
+            1224743.0,
+            1185700.0,
+            1294400.0
+          ]
+        },
+        {
+          "item": "iii) Taxes on Vehicles",
+          "values": [
+            937462.6,
+            1155981.0,
+            1199804.0,
+            1344073.6
+          ]
+        },
+        {
+          "item": "iv) Taxes on Goods and Passengers",
+          "values": [
+            689.8,
+            453.6,
+            61.0,
+            67.1
+          ]
+        },
+        {
+          "item": "v) Taxes and Duties on Electricity",
+          "values": [
+            567984.4,
+            423101.0,
+            398779.5,
+            422238.3
+          ]
+        },
+        {
+          "item": "vi) Entertainment Tax",
+          "values": [
+            18.2,
+            28.2,
+            8.0,
+            8.7
+          ]
+        },
+        {
+          "item": "vii) State Goods and Services Tax",
+          "values": [
+            6196029.2,
+            7378819.0,
+            7627712.0,
+            9361974.0
+          ]
+        },
+        {
+          "item": "viii) Other Taxes and Duties",
+          "values": [
+            268.5,
+            11.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "item": "B. Share in Central Taxes (i to x)",
+          "values": [
+            4607227.5,
+            4975495.0,
+            5249188.0,
+            5802150.0
+          ]
+        },
+        {
+          "item": "i) Central Goods and Services Tax (CGST)",
+          "values": [
+            1398228.5,
+            1521149.0,
+            1533279.5,
+            1689155.0
+          ]
+        },
+        {
+          "item": "ii) Corporation Tax",
+          "values": [
+            1382896.0,
+            1562472.0,
+            1490040.0,
+            1620159.0
+          ]
+        },
+        {
+          "item": "iii) Income Tax",
+          "values": [
+            1597041.0,
+            1721661.0,
+            1898449.5,
+            2161764.0
+          ]
+        },
+        {
+          "item": "iv) Estate Duty",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "v) Other Taxes on Income and Expenditure",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "vi) Taxes on Wealth",
+          "values": [
+            null,
+            -50.0,
+            7.9,
+            null
+          ]
+        },
+        {
+          "item": "vii) Customs",
+          "values": [
+            161453.0,
+            101528.0,
+            267367.9,
+            267061.0
+          ]
+        },
+        {
+          "item": "viii) Union Excise Duties",
+          "values": [
+            61097.0,
+            60708.0,
+            51428.6,
+            55482.0
+          ]
+        },
+        {
+          "item": "ix) Service Tax",
+          "values": [
+            859.0,
+            167.0,
+            178.8,
+            167.0
+          ]
+        },
+        {
+          "item": "x) Other Taxes and Duties on Commodities and Services",
+          "values": [
+            5653.0,
+            7860.0,
+            8435.8,
+            8362.0
+          ]
+        },
+        {
+          "item": "II. NON-TAX REVENUE (C+D)",
+          "values": [
+            5124599.3,
+            5408203.9,
+            4866209.7,
+            5265268.5
+          ]
+        },
+        {
+          "item": "C. Own Non-Tax Revenue (1 to 6)",
+          "values": [
+            2590383.6,
+            3072781.9,
+            2812369.4,
+            2881858.0
+          ]
+        },
+        {
+          "item": "1. Interest Receipts",
+          "values": [
+            996875.8,
+            969407.3,
+            1332183.0,
+            1074719.5
+          ]
+        },
+        {
+          "item": "2. Dividends and Profits",
+          "values": [
+            70030.2,
+            60744.5,
+            39660.2,
+            45370.1
+          ]
+        },
+        {
+          "item": "3. General Services",
+          "values": [
+            495363.5,
+            828952.6,
+            564721.3,
+            352049.7
+          ]
+        },
+        {
+          "item": "of which: State Lotteries",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Social Services ( i to ix)",
+          "values": [
+            717979.8,
+            737733.8,
+            563142.4,
+            756548.1
+          ]
+        },
+        {
+          "item": "i) Education, Sports, Art and Culture",
+          "values": [
+            147000.2,
+            226344.1,
+            56525.3,
+            231595.2
+          ]
+        },
+        {
+          "item": "ii) Medical and Public Health",
+          "values": [
+            263505.1,
+            201901.3,
+            203993.4,
+            206576.8
+          ]
+        },
+        {
+          "item": "iii) Family Welfare",
+          "values": [
+            26658.4,
+            25325.6,
+            26786.7,
+            29377.4
+          ]
+        },
+        {
+          "item": "iv) Water Supply and Sanitation",
+          "values": [
+            9144.9,
+            105.2,
+            2003.1,
+            1628.3
+          ]
+        },
+        {
+          "item": "v) Housing",
+          "values": [
+            36830.2,
+            21584.8,
+            26882.2,
+            28569.2
+          ]
+        },
+        {
+          "item": "vi) Urban Development",
+          "values": [
+            146938.2,
+            195498.8,
+            177662.7,
+            185297.6
+          ]
+        },
+        {
+          "item": "vii) Labour and Employment",
+          "values": [
+            27627.3,
+            17514.5,
+            18404.9,
+            18721.7
+          ]
+        },
+        {
+          "item": "viii) Social Security and Welfare",
+          "values": [
+            29765.7,
+            11355.8,
+            13431.7,
+            11764.9
+          ]
+        },
+        {
+          "item": "ix) Others",
+          "values": [
+            30509.7,
+            38103.7,
+            37452.4,
+            43017.1
+          ]
+        },
+        {
+          "item": "5. Fiscal Services",
+          "values": [
+            null,
+            0.5,
+            95.3,
+            null
+          ]
+        },
+        {
+          "item": "6. Economic Services ( i to xvii )",
+          "values": [
+            310134.2,
+            475943.3,
+            312567.3,
+            653170.4
+          ]
+        },
+        {
+          "item": "i) Crop Husbandry",
+          "values": [
+            18057.2,
+            18011.7,
+            20528.2,
+            21619.0
+          ]
+        },
+        {
+          "item": "ii) Animal Husbandry",
+          "values": [
+            1535.6,
+            1567.3,
+            3152.8,
+            2073.6
+          ]
+        },
+        {
+          "item": "iii) Fisheries",
+          "values": [
+            2416.7,
+            1909.7,
+            1976.0,
+            1952.3
+          ]
+        },
+        {
+          "item": "iv) Forestry and Wildlife",
+          "values": [
+            10106.6,
+            10077.5,
+            8210.1,
+            8570.7
+          ]
+        },
+        {
+          "item": "v) Plantations",
+          "values": [
+            0.3,
+            null,
+            3.0,
+            3.2
+          ]
+        },
+        {
+          "item": "vi) Co-operation",
+          "values": [
+            3225.4,
+            24993.2,
+            37550.5,
+            38386.5
+          ]
+        },
+        {
+          "item": "vii) Other Agricultural Programmes",
+          "values": [
+            9326.3,
+            8963.2,
+            9467.7,
+            9562.8
+          ]
+        },
+        {
+          "item": "viii) Major and Medium Irrigation Projects",
+          "values": [
+            12624.0,
+            14139.4,
+            16203.0,
+            15696.2
+          ]
+        },
+        {
+          "item": "ix) Minor Irrigation",
+          "values": [
+            371.1,
+            349.7,
+            402.7,
+            304.7
+          ]
+        },
+        {
+          "item": "x) Power",
+          "values": [
+            167.8,
+            0.2,
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "item": "xi) Petroleum",
+          "values": [
+            1.4,
+            1.0,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "xii) Village and Small Industries",
+          "values": [
+            6887.9,
+            4668.9,
+            9777.3,
+            5420.7
+          ]
+        },
+        {
+          "item": "xiii) Industries@",
+          "values": [
+            164443.7,
+            335442.6,
+            154559.6,
+            498025.0
+          ]
+        },
+        {
+          "item": "xiv) Ports and Light Houses",
+          "values": [
+            439.0,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "xv) Road Transport",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "xvi) Tourism",
+          "values": [
+            93.3,
+            63.0,
+            111.6,
+            63.0
+          ]
+        },
+        {
+          "item": "xvii) Others*",
+          "values": [
+            80437.9,
+            55755.9,
+            50624.8,
+            51492.7
+          ]
+        },
+        {
+          "item": "D. Grants from the Centre (1 to 7)**",
+          "values": [
+            2534215.7,
+            2335422.0,
+            2053840.3,
+            2383410.6
+          ]
+        },
+        {
+          "item": "1. State Plan Schemes",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "2. Central Plan Schemes",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "3. Centrally Sponsored Schemes",
+          "values": [
+            1397163.4,
+            1654287.0,
+            1292737.0,
+            1666083.6
+          ]
+        },
+        {
+          "item": "4. NEC/ Special Plan Scheme",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "5. Finance Commission Grants",
+          "values": [
+            625076.3,
+            655000.0,
+            665355.0,
+            661025.0
+          ]
+        },
+        {
+          "item": "i) Post Devolution Revenue Deficit Grants",
+          "values": [
+            83894.4,
+            88900.0,
+            88900.0,
+            93325.0
+          ]
+        },
+        {
+          "item": "ii) Grants for Rural Local Bodies",
+          "values": [
+            279099.9,
+            295700.0,
+            295700.0,
+            288400.0
+          ]
+        },
+        {
+          "item": "iii) Grants for Urban Local Bodies",
+          "values": [
+            161372.0,
+            152300.0,
+            152300.0,
+            155300.0
+          ]
+        },
+        {
+          "item": "iv) Grant in aid for State Disaster Response Fund",
+          "values": [
+            90000.0,
+            94480.0,
+            94480.0,
+            99200.0
+          ]
+        },
+        {
+          "item": "v) Others (including Health Sector Grants)",
+          "values": [
+            10710.0,
+            23620.0,
+            33975.0,
+            24800.0
+          ]
+        },
+        {
+          "item": "6. Grants under proviso to Article 275(1) of the Constitution",
+          "values": [
+            650.5,
+            0.0,
+            2019.7,
+            2019.7
+          ]
+        },
+        {
+          "item": "7. Other Grants",
+          "values": [
+            511325.5,
+            26135.0,
+            93728.6,
+            54282.3
+          ]
+        },
+        {
+          "item": "of which: GST Compensation (1)#",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "GST Compensation (2)#",
+          "values": [
+            457419.6,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "appendix": "II",
+      "title": "Revenue Expenditure of States and Union Territories with Legislature",
+      "unit": "₹ Lakh",
+      "years": [
+        "2023-24 (Accounts)",
+        "2024-25 (Budget Estimates)",
+        "2024-25 (Revised Estimates)",
+        "2025-26 (Budget Estimates)"
+      ],
+      "lines": [
+        {
+          "item": "TOTAL EXPENDITURE (I+II+III)",
+          "values": [
+            30971776.7,
+            34828871.7,
+            34037390.7,
+            37320369.4
+          ]
+        },
+        {
+          "item": "I. DEVELOPMENTAL EXPENDITURE (A + B)",
+          "values": [
+            17281837.1,
+            19413669.9,
+            19038621.6,
+            20497099.6
+          ]
+        },
+        {
+          "item": "A. Social Services (1 to 12)",
+          "values": [
+            10124550.9,
+            11946582.8,
+            11578725.0,
+            12896320.5
+          ]
+        },
+        {
+          "item": "1. Education, Sports, Art and Culture",
+          "values": [
+            4621301.1,
+            5297000.6,
+            4776140.7,
+            5571589.3
+          ]
+        },
+        {
+          "item": "2. Medical and Public Health",
+          "values": [
+            1357481.9,
+            1527740.1,
+            1560900.0,
+            1661081.4
+          ]
+        },
+        {
+          "item": "3. Family Welfare",
+          "values": [
+            298214.5,
+            329894.4,
+            389259.6,
+            341537.2
+          ]
+        },
+        {
+          "item": "4. Water Supply and Sanitation",
+          "values": [
+            49997.5,
+            83584.0,
+            55318.3,
+            72274.1
+          ]
+        },
+        {
+          "item": "5. Housing",
+          "values": [
+            261160.5,
+            425259.5,
+            455146.5,
+            366558.1
+          ]
+        },
+        {
+          "item": "6. Urban Development",
+          "values": [
+            134644.6,
+            199708.1,
+            79215.1,
+            196800.2
+          ]
+        },
+        {
+          "item": "7. Welfare of Scheduled Castes, Scheduled Tribes and Other Backward Classes",
+          "values": [
+            426215.5,
+            443553.1,
+            469171.4,
+            474190.4
+          ]
+        },
+        {
+          "item": "8. Labour and Labour Welfare",
+          "values": [
+            102031.4,
+            118556.4,
+            108299.8,
+            322331.1
+          ]
+        },
+        {
+          "item": "9. Social Security and Welfare",
+          "values": [
+            2089675.4,
+            2841763.9,
+            2878100.7,
+            2946770.9
+          ]
+        },
+        {
+          "item": "10. Nutrition",
+          "values": [
+            487157.8,
+            593459.6,
+            633364.3,
+            673244.8
+          ]
+        },
+        {
+          "item": "11. Relief on account of Natural Calamities",
+          "values": [
+            217771.7,
+            1.9,
+            79881.6,
+            171556.9
+          ]
+        },
+        {
+          "item": "12. Others*",
+          "values": [
+            78899.1,
+            86061.3,
+            93927.2,
+            98386.1
+          ]
+        },
+        {
+          "item": "B. Economic Services (1 to 9)",
+          "values": [
+            7157286.2,
+            7467087.0,
+            7459896.5,
+            7600779.2
+          ]
+        },
+        {
+          "item": "1. Agriculture and Allied Activities (i to xii)",
+          "values": [
+            1965856.3,
+            2215972.3,
+            2042897.1,
+            2173960.3
+          ]
+        },
+        {
+          "item": "i) Crop Husbandry",
+          "values": [
+            1094927.3,
+            1345504.4,
+            1197698.9,
+            1405347.8
+          ]
+        },
+        {
+          "item": "ii) Soil and Water Conservation",
+          "values": [
+            10254.0,
+            9934.7,
+            11393.4,
+            11868.2
+          ]
+        },
+        {
+          "item": "iii) Animal Husbandry",
+          "values": [
+            87242.5,
+            103788.2,
+            106853.6,
+            115197.4
+          ]
+        },
+        {
+          "item": "iv) Dairy Development",
+          "values": [
+            8569.7,
+            6092.0,
+            12798.3,
+            11048.8
+          ]
+        },
+        {
+          "item": "v) Fisheries",
+          "values": [
+            53289.8,
+            66531.3,
+            74671.1,
+            65216.8
+          ]
+        },
+        {
+          "item": "vi) Forestry and Wild Life",
+          "values": [
+            57964.9,
+            61657.0,
+            66069.8,
+            66502.8
+          ]
+        },
+        {
+          "item": "vii) Plantations",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "viii) Food Storage and Warehousing",
+          "values": [
+            null,
+            0.0,
+            0.0,
+            5000.0
+          ]
+        },
+        {
+          "item": "ix) Agricultural Research and Education",
+          "values": [
+            104402.3,
+            107833.8,
+            107340.2,
+            110200.6
+          ]
+        },
+        {
+          "item": "xi) Co-operation",
+          "values": [
+            523233.6,
+            487268.2,
+            438030.9,
+            356173.0
+          ]
+        },
+        {
+          "item": "xii) Other Agricultural Programmes",
+          "values": [
+            25972.2,
+            27362.7,
+            28040.8,
+            27404.9
+          ]
+        },
+        {
+          "item": "2. Rural Development",
+          "values": [
+            676330.9,
+            662001.9,
+            741331.2,
+            833522.4
+          ]
+        },
+        {
+          "item": "3. Special Area Programmes",
+          "values": [
+            1908.2,
+            831.4,
+            549.4,
+            567.6
+          ]
+        },
+        {
+          "item": "4. Irrigation and Flood Control",
+          "values": [
+            286076.2,
+            370334.5,
+            334362.2,
+            453273.2
+          ]
+        },
+        {
+          "item": "i) Major and Medium Irrigation",
+          "values": [
+            251058.9,
+            327331.0,
+            296030.7,
+            412092.2
+          ]
+        },
+        {
+          "item": "ii) Minor Irrigation",
+          "values": [
+            14108.9,
+            15842.1,
+            15770.8,
+            16838.5
+          ]
+        },
+        {
+          "item": "iii) Flood Control and Drainage",
+          "values": [
+            20908.4,
+            27161.3,
+            22560.8,
+            24342.4
+          ]
+        },
+        {
+          "item": "5. Energy",
+          "values": [
+            2403718.8,
+            2121124.6,
+            2284585.2,
+            1528571.5
+          ]
+        },
+        {
+          "item": "of which: Power",
+          "values": [
+            2403687.5,
+            2120991.6,
+            2284477.6,
+            1528468.9
+          ]
+        },
+        {
+          "item": "6. Industry and Minerals (i to iii)",
+          "values": [
+            329986.5,
+            470848.5,
+            389012.2,
+            564907.6
+          ]
+        },
+        {
+          "item": "i) Village and Small Industries",
+          "values": [
+            241818.7,
+            270292.9,
+            279059.8,
+            318254.4
+          ]
+        },
+        {
+          "item": "ii) Industries@",
+          "values": [
+            88167.8,
+            200555.7,
+            109952.3,
+            246653.3
+          ]
+        },
+        {
+          "item": "iii) Others**",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "7. Transport and Communications (i + ii)",
+          "values": [
+            330349.4,
+            423597.7,
+            384961.3,
+            490543.0
+          ]
+        },
+        {
+          "item": "i) Roads and Bridges",
+          "values": [
+            142048.5,
+            152360.4,
+            151645.7,
+            185762.3
+          ]
+        },
+        {
+          "item": "ii) Others @@",
+          "values": [
+            188300.9,
+            271237.3,
+            233315.6,
+            304780.7
+          ]
+        },
+        {
+          "item": "8. Science, Technology and Environment",
+          "values": [
+            4587.1,
+            5051.6,
+            6747.7,
+            8100.8
+          ]
+        },
+        {
+          "item": "9. General Economic Services (i to iv)",
+          "values": [
+            1158472.9,
+            1197324.6,
+            1275450.3,
+            1547332.8
+          ]
+        },
+        {
+          "item": "i) Secretariat- Economic Services",
+          "values": [
+            11597.2,
+            13114.2,
+            13827.4,
+            14078.2
+          ]
+        },
+        {
+          "item": "ii) Tourism",
+          "values": [
+            3704.0,
+            3820.2,
+            5123.0,
+            4000.8
+          ]
+        },
+        {
+          "item": "iii) Civil Supplies",
+          "values": [
+            1120829.7,
+            1133521.6,
+            1213325.7,
+            1480229.8
+          ]
+        },
+        {
+          "item": "iv) Others +",
+          "values": [
+            22342.1,
+            46868.6,
+            43174.3,
+            49023.9
+          ]
+        },
+        {
+          "item": "II. NON-DEVELOPMENTAL EXPENDITURE (General Services) (A to F)",
+          "values": [
+            11333568.6,
+            12933538.8,
+            12588537.9,
+            14138085.5
+          ]
+        },
+        {
+          "item": "A. Organs of State",
+          "values": [
+            247005.5,
+            347313.7,
+            398640.9,
+            286253.5
+          ]
+        },
+        {
+          "item": "B. Fiscal Services (i + ii)",
+          "values": [
+            179400.4,
+            195130.0,
+            218666.5,
+            219177.1
+          ]
+        },
+        {
+          "item": "i) Collection of Taxes and Duties",
+          "values": [
+            178612.6,
+            194277.7,
+            217842.7,
+            218290.6
+          ]
+        },
+        {
+          "item": "ii) Other Fiscal Services",
+          "values": [
+            787.9,
+            852.3,
+            823.8,
+            886.4
+          ]
+        },
+        {
+          "item": "C. Interest Payments and Servicing of Debt (1 + 2)",
+          "values": [
+            5484885.2,
+            6363426.8,
+            6063190.1,
+            7084932.7
+          ]
+        },
+        {
+          "item": "1. Appropriation for Reduction or Avoidance of Debt",
+          "values": [
+            128315.9,
+            117839.4,
+            27468.9,
+            173572.0
+          ]
+        },
+        {
+          "item": "2. Interest Payments (i to iv)",
+          "values": [
+            5356569.3,
+            6245587.4,
+            6035721.2,
+            6911360.7
+          ]
+        },
+        {
+          "item": "i) Interest on Loans from the Centre",
+          "values": [
+            164441.3,
+            224754.8,
+            217995.8,
+            251763.2
+          ]
+        },
+        {
+          "item": "ii) Interest on Internal Debt",
+          "values": [
+            4408270.8,
+            5031046.0,
+            4923461.6,
+            5664512.9
+          ]
+        },
+        {
+          "item": "(a) Interest on Market Loans",
+          "values": [
+            4141753.5,
+            4760293.6,
+            4698706.7,
+            5421541.6
+          ]
+        },
+        {
+          "item": "(b) Interest on NSSF",
+          "values": [
+            118472.5,
+            101109.2,
+            101109.2,
+            83746.0
+          ]
+        },
+        {
+          "item": "iii) Interest on Small Savings, State Provident Funds, etc.",
+          "values": [
+            748084.0,
+            970461.2,
+            872108.0,
+            966650.1
+          ]
+        },
+        {
+          "item": "iv) Others",
+          "values": [
+            35773.1,
+            19325.5,
+            22155.9,
+            28434.5
+          ]
+        },
+        {
+          "item": "D. Administrative Services (i to v)",
+          "values": [
+            1524682.6,
+            1712764.7,
+            1675207.2,
+            1876319.3
+          ]
+        },
+        {
+          "item": "i) Secretariat- General Services",
+          "values": [
+            35311.0,
+            42934.4,
+            46120.6,
+            67769.4
+          ]
+        },
+        {
+          "item": "ii) District Administration",
+          "values": [
+            189204.3,
+            200712.1,
+            203478.1,
+            253318.5
+          ]
+        },
+        {
+          "item": "iii) Police",
+          "values": [
+            1029993.1,
+            1155199.1,
+            1111700.4,
+            1230550.7
+          ]
+        },
+        {
+          "item": "iv) Public Works",
+          "values": [
+            67947.3,
+            91838.5,
+            87819.4,
+            89524.2
+          ]
+        },
+        {
+          "item": "v) Others ++",
+          "values": [
+            202227.0,
+            222080.6,
+            226088.7,
+            235156.5
+          ]
+        },
+        {
+          "item": "E. Pensions",
+          "values": [
+            3769680.9,
+            4250925.0,
+            4143744.8,
+            4621408.7
+          ]
+        },
+        {
+          "item": "F. Miscellaneous General Services",
+          "values": [
+            127914.1,
+            63978.6,
+            89088.4,
+            49994.3
+          ]
+        },
+        {
+          "item": "Payment on account of State Lotteries",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "III. Grants-in-Aid and Contributions",
+          "values": [
+            2356370.9,
+            2481663.1,
+            2410231.3,
+            2685184.3
+          ]
+        },
+        {
+          "item": "Compensation and Assignments to Local Bodies and Panchayati Raj Institutions",
+          "values": [
+            2356370.9,
+            2481663.1,
+            2410231.3,
+            2685184.3
+          ]
+        }
+      ]
+    },
+    {
+      "appendix": "III",
+      "title": "Capital Receipts of States and Union Territories with Legislature",
+      "unit": "₹ Lakh",
+      "years": [
+        "2023-24 (Accounts)",
+        "2024-25 (Budget Estimates)",
+        "2024-25 (Revised Estimates)",
+        "2025-26 (Budget Estimates)"
+      ],
+      "lines": [
+        {
+          "item": "TOTAL CAPITAL RECEIPTS (Includes Public Accounts on a net basis)*",
+          "values": [
+            13395983.6,
+            15456433.9,
+            14179169.5,
+            15221769.8
+          ]
+        },
+        {
+          "item": "I. Internal Debt (1 to 8)",
+          "values": [
+            11660222.4,
+            12696512.0,
+            12763100.0,
+            14120000.0
+          ]
+        },
+        {
+          "item": "1. Market Loans",
+          "values": [
+            11300084.8,
+            12186512.0,
+            12403100.0,
+            13650000.0
+          ]
+        },
+        {
+          "item": "2. Loans from LIC",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "3. Loans from National Bank for Agriculture and Rural Development",
+          "values": [
+            340143.1,
+            400000.0,
+            336000.0,
+            400000.0
+          ]
+        },
+        {
+          "item": "4. Loans from SBI and other Banks",
+          "values": [
+            19994.5,
+            110000.0,
+            24000.0,
+            70000.0
+          ]
+        },
+        {
+          "item": "5. Loans from National Co-operative Development Corporation",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "6. WMA from RBI",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "7. Special Securities issued to NSSF",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "8. Others (including 106)@",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "II. Loans and Advances from the Centre (1 to 6)",
+          "values": [
+            1499491.6,
+            1853200.0,
+            1072475.0,
+            1083970.4
+          ]
+        },
+        {
+          "item": "1. State Plan Schemes",
+          "values": [
+            966850.1,
+            1350000.0,
+            559371.5,
+            505336.1
+          ]
+        },
+        {
+          "item": "2. Central Plan Schemes",
+          "values": [
+            null,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "item": "3. Centrally Sponsored Schemes",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Non-Plan Loans",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "5. Loans for Special Schemes",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "6. Other Loans for States/Union Territories with legislature schemes",
+          "values": [
+            532641.5,
+            503200.0,
+            513103.4,
+            578634.3
+          ]
+        },
+        {
+          "item": "III. Recovery of Loans and Advances (1 to 12)",
+          "values": [
+            402446.8,
+            480036.5,
+            393966.5,
+            75588.8
+          ]
+        },
+        {
+          "item": "1. Housing",
+          "values": [
+            0.5,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "2. Urban Development",
+          "values": [
+            96090.2,
+            22412.6,
+            69977.3,
+            17319.8
+          ]
+        },
+        {
+          "item": "3. Crop Husbandry",
+          "values": [
+            13115.0,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Food Storage and Warehousing",
+          "values": [
+            1693.8,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "5. Co-operation",
+          "values": [
+            18470.8,
+            1644.1,
+            1832.1,
+            1832.1
+          ]
+        },
+        {
+          "item": "6. Minor Irrigation",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "7. Power Projects",
+          "values": [
+            197779.4,
+            265000.0,
+            244480.1,
+            0.0
+          ]
+        },
+        {
+          "item": "8. Village and Small Industries",
+          "values": [
+            443.9,
+            30.7,
+            21.5,
+            10.0
+          ]
+        },
+        {
+          "item": "9. Industries and Minerals",
+          "values": [
+            19652.7,
+            32609.1,
+            28331.0,
+            14138.0
+          ]
+        },
+        {
+          "item": "10. Road Transport",
+          "values": [
+            2088.0,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "11. Government Servants, etc.+",
+          "values": [
+            24010.1,
+            40610.9,
+            41062.0,
+            34323.3
+          ]
+        },
+        {
+          "item": "12. Others**",
+          "values": [
+            29102.3,
+            117729.2,
+            8262.5,
+            7965.5
+          ]
+        },
+        {
+          "item": "IV. Inter-State Settlement",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "V. Contingency Fund",
+          "values": [
+            null,
+            null,
+            35000.0,
+            null
+          ]
+        },
+        {
+          "item": "VI. State Provident Funds, etc. (1 + 2)",
+          "values": [
+            930456.8,
+            1008736.1,
+            933151.0,
+            1005705.4
+          ]
+        },
+        {
+          "item": "1. State Provident Funds",
+          "values": [
+            916140.4,
+            995471.2,
+            918831.8,
+            991386.2
+          ]
+        },
+        {
+          "item": "2. Others",
+          "values": [
+            14316.4,
+            13264.9,
+            14319.2,
+            14319.2
+          ]
+        },
+        {
+          "item": "VII. Reserve Funds (1 to 4)",
+          "values": [
+            1590453.5,
+            1203157.3,
+            1111078.1,
+            1333401.6
+          ]
+        },
+        {
+          "item": "1. Depreciation/Renewal Reserve Funds",
+          "values": [
+            289.7,
+            289.7,
+            292.1,
+            292.1
+          ]
+        },
+        {
+          "item": "2. Sinking Funds",
+          "values": [
+            717068.0,
+            130470.7,
+            40987.4,
+            177381.8
+          ]
+        },
+        {
+          "item": "3. Famine Relief Fund",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Others",
+          "values": [
+            873095.8,
+            1072397.0,
+            1069798.6,
+            1155727.7
+          ]
+        },
+        {
+          "item": "VIII. Deposits and Advances (1 to 4)",
+          "values": [
+            11871111.7,
+            8087318.7,
+            9244725.0,
+            10021908.5
+          ]
+        },
+        {
+          "item": "1. Civil Deposits",
+          "values": [
+            10183128.3,
+            5788859.8,
+            7017214.0,
+            7905713.5
+          ]
+        },
+        {
+          "item": "2. Deposits of Local Funds",
+          "values": [
+            227745.7,
+            218241.9,
+            226760.2,
+            226765.8
+          ]
+        },
+        {
+          "item": "3. Civil Advances",
+          "values": [
+            0.2,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Others",
+          "values": [
+            1460237.6,
+            2080217.0,
+            2000750.9,
+            1889429.2
+          ]
+        },
+        {
+          "item": "IX. Suspense and Miscellaneous (1 to 4)",
+          "values": [
+            70918206.6,
+            9047870.6,
+            29429762.9,
+            25354331.9
+          ]
+        },
+        {
+          "item": "1. Suspense",
+          "values": [
+            6664624.1,
+            -6022175.6,
+            7585586.2,
+            7585586.2
+          ]
+        },
+        {
+          "item": "2. Cash Balance Investment Accounts",
+          "values": [
+            29783629.1,
+            15070025.9,
+            21844161.5,
+            17768730.5
+          ]
+        },
+        {
+          "item": "3. Deposits with RBI",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Others",
+          "values": [
+            34469953.4,
+            20.3,
+            15.2,
+            15.2
+          ]
+        },
+        {
+          "item": "X. Appropriation to Contingency Fund",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "XI. Miscellaneous Capital Receipts",
+          "values": [
+            1187.6,
+            336.8,
+            855.0,
+            503.5
+          ]
+        },
+        {
+          "item": "XII. Remittances",
+          "values": [
+            -17.2,
+            0.3,
+            0.4,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "appendix": "IV",
+      "title": "Capital Expenditure of States and Union Territories with Legislature",
+      "unit": "₹ Lakh",
+      "years": [
+        "2023-24 (Accounts)",
+        "2024-25 (Budget Estimates)",
+        "2024-25 (Revised Estimates)",
+        "2025-26 (Budget Estimates)"
+      ],
+      "lines": [
+        {
+          "item": "TOTAL CAPITAL DISBURSEMENTS (I to XII)",
+          "values": [
+            94366533.6,
+            29449409.5,
+            50326684.0,
+            48829481.6
+          ]
+        },
+        {
+          "item": "TOTAL CAPITAL DISBURSEMENTS (Excluding Public Accounts)$",
+          "values": [
+            9291010.1,
+            10538700.8,
+            9950901.0,
+            11304571.5
+          ]
+        },
+        {
+          "item": "I. Total Capital Outlay (1+2)",
+          "values": [
+            4050020.3,
+            4768130.4,
+            4676603.3,
+            5723096.1
+          ]
+        },
+        {
+          "item": "1. Development (a+b)",
+          "values": [
+            3955014.9,
+            4613509.2,
+            4561155.9,
+            5523967.9
+          ]
+        },
+        {
+          "item": "(a) Social Services (1 to 9)",
+          "values": [
+            1439805.1,
+            1422174.1,
+            1740601.9,
+            1523687.4
+          ]
+        },
+        {
+          "item": "1. Education, Sports, Art and Culture",
+          "values": [
+            100955.0,
+            135717.6,
+            202208.9,
+            206752.6
+          ]
+        },
+        {
+          "item": "2. Medical and Public Health",
+          "values": [
+            64216.2,
+            55407.4,
+            80543.4,
+            70665.6
+          ]
+        },
+        {
+          "item": "3. Family Welfare",
+          "values": [
+            57385.8,
+            60000.0,
+            121811.7,
+            61561.1
+          ]
+        },
+        {
+          "item": "4. Water Supply and Sanitation",
+          "values": [
+            449253.6,
+            615719.4,
+            673763.5,
+            424260.3
+          ]
+        },
+        {
+          "item": "5. Housing",
+          "values": [
+            1265.0,
+            19620.7,
+            17655.8,
+            26369.0
+          ]
+        },
+        {
+          "item": "6. Urban Development",
+          "values": [
+            641450.1,
+            402785.1,
+            481068.7,
+            596834.4
+          ]
+        },
+        {
+          "item": "7. Welfare of Scheduled Castes, Scheduled Tribes and Other Backward Classes",
+          "values": [
+            76983.4,
+            92974.9,
+            104366.4,
+            96804.9
+          ]
+        },
+        {
+          "item": "8. Social Security and Welfare",
+          "values": [
+            18814.0,
+            14449.1,
+            14302.9,
+            12510.7
+          ]
+        },
+        {
+          "item": "9. Others*",
+          "values": [
+            29482.0,
+            25499.9,
+            44880.8,
+            27928.8
+          ]
+        },
+        {
+          "item": "(b) Economic Services (1 to 10)",
+          "values": [
+            2515209.8,
+            3191335.1,
+            2820554.0,
+            4000280.5
+          ]
+        },
+        {
+          "item": "1. Agriculture and Allied Activities (i to xi)",
+          "values": [
+            157243.3,
+            207232.7,
+            208354.5,
+            222481.4
+          ]
+        },
+        {
+          "item": "i) Crop Husbandry",
+          "values": [
+            16966.5,
+            11192.6,
+            6333.3,
+            10482.5
+          ]
+        },
+        {
+          "item": "ii) Soil and Water Conservation",
+          "values": [
+            2146.4,
+            722.7,
+            930.3,
+            718.3
+          ]
+        },
+        {
+          "item": "iii) Animal Husbandry",
+          "values": [
+            7483.8,
+            5925.1,
+            5988.6,
+            4440.7
+          ]
+        },
+        {
+          "item": "iv) Dairy Development",
+          "values": [
+            28930.5,
+            54200.0,
+            46000.0,
+            58000.0
+          ]
+        },
+        {
+          "item": "v) Fisheries",
+          "values": [
+            64160.4,
+            60627.8,
+            91090.2,
+            76041.3
+          ]
+        },
+        {
+          "item": "vi) Forestry and Wild Life",
+          "values": [
+            23001.3,
+            45677.2,
+            40457.4,
+            61092.5
+          ]
+        },
+        {
+          "item": "vii) Plantations",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "viii) Food Storage and Warehousing",
+          "values": [
+            10846.9,
+            26338.4,
+            11856.1,
+            8206.0
+          ]
+        },
+        {
+          "item": "ix) Agricultural Research and Education",
+          "values": [
+            1000.0,
+            1500.0,
+            3157.7,
+            3500.0
+          ]
+        },
+        {
+          "item": "x) Co-operation",
+          "values": [
+            -15.4,
+            0.1,
+            -14.1,
+            0.1
+          ]
+        },
+        {
+          "item": "xi) Others@",
+          "values": [
+            2723.0,
+            1048.9,
+            2555.1,
+            0.0
+          ]
+        },
+        {
+          "item": "2. Rural Development",
+          "values": [
+            215869.0,
+            542305.0,
+            399007.1,
+            479657.8
+          ]
+        },
+        {
+          "item": "3. Special Area Programmes",
+          "values": [
+            7424.7,
+            5000.0,
+            7425.0,
+            7425.0
+          ]
+        },
+        {
+          "item": "of which: Hill Areas",
+          "values": [
+            7424.7,
+            5000.0,
+            7425.0,
+            7425.0
+          ]
+        },
+        {
+          "item": "4. Irrigation and Flood Control",
+          "values": [
+            374637.7,
+            405943.5,
+            354498.8,
+            435485.3
+          ]
+        },
+        {
+          "item": "5. Energy",
+          "values": [
+            12931.0,
+            39430.0,
+            12442.0,
+            506780.0
+          ]
+        },
+        {
+          "item": "6. Industry and Minerals (i to iv)",
+          "values": [
+            21149.2,
+            11300.1,
+            -0.1,
+            11150.1
+          ]
+        },
+        {
+          "item": "i) Village and Small Industries",
+          "values": [
+            11150.0,
+            11300.0,
+            0.0,
+            11150.0
+          ]
+        },
+        {
+          "item": "ii) Iron and Steel Industries",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "iii) Non-Ferrous Mining and Metallurgical Industries",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "iv) Others#",
+          "values": [
+            9999.2,
+            0.0,
+            -0.2,
+            0.0
+          ]
+        },
+        {
+          "item": "7. Transport (i + ii)",
+          "values": [
+            1712996.5,
+            1959241.0,
+            1814143.8,
+            2306554.9
+          ]
+        },
+        {
+          "item": "i) Roads and Bridges",
+          "values": [
+            1614795.1,
+            1788854.9,
+            1702505.3,
+            1845639.5
+          ]
+        },
+        {
+          "item": "ii) Others**",
+          "values": [
+            98201.3,
+            170386.1,
+            111638.5,
+            460915.4
+          ]
+        },
+        {
+          "item": "8. Communications",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "9. Science, Technology and Environment",
+          "values": [
+            null,
+            7000.0,
+            7000.0,
+            5000.0
+          ]
+        },
+        {
+          "item": "10. General Economic Services (i + ii)",
+          "values": [
+            12958.5,
+            13882.8,
+            17682.9,
+            25746.1
+          ]
+        },
+        {
+          "item": "i) Tourism",
+          "values": [
+            8138.8,
+            11382.1,
+            17542.9,
+            23246.0
+          ]
+        },
+        {
+          "item": "ii) Others@@",
+          "values": [
+            4819.6,
+            2500.7,
+            140.0,
+            2500.0
+          ]
+        },
+        {
+          "item": "2. Non-Development (General Services)",
+          "values": [
+            95005.4,
+            154621.2,
+            115447.4,
+            199128.2
+          ]
+        },
+        {
+          "item": "II. Discharge of Internal Debt (1 to 8)",
+          "values": [
+            4164320.1,
+            3850888.7,
+            3848621.2,
+            4451414.3
+          ]
+        },
+        {
+          "item": "1. Market Loans",
+          "values": [
+            3474917.8,
+            3145000.0,
+            3145074.4,
+            3737500.0
+          ]
+        },
+        {
+          "item": "2. Loans from LIC",
+          "values": [
+            5397.9,
+            5247.1,
+            5172.3,
+            4955.9
+          ]
+        },
+        {
+          "item": "3. Loans from National Bank for Agriculture and Rural Development",
+          "values": [
+            269046.3,
+            285781.2,
+            282909.0,
+            303447.6
+          ]
+        },
+        {
+          "item": "4. Loans from SBI and other Banks",
+          "values": [
+            null,
+            616.6,
+            1227.0,
+            8308.0
+          ]
+        },
+        {
+          "item": "5. Loans from National Co-operative Development Corporation",
+          "values": [
+            6072.9,
+            5420.7,
+            5415.4,
+            2940.2
+          ]
+        },
+        {
+          "item": "6. WMA from RBI",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "7. Special Securities issued to NSSF",
+          "values": [
+            180308.1,
+            180308.1,
+            180308.1,
+            165870.7
+          ]
+        },
+        {
+          "item": "8. Others (including 106)",
+          "values": [
+            228577.1,
+            228515.0,
+            228515.0,
+            228392.0
+          ]
+        },
+        {
+          "item": "III. Repayment of Loans to the Centre (1 to 6)",
+          "values": [
+            192158.6,
+            266937.1,
+            220646.0,
+            252543.8
+          ]
+        },
+        {
+          "item": "1. State Plan Schemes",
+          "values": [
+            155972.6,
+            141707.0,
+            135230.1,
+            135802.8
+          ]
+        },
+        {
+          "item": "2. Central Plan Schemes",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "3. Centrally Sponsored Schemes",
+          "values": [
+            105.6,
+            105.6,
+            105.6,
+            105.6
+          ]
+        },
+        {
+          "item": "4. Non-Plan Loans",
+          "values": [
+            435.1,
+            428.7,
+            428.7,
+            425.4
+          ]
+        },
+        {
+          "item": "5. Loans for Special Schemes",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "6. Other Loans for States/Union Territories with legislature schemes",
+          "values": [
+            35645.3,
+            124695.8,
+            84881.6,
+            116209.9
+          ]
+        },
+        {
+          "item": "IV. Loans and Advances by State Governments (1+2)",
+          "values": [
+            884511.1,
+            1653361.3,
+            1206257.5,
+            885825.3
+          ]
+        },
+        {
+          "item": "1. Development Purposes (a + b)",
+          "values": [
+            877364.7,
+            1643228.1,
+            1196599.3,
+            876167.1
+          ]
+        },
+        {
+          "item": "a) Social Services (1 to 7)",
+          "values": [
+            655244.5,
+            1358145.6,
+            1003541.5,
+            615166.9
+          ]
+        },
+        {
+          "item": "1. Education, Sports, Art and Culture",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "2. Medical and Public Health",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "3. Family Welfare",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Water Supply and Sanitation",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "5. Housing",
+          "values": [
+            30.0,
+            2050.0,
+            4919.0,
+            1385.0
+          ]
+        },
+        {
+          "item": "6. Government Servants (Housing)",
+          "values": [
+            27686.5,
+            30295.6,
+            33074.1,
+            33400.0
+          ]
+        },
+        {
+          "item": "7. Others",
+          "values": [
+            627528.0,
+            1325800.0,
+            965548.4,
+            580381.8
+          ]
+        },
+        {
+          "item": "b) Economic Services (1 to 10)",
+          "values": [
+            222120.2,
+            285082.4,
+            193057.7,
+            261000.3
+          ]
+        },
+        {
+          "item": "1. Crop Husbandry",
+          "values": [
+            12500.0,
+            0.0,
+            12000.0,
+            null
+          ]
+        },
+        {
+          "item": "2. Soil and Water Conservation",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "3. Food Storage and Warehousing",
+          "values": [
+            null,
+            0.0,
+            0.0,
+            null
+          ]
+        },
+        {
+          "item": "4. Co-operation",
+          "values": [
+            15561.3,
+            0.0,
+            10970.4,
+            0.0
+          ]
+        },
+        {
+          "item": "5. Major and Medium Irrigation, etc.",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "6. Power Projects",
+          "values": [
+            95522.0,
+            68315.0,
+            20259.0,
+            80000.0
+          ]
+        },
+        {
+          "item": "7. Village and Small Industries",
+          "values": [
+            6896.1,
+            4000.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "item": "8. Other Industries and Minerals",
+          "values": [
+            24154.2,
+            58000.1,
+            41500.1,
+            68000.1
+          ]
+        },
+        {
+          "item": "9. Rural Development",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "10. Others",
+          "values": [
+            67486.6,
+            154767.3,
+            108328.2,
+            113000.1
+          ]
+        },
+        {
+          "item": "2. Non-Development Purposes (a + b)",
+          "values": [
+            7146.4,
+            10133.2,
+            9658.2,
+            9658.2
+          ]
+        },
+        {
+          "item": "a) Government Servants (other than Housing)",
+          "values": [
+            7146.4,
+            10133.2,
+            9658.2,
+            9658.2
+          ]
+        },
+        {
+          "item": "b) Miscellaneous",
+          "values": [
+            null,
+            0.0,
+            0.0,
+            null
+          ]
+        },
+        {
+          "item": "V. Inter-StateSettlement",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "VI. Contingency Fund",
+          "values": [
+            547.0,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "VII. State Provident Funds, etc.(1 + 2)",
+          "values": [
+            798917.9,
+            846056.3,
+            807625.8,
+            880494.7
+          ]
+        },
+        {
+          "item": "1. State Provident Funds",
+          "values": [
+            787598.7,
+            836731.3,
+            795262.2,
+            868182.6
+          ]
+        },
+        {
+          "item": "2. Others",
+          "values": [
+            11319.2,
+            9325.0,
+            12363.7,
+            12312.1
+          ]
+        },
+        {
+          "item": "VIII. Reserve Funds (1 to 4)",
+          "values": [
+            1624867.4,
+            1201962.7,
+            1127862.4,
+            1308635.9
+          ]
+        },
+        {
+          "item": "1. Depreciation/Renewal Reserve Funds",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "2. Sinking Funds",
+          "values": [
+            642286.6,
+            130357.9,
+            39087.6,
+            176332.8
+          ]
+        },
+        {
+          "item": "3. Famine Relief Fund",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Others",
+          "values": [
+            982580.8,
+            1071604.8,
+            1088774.8,
+            1132303.2
+          ]
+        },
+        {
+          "item": "IX. Deposits and Advances (1 to 4)",
+          "values": [
+            12688291.5,
+            7816301.7,
+            9403466.0,
+            10221884.9
+          ]
+        },
+        {
+          "item": "1. Civil Deposits",
+          "values": [
+            10986618.4,
+            5341219.4,
+            6630272.7,
+            8485481.6
+          ]
+        },
+        {
+          "item": "2. Deposits of Local Funds",
+          "values": [
+            207607.4,
+            192776.9,
+            1254.8,
+            1254.7
+          ]
+        },
+        {
+          "item": "3. Civil Advances",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Others",
+          "values": [
+            1494065.7,
+            2282305.4,
+            2771938.5,
+            1735148.5
+          ]
+        },
+        {
+          "item": "X. Suspense and Miscellaneous (1 to 4)",
+          "values": [
+            69962408.7,
+            9045764.8,
+            29000601.4,
+            25105586.2
+          ]
+        },
+        {
+          "item": "1. Suspense",
+          "values": [
+            6663006.7,
+            -6014236.0,
+            7585586.2,
+            7585586.2
+          ]
+        },
+        {
+          "item": "2. Cash Balance Investment Accounts",
+          "values": [
+            29381576.5,
+            15060000.0,
+            21415000.1,
+            17520000.0
+          ]
+        },
+        {
+          "item": "3. Deposits with RBI",
+          "values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "item": "4. Others",
+          "values": [
+            33917825.5,
+            0.8,
+            15.2,
+            0.1
+          ]
+        },
+        {
+          "item": "XI. Appropriation to Contingency Fund",
+          "values": [
+            null,
+            null,
+            35000.0,
+            null
+          ]
+        },
+        {
+          "item": "XII. Remittances",
+          "values": [
+            491.1,
+            6.7,
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "item": "A. Surplus (+)/Deficit (-) on Revenue Account",
+          "values": [
+            -4512110.8,
+            -4927873.4,
+            -4646750.1,
+            -4163493.8
+          ]
+        },
+        {
+          "item": "B. Surplus (+)/Deficit(-) on Capital Account",
+          "values": [
+            4104973.6,
+            4917733.1,
+            4228268.5,
+            3917198.3
+          ]
+        },
+        {
+          "item": "C. Overall Surplus (+)/Deficit (-) (A+B)",
+          "values": [
+            -407137.2,
+            -10140.3,
+            -418481.6,
+            -246295.5
+          ]
+        },
+        {
+          "item": "D. Financing of Surplus (+)/Deficit (-) (C = i to iii)",
+          "values": [
+            -407137.2,
+            -10140.3,
+            -418481.6,
+            -246295.5
+          ]
+        },
+        {
+          "item": "i. Increase (+)/Decrease (-) in Cash Balances",
+          "values": [
+            -5084.6,
+            -114.4,
+            10679.8,
+            2435.0
+          ]
+        },
+        {
+          "item": "a) Opening Balance",
+          "values": [
+            -4237.2,
+            6474.7,
+            -9321.8,
+            1358.0
+          ]
+        },
+        {
+          "item": "b) Closing Balance",
+          "values": [
+            -9321.8,
+            6360.3,
+            1358.0,
+            3793.0
+          ]
+        },
+        {
+          "item": "ii. Withdrawals from (-)/Additions to (+) Cash Balance Investment Account (net)",
+          "values": [
+            -402052.6,
+            -10025.9,
+            -429161.4,
+            -248730.5
+          ]
+        },
+        {
+          "item": "iii. Increase (-)/Decrease (+) in Ways and Means Advances and Overdrafts from RBI (net)",
+          "values": [
+            null,
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ]
     }

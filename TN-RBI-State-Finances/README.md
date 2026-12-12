@@ -15,6 +15,10 @@ year. The script only converts them; it makes no network requests.
 | `manifests/statements.json` | Tamil Nadu and all-states values from every statement in the newest edition. |
 | `tn_rbi_state_finances.py` | The converter. |
 
+`statements.json` also holds `appendices`: Tamil Nadu's line-by-line budget from the state-wise
+appendix files (`NAPPENDIX*.XLSX`): I revenue receipts, II revenue spending, III capital
+receipts, IV capital spending, in ₹ lakh. They are optional; without them the list is empty.
+
 Each value in `statements.json` has its column path, for example
 `["2024-25 (Revised Estimates)", "Gross"]`, and the statement's unit (`₹ Crore` or `Per cent`).
 Years are marked Accounts (final), RE (revised estimates) or BE (budget estimates).
@@ -22,8 +26,8 @@ Years are marked Accounts (final), RE (revised estimates) or BE (budget estimate
 ## Each year (RBI usually publishes between December and February)
 
 1. Open the publication page linked above; it shows the newest edition.
-2. Download the Excel (XLSX) file of every **Statement** (1 to 37). Appendix tables are optional
-   and not read yet.
+2. Download the Excel (XLSX) file of every **Statement** (1 to 37), and the first block of
+   state-wise appendix files ("States: ..."; the one with Tamil Nadu is enough).
 3. Save them unrenamed in `raw/<YYYY-MM>/`, using the release month, e.g. `raw/2027-01/`.
    Check one opens in Excel: a web page instead means the download failed.
 4. Run `python TN-RBI-State-Finances/tn_rbi_state_finances.py` (`scripts/sync-all.ps1` also runs it).

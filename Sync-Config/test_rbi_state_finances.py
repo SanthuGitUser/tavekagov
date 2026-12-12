@@ -104,3 +104,31 @@ def test_main_writes_manifest(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -
     assert manifest["statement_count"] == 1
     assert manifest["statements"][0]["statement"] == 13
     assert recorded == {"edition": "2026-01", "values": manifest["row_count"]}
+
+
+def test_reads_tamil_nadu_column_from_state_wise_appendix(tmp_path: Path) -> None:
+    years = ["2023-24 (Accounts)", "2024-25 (Budget Estimates)", "2024-25 (Revised Estimates)", "2025-26 (Budget Estimates)"]
+    rows = [
+        ["Appendix I : Revenue Receipts of States and Union Territories with Legislature (Contd.)"],
+        ["(₹ Lakh)"],
+        ["Item", "SIKKIM", None, None, None, "TAMIL NADU", None, None, None],
+        [None, *years, *years],
+        ["1", "2", "3", "4", "5", "2", "3", "4", "5"],
+        ["TOTAL REVENUE (I+II)", "1", "2", "3", "4", "2,64,59,665.9", "1", "2", "3,31,56,875.6"],
+        ["ii) Taxes on Professions, Trades,"],
+        ["i) Land Revenue", "1", "1", "1", "1", "25628.5", "-", "31910.8", "23513"],
+    ]
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    for row in rows:
+        ws.append([None, *row])
+    wb.save(tmp_path / "1APPENDIX23012026_X.XLSX")
+    [appendix] = rbi.parse_appendix_files(tmp_path)
+    assert appendix["appendix"] == "I"
+    assert appendix["title"] == "Revenue Receipts of States and Union Territories with Legislature"
+    assert appendix["unit"] == "₹ Lakh"
+    assert appendix["years"] == years
+    assert appendix["lines"] == [
+        {"item": "TOTAL REVENUE (I+II)", "values": [26459665.9, 1.0, 2.0, 33156875.6]},
+        {"item": "i) Land Revenue", "values": [25628.5, None, 31910.8, 23513.0]},
+    ]

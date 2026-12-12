@@ -76,6 +76,10 @@ export type TnStats = {
     ratios: { label: string; tn: number | null; all: number | null }[];
     education: Point[];
     health: Point[];
+    /** Tamil Nadu budget lines from the RBI appendices, ₹ crore, for `breakdownYear`. */
+    breakdownYear: string;
+    revenueSources: Bar[];
+    spendingHeads: Bar[];
   } | null;
 };
 
@@ -604,6 +608,44 @@ function summarizeEnergy(rows: Row[]): TnStats["energy"] {
 
 type RbiRow = { state: string; column: string[]; value: number };
 type RbiStatement = { statement: number; rows: RbiRow[] };
+type RbiAppendix = {
+  appendix: string;
+  years: string[];
+  lines: { item: string; values: (number | null)[] }[];
+};
+
+/**
+ * Bars from one appendix for its last year (the budget estimate), ₹ lakh -> ₹ crore.
+ * `parts` map a label to the item texts its lines start with (added up).
+ * Whatever `total` has beyond the listed parts becomes `otherLabel`.
+ */
+function appendixBars(
+  appendix: RbiAppendix | undefined,
+  total: string,
+  parts: [string, string[]][],
+  otherLabel: string,
+): { year: string; bars: Bar[] } {
+  if (!appendix) return { year: "", bars: [] };
+  const last = appendix.years.length - 1;
+  const value = (prefix: string) =>
+    appendix.lines.find((l) => l.item.startsWith(prefix))?.values[last] ?? null;
+  const bars = parts
+    .map(([label, prefixes]) => ({
+      label,
+      value: prefixes.reduce((sum, p) => sum + (value(p) ?? 0), 0) / 100,
+    }))
+    .filter((b) => b.value > 0);
+  const all = (value(total) ?? 0) / 100;
+  const other = all - bars.reduce((sum, b) => sum + b.value, 0);
+  bars.sort((a, b) => b.value - a.value);
+  // The remainder goes last, whatever its size.
+  if (other >= 1) bars.push({ label: otherLabel, value: other });
+  return {
+    year: appendix.years[last] ?? "",
+    bars: bars.map((b) => ({ ...b, value: Math.round(b.value) })),
+  };
+}
+
 const TN = "Tamil Nadu";
 const ALL_STATES = "All States and UTs";
 
@@ -642,8 +684,51 @@ function rbiValue(
 
 function summarizeFinance(
   statements: RbiStatement[],
+  appendices: RbiAppendix[],
   edition: string,
 ): NonNullable<TnStats["finance"]> {
+  const revenue = appendixBars(
+    appendices.find((a) => a.appendix === "I"),
+    "TOTAL REVENUE",
+    [
+      ["State GST", ["vii) State Goods and Services Tax"]],
+      ["Sales tax / VAT (fuel and liquor)", ["i) Sales Tax"]],
+      ["Stamps and registration", ["ii) Stamps and Registration Fees"]],
+      ["State excise duty", ["ii) State Excise"]],
+      ["Vehicle tax", ["iii) Taxes on Vehicles"]],
+      ["Electricity duty", ["v) Taxes and Duties on Electricity"]],
+      ["Share of central taxes", ["B. Share in Central Taxes"]],
+      ["Grants from the centre", ["D. Grants from the Centre"]],
+      ["Own non-tax revenue", ["C. Own Non-Tax Revenue"]],
+    ],
+    "Other taxes",
+  );
+  const spendingHeads = appendixBars(
+    appendices.find((a) => a.appendix === "II"),
+    "TOTAL EXPENDITURE",
+    [
+      ["Education", ["1. Education, Sports, Art and Culture"]],
+      ["Interest on debt", ["2. Interest Payments"]],
+      ["Pensions", ["E. Pensions"]],
+      ["Social security and welfare", ["9. Social Security and Welfare"]],
+      ["Local bodies and panchayats", ["III. Grants-in-Aid and Contributions"]],
+      ["Agriculture", ["1. Agriculture and Allied Activities"]],
+      [
+        "Health and family welfare",
+        ["2. Medical and Public Health", "3. Family Welfare"],
+      ],
+      ["Police", ["iii) Police"]],
+      ["Energy", ["5. Energy"]],
+      ["Food supplies (civil supplies)", ["iii) Civil Supplies"]],
+      ["Rural development", ["2. Rural Development"]],
+      ["Nutrition", ["10. Nutrition"]],
+      [
+        "SC, ST and backward classes welfare",
+        ["7. Welfare of Scheduled Castes"],
+      ],
+    ],
+    "Everything else",
+  );
   // Statement 2's three year groups: "2023-24 (Accounts)", "2024-25 (Revised Estimates)", "2025-26 (Budget Estimates)".
   const budgetYears = [
     ...new Set(
@@ -716,6 +801,9 @@ function summarizeFinance(
     ],
     education: rbiSeries(statements, 26),
     health: rbiSeries(statements, 27),
+    breakdownYear: revenue.year || spendingHeads.year,
+    revenueSources: revenue.bars,
+    spendingHeads: spendingHeads.bars,
   };
 }
 
@@ -734,8 +822,13 @@ function readFinance(
   const payload = JSON.parse(readFileSync(file, "utf-8")) as {
     edition?: string;
     statements?: RbiStatement[];
+    appendices?: RbiAppendix[];
   };
-  return summarizeFinance(payload.statements ?? [], payload.edition ?? "");
+  return summarizeFinance(
+    payload.statements ?? [],
+    payload.appendices ?? [],
+    payload.edition ?? "",
+  );
 }
 
 export function buildTnStats(

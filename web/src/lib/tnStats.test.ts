@@ -58,3 +58,16 @@ describe("virtual:tn-stats, RBI state finances", () => {
     expect(finance.education.at(-1)!.values.all!).toBeGreaterThan(5);
   });
 });
+
+describe("virtual:tn-stats, RBI appendix breakdowns", () => {
+  it("adds up to the budget's revenue receipts and revenue spending", () => {
+    const finance = stats.finance!;
+    const sum = (bars: { value: number }[]) => bars.reduce((a, b) => a + b.value, 0);
+    const budget = (label: string) => finance.budget.find((b) => b.label === label)!.values.at(-1)!;
+    expect(finance.revenueSources.length).toBeGreaterThan(5);
+    // rounding each bar to whole crore leaves a few crore of difference at most
+    expect(Math.abs(sum(finance.revenueSources) - budget("Revenue receipts"))).toBeLessThan(20);
+    expect(Math.abs(sum(finance.spendingHeads) - budget("Revenue expenditure"))).toBeLessThan(20);
+    expect(finance.spendingHeads.at(-1)!.label).toBe("Everything else");
+  });
+});
