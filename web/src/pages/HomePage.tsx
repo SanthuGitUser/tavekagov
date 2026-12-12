@@ -218,7 +218,9 @@ function LatestList({ items, tone, withImages }: { items: Item[]; tone: Tone; wi
                 alt=""
                 loading="lazy"
                 decoding="async"
-                className="h-12 w-16 shrink-0 rounded-md bg-muted object-cover"
+                // Hidden on phones: these are full-size photos (up to ~1 MB each) from
+                // tn.gov.in, and lazy images that are not displayed are not downloaded.
+                className="hidden h-12 w-16 shrink-0 rounded-md bg-muted object-cover sm:block"
               />
             ) : null}
             <div className="min-w-0 flex-1">
