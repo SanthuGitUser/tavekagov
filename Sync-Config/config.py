@@ -19,6 +19,7 @@ _DEFAULT_TVA_MAGAZINE_SOURCE_URL = (
 _DEFAULT_TN_IAS_TRANSFERS_POSTINGS_SOURCE_URL = (
     "https://tnsectdemo.tn.gov.in/ias/transferandpostings.php"
 )
+_DEFAULT_MOSPI_API_BASE_URL = "https://api.mospi.gov.in/api"
 _DEFAULT_TN_GO_START_DATE = "10-05-2026"
 _DEFAULT_TN_DVAC_PRESS_RELEASE_START_DATE = "01-05-2026"
 
@@ -134,3 +135,7 @@ def get_newsdata_api_key() -> str:
             "from https://newsdata.io/register"
         )
     return key
+
+
+def get_mospi_api_base_url() -> str:
+    return (os.getenv("MOSPI_API_BASE_URL") or _DEFAULT_MOSPI_API_BASE_URL).strip().rstrip("/")

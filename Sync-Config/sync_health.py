@@ -25,6 +25,7 @@ from sync_state import (
     JOB_GOVT_SCHEMES,
     JOB_IAS_TRANSFERS_POSTINGS,
     JOB_MINISTERS,
+    JOB_MOSPI_STATS,
     JOB_NEWS,
     JOB_TVA_MAGAZINE,
     find_latest_iso_json_date,
@@ -37,6 +38,9 @@ from sync_state import (
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 # Feeds that publish irregularly (weeks can pass with nothing new).
 _IRREGULAR_FEED_STALE_DAYS = 14
+# Monthly feeds: synced every 28 days, so allow a missed month before calling them stale.
+_MONTHLY_FEED_STALE_DAYS = 45
+_MOSPI_DATASETS = ("nas", "cpi", "asi", "plfs")
 _ISO_JSON_RE = __import__("re").compile(r"(?P<y>\d{4})-(?P<m>\d{2})-(?P<d>\d{2})\.json$")
 
 
@@ -154,6 +158,18 @@ def _merge_job_health(
     elif "warnings" in entry and not warnings:
         entry.pop("warnings", None)
     jobs[job_key] = entry
+
+
+def _last_sync_date(jobs: dict[str, Any], job_key: str) -> date | None:
+    """Date part of a job's last_sync_at, for feeds that have no dated output files."""
+    entry = jobs.get(job_key)
+    raw = entry.get("last_sync_at") if isinstance(entry, dict) else None
+    if not isinstance(raw, str) or len(raw) < 10:
+        return None
+    try:
+        return date.fromisoformat(raw[:10])
+    except ValueError:
+        return None
 
 
 def _checkpoint_date(jobs: dict[str, Any], job_key: str, file_date: date | None) -> date | None:
@@ -290,6 +306,19 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
             _REPO_ROOT / "TN-Govt-Schemes" / "manifests" / "tn_govt_schemes.json",
             "schemes",
         ),
+    )
+
+    mospi_dir = _REPO_ROOT / "TN-MoSPI-Stats" / "manifests"
+    mospi_counts = {
+        name: _count_manifest_items(mospi_dir / f"{name}.json", "rows") for name in _MOSPI_DATASETS
+    }
+    _merge_job_health(
+        jobs,
+        JOB_MOSPI_STATS,
+        item_count=sum(mospi_counts.values()),
+        synced_through=_last_sync_date(jobs, JOB_MOSPI_STATS),
+        warnings=[f"{name}.json has no rows" for name, n in mospi_counts.items() if n == 0] or None,
+        stale_days=max(stale_days, _MONTHLY_FEED_STALE_DAYS),
     )
 
     news_dir = _REPO_ROOT / "TN-News" / "Response-JSON"

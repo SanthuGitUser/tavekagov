@@ -183,6 +183,7 @@ if (!$SkipInstall) {
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-DIPR-Press-Release/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-GOV-Press-Release/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-DVAC-Press-Release/requirements.txt")
+  Pip-Install $pythonExe (Join-Path $repoRoot "TN-MoSPI-Stats/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Finance-Notifications/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Government-Orders/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-IAS_Transfers-Postings/requirements.txt")
@@ -202,6 +203,10 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-DIPR-Press-Release/tn_press_r
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV-Press-Release/tn_gov_press_release_sync.py") $dateOverrideArgs
 
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-DVAC-Press-Release/tn_dvac_press_release_sync.py") $dateOverrideArgs
+
+# MoSPI statistics (state GDP, CPI, industries, labour force) change at most monthly:
+# the script skips itself when the last run was less than 28 days ago.
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-MoSPI-Stats/tn_mospi_stats_sync.py") @()
 
 # Paused sections: these tabs are hidden on the site (web/src/lib/pausedSections.ts),
 # so their data is not refreshed unless -IncludePaused is given. The Dashboard has no

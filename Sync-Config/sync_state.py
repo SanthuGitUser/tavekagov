@@ -40,6 +40,7 @@ JOB_CONSTITUENCIES = "constituencies"
 JOB_NEWS = "news"
 JOB_GOVT_SCHEMES = "govt_schemes"
 JOB_WIKI_DEPARTMENTS_MINISTERS = "wiki_departments_ministers"
+JOB_MOSPI_STATS = "mospi_stats"
 
 _ALL_JOBS = (
     JOB_DIPR_PRESS_RELEASES,
@@ -55,6 +56,7 @@ _ALL_JOBS = (
     JOB_CONSTITUENCIES,
     JOB_NEWS,
     JOB_GOVT_SCHEMES,
+    JOB_MOSPI_STATS,
 )
 
 
