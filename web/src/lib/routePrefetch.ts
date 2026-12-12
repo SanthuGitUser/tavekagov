@@ -42,6 +42,7 @@ const PREFETCHERS: Record<string, Loader[]> = {
   "/districts": [() => import("@/pages/DistrictsPage")],
   "/constituencies": [() => import("@/pages/ConstituenciesPage")],
   "/mla": [() => import("@/pages/MlaPage")],
+  "/stats": [() => import("@/pages/StatsPage")],
   "/election-results": [() => import("@/pages/ElectionResultsPage")],
   "/tvk-manifesto": [() => import("@/pages/TVKManifestoPage")],
 };

@@ -6,6 +6,7 @@ const messages = {
   "nav.publications": "Govt Publications",
   "nav.administration": "Govt Administration",
   "nav.electionResults": "Election Results",
+  "nav.stats": "TN in Numbers",
   "nav.tvkManifesto": "TVK Manifesto",
   "nav.about": "About",
   "nav.search": "Search",

@@ -47,3 +47,9 @@ declare module "virtual:home-summary" {
   const summary: { dipr: FeedSummary; gov: FeedSummary; dvac: FeedSummary };
   export default summary;
 }
+
+// Build-time Tamil Nadu statistics from TN-MoSPI-Stats (see build/tnStatsPlugin.ts).
+declare module "virtual:tn-stats" {
+  const stats: import("../build/tnStatsPlugin").TnStats;
+  export default stats;
+}

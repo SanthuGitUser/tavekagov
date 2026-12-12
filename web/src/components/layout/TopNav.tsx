@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
+  ChartLine,
   CalendarDays,
   FileText,
   Image,
@@ -53,7 +54,7 @@ export type NavPrimaryItem = {
   tone?: NavTone;
 };
 
-type NavTone = "blue" | "emerald" | "amber" | "violet";
+type NavTone = "blue" | "emerald" | "amber" | "violet" | "teal";
 
 /**
  * Per-section colours. Class names are written out in full so Tailwind keeps them.
@@ -92,6 +93,13 @@ const NAV_TONES: Record<
     group: "bg-violet-50 ring-violet-100 dark:bg-violet-950/40 dark:ring-violet-900/60",
     pill: "text-violet-800/70 hover:bg-violet-100 hover:text-violet-900 dark:text-violet-200/70 dark:hover:bg-violet-900/50",
     pillActive: "bg-violet-600 text-white shadow-sm dark:bg-violet-500",
+  },
+  teal: {
+    tab: "text-teal-700/80 hover:text-teal-700 dark:text-teal-300/80 dark:hover:text-teal-200",
+    tabActive: "text-teal-700 after:bg-teal-600 dark:text-teal-200 dark:after:bg-teal-400",
+    group: "bg-teal-50 ring-teal-100 dark:bg-teal-950/40 dark:ring-teal-900/60",
+    pill: "text-teal-800/70 hover:bg-teal-100 hover:text-teal-900 dark:text-teal-200/70 dark:hover:bg-teal-900/50",
+    pillActive: "bg-teal-600 text-white shadow-sm dark:bg-teal-500",
   },
 };
 
@@ -141,6 +149,7 @@ export const primaryNav: NavPrimaryItem[] = [
       },
     ],
   },
+  { id: "stats", label: t("nav.stats"), icon: ChartLine, tone: "teal", to: "/stats" },
   { id: "election-results", label: t("nav.electionResults"), icon: Vote, tone: "violet", to: "/election-results" },
   { id: "tvk-manifesto", label: t("nav.tvkManifesto"), to: "/tvk-manifesto", hidden: true },
 ];

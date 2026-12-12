@@ -82,6 +82,7 @@ const GovtSchemesPage = lazy(() =>
 const TVKManifestoPage = lazy(() =>
   import("@/pages/TVKManifestoPage").then((module) => ({ default: module.TVKManifestoPage })),
 );
+const StatsPage = lazy(() => import("@/pages/StatsPage"));
 const ElectionResultsPage = lazy(() =>
   import("@/pages/ElectionResultsPage").then((module) => ({ default: module.ElectionResultsPage })),
 );
@@ -498,6 +499,16 @@ export default function App() {
             element={
               <LazyRoute>
                 <GovtSchemesPage />
+              </LazyRoute>
+            }
+          />
+        </Route>
+        <Route path="/stats" element={<AppLayout hidePageHeader title="Tamil Nadu in numbers" />}>
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <StatsPage />
               </LazyRoute>
             }
           />
