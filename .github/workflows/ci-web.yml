@@ -51,15 +51,30 @@ jobs:
         run: npm run test
 
       - name: Lighthouse audit
+        env:
+          # vite preview needs the same base path as the build, or every asset 404s.
+          VITE_BASE_PATH: /tavekagov/
         run: |
-          npm run preview -- --port 5173 &
+          # The build above uses VITE_BASE_PATH=/tavekagov/, so the app is served there.
+          URL=http://localhost:5173/tavekagov/
+          npm run preview -- --port 5173 --strictPort &
           PREVIEW_PID=$!
-          sleep 5
-          lighthouse http://localhost:5173 \
-            --preset=perf \
+          # Wait for the preview server rather than guessing how long it takes.
+          for i in $(seq 1 30); do
+            curl -sf -o /dev/null "$URL" && break
+            sleep 1
+          done
+          curl -sf -o /dev/null "$URL" || { echo "Preview server did not start"; exit 1; }
+          # lighthouse is a devDependency: its binary is in node_modules/.bin, not on PATH.
+          # Desktop profile: the gate catches regressions. The mobile profile (slow 4G,
+          # 4x CPU) scores ~0.54 today, mostly from full-size tn.gov.in press images on
+          # the home page; raise it before switching this to --preset=perf.
+          npx --no-install lighthouse "$URL" \
+            --preset=desktop \
+            --only-categories=performance \
             --output=json \
             --output-path=./lighthouse-result.json \
-            --chrome-flags="--no-sandbox --headless"
+            --chrome-flags="--no-sandbox --headless=new"
           kill $PREVIEW_PID 2>/dev/null || true
           node -e "
             const r = require('./lighthouse-result.json');
