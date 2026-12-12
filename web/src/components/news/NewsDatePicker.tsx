@@ -11,7 +11,6 @@ import {
   isSameDay,
   isSameMonth,
   isWithinInterval,
-  parseISO,
   startOfDay,
   startOfMonth,
   startOfWeek,
@@ -28,12 +27,15 @@ import {
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 
+import {
+  formatNewsDateRangeLabel,
+  parseIsoDate,
+  type NewsDateRange,
+} from "@/lib/newsDateRange";
 import { cn } from "@/lib/utils";
 
-export type NewsDateRange = {
-  from: string;
-  to: string;
-};
+export type { NewsDateRange } from "@/lib/newsDateRange";
+
 
 type NewsDatePickerProps = {
   value: NewsDateRange;
@@ -46,10 +48,6 @@ type NewsDatePickerProps = {
 const WEEKDAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"] as const;
 const PANEL_WIDTH = 320;
 const PANEL_GAP = 8;
-
-function parseIsoDate(value: string): Date {
-  return parseISO(value.includes("T") ? value : `${value}T00:00:00`);
-}
 
 function toIsoDate(date: Date): string {
   return format(date, "yyyy-MM-dd");
@@ -109,29 +107,6 @@ function findAdjacentAvailableDate(
 }
 
 type PickerMode = "day" | "range";
-
-function formatRangeLabel(range: NewsDateRange): string {
-  const from = parseIsoDate(range.from);
-  const to = parseIsoDate(range.to);
-  if (range.from === range.to) {
-    return format(from, "MMM d, yyyy");
-  }
-  if (format(from, "yyyy") === format(to, "yyyy")) {
-    if (format(from, "MMM") === format(to, "MMM")) {
-      return `${format(from, "MMM d")} – ${format(to, "d, yyyy")}`;
-    }
-    return `${format(from, "MMM d")} – ${format(to, "MMM d, yyyy")}`;
-  }
-  return `${format(from, "MMM d, yyyy")} – ${format(to, "MMM d, yyyy")}`;
-}
-
-export function formatNewsDateRangeLabel(range: NewsDateRange): string {
-  if (!range.from && !range.to) return "Pick dates";
-  return formatRangeLabel({
-    from: range.from || range.to,
-    to: range.to || range.from,
-  });
-}
 
 function NavButton({
   label,
@@ -536,11 +511,4 @@ export function NewsDatePicker({
       {panel}
     </>
   );
-}
-
-export function isDateInNewsRange(articleDate: string, range: NewsDateRange): boolean {
-  if (!range.from && !range.to) return true;
-  const from = range.from || range.to;
-  const to = range.to || range.from;
-  return articleDate >= from && articleDate <= to;
 }

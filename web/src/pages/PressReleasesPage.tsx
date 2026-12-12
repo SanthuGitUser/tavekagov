@@ -1,10 +1,8 @@
 import { usePressReleaseView } from "@/context/PressReleaseViewContext";
 import { useViewModeFromUrl } from "@/hooks/useViewModeFromUrl";
 import { PressReleaseTimeline } from "@/components/press-releases/PressReleaseTimeline";
-import {
-  PublicationFeedGate,
-  usePublicationFeed,
-} from "@/hooks/usePublicationFeed";
+import { PublicationFeedGate } from "@/components/shared/PublicationFeedGate";
+import { usePublicationFeed } from "@/hooks/usePublicationFeed";
 import { ensurePressReleasePageFeedsLoaded } from "@/lib/publicationFeedsLoader";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";

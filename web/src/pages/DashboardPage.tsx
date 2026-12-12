@@ -1,3 +1,4 @@
+import { useDashboardAsyncCounts } from "@/hooks/useDashboardAsyncCounts";
 import { DashboardKpiGrid } from "@/components/dashboard/DashboardKpiGrid";
 import { DashboardSection } from "@/components/dashboard/DashboardWidgetCard";
 import {
@@ -16,7 +17,6 @@ import {
   NewsHeadlinesWidget,
   TvkManifestoPreviewWidget,
   TvkManifestoSummaryWidget,
-  useDashboardAsyncCounts,
 } from "@/components/dashboard/widgets/ContentDashboardWidgets";
 import {
   Bye2026VsMayComparisonWidget,

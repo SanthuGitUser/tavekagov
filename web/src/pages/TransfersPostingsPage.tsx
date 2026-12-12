@@ -1,11 +1,9 @@
 import { useEffect, useMemo } from "react";
 
-import { isDateInNewsRange } from "@/components/news/NewsDatePicker";
+import { isDateInNewsRange } from "@/lib/newsDateRange";
 import { TransfersPostingsTable } from "@/components/transfers-postings/TransfersPostingsTable";
-import {
-  PublicationFeedGate,
-  usePublicationFeed,
-} from "@/hooks/usePublicationFeed";
+import { PublicationFeedGate } from "@/components/shared/PublicationFeedGate";
+import { usePublicationFeed } from "@/hooks/usePublicationFeed";
 import { useTransfersPostingsSearch } from "@/context/TransfersPostingsSearchContext";
 import { useLatestDateRange } from "@/hooks/useLatestDateRange";
 import { ensureTransfersPostingsPageFeedsLoaded } from "@/lib/publicationFeedsLoader";

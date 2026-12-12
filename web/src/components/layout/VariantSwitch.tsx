@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 
-import { findSectionSwitch, NAV_TONES } from "@/components/layout/TopNav";
+import { findSectionSwitch, NAV_TONES } from "@/lib/navConfig";
 import { segmentedGroupClass, segmentedItemClass } from "@/lib/navStyles";
 import { prefetchRoute } from "@/lib/routePrefetch";
 import { cn } from "@/lib/utils";

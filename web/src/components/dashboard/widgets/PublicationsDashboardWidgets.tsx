@@ -6,7 +6,7 @@ import {
   DashboardListItem,
   DashboardWidgetCard,
 } from "@/components/dashboard/DashboardWidgetCard";
-import { formatPrNumber } from "@/components/shared/VerticalDatePicker";
+import { formatPrNumber } from "@/lib/publicationDates";
 import { Badge } from "@/components/ui/badge";
 import {
   getPressReleaseTrendForDashboard,

@@ -5,18 +5,18 @@ import { ConstituencySearchProvider } from "@/context/ConstituencySearchContext"
 
 import { AppLayout, RootLayout } from "@/components/layout/AppLayout";
 import { SourceLink } from "@/components/shared/SourceLink";
-import { DashboardDateRangeProvider } from "@/context/DashboardDateRangeContext";
+import { DashboardDateRangeProvider } from "@/context/DashboardDateRangeProvider";
 import { GovernmentSearchProvider } from "@/context/GovernmentSearchContext";
 import { DistrictSearchProvider } from "@/context/DistrictSearchContext";
 import { DvacPressReleaseSearchProvider } from "@/context/DvacPressReleaseSearchContext";
 import { GovPressReleaseSearchProvider } from "@/context/GovPressReleaseSearchContext";
 import { GovPressReleaseViewProvider } from "@/context/GovPressReleaseViewContext";
 import { MlaSearchProvider } from "@/context/MlaSearchContext";
-import { GovtSchemesSearchProvider } from "@/context/GovtSchemesSearchContext";
+import { GovtSchemesSearchProvider } from "@/context/GovtSchemesSearchProvider";
 import { GovernmentOrdersSearchProvider } from "@/context/GovernmentOrdersSearchContext";
 import { GovernmentOrdersViewProvider } from "@/context/GovernmentOrdersViewContext";
 import { MagazineSearchProvider } from "@/context/MagazineSearchContext";
-import { NewsSearchProvider } from "@/context/NewsSearchContext";
+import { NewsSearchProvider } from "@/context/NewsSearchProvider";
 import { PressReleaseSearchProvider } from "@/context/PressReleaseSearchContext";
 import { PressReleaseViewProvider } from "@/context/PressReleaseViewContext";
 import { TVKManifestoSearchProvider } from "@/context/TVKManifestoSearchContext";

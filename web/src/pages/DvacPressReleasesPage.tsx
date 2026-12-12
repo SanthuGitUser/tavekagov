@@ -1,8 +1,6 @@
 import { DvacPressReleaseTimeline } from "@/components/dvac-press-releases/DvacPressReleaseTimeline";
-import {
-  PublicationFeedGate,
-  usePublicationFeed,
-} from "@/hooks/usePublicationFeed";
+import { PublicationFeedGate } from "@/components/shared/PublicationFeedGate";
+import { usePublicationFeed } from "@/hooks/usePublicationFeed";
 import { ensureDvacPressReleasePageFeedsLoaded } from "@/lib/publicationFeedsLoader";
 import { tamilNaduDvacPressReleaseFeed } from "@/lib/tamilNaduDvacPressReleaseFeed";
 

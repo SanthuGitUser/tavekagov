@@ -291,7 +291,3 @@ export function DistrictWeatherOverlayDefs({ animate = true }: { animate?: boole
     </>
   );
 }
-
-export function districtWeatherClipPathId(pathId: string): string {
-  return `${pathId}-weather-clip`;
-}

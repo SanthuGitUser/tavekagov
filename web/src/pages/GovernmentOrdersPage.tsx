@@ -1,8 +1,6 @@
 import { GovernmentOrdersTimeline } from "@/components/government-orders/GovernmentOrdersTimeline";
-import {
-  PublicationFeedGate,
-  usePublicationFeed,
-} from "@/hooks/usePublicationFeed";
+import { PublicationFeedGate } from "@/components/shared/PublicationFeedGate";
+import { usePublicationFeed } from "@/hooks/usePublicationFeed";
 import { getDepartmentsByEncoded } from "@/lib/tamilNaduDepartmentsFeed";
 import { getGovernmentOrders } from "@/lib/tamilNaduGovernmentOrdersFeed";
 import { buildMinistersByKey } from "@/lib/tamilNaduMinistersFeed";

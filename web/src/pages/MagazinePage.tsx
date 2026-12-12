@@ -2,10 +2,8 @@ import { format, parseISO } from "date-fns";
 import { FileText } from "lucide-react";
 import { useMemo } from "react";
 
-import {
-  PublicationFeedGate,
-  usePublicationFeed,
-} from "@/hooks/usePublicationFeed";
+import { PublicationFeedGate } from "@/components/shared/PublicationFeedGate";
+import { usePublicationFeed } from "@/hooks/usePublicationFeed";
 import { useMagazineSearch } from "@/context/MagazineSearchContext";
 import { ensureMagazinePageFeedsLoaded } from "@/lib/publicationFeedsLoader";
 import { getMagazines } from "@/lib/tamilNaduMagazineFeed";

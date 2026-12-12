@@ -3,7 +3,7 @@ import { ExternalLink } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
 import { comparePressReleases } from "@/components/press-releases/pressReleaseUtils";
-import { formatPrNumber } from "@/components/shared/VerticalDatePicker";
+import { formatPrNumber } from "@/lib/publicationDates";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {

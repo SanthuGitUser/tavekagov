@@ -6,11 +6,11 @@ import { GovPressReleaseSideFilters } from "@/components/gov-press-releases/GovP
 import {
   formatNewsDateRangeLabel,
   isDateInNewsRange,
-} from "@/components/news/NewsDatePicker";
+} from "@/lib/newsDateRange";
 import {
   formatPrNumber,
   getLatestValidDate,
-} from "@/components/shared/VerticalDatePicker";
+} from "@/lib/publicationDates";
 import { usePressReleaseSearch } from "@/context/PressReleaseSearchContext";
 import { usePressReleaseView } from "@/context/PressReleaseViewContext";
 import { PdfLink, releaseCardClassName } from "@/components/shared/PdfLink";

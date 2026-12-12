@@ -1,10 +1,8 @@
 import { useGovPressReleaseView } from "@/context/GovPressReleaseViewContext";
 import { useViewModeFromUrl } from "@/hooks/useViewModeFromUrl";
 import { GovPressReleaseTimeline } from "@/components/gov-press-releases/GovPressReleaseTimeline";
-import {
-  PublicationFeedGate,
-  usePublicationFeed,
-} from "@/hooks/usePublicationFeed";
+import { PublicationFeedGate } from "@/components/shared/PublicationFeedGate";
+import { usePublicationFeed } from "@/hooks/usePublicationFeed";
 import { ensureGovPressReleasePageFeedsLoaded } from "@/lib/publicationFeedsLoader";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { getGovPressReleases } from "@/lib/tamilNaduGovPressReleaseFeed";

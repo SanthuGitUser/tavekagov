@@ -32,7 +32,6 @@ import {
 import {
   DistrictWeatherOverlay,
   DistrictWeatherOverlayDefs,
-  districtWeatherClipPathId,
 } from "@/components/districts/DistrictWeatherOverlay";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import {
@@ -74,6 +73,10 @@ const SELECTED_STROKE = "#0369a1";
 const BORDER_DEFAULT = "#5b6b7c";
 const LABEL_HOVER = "#0c4a6e";
 
+
+function districtWeatherClipPathId(pathId: string): string {
+  return `${pathId}-weather-clip`;
+}
 export function TamilNaduDistrictMap2D({
   selectedDistrictName,
   activeDistrictNames,

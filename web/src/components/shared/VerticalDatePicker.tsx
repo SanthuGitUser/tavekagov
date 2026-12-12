@@ -1,5 +1,4 @@
 import {
-  endOfDay,
   format,
   getDate,
   getMonth,
@@ -313,20 +312,3 @@ function resolveDay(
   if (candidates.includes(preferredDay)) return preferredDay;
   return candidates.sort((a, b) => b - a)[0];
 }
-
-export function getLatestValidDate(availableDates: string[]): string | null {
-  const today = endOfDay(new Date());
-  const valid = availableDates
-    .map(parseDateValue)
-    .filter((date) => !isAfter(date, today))
-    .sort((a, b) => b.getTime() - a.getTime());
-  return valid.length > 0 ? toIsoDate(valid[0]) : null;
-}
-
-function formatPrNumber(value: string | null): string | null {
-  if (!value) return null;
-  const match = value.match(/(\d+)\s*$/);
-  return match ? match[1] : value;
-}
-
-export { formatPrNumber };

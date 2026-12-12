@@ -5,8 +5,8 @@ import { ImageLightbox } from "@/components/shared/ImageLightbox";
 import {
   formatNewsDateRangeLabel,
   isDateInNewsRange,
-} from "@/components/news/NewsDatePicker";
-import { getLatestValidDate } from "@/components/shared/VerticalDatePicker";
+} from "@/lib/newsDateRange";
+import { getLatestValidDate } from "@/lib/publicationDates";
 import { Badge } from "@/components/ui/badge";
 import { useGovPressReleaseSearch } from "@/context/GovPressReleaseSearchContext";
 import { useGovPressReleaseView } from "@/context/GovPressReleaseViewContext";

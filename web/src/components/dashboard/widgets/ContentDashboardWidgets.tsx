@@ -12,7 +12,6 @@ import { PageLoading } from "@/components/shared/PageLoading";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
-  fetchNewsArticleCountForRange,
   getLatestMagazines,
   getPopularSchemes,
   getRecentSchemes,
@@ -376,34 +375,4 @@ export function TvkManifestoPreviewWidget() {
       )}
     </DashboardWidgetCard>
   );
-}
-
-export function useDashboardAsyncCounts(dateRange: DateRange) {
-  const [newsCount, setNewsCount] = useState<number | null>(null);
-  const [tvkSectionCount, setTvkSectionCount] = useState<number | null>(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    let cancelled = false;
-    setLoading(true);
-
-    Promise.all([
-      fetchNewsArticleCountForRange(dateRange),
-      loadTVKManifestoFeed().then((feed) => feed.sectionCount),
-    ])
-      .then(([news, tvkSections]) => {
-        if (cancelled) return;
-        setNewsCount(news);
-        setTvkSectionCount(tvkSections);
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [dateRange?.from, dateRange?.to]);
-
-  return { newsCount, tvkSectionCount, loading };
 }

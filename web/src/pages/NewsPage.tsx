@@ -9,7 +9,7 @@ import {
   storyMatchesSearch,
 } from "@/components/news/newsGroupUtils";
 import { PageLoading } from "@/components/shared/PageLoading";
-import { getLatestValidDate } from "@/components/shared/VerticalDatePicker";
+import { getLatestValidDate } from "@/lib/publicationDates";
 import { useNewsSearch } from "@/context/NewsSearchContext";
 import { useLatestDateRange } from "@/hooks/useLatestDateRange";
 import {
