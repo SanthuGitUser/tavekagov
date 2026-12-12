@@ -1,0 +1,8240 @@
+{
+  "dataset": "rbi_state_finances",
+  "title": "State Finances: A Study of Budgets (Reserve Bank of India)",
+  "description": "Tamil Nadu and all-states figures from the statements of RBI's annual study of state budgets: deficits, revenue, spending, interest, debt, borrowings, guarantees and transfers from the centre. Years are marked Accounts (final), RE (revised estimates) or BE (budget estimates).",
+  "state": "Tamil Nadu",
+  "edition": "2026-01",
+  "source": "Reserve Bank of India, State Finances: A Study of Budgets",
+  "source_url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State%20Finances%20:%20A%20Study%20of%20Budgets",
+  "converted_at": "2026-12-12T16:48:47+05:30",
+  "statement_count": 35,
+  "row_count": 1042,
+  "statements": [
+    {
+      "statement": 1,
+      "title": "Major Fiscal Indicators",
+      "unit": "Per cent",
+      "sheet": "ST1_1",
+      "period": "",
+      "notes": [
+        "(Contd.)"
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Revenue/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 62.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Revenue/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 64.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Revenue/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 66.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Development Expenditure/ Aggregate Disbursement*",
+            "2023-24 (Accounts)"
+          ],
+          "value": 54.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Development Expenditure/ Aggregate Disbursement*",
+            "2024-25 (RE)"
+          ],
+          "value": 56.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Development Expenditure/ Aggregate Disbursement*",
+            "2025-26 (BE)"
+          ],
+          "value": 55.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Non-Developmental Expenditure/ Aggregate Disbursement*",
+            "2023-24 (Accounts)"
+          ],
+          "value": 28.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Non-Developmental Expenditure/ Aggregate Disbursement*",
+            "2024-25 (RE)"
+          ],
+          "value": 28.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Non-Developmental Expenditure/ Aggregate Disbursement*",
+            "2025-26 (BE)"
+          ],
+          "value": 29.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Interest Payment/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 17.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Interest Payment/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 17.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Interest Payment/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 18.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Revenue/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 56.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Revenue/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 54.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Revenue/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 57.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Development Expenditure/ Aggregate Disbursement*",
+            "2023-24 (Accounts)"
+          ],
+          "value": 61.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Development Expenditure/ Aggregate Disbursement*",
+            "2024-25 (RE)"
+          ],
+          "value": 63.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Development Expenditure/ Aggregate Disbursement*",
+            "2025-26 (BE)"
+          ],
+          "value": 62.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Non-Developmental Expenditure/ Aggregate Disbursement*",
+            "2023-24 (Accounts)"
+          ],
+          "value": 27.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Non-Developmental Expenditure/ Aggregate Disbursement*",
+            "2024-25 (RE)"
+          ],
+          "value": 26.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Non-Developmental Expenditure/ Aggregate Disbursement*",
+            "2025-26 (BE)"
+          ],
+          "value": 26.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Interest Payment/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 12.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Interest Payment/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 11.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Interest Payment/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 12.0
+        }
+      ]
+    },
+    {
+      "statement": 1,
+      "title": "Major Fiscal Indicators (Concld.)",
+      "unit": "Per cent",
+      "sheet": "ST1_2",
+      "period": "",
+      "notes": [
+        "RE : Revised Estimates. BE : Budget Estimates.",
+        "* Development and Non development expenditure as a ratio to aggregate disbursement may not add up to hundred as aggregate disbursement also includes repayments.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Interest Payment/ Revenue Receipts",
+            "2023-24 (Accounts)"
+          ],
+          "value": 20.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Interest Payment/ Revenue Receipts",
+            "2024-25 (RE)"
+          ],
+          "value": 20.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Interest Payment/ Revenue Receipts",
+            "2025-26 (BE)"
+          ],
+          "value": 20.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Committed Expenditure/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 34.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Committed Expenditure/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 34.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Committed Expenditure/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 35.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Pension/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 12.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Pension/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 12.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Pension/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 12.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Transfers/ Aggregate Disbursement",
+            "2023-24 (Accounts)"
+          ],
+          "value": 21.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Transfers/ Aggregate Disbursement",
+            "2024-25 (RE)"
+          ],
+          "value": 19.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Transfers/ Aggregate Disbursement",
+            "2025-26 (BE)"
+          ],
+          "value": 19.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Interest Payment/ Revenue Receipts",
+            "2023-24 (Accounts)"
+          ],
+          "value": 12.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Interest Payment/ Revenue Receipts",
+            "2024-25 (RE)"
+          ],
+          "value": 12.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Interest Payment/ Revenue Receipts",
+            "2025-26 (BE)"
+          ],
+          "value": 12.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Committed Expenditure/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 31.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Committed Expenditure/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 29.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Committed Expenditure/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 30.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Pension/ Revenue Expenditure",
+            "2023-24 (Accounts)"
+          ],
+          "value": 12.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Pension/ Revenue Expenditure",
+            "2024-25 (RE)"
+          ],
+          "value": 11.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Pension/ Revenue Expenditure",
+            "2025-26 (BE)"
+          ],
+          "value": 11.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Transfers/ Aggregate Disbursement",
+            "2023-24 (Accounts)"
+          ],
+          "value": 33.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Transfers/ Aggregate Disbursement",
+            "2024-25 (RE)"
+          ],
+          "value": 34.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Transfers/ Aggregate Disbursement",
+            "2025-26 (BE)"
+          ],
+          "value": 33.8
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "title": "Revenue Deficit/Surplus",
+      "unit": "₹ Crore",
+      "sheet": "ST_2",
+      "period": "",
+      "notes": [
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Receipts"
+          ],
+          "value": 264596.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Expenditure"
+          ],
+          "value": 309717.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Surplus (-)/ Deficit (+)"
+          ],
+          "value": 45121.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Receipts"
+          ],
+          "value": 293906.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Expenditure"
+          ],
+          "value": 340373.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Surplus (-)/ Deficit (+)"
+          ],
+          "value": 46467.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Receipts"
+          ],
+          "value": 331568.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Expenditure"
+          ],
+          "value": 373203.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Surplus (-)/ Deficit (+)"
+          ],
+          "value": 41634.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Receipts"
+          ],
+          "value": 3930240.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Expenditure"
+          ],
+          "value": 4023677.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Surplus (-)/ Deficit (+)"
+          ],
+          "value": 93436.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Receipts"
+          ],
+          "value": 4584018.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Expenditure"
+          ],
+          "value": 4774239.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Surplus (-)/ Deficit (+)"
+          ],
+          "value": 190220.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Receipts"
+          ],
+          "value": 5129619.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Expenditure"
+          ],
+          "value": 5211193.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Surplus (-)/ Deficit (+)"
+          ],
+          "value": 81573.9
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "title": "Decomposition of Gross Fiscal Deficit",
+      "unit": "₹ Crore",
+      "sheet": "ST_4",
+      "period": "",
+      "notes": [
+        "GFD: Gross Fiscal Deficit. ‘-’: Nil/Negligible.",
+        "Note: Negative (-) sign indicates surplus in deficit indicators.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Deficit"
+          ],
+          "value": 45121.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Capital Outlay"
+          ],
+          "value": 40500.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net Lending"
+          ],
+          "value": 4820.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Non-debt Capital Receipts"
+          ],
+          "value": 11.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "GFD"
+          ],
+          "value": 90430.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Deficit"
+          ],
+          "value": 46467.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Capital Outlay"
+          ],
+          "value": 46766.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net Lending"
+          ],
+          "value": 8122.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Non-debt Capital Receipts"
+          ],
+          "value": 8.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "GFD"
+          ],
+          "value": 101347.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Deficit"
+          ],
+          "value": 41634.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Capital Outlay"
+          ],
+          "value": 57231.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net Lending"
+          ],
+          "value": 8102.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Non-debt Capital Receipts"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "GFD"
+          ],
+          "value": 106963.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Revenue Deficit"
+          ],
+          "value": 93436.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Capital Outlay"
+          ],
+          "value": 747305.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net Lending"
+          ],
+          "value": 36687.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Non-debt Capital Receipts"
+          ],
+          "value": 235.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "GFD"
+          ],
+          "value": 877194.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Revenue Deficit"
+          ],
+          "value": 190220.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Capital Outlay"
+          ],
+          "value": 906713.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net Lending"
+          ],
+          "value": 67041.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Non-debt Capital Receipts"
+          ],
+          "value": 2815.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "GFD"
+          ],
+          "value": 1161160.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Revenue Deficit"
+          ],
+          "value": 81573.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Capital Outlay"
+          ],
+          "value": 1056070.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net Lending"
+          ],
+          "value": 62361.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Non-debt Capital Receipts"
+          ],
+          "value": 24931.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "GFD"
+          ],
+          "value": 1175074.7
+        }
+      ]
+    },
+    {
+      "statement": 5,
+      "title": "Financing of Gross Fiscal Deficit - 2023-24 (Accounts)",
+      "unit": "₹ Crore",
+      "sheet": "ST_5",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible.",
+        "Notes: 1. Same as in Appendix Table 9.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 78251.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 13073.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -1803.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 796.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1315.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -344.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -8171.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 5537.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Remittances"
+          ],
+          "value": -5.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Others"
+          ],
+          "value": -2291.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 4071.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 90430.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 741070.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 115034.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -30858.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 16950.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 20618.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": 37401.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": 44999.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 7495.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Remittances"
+          ],
+          "value": 1244.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Others"
+          ],
+          "value": -17821.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": -58941.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 877194.6
+        }
+      ]
+    },
+    {
+      "statement": 6,
+      "title": "Financing of Gross Fiscal Deficit - As per cent of Total - 2023-24 (Accounts)",
+      "unit": "Per cent",
+      "sheet": "ST_6",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible.",
+        "Notes : 1. Same as in Appendix Table 9.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 86.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 14.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -2.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -0.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -9.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 6.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Remittances"
+          ],
+          "value": 0.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Others"
+          ],
+          "value": -2.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 4.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 84.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 13.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -3.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 1.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 2.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": 4.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": 5.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Remittances"
+          ],
+          "value": 0.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Others"
+          ],
+          "value": -2.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": -6.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "statement": 7,
+      "title": "Financing of Gross Fiscal Deficit- 2024-25 (Revised Estimates)",
+      "unit": "₹ Crore",
+      "sheet": "ST_7",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible.",
+        "Notes : 1. Same as in Appendix Table 9.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 92580.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 8518.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -1803.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 652.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1255.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -167.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -1587.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Others"
+          ],
+          "value": -2285.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 4184.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 101347.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 833417.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 170434.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -31426.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 22733.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 19986.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -4081.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": 3209.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 21089.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Remittances"
+          ],
+          "value": 20155.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Others"
+          ],
+          "value": -16189.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 121830.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 1161160.6
+        }
+      ]
+    },
+    {
+      "statement": 8,
+      "title": "Financing of Gross Fiscal Deficit - As per cent of Total - 2024-25 (Revised Estimates)",
+      "unit": "Per cent",
+      "sheet": "ST_8",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible.",
+        "Notes : 1. Same as in Appendix Table 9.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 91.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 8.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -1.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 0.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -0.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -1.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Others"
+          ],
+          "value": -2.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 4.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 71.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 14.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -2.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 2.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -0.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": 0.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 1.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Remittances"
+          ],
+          "value": 1.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Others"
+          ],
+          "value": -1.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 10.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "statement": 9,
+      "title": "Financing of Gross Fiscal Deficit - 2025-26 (Budget Estimates)",
+      "unit": "₹ Crore",
+      "sheet": "ST_9",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible.",
+        "Notes : 1. Same as in Appendix Table 9.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 99125.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 8314.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -1658.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 1503.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1252.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": 247.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -1999.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 0.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Others"
+          ],
+          "value": -2283.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 2463.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 106963.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 896434.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 169366.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -27633.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 25075.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 22923.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -13724.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -11903.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 21160.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Remittances"
+          ],
+          "value": 14414.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Others"
+          ],
+          "value": -18760.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 97723.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 1175074.7
+        }
+      ]
+    },
+    {
+      "statement": 10,
+      "title": "Financing of Gross Fiscal Deficit - As per cent of Total - 2025-26 (Budget Estimates)",
+      "unit": "Per cent",
+      "sheet": "ST_10",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible.",
+        "Notes : 1. Same as in Appendix Table 9.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 92.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 7.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -1.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 1.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 1.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": 0.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -1.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Others"
+          ],
+          "value": -2.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 2.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Market Borrowings"
+          ],
+          "value": 76.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 14.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Special Securities issued to NSSF"
+          ],
+          "value": -2.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC, NABARD, NCDC, SBI and other Banks"
+          ],
+          "value": 2.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Funds, etc."
+          ],
+          "value": 2.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Funds"
+          ],
+          "value": -1.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposits and Advances"
+          ],
+          "value": -1.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Suspense and Miscellaneous"
+          ],
+          "value": 1.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Remittances"
+          ],
+          "value": 1.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Others"
+          ],
+          "value": -1.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Overall Surplus (-)/ Deficit (+)"
+          ],
+          "value": 8.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Gross Fiscal Surplus (-)/ Deficit (+) (Col.2 to 12)"
+          ],
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "statement": 11,
+      "title": "Development Expenditure*",
+      "unit": "₹ Crore",
+      "sheet": "ST_11",
+      "period": "",
+      "notes": [
+        "*: Comprises expenditure on revenue and capital accounts and loans and advances extended by States for development purposes.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)"
+          ],
+          "value": 221142.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)"
+          ],
+          "value": 247963.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)"
+          ],
+          "value": 268972.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.3/Col.2"
+          ],
+          "value": 12.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.3"
+          ],
+          "value": 8.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)"
+          ],
+          "value": 3269418.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)"
+          ],
+          "value": 3994549.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)"
+          ],
+          "value": 4348046.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.3/Col.2"
+          ],
+          "value": 22.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.3"
+          ],
+          "value": 8.8
+        }
+      ]
+    },
+    {
+      "statement": 12,
+      "title": "Non-Development Expenditure*",
+      "unit": "₹ Crore",
+      "sheet": "ST_12",
+      "period": "",
+      "notes": [
+        "*: Comprises expenditure on revenue and capital accounts and loans and advances extended by States for non-development purposes.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)"
+          ],
+          "value": 114357.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)"
+          ],
+          "value": 127136.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)"
+          ],
+          "value": 143468.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.3/Col.2"
+          ],
+          "value": 11.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.3"
+          ],
+          "value": 12.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)"
+          ],
+          "value": 1441816.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)"
+          ],
+          "value": 1637318.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)"
+          ],
+          "value": 1853519.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.3/Col.2"
+          ],
+          "value": 13.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.3"
+          ],
+          "value": 13.2
+        }
+      ]
+    },
+    {
+      "statement": 13,
+      "title": "Interest Payments",
+      "unit": "₹ Crore",
+      "sheet": "ST_13",
+      "period": "",
+      "notes": [
+        "* : Gross Interest Payment minus Interest Receipts.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Gross"
+          ],
+          "value": 53565.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net*"
+          ],
+          "value": 43596.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Gross"
+          ],
+          "value": 60357.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net*"
+          ],
+          "value": 47035.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Gross"
+          ],
+          "value": 69113.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net*"
+          ],
+          "value": 58366.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.2",
+            "Gross"
+          ],
+          "value": 12.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.5/Col.3",
+            "Net"
+          ],
+          "value": 7.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.6/Col.4",
+            "Gross"
+          ],
+          "value": 14.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.7/Col.5",
+            "Net"
+          ],
+          "value": 24.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Gross"
+          ],
+          "value": 507175.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net*"
+          ],
+          "value": 478681.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Gross"
+          ],
+          "value": 561544.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net*"
+          ],
+          "value": 525357.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Gross"
+          ],
+          "value": 624737.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net*"
+          ],
+          "value": 584572.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.2",
+            "Gross"
+          ],
+          "value": 10.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.5/Col.3",
+            "Net"
+          ],
+          "value": 9.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.6/Col.4",
+            "Gross"
+          ],
+          "value": 11.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.7/Col.5",
+            "Net"
+          ],
+          "value": 11.3
+        }
+      ]
+    },
+    {
+      "statement": 14,
+      "title": "Tax Revenue*",
+      "unit": "Per cent",
+      "sheet": "ST_14",
+      "period": "",
+      "notes": [
+        "RE : Revised Estimates. BE : Budget Estimates. ‘-’: Not applicable.",
+        "‘*’ : As a ratio to total (all States and UTs).",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 6.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 7.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 7.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 8.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 8.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 8.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Share in Central Taxes",
+            "2023-24 (Accounts)"
+          ],
+          "value": 4.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Share in Central Taxes",
+            "2024-25 (RE)"
+          ],
+          "value": 4.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Share in Central Taxes",
+            "2025-26 (BE)"
+          ],
+          "value": 4.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Share in Central Taxes",
+            "2023-24 (Accounts)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Share in Central Taxes",
+            "2024-25 (RE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Share in Central Taxes",
+            "2025-26 (BE)"
+          ],
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "statement": 15,
+      "title": "Non-Tax Revenue *",
+      "unit": "Per cent",
+      "sheet": "ST_15",
+      "period": "",
+      "notes": [
+        "RE : Revised Estimates BE : Budget Estimates ‘-’ : Nil/Negligible.",
+        "‘*’ : As a ratio to total (all States and UTs)",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Non-Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 6.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Non-Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 4.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Non-Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 4.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Non-Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 8.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Non-Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 7.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Own Non-Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 6.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Grants",
+            "2023-24 (Accounts)"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Grants",
+            "2024-25 (RE)"
+          ],
+          "value": 3.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Grants",
+            "2025-26 (BE)"
+          ],
+          "value": 3.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Non-Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Non-Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Non-Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Non-Tax Revenue",
+            "2023-24 (Accounts)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Non-Tax Revenue",
+            "2024-25 (RE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Own Non-Tax Revenue",
+            "2025-26 (BE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Grants",
+            "2023-24 (Accounts)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Grants",
+            "2024-25 (RE)"
+          ],
+          "value": 100.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Grants",
+            "2025-26 (BE)"
+          ],
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "statement": 16,
+      "title": "Loans from the Centre",
+      "unit": "₹ Crore",
+      "sheet": "ST_16",
+      "period": "",
+      "notes": [
+        "‘-’ : Nil/Negligible. ‘..’ : Abnormal growth due to low base.",
+        "* : Gross loans from Centre minus repayment of loans to the Centre.",
+        "Source : Budget documents of the State governments. Details in methodology"
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Gross"
+          ],
+          "value": 14994.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net*"
+          ],
+          "value": 13073.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Gross"
+          ],
+          "value": 10724.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net*"
+          ],
+          "value": 8518.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Gross"
+          ],
+          "value": 10839.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net*"
+          ],
+          "value": 8314.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.2",
+            "Gross"
+          ],
+          "value": -28.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.5/Col.3",
+            "Net"
+          ],
+          "value": -34.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.6/Col.4",
+            "Gross"
+          ],
+          "value": 1.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.7/Col.5",
+            "Net"
+          ],
+          "value": -2.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Gross"
+          ],
+          "value": 142517.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net*"
+          ],
+          "value": 115034.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Gross"
+          ],
+          "value": 199609.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net*"
+          ],
+          "value": 170434.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Gross"
+          ],
+          "value": 198144.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net*"
+          ],
+          "value": 169366.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.2",
+            "Gross"
+          ],
+          "value": 40.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.5/Col.3",
+            "Net"
+          ],
+          "value": 48.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.6/Col.4",
+            "Gross"
+          ],
+          "value": -0.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.7/Col.5",
+            "Net"
+          ],
+          "value": -0.6
+        }
+      ]
+    },
+    {
+      "statement": 17,
+      "title": "Devolution and Transfer of Resources from the Centre",
+      "unit": "₹ Crore",
+      "sheet": "ST_17",
+      "period": "",
+      "notes": [
+        "* : Gross devolution and transfers minus repayments of loans to the Centre and interest payments on loans from the Centre.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Gross"
+          ],
+          "value": 86409.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net*"
+          ],
+          "value": 82843.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Gross"
+          ],
+          "value": 83755.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net*"
+          ],
+          "value": 79368.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Gross"
+          ],
+          "value": 92695.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net*"
+          ],
+          "value": 87652.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.2",
+            "Gross"
+          ],
+          "value": -3.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.5/Col.3",
+            "Net"
+          ],
+          "value": -4.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.6/Col.4",
+            "Gross"
+          ],
+          "value": 10.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Variation (Per cent)",
+            "Col.7/Col.5",
+            "Net"
+          ],
+          "value": 10.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Gross"
+          ],
+          "value": 1800210.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24 (Accounts)",
+            "Net*"
+          ],
+          "value": 1757654.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Gross"
+          ],
+          "value": 2176247.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (Revised Estimates)",
+            "Net*"
+          ],
+          "value": 2132089.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Gross"
+          ],
+          "value": 2343667.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (Budget Estimates)",
+            "Net*"
+          ],
+          "value": 2299012.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.4/Col.2",
+            "Gross"
+          ],
+          "value": 20.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.5/Col.3",
+            "Net"
+          ],
+          "value": 21.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.6/Col.4",
+            "Gross"
+          ],
+          "value": 7.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Variation (Per cent)",
+            "Col.7/Col.5",
+            "Net"
+          ],
+          "value": 7.8
+        }
+      ]
+    },
+    {
+      "statement": 18,
+      "title": "Composition of Outstanding Liabilities",
+      "unit": "₹ Crore",
+      "sheet": "ST_18_T1",
+      "period": "As at end-March 2024",
+      "notes": [
+        "SDLs: State Development Loans. ‘-’ : Nil/Negligible. SGSs: State Government Securities.",
+        "Notes: 1. Minus balance is mainly due to accounting for payments without corresponding credits which are under investigation/reconciliation by CAG.",
+        "Loans from LIC (₹591.0 crore), Loans from GIC (₹0.0), Loans from NABARD (₹2,969 crore), Loans from SBI (₹60 crore), Loans from other institutions (₹397 crore), Loans from Banks and FIs (₹4,017)",
+        "Internal debt ₹82,285.5 crore), Loans from the Centre (₹710), Provident Fund (₹27,901 crore), Reserve Fund (₹4,602 crore), Deposits and advances (₹9,693 crore) and total outstanding liabilities",
+        "(₹1,25,216.5 crore). In the previous and this edition, the data in statement 18 include only apportioned portion of their liabilities. Details in methodology.",
+        "Sources: 1. Comptroller and Auditor General of India, Government of India."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "SDLs/ SGSs"
+          ],
+          "value": 596619.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "UDAY"
+          ],
+          "value": 18252.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "NSSF"
+          ],
+          "value": 10562.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC"
+          ],
+          "value": 204.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from GIC"
+          ],
+          "value": 0.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from NABARD"
+          ],
+          "value": 16424.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from SBI and other banks"
+          ],
+          "value": 493.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from NCDC"
+          ],
+          "value": 97.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from other institutions"
+          ],
+          "value": -60.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from banks and FIs"
+          ],
+          "value": 17159.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Internal Debt"
+          ],
+          "value": 642593.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 56991.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Fund"
+          ],
+          "value": 35199.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Fund"
+          ],
+          "value": 9598.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposit and Advances"
+          ],
+          "value": 99004.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Contingency Fund"
+          ],
+          "value": 144.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Outstanding Liabilities"
+          ],
+          "value": 843531.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "SDLs/ SGSs"
+          ],
+          "value": 5519895.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "UDAY"
+          ],
+          "value": 113062.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Compensation and other bonds"
+          ],
+          "value": 13272.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "NSSF"
+          ],
+          "value": 282435.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "WMA from RBI"
+          ],
+          "value": 3506.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC"
+          ],
+          "value": -287.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from GIC"
+          ],
+          "value": 115.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from NABARD"
+          ],
+          "value": 206236.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from SBI and other banks"
+          ],
+          "value": 22790.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from NCDC"
+          ],
+          "value": 5596.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from other institutions"
+          ],
+          "value": 47251.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from banks and FIs"
+          ],
+          "value": 281702.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Internal Debt"
+          ],
+          "value": 6213874.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 623357.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Fund"
+          ],
+          "value": 621447.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Fund"
+          ],
+          "value": 336775.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposit and Advances"
+          ],
+          "value": 661856.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Contingency Fund"
+          ],
+          "value": 8831.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Outstanding Liabilities"
+          ],
+          "value": 8466143.8
+        }
+      ]
+    },
+    {
+      "statement": 18,
+      "title": "Composition of Outstanding Liabilities (Contd.)",
+      "unit": "₹ Crore",
+      "sheet": "ST_18_T2",
+      "period": "As at end-March 2025",
+      "notes": [
+        "SDLs: State Development Loans. ‘-’ : Nil/Negligible.",
+        "Notes: 1. Minus balance is mainly due to accounting for payments without corresponding credits which are under investigation/reconciliation by CAG.",
+        "(₹590.0), Loans from LIC (₹488.0 crore), Loans from GIC (₹0.0), Loans from NABARD (₹3,328 crore), Loans from SBI (₹60 crore), Loans from other institutions (₹371 crore), Loans from Banks and",
+        "FIs (₹4,247) Internal debt (₹93,672.76 crore), Loans from the Centre (₹589), Provident Fund (₹27,830 crore), Reserve Fund (₹5,391 crore), Deposits and advances (₹9,576 crore) and total outstanding",
+        "liabilities (₹1,37,083.76 crore). In the previous and this edition, the data in statement 18 include only apportioned portion of their liabilities. Details in methodology.",
+        "Sources: 1. Comptroller and Auditor General of India, Government of India."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "SDLs/SGSs"
+          ],
+          "value": 688794.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "UDAY"
+          ],
+          "value": 15970.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Compensation and other bonds"
+          ],
+          "value": 0.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "NSSF"
+          ],
+          "value": 8759.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "WMA from RBI"
+          ],
+          "value": 0.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC"
+          ],
+          "value": 153.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from GIC"
+          ],
+          "value": 0.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from NABARD"
+          ],
+          "value": 16955.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans fromSBI and other banks"
+          ],
+          "value": 721.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from NCDC"
+          ],
+          "value": 43.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from other institutions"
+          ],
+          "value": -2345.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from banks and FIs"
+          ],
+          "value": 15527.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Internal Debt"
+          ],
+          "value": 729052.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 65509.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Fund"
+          ],
+          "value": 36454.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Fund"
+          ],
+          "value": 9430.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Deposit and Advances"
+          ],
+          "value": 97416.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Contingency Fund"
+          ],
+          "value": 494.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Outstanding Liabilities"
+          ],
+          "value": 938358.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "SDLs/SGSs"
+          ],
+          "value": 6297231.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "UDAY"
+          ],
+          "value": 91474.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Compensation and other bonds"
+          ],
+          "value": 10868.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "NSSF"
+          ],
+          "value": 251009.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "WMA from RBI"
+          ],
+          "value": 4745.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC"
+          ],
+          "value": -613.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from GIC"
+          ],
+          "value": 115.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from NABARD"
+          ],
+          "value": 232390.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans fromSBI and other banks"
+          ],
+          "value": 21335.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from NCDC"
+          ],
+          "value": 3956.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from other institutions"
+          ],
+          "value": 30828.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from banks and FIs"
+          ],
+          "value": 288013.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Internal Debt"
+          ],
+          "value": 6943341.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 793791.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Fund"
+          ],
+          "value": 641433.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Fund"
+          ],
+          "value": 332694.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Deposit and Advances"
+          ],
+          "value": 665066.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Contingency Fund"
+          ],
+          "value": 9915.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Outstanding Liabilities"
+          ],
+          "value": 9386243.6
+        }
+      ]
+    },
+    {
+      "statement": 18,
+      "title": "Composition of Outstanding Liabilities (Concld.)",
+      "unit": "₹ Crore",
+      "sheet": "ST_18_T3",
+      "period": "As at end-March 2026",
+      "notes": [
+        "SDLs: State Development Loans. ‘-’ : Nil/Negligible.",
+        "Notes: 1. Minus balance is mainly due to accounting for payments without corresponding credits which are under investigation/reconciliation by CAG.",
+        "(₹0.0), Loans from LIC (₹386.06 crore), Loans from GIC (₹0.0), Loans from NABARD (₹4,372.99 crore), Loans from SBI (₹260 crore), Loans from other institutions (₹346 crore), Loans from Banks and",
+        "FIs (₹5,365 crore), Internal debt (₹1,03,680.58 crore), Loans from the Centre (₹486.01), Provident Fund (₹27,860 crore), Reserve Fund (₹5,418 crore), Deposits and advances (₹9,576 crore) and total",
+        "outstanding liabilities (₹1,47,045.59 crore). In the previous and this edition, the data in statement 18 include only apportioned portion of their liabilities. Details in methodology.",
+        "Sources: 1. Comptroller and Auditor General of India, Government of India."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "SDLs/SGSs"
+          ],
+          "value": 787919.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "UDAY"
+          ],
+          "value": 15970.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Compensation and other bonds"
+          ],
+          "value": 0.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "NSSF"
+          ],
+          "value": 7101.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "WMA from RBI"
+          ],
+          "value": 0.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from LIC"
+          ],
+          "value": 103.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from GIC"
+          ],
+          "value": 0.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from NABARD"
+          ],
+          "value": 17920.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans fromSBI and other banks"
+          ],
+          "value": 1338.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from NCDC"
+          ],
+          "value": 14.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from other institutions"
+          ],
+          "value": -4629.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from banks and FIs"
+          ],
+          "value": 14747.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Internal Debt"
+          ],
+          "value": 825737.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 73823.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Provident Fund"
+          ],
+          "value": 37706.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Reserve Fund"
+          ],
+          "value": 9678.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Depositand Advances"
+          ],
+          "value": 95416.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Contingency Fund"
+          ],
+          "value": 494.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Outstanding Liabilities"
+          ],
+          "value": 1042858.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "SDLs/SGSs"
+          ],
+          "value": 7193665.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "UDAY"
+          ],
+          "value": 91474.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Compensation and other bonds"
+          ],
+          "value": 10868.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "NSSF"
+          ],
+          "value": 223376.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "WMA from RBI"
+          ],
+          "value": 4645.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from LIC"
+          ],
+          "value": -859.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from GIC"
+          ],
+          "value": 115.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from NABARD"
+          ],
+          "value": 259034.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans fromSBI and other banks"
+          ],
+          "value": 20341.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from NCDC"
+          ],
+          "value": 3628.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from other institutions"
+          ],
+          "value": 12018.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from banks and FIs"
+          ],
+          "value": 294278.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Internal Debt"
+          ],
+          "value": 7818308.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Loans from Centre"
+          ],
+          "value": 963158.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Provident Fund"
+          ],
+          "value": 664356.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Reserve Fund"
+          ],
+          "value": 318969.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Depositand Advances"
+          ],
+          "value": 653162.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Contingency Fund"
+          ],
+          "value": 9965.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Outstanding Liabilities"
+          ],
+          "value": 10427920.8
+        }
+      ]
+    },
+    {
+      "statement": 19,
+      "title": "Total Outstanding Liabilities of State Governments",
+      "unit": "₹ Crore",
+      "sheet": "ST_19",
+      "period": "As at end-March",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not available/Not applicable.",
+        "Notes: 1. See ‘Explanatory notes on Data Sources and Methodology’.",
+        "Source: Same as in Statement 18."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008"
+          ],
+          "value": 73886.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009"
+          ],
+          "value": 86153.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010"
+          ],
+          "value": 101708.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011"
+          ],
+          "value": 114467.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012"
+          ],
+          "value": 130627.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013"
+          ],
+          "value": 152805.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014"
+          ],
+          "value": 179567.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015"
+          ],
+          "value": 185610.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016"
+          ],
+          "value": 228516.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017"
+          ],
+          "value": 283620.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018"
+          ],
+          "value": 326636.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019"
+          ],
+          "value": 401503.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020"
+          ],
+          "value": 462201.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021"
+          ],
+          "value": 568892.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022"
+          ],
+          "value": 667974.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023"
+          ],
+          "value": 758931.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024"
+          ],
+          "value": 843531.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025 (RE)"
+          ],
+          "value": 938358.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2026 (BE)"
+          ],
+          "value": 1042858.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008"
+          ],
+          "value": 1356564.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009"
+          ],
+          "value": 1498901.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010"
+          ],
+          "value": 1679131.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011"
+          ],
+          "value": 1863730.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012"
+          ],
+          "value": 2028965.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013"
+          ],
+          "value": 2244659.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014"
+          ],
+          "value": 2510427.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015"
+          ],
+          "value": 2743270.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016"
+          ],
+          "value": 3259229.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017"
+          ],
+          "value": 3858559.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018"
+          ],
+          "value": 4292495.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019"
+          ],
+          "value": 4786769.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020"
+          ],
+          "value": 5350716.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021"
+          ],
+          "value": 6155000.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022"
+          ],
+          "value": 6876178.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023"
+          ],
+          "value": 7592686.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024"
+          ],
+          "value": 8466143.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025 (RE)"
+          ],
+          "value": 9386243.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2026 (BE)"
+          ],
+          "value": 10427920.8
+        }
+      ]
+    },
+    {
+      "statement": 20,
+      "title": "Total Outstanding Liabilities - As per cent of GSDP",
+      "unit": "Per cent",
+      "sheet": "ST_20",
+      "period": "As at end-March",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not available/Not applicable.",
+        "#: Data for all States/UTs are as per cent of GDP.",
+        "Notes: 1. See ‘Explanatory notes on Data Sources and Methodology’.",
+        "Source: Same as in Statement 18."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008"
+          ],
+          "value": 21.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009"
+          ],
+          "value": 21.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010"
+          ],
+          "value": 21.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011"
+          ],
+          "value": 19.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012"
+          ],
+          "value": 17.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013"
+          ],
+          "value": 17.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014"
+          ],
+          "value": 18.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015"
+          ],
+          "value": 17.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016"
+          ],
+          "value": 19.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017"
+          ],
+          "value": 21.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018"
+          ],
+          "value": 22.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019"
+          ],
+          "value": 24.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020"
+          ],
+          "value": 26.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021"
+          ],
+          "value": 31.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022"
+          ],
+          "value": 32.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023"
+          ],
+          "value": 31.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024"
+          ],
+          "value": 31.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025 (RE)"
+          ],
+          "value": 30.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2026 (BE)"
+          ],
+          "value": 29.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008"
+          ],
+          "value": 26.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009"
+          ],
+          "value": 26.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010"
+          ],
+          "value": 25.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011"
+          ],
+          "value": 23.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012"
+          ],
+          "value": 22.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013"
+          ],
+          "value": 22.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014"
+          ],
+          "value": 22.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015"
+          ],
+          "value": 21.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016"
+          ],
+          "value": 23.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017"
+          ],
+          "value": 25.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018"
+          ],
+          "value": 25.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019"
+          ],
+          "value": 25.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020"
+          ],
+          "value": 26.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021"
+          ],
+          "value": 31.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022"
+          ],
+          "value": 29.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023"
+          ],
+          "value": 28.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024"
+          ],
+          "value": 28.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025 (RE)"
+          ],
+          "value": 28.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2026 (BE)"
+          ],
+          "value": 29.2
+        }
+      ]
+    },
+    {
+      "statement": 21,
+      "title": "Market Borrowings of State Governments",
+      "unit": "₹ Crore",
+      "sheet": "ST_21",
+      "period": "",
+      "notes": [
+        "*: Data pertain to April 01, 2025 - December 16, 2025.",
+        "Source: Reserve Bank records."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "Gross Amount Raised"
+          ],
+          "value": 113000.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "Repayments"
+          ],
+          "value": 37030.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25",
+            "Gross Amount Raised"
+          ],
+          "value": 123625.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25",
+            "Repayments"
+          ],
+          "value": 33731.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26*",
+            "Gross Amount Raised"
+          ],
+          "value": 84300.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26*",
+            "Repayments"
+          ],
+          "value": 28500.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "Gross Amount Raised"
+          ],
+          "value": 1007058.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "Repayments"
+          ],
+          "value": 289918.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25",
+            "Gross Amount Raised"
+          ],
+          "value": 1073310.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25",
+            "Repayments"
+          ],
+          "value": 319965.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26*",
+            "Gross Amount Raised"
+          ],
+          "value": 684183.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26*",
+            "Repayments"
+          ],
+          "value": 233784.8
+        }
+      ]
+    },
+    {
+      "statement": 23,
+      "title": "Maturity Profile of Outstanding State Government Securities",
+      "unit": "₹ Crore",
+      "sheet": "ST_23",
+      "period": "Outstanding as on March 31, 2025",
+      "notes": [
+        "-’: Nil/Negligible",
+        "Note: Compensation Bonds, Loans not bearing interest and Special Bonds (excluding UDAY) are not included.",
+        "Source: Reserve Bank records."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-2026"
+          ],
+          "value": 39656.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2026-2027"
+          ],
+          "value": 43491.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2027-2028"
+          ],
+          "value": 47916.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2028-2029"
+          ],
+          "value": 50187.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2029-2030"
+          ],
+          "value": 48931.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2030-2031"
+          ],
+          "value": 60258.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2031-2032"
+          ],
+          "value": 46381.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2032-2033"
+          ],
+          "value": 41525.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2033-2034"
+          ],
+          "value": 50000.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2034-2035"
+          ],
+          "value": 40500.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2035-2036"
+          ],
+          "value": 6000.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2036-2037"
+          ],
+          "value": 1000.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2037-2038"
+          ],
+          "value": 8075.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2038-2039"
+          ],
+          "value": 2750.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2039-2040"
+          ],
+          "value": 8415.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2040-2064"
+          ],
+          "value": 209675.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "TOTAL"
+          ],
+          "value": 704764.2
+        }
+      ]
+    },
+    {
+      "statement": 24,
+      "title": "Maturity Profile of Outstanding State Government Securities - As per cent of Total",
+      "unit": "Per cent",
+      "sheet": "ST_24",
+      "period": "Outstanding as on March 31, 2025",
+      "notes": [
+        "-’: Nil/Negligible.",
+        "Note: Compensation Bonds, Loans not bearing interest and Special Bonds (excluding UDAY) are not included.",
+        "Source: Reserve Bank records."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-2026"
+          ],
+          "value": 5.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2026-2027"
+          ],
+          "value": 6.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2027-2028"
+          ],
+          "value": 6.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2028-2029"
+          ],
+          "value": 7.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2029-2030"
+          ],
+          "value": 6.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2030-2031"
+          ],
+          "value": 8.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2031-2032"
+          ],
+          "value": 6.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2032-2033"
+          ],
+          "value": 5.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2033-2034"
+          ],
+          "value": 7.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2034-2035"
+          ],
+          "value": 5.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2035-2036"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2036-2037"
+          ],
+          "value": 0.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2037-2038"
+          ],
+          "value": 1.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2038-2039"
+          ],
+          "value": 0.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2039-2040"
+          ],
+          "value": 1.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2040-2064"
+          ],
+          "value": 29.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "TOTAL"
+          ],
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "statement": 25,
+      "title": "Investment Outstanding in Treasury Bills",
+      "unit": "₹ Crore",
+      "sheet": "ST_25",
+      "period": "As at end-March",
+      "notes": [
+        "*As on December 16, 2025. ‘-’ : Nil. ITB: Intermediate Treasury Bills. ATB: Auction Treasury Bills.",
+        "Source: Reserve Bank records."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019",
+            "ITB"
+          ],
+          "value": 11038.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019",
+            "ATB"
+          ],
+          "value": 27347.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020",
+            "ITB"
+          ],
+          "value": 10171.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020",
+            "ATB"
+          ],
+          "value": 8633.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021",
+            "ITB"
+          ],
+          "value": 5649.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021",
+            "ATB"
+          ],
+          "value": 17413.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022",
+            "ITB"
+          ],
+          "value": 14907.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022",
+            "ATB"
+          ],
+          "value": 13166.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023",
+            "ITB"
+          ],
+          "value": 14154.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023",
+            "ATB"
+          ],
+          "value": 2396.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024",
+            "ITB"
+          ],
+          "value": 10132.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024",
+            "ATB"
+          ],
+          "value": 3876.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025",
+            "ITB"
+          ],
+          "value": 5628.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025",
+            "ATB"
+          ],
+          "value": 4313.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2026*",
+            "ITB"
+          ],
+          "value": 12216.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2026*",
+            "ATB"
+          ],
+          "value": 9755.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019",
+            "ITB"
+          ],
+          "value": 122084.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019",
+            "ATB"
+          ],
+          "value": 73927.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020",
+            "ITB"
+          ],
+          "value": 154757.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020",
+            "ATB"
+          ],
+          "value": 33504.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021",
+            "ITB"
+          ],
+          "value": 205229.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021",
+            "ATB"
+          ],
+          "value": 41293.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022",
+            "ITB"
+          ],
+          "value": 216272.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022",
+            "ATB"
+          ],
+          "value": 87399.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023",
+            "ITB"
+          ],
+          "value": 212757.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023",
+            "ATB"
+          ],
+          "value": 58912.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024",
+            "ITB"
+          ],
+          "value": 266804.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024",
+            "ATB"
+          ],
+          "value": 51258.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025",
+            "ITB"
+          ],
+          "value": 188072.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025",
+            "ATB"
+          ],
+          "value": 88781.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2026*",
+            "ITB"
+          ],
+          "value": 143011.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2026*",
+            "ATB"
+          ],
+          "value": 158170.6
+        }
+      ]
+    },
+    {
+      "statement": 26,
+      "title": "Expenditure on Education* - As per cent of Aggregate Expenditure",
+      "unit": "Per cent",
+      "sheet": "ST_26",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not applicable/Not available.",
+        "* : Includes expenditure on Sports, Art and Culture under revenue expenditure and capital outlay.",
+        "Note: Data from 2017-18 onwards include Delhi and Puducherry also.",
+        "Source: Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008-09"
+          ],
+          "value": 13.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009-10"
+          ],
+          "value": 15.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010-11"
+          ],
+          "value": 15.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011-12"
+          ],
+          "value": 14.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012-13"
+          ],
+          "value": 14.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013-14"
+          ],
+          "value": 16.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014-15"
+          ],
+          "value": 15.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015-16"
+          ],
+          "value": 15.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016-17"
+          ],
+          "value": 13.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017-18"
+          ],
+          "value": 14.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 13.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 15.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 13.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 12.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 12.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 11.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 11.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (RE)"
+          ],
+          "value": 11.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008-09"
+          ],
+          "value": 14.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009-10"
+          ],
+          "value": 15.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010-11"
+          ],
+          "value": 16.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011-12"
+          ],
+          "value": 16.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012-13"
+          ],
+          "value": 16.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013-14"
+          ],
+          "value": 16.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014-15"
+          ],
+          "value": 16.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015-16"
+          ],
+          "value": 15.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016-17"
+          ],
+          "value": 14.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017-18"
+          ],
+          "value": 15.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 14.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 15.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 14.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 13.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 14.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 13.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 13.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (RE)"
+          ],
+          "value": 13.1
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2008-09"
+          ],
+          "value": 2.3
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2009-10"
+          ],
+          "value": 2.4
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2010-11"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2011-12"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2012-13"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2013-14"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2014-15"
+          ],
+          "value": 2.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2015-16"
+          ],
+          "value": 2.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2016-17"
+          ],
+          "value": 2.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2017-18"
+          ],
+          "value": 2.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2018-19"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2019-20"
+          ],
+          "value": 2.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2020-21"
+          ],
+          "value": 2.7
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2021-22"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2022-23"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2023-24"
+          ],
+          "value": 2.4
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2025-26 (RE)"
+          ],
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "statement": 27,
+      "title": "Expenditure on Medical and Public Health and Family Welfare* - As per cent of Aggregate Expenditure",
+      "unit": "Per cent",
+      "sheet": "ST_27",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not applicable/Not available.",
+        "*: It includes revenue expenditure and capital outlay.",
+        "Note: Data from 2017-18 onwards include Delhi and Puducherry also.",
+        "Source: Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008-09"
+          ],
+          "value": 3.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009-10"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010-11"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011-12"
+          ],
+          "value": 4.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012-13"
+          ],
+          "value": 4.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013-14"
+          ],
+          "value": 4.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014-15"
+          ],
+          "value": 4.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015-16"
+          ],
+          "value": 4.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016-17"
+          ],
+          "value": 4.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017-18"
+          ],
+          "value": 5.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 5.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 6.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 6.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 4.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 4.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 4.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008-09"
+          ],
+          "value": 3.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009-10"
+          ],
+          "value": 4.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010-11"
+          ],
+          "value": 4.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011-12"
+          ],
+          "value": 4.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012-13"
+          ],
+          "value": 4.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013-14"
+          ],
+          "value": 4.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014-15"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015-16"
+          ],
+          "value": 4.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016-17"
+          ],
+          "value": 4.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017-18"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 5.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 5.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 5.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 5.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 5.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 5.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 5.7
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2008-09"
+          ],
+          "value": 0.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2009-10"
+          ],
+          "value": 0.7
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2010-11"
+          ],
+          "value": 0.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2011-12"
+          ],
+          "value": 0.6
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2012-13"
+          ],
+          "value": 0.7
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2013-14"
+          ],
+          "value": 0.7
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2014-15"
+          ],
+          "value": 0.8
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2015-16"
+          ],
+          "value": 0.8
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2016-17"
+          ],
+          "value": 0.8
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2017-18"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2018-19"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2019-20"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2020-21"
+          ],
+          "value": 1.0
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2021-22"
+          ],
+          "value": 1.1
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2022-23"
+          ],
+          "value": 1.0
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2023-24"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 1.1
+        },
+        {
+          "state": "All States and UTs (per cent of GDP)",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 1.1
+        }
+      ]
+    },
+    {
+      "statement": 28,
+      "title": "Outstanding Guarantees of State Governments (As at end-March)",
+      "unit": "₹ Crore",
+      "sheet": "ST_28",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not applicable/Not available",
+        "Source: Information received from the State governments including UTs and CAG’s state-wise Finance Reports."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009"
+          ],
+          "value": 4632.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010"
+          ],
+          "value": 6296.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011"
+          ],
+          "value": 15954.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012"
+          ],
+          "value": 9751.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013"
+          ],
+          "value": 24070.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014"
+          ],
+          "value": 49499.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015"
+          ],
+          "value": 53697.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016"
+          ],
+          "value": 51585.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017"
+          ],
+          "value": 29145.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018"
+          ],
+          "value": 34617.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019"
+          ],
+          "value": 43661.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020"
+          ],
+          "value": 47318.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021"
+          ],
+          "value": 65659.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022"
+          ],
+          "value": 91975.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023"
+          ],
+          "value": 90709.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024"
+          ],
+          "value": 122269.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009"
+          ],
+          "value": 198578.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010"
+          ],
+          "value": 209484.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011"
+          ],
+          "value": 214048.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012"
+          ],
+          "value": 224869.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013"
+          ],
+          "value": 298543.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014"
+          ],
+          "value": 378797.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015"
+          ],
+          "value": 428186.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016"
+          ],
+          "value": 363955.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017"
+          ],
+          "value": 311528.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018"
+          ],
+          "value": 429687.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019"
+          ],
+          "value": 537800.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020"
+          ],
+          "value": 633123.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021"
+          ],
+          "value": 779243.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022"
+          ],
+          "value": 921029.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023"
+          ],
+          "value": 1030735.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024"
+          ],
+          "value": 1160288.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025 (RE)"
+          ],
+          "value": 444799.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2026 (BE)"
+          ],
+          "value": 318879.7
+        }
+      ]
+    },
+    {
+      "statement": 29,
+      "title": "Expenditure on Wages and Salaries",
+      "unit": "₹ Crore",
+      "sheet": "ST_29",
+      "period": "",
+      "notes": [
+        "BE: Budget Estimates. RE: Revised Estimates. ‘-’ : Not available/Not applicable.",
+        "Note: Data in respect of Maharashtra and Uttarakhand for 2008-09 relates to Revised Estimates while 2009-10 are Budget estimates.",
+        "Source: Information received from the State governments and UTs."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008-09"
+          ],
+          "value": 16000.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009-10"
+          ],
+          "value": 19490.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010-11"
+          ],
+          "value": 23830.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011-12"
+          ],
+          "value": 26800.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012-13"
+          ],
+          "value": 27600.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013-14"
+          ],
+          "value": 31860.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014-15"
+          ],
+          "value": 37070.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015-16"
+          ],
+          "value": 37130.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016-17"
+          ],
+          "value": 40120.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017-18"
+          ],
+          "value": 44981.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 52535.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 57829.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 57373.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 60625.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 68588.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 75030.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 81459.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 90464.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008-09"
+          ],
+          "value": 175150.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009-10"
+          ],
+          "value": 234780.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010-11"
+          ],
+          "value": 217280.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011-12"
+          ],
+          "value": 323760.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012-13"
+          ],
+          "value": 360500.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013-14"
+          ],
+          "value": 310050.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014-15"
+          ],
+          "value": 435207.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015-16"
+          ],
+          "value": 301210.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016-17"
+          ],
+          "value": 492290.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017-18"
+          ],
+          "value": 627098.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 690511.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 728372.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 854688.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 790720.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 869025.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 896578.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 1012671.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 1138681.8
+        }
+      ]
+    },
+    {
+      "statement": 30,
+      "title": "Expenditure on Operations and Maintenance",
+      "unit": "₹ Crore",
+      "sheet": "ST_30",
+      "period": "",
+      "notes": [
+        "BE: Budget Estimates. RE: Revised Estimates. ‘-’ : Not available/Not applicable",
+        "Note: Data in respect of Maharashtra and Uttarakhand for 2008-09 relates to Revised Estimates while 2009-10 are Budget estimates.",
+        "Source: Information received from the State governments and UTs."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008-09"
+          ],
+          "value": 4120.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009-10"
+          ],
+          "value": 4730.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010-11"
+          ],
+          "value": 4660.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011-12"
+          ],
+          "value": 6370.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012-13"
+          ],
+          "value": 8490.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013-14"
+          ],
+          "value": 9000.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014-15"
+          ],
+          "value": 9498.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016-17"
+          ],
+          "value": 8750.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017-18"
+          ],
+          "value": 9343.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 10183.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 10996.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 10645.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 12005.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 14715.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 13073.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 15632.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 16921.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008-09"
+          ],
+          "value": 50850.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009-10"
+          ],
+          "value": 46180.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010-11"
+          ],
+          "value": 29970.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011-12"
+          ],
+          "value": 59110.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012-13"
+          ],
+          "value": 61330.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013-14"
+          ],
+          "value": 53380.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014-15"
+          ],
+          "value": 79703.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015-16"
+          ],
+          "value": 31230.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016-17"
+          ],
+          "value": 61800.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017-18"
+          ],
+          "value": 88925.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 100788.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 77847.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 135052.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 145112.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 269563.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 181670.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 237232.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 231467.3
+        }
+      ]
+    },
+    {
+      "statement": 31,
+      "title": "Social Sector Expenditure*",
+      "unit": "₹ Crore",
+      "sheet": "ST_31",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not applicable/Not available.",
+        "* : Includes expenditure on social services, rural development and food storage and warehousing under revenue expenditure, capital outlay and loans and advances by the State Governments.",
+        "Note: Data from 2017-18 onwards include Delhi and Puducherry also.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008-09"
+          ],
+          "value": 26889.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009-10"
+          ],
+          "value": 29345.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010-11"
+          ],
+          "value": 36493.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011-12"
+          ],
+          "value": 41896.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012-13"
+          ],
+          "value": 46753.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013-14"
+          ],
+          "value": 55117.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014-15"
+          ],
+          "value": 62757.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015-16"
+          ],
+          "value": 70057.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016-17"
+          ],
+          "value": 69689.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017-18"
+          ],
+          "value": 71792.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 86228.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 86392.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 107549.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 114967.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 118871.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 131226.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 154750.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 163615.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008-09"
+          ],
+          "value": 331538.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009-10"
+          ],
+          "value": 392936.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010-11"
+          ],
+          "value": 451937.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011-12"
+          ],
+          "value": 523569.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012-13"
+          ],
+          "value": 602942.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013-14"
+          ],
+          "value": 679201.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014-15"
+          ],
+          "value": 830055.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015-16"
+          ],
+          "value": 968936.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016-17"
+          ],
+          "value": 1128188.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017-18"
+          ],
+          "value": 1225718.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 1342723.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 1410326.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 1512087.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 1716370.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 1922651.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 2100242.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 2654955.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 2920973.6
+        }
+      ]
+    },
+    {
+      "statement": 32,
+      "title": "Social Sector Expenditure* as per cent of Total Disbursement",
+      "unit": "Per cent",
+      "sheet": "ST_32",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. ‘-’: Not applicable/Not available.",
+        "* : Includes expenditure on social services, rural development and food storage and warehousing under revenue expenditure, capital outlay and loans and advances by the state governments.",
+        "Note: Data from 2017-18 onwards include Delhi and Puducherry also.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2008-09"
+          ],
+          "value": 39.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2009-10"
+          ],
+          "value": 40.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2010-11"
+          ],
+          "value": 40.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2011-12"
+          ],
+          "value": 38.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2012-13"
+          ],
+          "value": 38.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2013-14"
+          ],
+          "value": 41.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2014-15"
+          ],
+          "value": 39.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2015-16"
+          ],
+          "value": 41.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2016-17"
+          ],
+          "value": 33.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2017-18"
+          ],
+          "value": 35.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 35.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 33.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 37.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 36.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 33.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 32.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 35.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 33.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2008-09"
+          ],
+          "value": 37.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2009-10"
+          ],
+          "value": 38.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2010-11"
+          ],
+          "value": 39.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2011-12"
+          ],
+          "value": 38.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2012-13"
+          ],
+          "value": 39.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2013-14"
+          ],
+          "value": 39.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2014-15"
+          ],
+          "value": 41.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2015-16"
+          ],
+          "value": 41.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2016-17"
+          ],
+          "value": 41.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2017-18"
+          ],
+          "value": 41.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 40.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 40.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 40.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 40.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 40.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 39.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)"
+          ],
+          "value": 42.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)"
+          ],
+          "value": 42.2
+        }
+      ]
+    },
+    {
+      "statement": 33,
+      "title": "Revenue Receipts of State Governments and UTs",
+      "unit": "Per cent",
+      "sheet": "ST_33",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates. RR: Revenue Receipts. OTR: Own Tax Revenue.",
+        "ONTR: Own Non-Tax Revenue. CT: Current Transfers. GSDP: Gross State Domestic Product.",
+        "#: Data for all States/UTs are as per cent of GDP.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "RR/GSDP"
+          ],
+          "value": 9.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "OTR/GSDP"
+          ],
+          "value": 6.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "ONTR/GSDP"
+          ],
+          "value": 1.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "CT/GSDP"
+          ],
+          "value": 2.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "RR/GSDP"
+          ],
+          "value": 9.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "OTR/GSDP"
+          ],
+          "value": 6.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "ONTR/GSDP"
+          ],
+          "value": 1.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "CT/GSDP"
+          ],
+          "value": 2.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "RR/GSDP"
+          ],
+          "value": 9.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "OTR/GSDP"
+          ],
+          "value": 6.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "ONTR/GSDP"
+          ],
+          "value": 0.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "CT/GSDP"
+          ],
+          "value": 2.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "RR/GSDP"
+          ],
+          "value": 9.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "OTR/GSDP"
+          ],
+          "value": 6.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "ONTR/GSDP"
+          ],
+          "value": 0.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "CT/GSDP"
+          ],
+          "value": 2.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "RR/GSDP"
+          ],
+          "value": 13.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "OTR/GSDP"
+          ],
+          "value": 6.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "ONTR/GSDP"
+          ],
+          "value": 1.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "CT/GSDP"
+          ],
+          "value": 5.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "RR/GSDP"
+          ],
+          "value": 14.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "OTR/GSDP"
+          ],
+          "value": 7.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "ONTR/GSDP"
+          ],
+          "value": 1.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "CT/GSDP"
+          ],
+          "value": 6.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "RR/GSDP"
+          ],
+          "value": 13.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "OTR/GSDP"
+          ],
+          "value": 6.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "ONTR/GSDP"
+          ],
+          "value": 1.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "CT/GSDP"
+          ],
+          "value": 6.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "RR/GSDP"
+          ],
+          "value": 14.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "OTR/GSDP"
+          ],
+          "value": 7.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "ONTR/GSDP"
+          ],
+          "value": 1.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "CT/GSDP"
+          ],
+          "value": 6.0
+        }
+      ]
+    },
+    {
+      "statement": 34,
+      "title": "Revenue Expenditure of State Governments and UTs",
+      "unit": "Per cent",
+      "sheet": "ST_34",
+      "period": "",
+      "notes": [
+        "BE: Budget Estimates. RE: Revenue Expenditure. NDRE: Non-development Revenue Expenditure. IP: Interest Payment.",
+        "PN: Pension. DRE: Development Revenue Expenditure. GSDP: Gross State Domestic Product. -’: Nil/Negligible.",
+        "#: Data for all States/UTs are as per cent of GDP.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "RE/GSDP"
+          ],
+          "value": 11.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "DRE/GSDP"
+          ],
+          "value": 6.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "NDRE/GSDP"
+          ],
+          "value": 4.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "IP/GSDP"
+          ],
+          "value": 2.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "PN/GSDP"
+          ],
+          "value": 1.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "RE/GSDP"
+          ],
+          "value": 11.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "DRE/GSDP"
+          ],
+          "value": 6.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "NDRE/GSDP"
+          ],
+          "value": 4.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "IP/GSDP"
+          ],
+          "value": 2.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "PN/GSDP"
+          ],
+          "value": 1.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "RE/GSDP"
+          ],
+          "value": 11.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "DRE/GSDP"
+          ],
+          "value": 6.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "NDRE/GSDP"
+          ],
+          "value": 4.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "IP/GSDP"
+          ],
+          "value": 1.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "PN/GSDP"
+          ],
+          "value": 1.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "RE/GSDP"
+          ],
+          "value": 10.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "DRE/GSDP"
+          ],
+          "value": 5.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "NDRE/GSDP"
+          ],
+          "value": 4.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "IP/GSDP"
+          ],
+          "value": 1.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "PN/GSDP"
+          ],
+          "value": 1.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "RE/GSDP"
+          ],
+          "value": 13.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "DRE/GSDP"
+          ],
+          "value": 8.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "NDRE/GSDP"
+          ],
+          "value": 4.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "IP/GSDP"
+          ],
+          "value": 1.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "PN/GSDP"
+          ],
+          "value": 1.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "RE/GSDP"
+          ],
+          "value": 14.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "DRE/GSDP"
+          ],
+          "value": 9.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "NDRE/GSDP"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "IP/GSDP"
+          ],
+          "value": 1.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "PN/GSDP"
+          ],
+          "value": 1.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "RE/GSDP"
+          ],
+          "value": 14.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "DRE/GSDP"
+          ],
+          "value": 9.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "NDRE/GSDP"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "IP/GSDP"
+          ],
+          "value": 1.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "PN/GSDP"
+          ],
+          "value": 1.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "RE/GSDP"
+          ],
+          "value": 14.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "DRE/GSDP"
+          ],
+          "value": 9.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "NDRE/GSDP"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "IP/GSDP"
+          ],
+          "value": 1.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "PN/GSDP"
+          ],
+          "value": 1.7
+        }
+      ]
+    },
+    {
+      "statement": 35,
+      "title": "Development Expenditure: Select Indicators",
+      "unit": "Per cent",
+      "sheet": "ST_35",
+      "period": "",
+      "notes": [
+        "BE: Budget Estimates. RE: Revised Estimates. DEV: Development Expenditure. CO: Capital Outlay.",
+        "SSE: Social Sector Expenditure. GSDP: Gross State Domestic Product.",
+        "#: Data for all States/UTs are as per cent of GDP.",
+        "Source : Budget documents of the State governments. Details in methodology."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "DEV/ GSDP"
+          ],
+          "value": 8.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "SSE/ GSDP"
+          ],
+          "value": 4.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24",
+            "CO/ GSDP"
+          ],
+          "value": 1.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "DEV/ GSDP"
+          ],
+          "value": 8.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "SSE/ GSDP"
+          ],
+          "value": 5.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (BE)",
+            "CO/ GSDP"
+          ],
+          "value": 1.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "DEV/ GSDP"
+          ],
+          "value": 8.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "SSE/ GSDP"
+          ],
+          "value": 5.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25 (RE)",
+            "CO/ GSDP"
+          ],
+          "value": 1.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "DEV/ GSDP"
+          ],
+          "value": 7.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "SSE/ GSDP"
+          ],
+          "value": 4.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26 (BE)",
+            "CO/ GSDP"
+          ],
+          "value": 1.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "DEV/ GSDP"
+          ],
+          "value": 10.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "SSE/ GSDP"
+          ],
+          "value": 7.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24",
+            "CO/ GSDP"
+          ],
+          "value": 2.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "DEV/ GSDP"
+          ],
+          "value": 12.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "SSE/ GSDP"
+          ],
+          "value": 8.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (BE)",
+            "CO/ GSDP"
+          ],
+          "value": 2.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "DEV/ GSDP"
+          ],
+          "value": 12.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "SSE/ GSDP"
+          ],
+          "value": 8.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25 (RE)",
+            "CO/ GSDP"
+          ],
+          "value": 2.7
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "DEV/ GSDP"
+          ],
+          "value": 12.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "SSE/ GSDP"
+          ],
+          "value": 8.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26 (BE)",
+            "CO/ GSDP"
+          ],
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "statement": 36,
+      "title": "Subsidies",
+      "unit": "₹ Crore",
+      "sheet": "ST_36",
+      "period": "",
+      "notes": [
+        "RE: Revised Estimates. BE: Budget Estimates.",
+        "‘-’ : Not available/Not applicable.",
+        "Note: Data for Tamil Nadu in previous editions have been updated to include only subsidies to ensure inter-State comparison. Earlier, the subsidy data for Tamil Nadu also included transfers.",
+        "Source: Information received from the State governments and UTs and CAG’s State-wise finance accounts."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2018-19"
+          ],
+          "value": 18922.2
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2019-20"
+          ],
+          "value": 20143.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2020-21"
+          ],
+          "value": 25109.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2021-22"
+          ],
+          "value": 21688.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2022-23"
+          ],
+          "value": 29558.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2023-24"
+          ],
+          "value": 37749.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2024-25(RE)"
+          ],
+          "value": 51919.6
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "2025-26(BE)"
+          ],
+          "value": 59526.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2018-19"
+          ],
+          "value": 187432.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2019-20"
+          ],
+          "value": 212975.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2020-21"
+          ],
+          "value": 256450.6
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2021-22"
+          ],
+          "value": 311348.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2022-23"
+          ],
+          "value": 353225.2
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2023-24"
+          ],
+          "value": 329610.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2024-25(RE)"
+          ],
+          "value": 375943.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "2025-26(BE)"
+          ],
+          "value": 426115.1
+        }
+      ]
+    },
+    {
+      "statement": 37,
+      "title": "States’ Expenditure on Medical and Public Health, Family Welfare and Water Supply and Sanitation",
+      "unit": "₹ Crore",
+      "sheet": "ST_37",
+      "period": "",
+      "notes": [
+        "*: Includes revenue expenditure, capital outlay and loans and advances by State governments.",
+        "Source: Budget documents of State governments."
+      ],
+      "rows": [
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Total Expenditure*",
+            "2023-24"
+          ],
+          "value": 359063.1
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Total Expenditure*",
+            "2024-25 (RE)"
+          ],
+          "value": 399202.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Total Expenditure*",
+            "2025-26 (BE)"
+          ],
+          "value": 439292.9
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Medical and Public Health*",
+            "2023-24"
+          ],
+          "value": 14217.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Medical and Public Health*",
+            "2024-25 (RE)"
+          ],
+          "value": 16414.4
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Medical and Public Health*",
+            "2025-26 (BE)"
+          ],
+          "value": 17317.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Family Welfare*",
+            "2023-24"
+          ],
+          "value": 3556.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Family Welfare*",
+            "2024-25 (RE)"
+          ],
+          "value": 5110.7
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Family Welfare*",
+            "2025-26 (BE)"
+          ],
+          "value": 4031.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Water Supply and Sanitation*",
+            "2023-24"
+          ],
+          "value": 4992.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Water Supply and Sanitation*",
+            "2024-25 (RE)"
+          ],
+          "value": 7290.8
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Water Supply and Sanitation*",
+            "2025-26 (BE)"
+          ],
+          "value": 4965.3
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Medical and Public Health, Family Welfare and Water Supply and Sanitation*",
+            "2023-24"
+          ],
+          "value": 22765.5
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Medical and Public Health, Family Welfare and Water Supply and Sanitation*",
+            "2024-25 (RE)"
+          ],
+          "value": 28816.0
+        },
+        {
+          "state": "Tamil Nadu",
+          "column": [
+            "Medical and Public Health, Family Welfare and Water Supply and Sanitation*",
+            "2025-26 (BE)"
+          ],
+          "value": 26313.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Total Expenditure*",
+            "2023-24"
+          ],
+          "value": 4830745.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Total Expenditure*",
+            "2024-25 (RE)"
+          ],
+          "value": 5769026.4
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Total Expenditure*",
+            "2025-26 (BE)"
+          ],
+          "value": 6354306.1
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Medical and Public Health*",
+            "2023-24"
+          ],
+          "value": 244205.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Medical and Public Health*",
+            "2024-25 (RE)"
+          ],
+          "value": 314693.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Medical and Public Health*",
+            "2025-26 (BE)"
+          ],
+          "value": 340511.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Family Welfare*",
+            "2023-24"
+          ],
+          "value": 38379.0
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Family Welfare*",
+            "2024-25 (RE)"
+          ],
+          "value": 46736.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Family Welfare*",
+            "2025-26 (BE)"
+          ],
+          "value": 52636.8
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Water Supply and Sanitation*",
+            "2023-24"
+          ],
+          "value": 133311.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Water Supply and Sanitation*",
+            "2024-25 (RE)"
+          ],
+          "value": 146169.5
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Water Supply and Sanitation*",
+            "2025-26 (BE)"
+          ],
+          "value": 182319.9
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Medical and Public Health, Family Welfare and Water Supply and Sanitation*",
+            "2023-24"
+          ],
+          "value": 415895.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Medical and Public Health, Family Welfare and Water Supply and Sanitation*",
+            "2024-25 (RE)"
+          ],
+          "value": 507599.3
+        },
+        {
+          "state": "All States and UTs",
+          "column": [
+            "Medical and Public Health, Family Welfare and Water Supply and Sanitation*",
+            "2025-26 (BE)"
+          ],
+          "value": 575468.1
+        }
+      ]
+    }
+  ]
+}

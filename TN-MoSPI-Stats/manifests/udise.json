@@ -1,0 +1,4268 @@
+{
+  "dataset": "udise",
+  "title": "Schools (UDISE+)",
+  "description": "Schools, enrolments, teachers, pupil-teacher ratio, gross enrolment ratio, dropout and transition rates for Tamil Nadu, by school year from 2018-19.",
+  "state": "Tamil Nadu",
+  "source": "Ministry of Statistics and Programme Implementation (MoSPI), eSankhyiki API",
+  "source_url": "https://esankhyiki.mospi.gov.in/",
+  "fetched_at": "2026-12-12T16:39:18+05:30",
+  "row_count": 504,
+  "rows": [
+    {
+      "indicator": "Total number of School",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "value": "57935"
+    },
+    {
+      "indicator": "Total number of School",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "value": "58722"
+    },
+    {
+      "indicator": "Total number of School",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "value": "58150"
+    },
+    {
+      "indicator": "Total number of School",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "value": "58801"
+    },
+    {
+      "indicator": "Total number of School",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "value": "58904"
+    },
+    {
+      "indicator": "Total number of School",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "value": "58897"
+    },
+    {
+      "indicator": "Total number of School",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "value": "59152"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "value": "12518167"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "value": "12993050"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "value": "12880110"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "value": "12830951"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "value": "12944501"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "value": "13317883"
+    },
+    {
+      "indicator": "Total number of Enrolments",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "value": "13416691"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "value": "549850"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "value": "550558"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "value": "564852"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "value": "569920"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "value": "571380"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "value": "562762"
+    },
+    {
+      "indicator": "Total number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "value": "561466"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "value": "23"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "value": "24"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "value": "23"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "value": "23"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "value": "23"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "value": "24"
+    },
+    {
+      "indicator": "Pupil Teacher Ratio",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "value": "24"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "90.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "93.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "91.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "96.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "98.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "97.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "92.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "95.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "93.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "94.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "96.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "95.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "78"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "89.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "83.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "93.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "96.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "94.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "102.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "101"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "95.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "98.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "97.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "97.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "99"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "98.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "75.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "90.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "83"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "113.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "115.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "114.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "115.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "118.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "117"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "114.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "116.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "115.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "94.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "104.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "98.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "66.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "85.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "75.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "94.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "97.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "95.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "102.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "102.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "102.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "97.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "96.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "98.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "97.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "77.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "88.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "82.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "96.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "98.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "105.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "104.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "105.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "100.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "101.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "100.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "98.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "99.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "74.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "89.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "81.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "110.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "112.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "111.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "116.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "115.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "115.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "112.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "113.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "113.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "97.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "103.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "100.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "69.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "85.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "77"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "94.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "97.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "95.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "100.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "100.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "100.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "96.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "97.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "95.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "96.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "96.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "74.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "85.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "80.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "98.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "101"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "99.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "103.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "102.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "103.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "100.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "101.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "101.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "98.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "98.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "98.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "72.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "87"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "79.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "109.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "110.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "109.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "112.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "110.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "111.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "110.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "110.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "110.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "100.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "106"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "103"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "70"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "84.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "76.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "98.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "100"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "99"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "98.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "97.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "98.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "99.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "95.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "95.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "95.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "77.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "85.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "81.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "103.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "105.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "104.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "102.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "101.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "101.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "100"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "100.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "78.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "89.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "83.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "111.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "112.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "112.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "111.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "109.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "110.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "111.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "111.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "111.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "116.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "119.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "118.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "80.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "90.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "85"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "109.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "107.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "108.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "110.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "108.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "109.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "109.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "108"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "108.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "98.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "99.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "68.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "76.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "72.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "103.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "105"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "104.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "99.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "102.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "102.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "102.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "97.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "97"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "97.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "70"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "84.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "77.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "111.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "112.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "111.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "109.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "107.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "108.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "110.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "110.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "110.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "109.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "112.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "111.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "66.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "78.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "72.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "98.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "99.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "98.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "96.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "96.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "96.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "97.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "90.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "91.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "90.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "66.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "80.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "73.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "104.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "105"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "104.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "101.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "93.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "94.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "94"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "65"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "82.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "73.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "110.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "110.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "110.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "116.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "114"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "115.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "113"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "111.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "112.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "103.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "107.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "105.4"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "59.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "72.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "65.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "100.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "99.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "All",
+      "value": "100.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "95.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "95"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "All",
+      "value": "95.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "All",
+      "value": "98.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "90"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "91"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "All",
+      "value": "90.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "65"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "80.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "All",
+      "value": "72.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "106.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "105.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "SC",
+      "value": "106.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "101.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "100.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "SC",
+      "value": "101.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "104.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "103.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "SC",
+      "value": "104.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "94.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "95.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "SC",
+      "value": "95.3"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "64.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "82.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "SC",
+      "value": "73.2"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "112.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "110.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "social_group": "ST",
+      "value": "111.9"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "143.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "139.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "social_group": "ST",
+      "value": "141.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "124"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "121.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Elementary (1-8)",
+      "social_group": "ST",
+      "value": "122.6"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "110.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "114.7"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "social_group": "ST",
+      "value": "112.5"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "60.1"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "70.8"
+    },
+    {
+      "indicator": "Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Higher Secondary (11-12)",
+      "social_group": "ST",
+      "value": "65.1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.0"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "1.0"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1.0"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1.0"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.03"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1.02"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.15"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.03"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1.02"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.15"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.02"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.99"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.11"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.99"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.17"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.22"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "level_of_education": "Primary (1-5)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.99"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "level_of_education": "Elementary (1-8)",
+      "value": "1"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "level_of_education": "Secondary (9-10)",
+      "value": "1.01"
+    },
+    {
+      "indicator": "Gender Parity Index (GPI) of GER",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "level_of_education": "Higher Secondary (11-12)",
+      "value": "1.23"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "2.9"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "2.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "2.7"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "3.2"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "2.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "2.8"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "11.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "5.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "8.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "11.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "4.8"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "8.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "2.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "2.2"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "2.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.1"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "13.9"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "6.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "10.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "6.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "2.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "4.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "0.7"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "0.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "0.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "8.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "4.1"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "6.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "0.8"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.1"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.4"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "13.3"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "5.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "9.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary (1-5)",
+      "value": "0.8"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.6"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary (1-5)",
+      "value": "1.2"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.2"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.9"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary (6-8)",
+      "value": "0.5"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary (9-10)",
+      "value": "17.7"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary (9-10)",
+      "value": "8.1"
+    },
+    {
+      "indicator": "Dropout Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary (9-10)",
+      "value": "13"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "96.3"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "97"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "96.7"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "95.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "97.3"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "96.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "81.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "92.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2024-25",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "87"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "100"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "100"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "100"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.2"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "79.3"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "91"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "85.1"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "76.3"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "89.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "82.7"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "99.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "99.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "99.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "86.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "94.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "90.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "96.7"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "97.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "97.2"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "98.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "98.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "98.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "83.3"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "92.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "87.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "99"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.2"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.5"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "79.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "92"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "85.9"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98.4"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "97.9"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Primary to Upper Primary (5 to 6)",
+      "value": "98.1"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.8"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "98.6"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Upper Primary to Secondary (8 to 9)",
+      "value": "99.2"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Boys",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "70.3"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Girls",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "87.2"
+    },
+    {
+      "indicator": "Transition Rate",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Total",
+      "level_of_education": "Secondary to Higher Secondary (10 to 11)",
+      "value": "78.7"
+    }
+  ]
+}

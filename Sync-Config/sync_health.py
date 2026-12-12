@@ -26,6 +26,7 @@ from sync_state import (
     JOB_IAS_TRANSFERS_POSTINGS,
     JOB_MINISTERS,
     JOB_MOSPI_STATS,
+    JOB_RBI_STATE_FINANCES,
     JOB_NEWS,
     JOB_TVA_MAGAZINE,
     find_latest_iso_json_date,
@@ -40,7 +41,9 @@ _REPO_ROOT = Path(__file__).resolve().parent.parent
 _IRREGULAR_FEED_STALE_DAYS = 14
 # Monthly feeds: synced every 28 days, so allow a missed month before calling them stale.
 _MONTHLY_FEED_STALE_DAYS = 45
-_MOSPI_DATASETS = ("nas", "cpi", "asi", "plfs")
+# RBI's State Finances study comes out once a year (usually Dec-Feb); warn after about 13 months.
+_ANNUAL_EDITION_STALE_DAYS = 400
+_MOSPI_DATASETS = ("nas", "cpi", "asi", "plfs", "udise", "aishe", "hces", "nfhs", "mnre")
 _ISO_JSON_RE = __import__("re").compile(r"(?P<y>\d{4})-(?P<m>\d{2})-(?P<d>\d{2})\.json$")
 
 
@@ -320,6 +323,26 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
         warnings=[f"{name}.json has no rows" for name, n in mospi_counts.items() if n == 0] or None,
         stale_days=max(stale_days, _MONTHLY_FEED_STALE_DAYS),
     )
+
+    rbi_manifest = _REPO_ROOT / "TN-RBI-State-Finances" / "manifests" / "statements.json"
+    if rbi_manifest.exists():
+        rbi_edition: date | None = None
+        try:
+            rbi_payload = json.loads(rbi_manifest.read_text(encoding="utf-8"))
+            year, month = str(rbi_payload.get("edition", "")).split("-")
+            rbi_edition = date(int(year), int(month), 1)
+        except (OSError, ValueError, AttributeError):
+            rbi_payload = {}
+        _merge_job_health(
+            jobs,
+            JOB_RBI_STATE_FINANCES,
+            item_count=int(rbi_payload.get("row_count") or 0) if isinstance(rbi_payload, dict) else 0,
+            synced_through=rbi_edition,
+            warnings=None
+            if rbi_edition is not None
+            else ["statements.json has no edition; save the new RBI files into raw/<YYYY-MM>/ and rerun"],
+            stale_days=_ANNUAL_EDITION_STALE_DAYS,
+        )
 
     news_dir = _REPO_ROOT / "TN-News" / "Response-JSON"
     news_count = _count_news_articles(news_dir)

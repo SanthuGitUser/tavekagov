@@ -184,6 +184,7 @@ if (!$SkipInstall) {
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-GOV-Press-Release/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-DVAC-Press-Release/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-MoSPI-Stats/requirements.txt")
+  Pip-Install $pythonExe (Join-Path $repoRoot "TN-RBI-State-Finances/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Finance-Notifications/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Government-Orders/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-IAS_Transfers-Postings/requirements.txt")
@@ -207,6 +208,10 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-DVAC-Press-Release/tn_dvac_pr
 # MoSPI statistics (state GDP, CPI, industries, labour force) change at most monthly:
 # the script skips itself when the last run was less than 28 days ago.
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-MoSPI-Stats/tn_mospi_stats_sync.py") @()
+
+# RBI State Finances: no download (RBI blocks automated access). Converts the Excel files saved
+# by hand in TN-RBI-State-Finances/raw/<YYYY-MM>/; unchanged files leave the JSON as it is.
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-RBI-State-Finances/tn_rbi_state_finances.py") @()
 
 # Paused sections: these tabs are hidden on the site (web/src/lib/pausedSections.ts),
 # so their data is not refreshed unless -IncludePaused is given. The Dashboard has no

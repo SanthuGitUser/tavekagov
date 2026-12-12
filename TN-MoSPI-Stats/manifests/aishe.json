@@ -1,0 +1,2592 @@
+{
+  "dataset": "aishe",
+  "title": "Higher Education (AISHE)",
+  "description": "Universities, colleges, student enrolment, gross enrolment ratio, pupil-teacher ratio and teachers in higher education in Tamil Nadu, by academic year.",
+  "state": "Tamil Nadu",
+  "source": "Ministry of Statistics and Programme Implementation (MoSPI), eSankhyiki API",
+  "source_url": "https://esankhyiki.mospi.gov.in/",
+  "fetched_at": "2026-12-12T16:39:18+05:30",
+  "row_count": 325,
+  "rows": [
+    {
+      "indicator": "Number of Universities ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "value": "62.00"
+    },
+    {
+      "indicator": "Number of Universities ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "value": "59.00"
+    },
+    {
+      "indicator": "Number of Universities ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "value": "59.00"
+    },
+    {
+      "indicator": "Number of Universities ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "value": "59.00"
+    },
+    {
+      "indicator": "Number of Universities ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "value": "58.00"
+    },
+    {
+      "indicator": "Number of Colleges",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "value": "2829.00"
+    },
+    {
+      "indicator": "Number of Colleges",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "value": "2667.00"
+    },
+    {
+      "indicator": "Number of Colleges",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "value": "2610.00"
+    },
+    {
+      "indicator": "Number of Colleges",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "value": "2466.00"
+    },
+    {
+      "indicator": "Number of Colleges",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "value": "2472.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Grand Total",
+      "value": "1698112.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Grand Total",
+      "value": "1611215.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Grand Total",
+      "value": "3309327.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Ph.D.",
+      "value": "13457.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Ph.D.",
+      "value": "15410.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Ph.D.",
+      "value": "28867.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "M.Phil.",
+      "value": "925.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "M.Phil.",
+      "value": "3116.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "M.Phil.",
+      "value": "4041.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Post Graduate",
+      "value": "198013.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Post Graduate",
+      "value": "266073.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Post Graduate",
+      "value": "464086.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Under Graduate",
+      "value": "1243667.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Under Graduate",
+      "value": "1248155.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Under Graduate",
+      "value": "2491822.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "PG Diploma",
+      "value": "8126.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "PG Diploma",
+      "value": "6603.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "PG Diploma",
+      "value": "14729.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Diploma",
+      "value": "213546.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Diploma",
+      "value": "49168.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Diploma",
+      "value": "262714.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Certificate",
+      "value": "7290.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Certificate",
+      "value": "9324.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Certificate",
+      "value": "16614.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Integrated",
+      "value": "13088.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Integrated",
+      "value": "13366.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Integrated",
+      "value": "26454.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Grand Total",
+      "value": "1662153.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Grand Total",
+      "value": "1674286.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Grand Total",
+      "value": "3336439.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Ph.D.",
+      "value": "17443.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Ph.D.",
+      "value": "16968.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Ph.D.",
+      "value": "34411.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "M.Phil.",
+      "value": "1696.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "M.Phil.",
+      "value": "5007.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "M.Phil.",
+      "value": "6703.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Post Graduate",
+      "value": "185725.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Post Graduate",
+      "value": "278930.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Post Graduate",
+      "value": "464655.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Under Graduate",
+      "value": "1182067.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Under Graduate",
+      "value": "1280466.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Under Graduate",
+      "value": "2462533.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "PG Diploma",
+      "value": "9155.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "PG Diploma",
+      "value": "6392.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "PG Diploma",
+      "value": "15547.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Diploma",
+      "value": "247335.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Diploma",
+      "value": "61174.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Diploma",
+      "value": "308509.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Certificate",
+      "value": "6676.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Certificate",
+      "value": "14108.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Certificate",
+      "value": "20784.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Integrated",
+      "value": "12056.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Integrated",
+      "value": "11241.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Integrated",
+      "value": "23297.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Grand Total",
+      "value": "1778186.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Grand Total",
+      "value": "1742125.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Grand Total",
+      "value": "3520311.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Ph.D.",
+      "value": "15828.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Ph.D.",
+      "value": "14832.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Ph.D.",
+      "value": "30660.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "M.Phil.",
+      "value": "2470.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "M.Phil.",
+      "value": "7309.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "M.Phil.",
+      "value": "9779.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Post Graduate",
+      "value": "184265.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Post Graduate",
+      "value": "295673.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Post Graduate",
+      "value": "479938.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Under Graduate",
+      "value": "1260037.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Under Graduate",
+      "value": "1330973.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Under Graduate",
+      "value": "2591010.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "PG Diploma",
+      "value": "9095.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "PG Diploma",
+      "value": "6817.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "PG Diploma",
+      "value": "15912.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Diploma",
+      "value": "284382.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Diploma",
+      "value": "63535.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Diploma",
+      "value": "347917.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Certificate",
+      "value": "10615.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Certificate",
+      "value": "12496.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Certificate",
+      "value": "23111.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Integrated",
+      "value": "11494.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Integrated",
+      "value": "10490.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Integrated",
+      "value": "21984.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Grand Total",
+      "value": "1736870.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Grand Total",
+      "value": "1677326.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Grand Total",
+      "value": "3414196.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Ph.D.",
+      "value": "13699.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Ph.D.",
+      "value": "12121.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Ph.D.",
+      "value": "25820.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "M.Phil.",
+      "value": "3281.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "M.Phil.",
+      "value": "9144.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "M.Phil.",
+      "value": "12425.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Post Graduate",
+      "value": "169812.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Post Graduate",
+      "value": "274576.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Post Graduate",
+      "value": "444388.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Under Graduate",
+      "value": "1206721.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Under Graduate",
+      "value": "1287997.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Under Graduate",
+      "value": "2494718.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "PG Diploma",
+      "value": "7406.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "PG Diploma",
+      "value": "5383.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "PG Diploma",
+      "value": "12789.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Diploma",
+      "value": "314888.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Diploma",
+      "value": "62697.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Diploma",
+      "value": "377585.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Certificate",
+      "value": "9959.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Certificate",
+      "value": "15892.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Certificate",
+      "value": "25851.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Integrated",
+      "value": "11104.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Integrated",
+      "value": "9516.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Integrated",
+      "value": "20620.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Grand Total",
+      "value": "1739314.93"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Grand Total",
+      "value": "1701630.01"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Grand Total",
+      "value": "3440944.94"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Ph.D.",
+      "value": "16267.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Ph.D.",
+      "value": "13511.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Ph.D.",
+      "value": "29778.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "M.Phil.",
+      "value": "4424.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "M.Phil.",
+      "value": "12755.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "M.Phil.",
+      "value": "17179.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Post Graduate",
+      "value": "175011.63"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Post Graduate",
+      "value": "263873.97"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Post Graduate",
+      "value": "438885.61"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Under Graduate",
+      "value": "1189690.29"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Under Graduate",
+      "value": "1302087.03"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Under Graduate",
+      "value": "2491777.33"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "PG Diploma",
+      "value": "9594.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "PG Diploma",
+      "value": "8245.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "PG Diploma",
+      "value": "17839.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Diploma",
+      "value": "321101.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Diploma",
+      "value": "66605.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Diploma",
+      "value": "387706.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Certificate",
+      "value": "13852.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Certificate",
+      "value": "26641.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Certificate",
+      "value": "40493.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "education_level": "Integrated",
+      "value": "9375.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "education_level": "Integrated",
+      "value": "7912.00"
+    },
+    {
+      "indicator": "Estimated Student Enrolment ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "education_level": "Integrated",
+      "value": "17287.00"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Male",
+      "value": "46.80"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Female",
+      "value": "47.30"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Both",
+      "value": "47.00"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Male",
+      "value": "38.40"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Female",
+      "value": "40.40"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Both",
+      "value": "39.40"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Male",
+      "value": "50.20"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Female",
+      "value": "37.60"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Both",
+      "value": "43.90"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Male",
+      "value": "45.40"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Female",
+      "value": "48.57"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Both",
+      "value": "46.94"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Male",
+      "value": "34.67"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Female",
+      "value": "38.92"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Both",
+      "value": "36.76"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Male",
+      "value": "42.87"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Female",
+      "value": "38.23"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Both",
+      "value": "40.56"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Male",
+      "value": "48.12"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Female",
+      "value": "49.94"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Both",
+      "value": "49.01"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Male",
+      "value": "37.25"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Female",
+      "value": "40.74"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Both",
+      "value": "38.96"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Male",
+      "value": "42.01"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Female",
+      "value": "38.05"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Both",
+      "value": "40.03"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Male",
+      "value": "46.58"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Female",
+      "value": "47.52"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Both",
+      "value": "47.04"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Male",
+      "value": "38.79"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Female",
+      "value": "41.00"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Both",
+      "value": "39.88"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Male",
+      "value": "40.53"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Female",
+      "value": "32.03"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Both",
+      "value": "36.28"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Male",
+      "value": "46.23"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Female",
+      "value": "47.66"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "All Categories",
+      "gender": "Both",
+      "value": "46.92"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Male",
+      "value": "39.34"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Female",
+      "value": "42.00"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Caste",
+      "gender": "Both",
+      "value": "40.65"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Male",
+      "value": "43.03"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Female",
+      "value": "35.16"
+    },
+    {
+      "indicator": "Social Group wise Gross Enrolment Ratio (GER)",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "social_category": "Scheduled  Tribe",
+      "gender": "Both",
+      "value": "39.10"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "All Institutions",
+      "value": "16.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "All Institutions",
+      "value": "14.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & Colleges",
+      "value": "16.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & Colleges",
+      "value": "15.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & its Constituent Units",
+      "value": "28.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & its Constituent Units",
+      "value": "15.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "All Institutions",
+      "value": "16.25"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "All Institutions",
+      "value": "14.21"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & Colleges",
+      "value": "16.92"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & Colleges",
+      "value": "15.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & its Constituent Units",
+      "value": "29.35"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & its Constituent Units",
+      "value": "14.23"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "All Institutions",
+      "value": "17.41"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "All Institutions",
+      "value": "14.75"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & Colleges",
+      "value": "21.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & Colleges",
+      "value": "18.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & its Constituent Units",
+      "value": "34.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & its Constituent Units",
+      "value": "14.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "All Institutions",
+      "value": "17.41"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "All Institutions",
+      "value": "15.34"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & Colleges",
+      "value": "21.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & Colleges",
+      "value": "18.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & its Constituent Units",
+      "value": "31.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & its Constituent Units",
+      "value": "15.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "All Institutions",
+      "value": "17.89"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "All Institutions",
+      "value": "15.47"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & Colleges",
+      "value": "21.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & Colleges",
+      "value": "18.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular and Distance",
+      "institution_type": "University & its Constituent Units",
+      "value": "35.00"
+    },
+    {
+      "indicator": "Mode of Education wise Pupil Teacher Ratio (PTR) ",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "learning_mode": "Regular",
+      "institution_type": "University & its Constituent Units",
+      "value": "14.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Professor & Equivalent",
+      "value": "11861.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Professor & Equivalent",
+      "value": "6432.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Professor & Equivalent",
+      "value": "18293.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "12005.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "9051.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "21056.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "74008.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "80006.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "154014.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "2633.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "6319.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "8952.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2621.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "3302.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "5923.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Visiting Teacher",
+      "value": "288.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Visiting Teacher",
+      "value": "210.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Visiting Teacher",
+      "value": "498.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "All Teacher",
+      "value": "103416.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "All Teacher",
+      "value": "105320.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2021-22",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "All Teacher",
+      "value": "208736.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Professor & Equivalent",
+      "value": "11698.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Professor & Equivalent",
+      "value": "6208.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Professor & Equivalent",
+      "value": "17906.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "11938.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "9102.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "21040.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "73391.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "77627.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "151018.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "2302.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "5626.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "7928.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2247.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2779.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "5026.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "All Teacher",
+      "value": "101876.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "All Teacher",
+      "value": "101539.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "All Teacher",
+      "value": "203415.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Visiting Teacher",
+      "value": "300.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Visiting Teacher",
+      "value": "197.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2020-21",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Visiting Teacher",
+      "value": "497.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Professor & Equivalent",
+      "value": "11804.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Professor & Equivalent",
+      "value": "5628.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Professor & Equivalent",
+      "value": "17432.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "11581.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "8847.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "20428.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "74366.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "77009.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "151375.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "2286.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "5484.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "7770.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2223.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2512.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "4735.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "All Teacher",
+      "value": "102469.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "All Teacher",
+      "value": "99616.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "All Teacher",
+      "value": "202085.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Visiting Teacher",
+      "value": "209.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Visiting Teacher",
+      "value": "136.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2019-20",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Visiting Teacher",
+      "value": "345.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Professor & Equivalent",
+      "value": "10975.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Professor & Equivalent",
+      "value": "5162.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Professor & Equivalent",
+      "value": "16137.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "11262.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "8260.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "19522.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "73693.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "74475.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "148168.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "2159.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "5299.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "7458.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2206.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "2274.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "4480.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "All Teacher",
+      "value": "100433.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "All Teacher",
+      "value": "95560.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "All Teacher",
+      "value": "195993.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Visiting Teacher",
+      "value": "138.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Visiting Teacher",
+      "value": "90.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2018-19",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Visiting Teacher",
+      "value": "228.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Professor & Equivalent",
+      "value": "10376.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Professor & Equivalent",
+      "value": "4907.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Professor & Equivalent",
+      "value": "15283.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "10979.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "7954.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Reader & Associate Professor",
+      "value": "18933.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "74130.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "72638.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Lecturer/Assistant Professor",
+      "value": "146768.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "2158.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "4980.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Demonstrator/Tutor",
+      "value": "7138.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "1951.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "1959.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Temporary Teacher etc.",
+      "value": "3910.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "All Teacher",
+      "value": "99790.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "All Teacher",
+      "value": "92510.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "All Teacher",
+      "value": "192300.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Male",
+      "faculty_type": "Visiting Teacher",
+      "value": "196.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Female",
+      "faculty_type": "Visiting Teacher",
+      "value": "72.00"
+    },
+    {
+      "indicator": "Number of Teachers",
+      "year": "2017-18",
+      "state": "Tamil Nadu",
+      "gender": "Both",
+      "faculty_type": "Visiting Teacher",
+      "value": "268.00"
+    }
+  ]
+}

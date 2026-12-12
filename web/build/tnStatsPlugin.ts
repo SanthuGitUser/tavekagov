@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -6,8 +6,18 @@ import type { Plugin } from "vite";
 
 const TN_STATS_ID = "virtual:tn-stats";
 const MONTHS = [
-  "January", "February", "March", "April", "May", "June",
-  "July", "August", "September", "October", "November", "December",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
 ];
 
 type Row = Record<string, unknown>;
@@ -23,8 +33,50 @@ export type TnStats = {
     sectors: Bar[];
   };
   cpi: { inflation: Point[]; divisionsMonth: string; divisions: Bar[] };
-  plfs: { unemployment: Point[]; participation: Point[]; latestCalendar: { year: string; unemployment: number | null; participation: number | null } };
+  plfs: {
+    unemployment: Point[];
+    participation: Point[];
+    latestCalendar: {
+      year: string;
+      unemployment: number | null;
+      participation: number | null;
+    };
+  };
   asi: { factories: Point[]; persons: Point[]; gva: Point[] };
+  schools: {
+    counts: Point[];
+    ptr: Point[];
+    dropoutYear: string;
+    dropout: Bar[];
+    gerYear: string;
+    ger: Bar[];
+  };
+  higher: { institutions: Point[]; enrolment: Point[]; ger: Point[] };
+  spending: {
+    year: string;
+    mpce: { rural: number | null; urban: number | null };
+    gini: { rural: number | null; urban: number | null };
+    shares: { label: string; rural: number; urban: number }[];
+  };
+  health: {
+    label: string;
+    unit: string;
+    nfhs4: number | null;
+    nfhs5: number | null;
+    lowerIsBetter: boolean;
+  }[];
+  energy: { capacity: Point[]; latestMonth: string; total: number | null };
+  finance: {
+    edition: string;
+    debt: Point[];
+    debtGsdp: Point[];
+    budgetYears: string[];
+    budget: { label: string; values: (number | null)[] }[];
+    ratiosYear: string;
+    ratios: { label: string; tn: number | null; all: number | null }[];
+    education: Point[];
+    health: Point[];
+  } | null;
 };
 
 function num(value: unknown): number | null {
@@ -36,11 +88,26 @@ function num(value: unknown): number | null {
 const round = (n: number | null, digits = 2): number | null =>
   n === null ? null : Math.round(n * 10 ** digits) / 10 ** digits;
 
-function readRows(repoRoot: string, name: string, watch: (file: string) => void): { rows: Row[]; fetchedAt: string } {
-  const file = path.join(repoRoot, "TN-MoSPI-Stats", "manifests", `${name}.json`);
+function readRows(
+  repoRoot: string,
+  name: string,
+  watch: (file: string) => void,
+): { rows: Row[]; fetchedAt: string } {
+  const file = path.join(
+    repoRoot,
+    "TN-MoSPI-Stats",
+    "manifests",
+    `${name}.json`,
+  );
   watch(file);
-  const payload = JSON.parse(readFileSync(file, "utf-8")) as { rows?: Row[]; fetched_at?: string };
-  return { rows: Array.isArray(payload.rows) ? payload.rows : [], fetchedAt: payload.fetched_at ?? "" };
+  const payload = JSON.parse(readFileSync(file, "utf-8")) as {
+    rows?: Row[];
+    fetched_at?: string;
+  };
+  return {
+    rows: Array.isArray(payload.rows) ? payload.rows : [],
+    fetchedAt: payload.fetched_at ?? "",
+  };
 }
 
 const byX = (a: Point, b: Point) => a.x.localeCompare(b.x);
@@ -55,18 +122,36 @@ function nasSeries(rows: Row[], indicator: string, scale = 1): Point[] {
         constant: round((num(r.constant_price) ?? NaN) / scale),
       },
     }))
-    .map((p) => ({ ...p, values: Object.fromEntries(Object.entries(p.values).map(([k, v]) => [k, Number.isFinite(v) ? v : null])) }))
+    .map((p) => ({
+      ...p,
+      values: Object.fromEntries(
+        Object.entries(p.values).map(([k, v]) => [
+          k,
+          Number.isFinite(v) ? v : null,
+        ]),
+      ),
+    }))
     .sort(byX);
 }
 
 function summarizeNas(rows: Row[]): TnStats["nas"] {
-  const gsva = rows.filter((r) => r.indicator === "Gross State Value Added" && r.industry && !r.subindustry);
+  const gsva = rows.filter(
+    (r) =>
+      r.indicator === "Gross State Value Added" && r.industry && !r.subindustry,
+  );
   const years = [...new Set(gsva.map((r) => String(r.year)))].sort();
   const sectorsYear = years.at(-1) ?? "";
   const sectors = gsva
-    .filter((r) => String(r.year) === sectorsYear && !String(r.industry).startsWith("Total"))
+    .filter(
+      (r) =>
+        String(r.year) === sectorsYear &&
+        !String(r.industry).startsWith("Total"),
+    )
     // ₹ lakh -> ₹ crore
-    .map((r) => ({ label: String(r.industry), value: round((num(r.current_price) ?? 0) / 100, 0) ?? 0 }))
+    .map((r) => ({
+      label: String(r.industry),
+      value: round((num(r.current_price) ?? 0) / 100, 0) ?? 0,
+    }))
     .sort((a, b) => b.value - a.value);
   return {
     // ₹ crore -> ₹ lakh crore
@@ -87,21 +172,35 @@ function summarizeCpi(rows: Row[]): TnStats["cpi"] {
   const combined = rows.filter((r) => r.sector === "Combined");
   const points = new Map<string, Point>();
   for (const r of combined) {
-    const general = r.base_year === "2012" ? r.group === "General" : r.division === "CPI (General)";
+    const general =
+      r.base_year === "2012"
+        ? r.group === "General"
+        : r.division === "CPI (General)";
     if (!general) continue;
     const key = monthKey(r.year, r.month);
     const value = num(r.inflation);
     if (!key || value === null) continue;
-    const point = points.get(key) ?? { x: key, values: { base2012: null, base2024: null } };
+    const point = points.get(key) ?? {
+      x: key,
+      values: { base2012: null, base2024: null },
+    };
     point.values[r.base_year === "2012" ? "base2012" : "base2024"] = value;
     points.set(key, point);
   }
   const inflation = [...points.values()].sort(byX);
 
-  const recent = combined.filter((r) => r.base_year === "2024" && r.division !== "CPI (General)");
-  const latest = recent.map((r) => monthKey(r.year, r.month) ?? "").sort().at(-1) ?? "";
+  const recent = combined.filter(
+    (r) => r.base_year === "2024" && r.division !== "CPI (General)",
+  );
+  const latest =
+    recent
+      .map((r) => monthKey(r.year, r.month) ?? "")
+      .sort()
+      .at(-1) ?? "";
   const divisions = recent
-    .filter((r) => monthKey(r.year, r.month) === latest && num(r.inflation) !== null)
+    .filter(
+      (r) => monthKey(r.year, r.month) === latest && num(r.inflation) !== null,
+    )
     .map((r) => ({ label: String(r.division), value: num(r.inflation) ?? 0 }))
     .sort((a, b) => b.value - a.value);
   return { inflation, divisionsMonth: latest, divisions };
@@ -124,9 +223,13 @@ function summarizePlfs(rows: Row[]): TnStats["plfs"] {
   const series = (prefix: string, yearType: string): Point[] => {
     const points = new Map<string, Point>();
     for (const r of headline) {
-      if (r.year_type !== yearType || !String(r.indicator).startsWith(prefix)) continue;
+      if (r.year_type !== yearType || !String(r.indicator).startsWith(prefix))
+        continue;
       const x = String(r.year).replace(/^PLFS /, "");
-      const point = points.get(x) ?? { x, values: { person: null, male: null, female: null } };
+      const point = points.get(x) ?? {
+        x,
+        values: { person: null, male: null, female: null },
+      };
       point.values[String(r.gender)] = num(r.value);
       points.set(x, point);
     }
@@ -152,7 +255,8 @@ function summarizeAsi(rows: Row[]): TnStats["asi"] {
     for (const r of rows) {
       if (r.indicator !== indicator || byYear.has(String(r.year))) continue;
       const value = round((num(r.value) ?? NaN) / scale, digits);
-      if (Number.isFinite(value)) byYear.set(String(r.year), { x: String(r.year), values: { value } });
+      if (Number.isFinite(value))
+        byYear.set(String(r.year), { x: String(r.year), values: { value } });
     }
     return [...byYear.values()].sort(byX);
   };
@@ -165,23 +269,513 @@ function summarizeAsi(rows: Row[]): TnStats["asi"] {
   };
 }
 
-export function buildTnStats(repoRoot: string, watch: (file: string) => void = () => {}): TnStats {
+/** Points keyed by year with one value per series; `pick` returns [seriesKey, value] or null to skip. */
+function seriesByYear(
+  rows: Row[],
+  pick: (r: Row) => [string, number | null] | null,
+  keys: string[],
+): Point[] {
+  const points = new Map<string, Point>();
+  for (const r of rows) {
+    const hit = pick(r);
+    if (!hit) continue;
+    const x = String(r.year);
+    const point = points.get(x) ?? {
+      x,
+      values: Object.fromEntries(keys.map((k) => [k, null])),
+    };
+    point.values[hit[0]] = hit[1];
+    points.set(x, point);
+  }
+  return [...points.values()].sort(byX);
+}
+
+const latestYear = (rows: Row[]): string =>
+  rows
+    .map((r) => String(r.year))
+    .sort()
+    .at(-1) ?? "";
+const EDUCATION_LEVELS = [
+  "Primary (1-5)",
+  "Upper Primary (6-8)",
+  "Secondary (9-10)",
+  "Higher Secondary (11-12)",
+];
+
+function summarizeSchools(rows: Row[]): TnStats["schools"] {
+  const counts = seriesByYear(
+    rows,
+    (r) => {
+      if (r.indicator === "Total number of School")
+        return ["schools", num(r.value)];
+      // students and teachers -> lakh
+      if (r.indicator === "Total number of Enrolments")
+        return ["students", round((num(r.value) ?? NaN) / 100000)];
+      if (r.indicator === "Total number of Teachers")
+        return ["teachers", round((num(r.value) ?? NaN) / 100000)];
+      return null;
+    },
+    ["schools", "students", "teachers"],
+  );
+  const ptr = seriesByYear(
+    rows,
+    (r) =>
+      r.indicator === "Pupil Teacher Ratio" ? ["value", num(r.value)] : null,
+    ["value"],
+  );
+  const levelBars = (indicator: string, extra: (r: Row) => boolean) => {
+    const matching = rows.filter(
+      (r) => r.indicator === indicator && r.gender === "Total" && extra(r),
+    );
+    const year = latestYear(matching);
+    const bars = EDUCATION_LEVELS.flatMap((level) => {
+      const r = matching.find(
+        (m) => String(m.year) === year && m.level_of_education === level,
+      );
+      const value = r ? num(r.value) : null;
+      return value === null ? [] : [{ label: level, value }];
+    });
+    return { year, bars };
+  };
+  const dropout = levelBars("Dropout Rate", () => true);
+  const ger = levelBars(
+    "Gross Enrolment Ratio (GER)",
+    (r) => r.social_group === "All",
+  );
+  return {
+    counts,
+    ptr,
+    dropoutYear: dropout.year,
+    dropout: dropout.bars,
+    gerYear: ger.year,
+    ger: ger.bars,
+  };
+}
+
+function summarizeHigher(rows: Row[]): TnStats["higher"] {
+  const genderKey = (g: unknown) =>
+    g === "Both"
+      ? "person"
+      : g === "Male"
+        ? "male"
+        : g === "Female"
+          ? "female"
+          : null;
+  return {
+    institutions: seriesByYear(
+      rows,
+      (r) => {
+        if (String(r.indicator).trim() === "Number of Universities")
+          return ["universities", num(r.value)];
+        if (r.indicator === "Number of Colleges")
+          return ["colleges", num(r.value)];
+        return null;
+      },
+      ["universities", "colleges"],
+    ),
+    // students -> lakh
+    enrolment: seriesByYear(
+      rows,
+      (r) => {
+        const key = genderKey(r.gender);
+        return String(r.indicator).trim() === "Estimated Student Enrolment" &&
+          r.education_level === "Grand Total" &&
+          key
+          ? [key, round((num(r.value) ?? NaN) / 100000)]
+          : null;
+      },
+      ["person", "male", "female"],
+    ),
+    ger: seriesByYear(
+      rows,
+      (r) => {
+        const key = genderKey(r.gender);
+        return String(r.indicator).includes("Gross Enrolment Ratio") &&
+          r.social_category === "All Categories" &&
+          key
+          ? [key, num(r.value)]
+          : null;
+      },
+      ["person", "male", "female"],
+    ),
+  };
+}
+
+function summarizeSpending(rows: Row[]): TnStats["spending"] {
+  // MoSPI's headline HCES figures exclude the imputed value of free items received from government schemes.
+  const base = rows.filter((r) => r.imputation_type === "Without Imputation");
+  const year = latestYear(base);
+  const latest = base.filter((r) => String(r.year) === year);
+  const value = (indicator: string, sector: string) =>
+    num(
+      latest.find((r) => r.indicator === indicator && r.sector === sector)
+        ?.value,
+    );
+  const MPCE = "Average monthly per capita consumption expenditure (MPCE)";
+  const GINI = "Gini Coefficient for Per Capita Consumption Expenditure";
+  const SHARE =
+    "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days";
+  const shares = new Map<
+    string,
+    { label: string; rural: number; urban: number }
+  >();
+  for (const r of latest) {
+    const label = String(r.item_category ?? "").trim();
+    // Food Total / Non-Food Total / All Items are subtotals of the categories listed.
+    if (r.indicator !== SHARE || !label || /total|all items/i.test(label))
+      continue;
+    const entry = shares.get(label) ?? { label, rural: 0, urban: 0 };
+    entry[r.sector === "Urban" ? "urban" : "rural"] = num(r.value) ?? 0;
+    shares.set(label, entry);
+  }
+  return {
+    year,
+    mpce: { rural: value(MPCE, "Rural"), urban: value(MPCE, "Urban") },
+    gini: { rural: value(GINI, "Rural"), urban: value(GINI, "Urban") },
+    shares: [...shares.values()].sort(
+      (a, b) => b.rural + b.urban - (a.rural + a.urban),
+    ),
+  };
+}
+
+/** NFHS indicators shown on the page, matched by the start of MoSPI's sub-indicator text. */
+const HEALTH_INDICATORS: {
+  prefix: string;
+  label: string;
+  unit: string;
+  lowerIsBetter: boolean;
+}[] = [
+  {
+    prefix: "Infant mortality rate",
+    label: "Infant deaths per 1,000 births",
+    unit: "",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Under-five mortality rate",
+    label: "Under-5 deaths per 1,000 births",
+    unit: "",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Children under 5 years who are stunted",
+    label: "Children under 5 who are stunted",
+    unit: "%",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Children under 5 years who are wasted",
+    label: "Children under 5 who are wasted",
+    unit: "%",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Children under 5 years who are underweight",
+    label: "Children under 5 who are underweight",
+    unit: "%",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Children age 6-59 months who are anaemic",
+    label: "Children (6–59 months) with anaemia",
+    unit: "%",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "All women age 15-49 years who are anaemic",
+    label: "Women (15–49) with anaemia",
+    unit: "%",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Women (age 15-49 years) who are overweight or obese",
+    label: "Women (15–49) overweight or obese",
+    unit: "%",
+    lowerIsBetter: true,
+  },
+  {
+    prefix: "Institutional births (in the 5 years",
+    label: "Births in a hospital or clinic",
+    unit: "%",
+    lowerIsBetter: false,
+  },
+  {
+    prefix: "Households with any usual member covered under a health insurance",
+    label: "Households with health insurance",
+    unit: "%",
+    lowerIsBetter: false,
+  },
+  {
+    prefix: "Population living in households that use an improved sanitation",
+    label: "People with improved sanitation",
+    unit: "%",
+    lowerIsBetter: false,
+  },
+  {
+    prefix: "Households using clean fuel for cooking",
+    label: "Households cooking with clean fuel",
+    unit: "%",
+    lowerIsBetter: false,
+  },
+  {
+    prefix: "Women (age 15-49) who are literate",
+    label: "Women (15–49) who can read",
+    unit: "%",
+    lowerIsBetter: false,
+  },
+  {
+    prefix: "Women (age 15-49 years) having a mobile phone",
+    label: "Women (15–49) with their own mobile phone",
+    unit: "%",
+    lowerIsBetter: false,
+  },
+];
+
+function summarizeHealth(rows: Row[]): TnStats["health"] {
+  const total = rows.filter((r) => r.sector === "Rural + Urban (Combined)");
+  const find = (prefix: string, survey: string) =>
+    num(
+      total.find(
+        (r) =>
+          r.survey === survey && String(r.sub_indicator).startsWith(prefix),
+      )?.value,
+    );
+  return HEALTH_INDICATORS.map(({ prefix, label, unit, lowerIsBetter }) => ({
+    label,
+    unit,
+    lowerIsBetter,
+    nfhs4: round(find(prefix, "nfhs-4"), 1),
+    nfhs5: round(find(prefix, "nfhs-5"), 1),
+  })).filter((h) => h.nfhs5 !== null);
+}
+
+function summarizeEnergy(rows: Row[]): TnStats["energy"] {
+  const points = new Map<string, Point>();
+  const add = (key: string, series: string, mw: number | null) => {
+    const point = points.get(key) ?? {
+      x: key,
+      values: { solar: null, wind: null, hydro: null, bio: null, total: null },
+    };
+    // MW -> GW
+    point.values[series] = round(
+      (point.values[series] ?? 0) + (mw ?? 0) / 1000,
+    );
+    points.set(key, point);
+  };
+  for (const r of rows) {
+    const key = monthKey(r.year, r.month);
+    if (!key) continue;
+    const category = String(r.category ?? "");
+    const value = num(r.value);
+    if (
+      r.type_of_renewable_energy === "Solar Power" &&
+      category === "Solar Power Total"
+    )
+      add(key, "solar", value);
+    else if (r.type_of_renewable_energy === "Wind Power")
+      add(key, "wind", value);
+    // Large hydro is reported as 0 before 2024, then about 2.2 GW: a reporting change, not new capacity.
+    // Keep small hydro only, so the series and total don't jump (MNRE's usual "excluding large hydro" view).
+    else if (
+      r.type_of_renewable_energy === "Hydro Power" &&
+      category === "Small Hydro Power"
+    )
+      add(key, "hydro", value);
+    else if (
+      r.type_of_renewable_energy === "Bio Power" &&
+      category === "Bio Power Total"
+    )
+      add(key, "bio", value);
+  }
+  for (const point of points.values()) {
+    const parts = ["solar", "wind", "hydro", "bio"].map((k) => point.values[k]);
+    point.values.total = parts.every((v) => v !== null)
+      ? round(parts.reduce((a, b) => a! + b!, 0))
+      : null;
+  }
+  const capacity = [...points.values()].sort(byX);
+  const latest = capacity.at(-1);
+  return {
+    capacity,
+    latestMonth: latest?.x ?? "",
+    total: latest?.values.total ?? null,
+  };
+}
+
+type RbiRow = { state: string; column: string[]; value: number };
+type RbiStatement = { statement: number; rows: RbiRow[] };
+const TN = "Tamil Nadu";
+const ALL_STATES = "All States and UTs";
+
+/** Year-column statements (one header level): Tamil Nadu and all states as two series. */
+function rbiSeries(
+  statements: RbiStatement[],
+  number: number,
+  scale = 1,
+): Point[] {
+  const points = new Map<string, Point>();
+  for (const st of statements.filter((s) => s.statement === number)) {
+    for (const r of st.rows) {
+      if (r.column.length !== 1 || (r.state !== TN && r.state !== ALL_STATES))
+        continue;
+      const x = r.column[0].replace(/\s*\(/, " (");
+      const point = points.get(x) ?? { x, values: { tn: null, all: null } };
+      point.values[r.state === TN ? "tn" : "all"] = round(r.value / scale);
+      points.set(x, point);
+    }
+  }
+  return [...points.values()].sort(byX);
+}
+
+function rbiValue(
+  statements: RbiStatement[],
+  number: number,
+  match: (column: string[]) => boolean,
+  state = TN,
+): number | null {
+  for (const st of statements.filter((s) => s.statement === number)) {
+    const hit = st.rows.find((r) => r.state === state && match(r.column));
+    if (hit) return hit.value;
+  }
+  return null;
+}
+
+function summarizeFinance(
+  statements: RbiStatement[],
+  edition: string,
+): NonNullable<TnStats["finance"]> {
+  // Statement 2's three year groups: "2023-24 (Accounts)", "2024-25 (Revised Estimates)", "2025-26 (Budget Estimates)".
+  const budgetYears = [
+    ...new Set(
+      statements
+        .filter((s) => s.statement === 2)
+        .flatMap((s) =>
+          s.rows.filter((r) => r.state === TN).map((r) => r.column[0]),
+        ),
+    ),
+  ].sort();
+  const at = (year: string, label: string) => (column: string[]) =>
+    column[0] === year && column.at(-1)!.startsWith(label);
+  const line = (label: string, number: number, column: string) => ({
+    label,
+    values: budgetYears.map((y) => rbiValue(statements, number, at(y, column))),
+  });
+  const ratioColumns = statements
+    .filter((s) => s.statement === 1)
+    .flatMap((s) =>
+      s.rows.filter((r) => r.state === TN).map((r) => r.column.at(-1)!),
+    );
+  const ratiosYear = [...new Set(ratioColumns)].sort().at(-1) ?? "";
+  const ratio = (label: string, prefix: string) => {
+    const match = (column: string[]) =>
+      column[0].startsWith(prefix) && column.at(-1) === ratiosYear;
+    return {
+      label,
+      tn: rbiValue(statements, 1, match),
+      all: rbiValue(statements, 1, match, ALL_STATES),
+    };
+  };
+  return {
+    edition,
+    // ₹ crore -> ₹ lakh crore
+    debt: rbiSeries(statements, 19, 100000),
+    debtGsdp: rbiSeries(statements, 20),
+    budgetYears,
+    budget: [
+      line("Revenue receipts", 2, "Revenue Receipts"),
+      line("Revenue expenditure", 2, "Revenue Expenditure"),
+      line("Revenue deficit", 2, "Revenue Surplus"),
+      line("Capital outlay", 4, "Capital Outlay"),
+      line("Gross fiscal deficit", 4, "GFD"),
+      line("Interest payments", 13, "Gross"),
+      line("Transfers from the centre", 17, "Gross"),
+    ],
+    ratiosYear,
+    ratios: [
+      ratio(
+        "Own revenue covers this share of revenue spending",
+        "Own Revenue/ Revenue Expenditure",
+      ),
+      ratio(
+        "Interest as a share of revenue receipts",
+        "Interest Payment/ Revenue Receipts",
+      ),
+      ratio(
+        "Committed spending (salaries, pensions, interest) as a share of revenue spending",
+        "Committed Expenditure",
+      ),
+      ratio("Pensions as a share of revenue spending", "Pension/"),
+      ratio(
+        "Development spending as a share of all spending",
+        "Development Expenditure/",
+      ),
+      ratio(
+        "Transfers from the centre as a share of all spending",
+        "Gross Transfers/",
+      ),
+    ],
+    education: rbiSeries(statements, 26),
+    health: rbiSeries(statements, 27),
+  };
+}
+
+function readFinance(
+  repoRoot: string,
+  watch: (file: string) => void,
+): TnStats["finance"] {
+  const file = path.join(
+    repoRoot,
+    "TN-RBI-State-Finances",
+    "manifests",
+    "statements.json",
+  );
+  if (!existsSync(file)) return null; // the RBI files are added by hand; the page works without them
+  watch(file);
+  const payload = JSON.parse(readFileSync(file, "utf-8")) as {
+    edition?: string;
+    statements?: RbiStatement[];
+  };
+  return summarizeFinance(payload.statements ?? [], payload.edition ?? "");
+}
+
+export function buildTnStats(
+  repoRoot: string,
+  watch: (file: string) => void = () => {},
+): TnStats {
   const nas = readRows(repoRoot, "nas", watch);
   const cpi = readRows(repoRoot, "cpi", watch);
   const plfs = readRows(repoRoot, "plfs", watch);
   const asi = readRows(repoRoot, "asi", watch);
+  const udise = readRows(repoRoot, "udise", watch);
+  const aishe = readRows(repoRoot, "aishe", watch);
+  const hces = readRows(repoRoot, "hces", watch);
+  const nfhs = readRows(repoRoot, "nfhs", watch);
+  const mnre = readRows(repoRoot, "mnre", watch);
   return {
-    fetchedAt: [nas, cpi, plfs, asi].map((d) => d.fetchedAt).sort().at(-1) ?? "",
+    fetchedAt:
+      [nas, cpi, plfs, asi, udise, aishe, hces, nfhs, mnre]
+        .map((d) => d.fetchedAt)
+        .sort()
+        .at(-1) ?? "",
     nas: summarizeNas(nas.rows),
     cpi: summarizeCpi(cpi.rows),
     plfs: summarizePlfs(plfs.rows),
     asi: summarizeAsi(asi.rows),
+    schools: summarizeSchools(udise.rows),
+    higher: summarizeHigher(aishe.rows),
+    spending: summarizeSpending(hces.rows),
+    health: summarizeHealth(nfhs.rows),
+    energy: summarizeEnergy(mnre.rows),
+    finance: readFinance(repoRoot, watch),
   };
 }
 
 /** `import stats from "virtual:tn-stats"`: chart-ready Tamil Nadu statistics from TN-MoSPI-Stats. */
 export function tnStatsPlugin(): Plugin {
-  const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+  const repoRoot = path.resolve(
+    path.dirname(fileURLToPath(import.meta.url)),
+    "../..",
+  );
   return {
     name: "tn-stats",
     resolveId(id) {

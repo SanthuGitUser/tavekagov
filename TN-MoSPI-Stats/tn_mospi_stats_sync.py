@@ -6,6 +6,11 @@ Saves one manifest per dataset in manifests/:
   cpi.json   Consumer Price Index and inflation, monthly (base 2024 and the 2012 history)
   asi.json   Annual Survey of Industries: factories, jobs, wages, output (all industries)
   plfs.json  Periodic Labour Force Survey: participation, jobs, unemployment, earnings
+  udise.json Schools (UDISE+): schools, students, teachers, enrolment and dropout rates
+  aishe.json Higher education (AISHE): universities, colleges, students, enrolment ratio
+  hces.json  Household spending (HCES): spending per person, spending shares, inequality
+  nfhs.json  National Family Health Survey: health, nutrition, mortality (NFHS-4 and 5)
+  mnre.json  Renewable energy: installed capacity by source, monthly
 
 The data changes at most monthly, so the sync runs once a month: it is skipped
 when the last successful run was less than --min-days ago (default 28).
@@ -47,6 +52,11 @@ TN_CPI_2024_STATE_CODE = 31
 TN_CPI_2012_STATE_CODE = 33
 TN_ASI_STATE_CODE = 33
 TN_PLFS_STATE_CODE = 25
+TN_UDISE_STATE_CODE = 25
+TN_AISHE_STATE_CODE = 24
+TN_HCES_STATE_CODE = 24
+TN_NFHS_STATE_CODE = 24
+TN_MNRE_STATE_CODE = 24
 
 # NAS state-level indicators (base year 2011-12; the 2022-23 base has no state data yet).
 NAS_STATE_INDICATORS = (23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34)
@@ -55,6 +65,16 @@ CPI_2024_DIVISIONS = tuple(range(0, 13))
 # PLFS annual indicators (4, the distribution of workers, is a large breakdown table and is left out).
 PLFS_ANNUAL_INDICATORS = (1, 2, 3, 6, 7, 8)
 ASI_ALL_INDUSTRIES_NIC = "99999"
+# UDISE+: schools, enrolments, teachers, pupil-teacher ratio, GER, GER gender parity, dropout, transition.
+UDISE_INDICATORS = (1, 2, 3, 7, 31, 35, 41, 42)
+# AISHE: universities, colleges, enrolment, GER, pupil-teacher ratio, teachers.
+AISHE_INDICATORS = (1, 2, 3, 6, 8, 9)
+# HCES: average MPCE, MPCE by broad category, share by broad category, Gini coefficient.
+HCES_INDICATORS = (1, 3, 4, 9)
+# NFHS: every indicator group (each is a small table of sub-indicators per survey round).
+NFHS_INDICATORS = tuple(range(1, 22))
+# MNRE: solar, wind, hydro, bio, total.
+MNRE_ENERGY_TYPES = (1, 2, 3, 4, 5)
 
 
 class MospiError(RuntimeError):
@@ -186,6 +206,64 @@ DATASETS: dict[str, Dataset] = {
             for code in PLFS_ANNUAL_INDICATORS
             # 1 = agricultural year (2017-18 onwards), 2 = calendar year (2022 onwards)
             for yt in (1, 2)
+        ],
+    ),
+    "udise": Dataset(
+        key="udise",
+        title="Schools (UDISE+)",
+        description=(
+            "Schools, enrolments, teachers, pupil-teacher ratio, gross enrolment ratio, dropout and "
+            "transition rates for Tamil Nadu, by school year from 2018-19."
+        ),
+        path="udise/getUdiseRecords",
+        queries=[{"indicator_code": code, "state_code": TN_UDISE_STATE_CODE} for code in UDISE_INDICATORS],
+    ),
+    "aishe": Dataset(
+        key="aishe",
+        title="Higher Education (AISHE)",
+        description=(
+            "Universities, colleges, student enrolment, gross enrolment ratio, pupil-teacher ratio and "
+            "teachers in higher education in Tamil Nadu, by academic year."
+        ),
+        path="aishe/getAisheRecords",
+        queries=[
+            {"indicator_code": code, "state_code": TN_AISHE_STATE_CODE, "Format": "JSON"} for code in AISHE_INDICATORS
+        ],
+    ),
+    "hces": Dataset(
+        key="hces",
+        title="Household Consumption Expenditure Survey",
+        description=(
+            "Average monthly spending per person (MPCE), spending by broad category and the Gini "
+            "coefficient for Tamil Nadu, rural and urban, 2022-23 and 2023-24."
+        ),
+        path="hces/getHcesRecords",
+        queries=[
+            {"indicator_code": code, "state_code": TN_HCES_STATE_CODE, "Format": "JSON"} for code in HCES_INDICATORS
+        ],
+    ),
+    "nfhs": Dataset(
+        key="nfhs",
+        title="National Family Health Survey",
+        description=(
+            "Population, health, nutrition, mortality, family planning and women's empowerment indicators "
+            "for Tamil Nadu from NFHS-4 (2015-16) and NFHS-5 (2019-21), rural, urban and total."
+        ),
+        path="nfhs/getNfhsRecords",
+        queries=[
+            {"indicator_code": code, "state_code": TN_NFHS_STATE_CODE, "Format": "JSON"} for code in NFHS_INDICATORS
+        ],
+    ),
+    "mnre": Dataset(
+        key="mnre",
+        title="Renewable Energy Installed Capacity",
+        description=(
+            "Cumulative installed renewable power capacity in Tamil Nadu (MW) by source and category, "
+            "monthly from 2020."
+        ),
+        path="mnre/getDataByEnergy",
+        queries=[
+            {"type_of_renewable_energy_code": code, "state_code": TN_MNRE_STATE_CODE} for code in MNRE_ENERGY_TYPES
         ],
     ),
 }

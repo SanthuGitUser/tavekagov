@@ -1,0 +1,5116 @@
+{
+  "dataset": "hces",
+  "title": "Household Consumption Expenditure Survey",
+  "description": "Average monthly spending per person (MPCE), spending by broad category and the Gini coefficient for Tamil Nadu, rural and urban, 2022-23 and 2023-24.",
+  "state": "Tamil Nadu",
+  "source": "Ministry of Statistics and Programme Implementation (MoSPI), eSankhyiki API",
+  "source_url": "https://esankhyiki.mospi.gov.in/",
+  "fetched_at": "2026-12-12T16:39:18+05:30",
+  "row_count": 512,
+  "rows": [
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "value": "5701",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "value": "5872",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "value": "8165",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "value": "8325",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "value": "5310",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "value": "5457",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "value": "7630",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Average monthly per capita consumption expenditure (MPCE)",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "value": "7742",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "754.23",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "247.75",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.42",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "269.27",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "308.58",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "602.45",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "401.02",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "83.5",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "187.49",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "363.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "81.18",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "2523.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "36.57",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "59.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "167.57",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "262.36",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "9.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "147.41",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "231.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "284.73",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "3177.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "152.32",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "11.45",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "238.14",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "89.52",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "92.85",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "4.21",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "170.38",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "20.98",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "154.41",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "268.51",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "754.23",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "402.43",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.42",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "280.46",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "308.58",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "602.45",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "404.07",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "84.07",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "187.49",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "363.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "81.18",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "2679.34",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "37.86",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "59.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "167.57",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "262.36",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "9.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "147.41",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "231.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "284.73",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "3192.79",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "152.32",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "11.45",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "238.14",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "89.73",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "92.85",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "4.21",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "170.38",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "21.12",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "154.41",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "268.51",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "1080.24",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "277.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.44",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "319.82",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "420.8",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "809.58",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "608.38",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "98.97",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "473.64",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "398.68",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "141.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "3149.31",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "50.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "82.67",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "227.3",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "332.12",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "11.49",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "174.27",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "300.03",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "357.65",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "5016.02",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "179.52",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "16.35",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "163.62",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "100.46",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "805.47",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "4.42",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "187.39",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "22.37",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "220.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "299.82",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "1080.24",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "421.58",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.44",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "324.71",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "420.8",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "809.58",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "613.96",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "101.98",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "473.64",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "398.68",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "141.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "3298.01",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "50.88",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "82.67",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "227.3",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "332.12",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "11.49",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "174.27",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "300.03",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "357.65",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "5027.11",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "179.52",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "16.35",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "163.62",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "101.43",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "805.47",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "4.42",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "187.39",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "22.91",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "220.76",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "299.82",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "635",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "213.43",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.38",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "253.07",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "273.13",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "553.48",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "457.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "97.01",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "186.83",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "325.22",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "82.91",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "2239.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "32.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "51.75",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "154.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "281.99",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "7.74",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "138.77",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "216.82",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "249.21",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "3071.08",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "150.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "7.53",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "213.88",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "79.67",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "85.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "3.55",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "158.09",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "19.34",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "137.79",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "244.6",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "635",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "345.13",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.38",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "260.1",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "273.13",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "553.48",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "462.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "97.58",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "186.83",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "325.22",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "82.91",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "2372.27",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "32.94",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "51.75",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "154.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "281.99",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "7.74",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "138.77",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "216.82",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "249.21",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "3084.24",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "150.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "7.53",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "213.88",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "79.91",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "85.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "3.55",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "158.09",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "19.85",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "137.79",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "244.6",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "981.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "245.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "295.52",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "395.6",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "762.28",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "526.28",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "123.99",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "402.62",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "358.18",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "132.54",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "2909.87",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "39.4",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "80.84",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "210.01",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "374.29",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "9.22",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "160.14",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "295.2",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "345.3",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "4720.18",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "187.2",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "10.55",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "153.97",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "86.71",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "773.8",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "3.93",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "170.63",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "21.43",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "210.77",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "272.86",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "981.26",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "346.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "298.73",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "395.6",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "762.28",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "530.98",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "125.47",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "402.62",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "358.18",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "132.54",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "3013.54",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "39.8",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "80.84",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "210.01",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "374.29",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "9.22",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "160.14",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "295.2",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "345.3",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "4728.48",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "187.2",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "10.55",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "153.97",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "87.08",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "773.8",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "3.93",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "170.63",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "22.25",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "210.77",
+      "unit": "₹"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "272.86",
+      "unit": "₹"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "13.23",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "4.35",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.01",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "4.72",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.41",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "10.57",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "7.03",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.46",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "3.29",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "6.37",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "1.42",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "44.27",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "0.64",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "1.04",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.94",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "4.6",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "0.17",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.59",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "4.07",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.99",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "55.73",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.67",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.2",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "4.18",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.57",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "1.63",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "0.07",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "2.99",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "0.37",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.71",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "4.71",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "12.84",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "6.85",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.01",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "4.78",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.25",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "10.26",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "6.88",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.43",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "3.19",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "6.18",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "1.38",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "45.63",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "0.64",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "1.01",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.85",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "4.47",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "0.17",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.51",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "3.95",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.85",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "54.37",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.59",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.19",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "4.06",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.53",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "1.58",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "0.07",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "2.9",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "0.36",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.63",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "4.57",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "13.23",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "3.4",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.01",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "3.92",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.15",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "9.91",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "7.45",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.21",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "5.8",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "4.88",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "1.73",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "38.57",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "0.62",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "1.01",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.78",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "4.07",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.13",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "3.67",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.38",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "61.43",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.2",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.2",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "2",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.23",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "9.86",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "0.05",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "2.29",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "0.27",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.7",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "3.67",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "12.98",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "5.06",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.01",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "3.9",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.05",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "9.72",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "7.37",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.22",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "5.69",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "4.79",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "1.7",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "39.62",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "0.61",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "0.99",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.73",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "3.99",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.09",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "3.6",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.3",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "60.38",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.16",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.2",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "1.97",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.22",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "9.68",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "0.05",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "2.25",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "0.28",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.65",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "3.6",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "11.96",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "4.02",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.01",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "4.77",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "10.42",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "8.61",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.83",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "3.52",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "6.12",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "1.56",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "42.17",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "0.6",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "0.97",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.9",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "5.31",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "0.15",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.61",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "4.08",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.69",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "57.83",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.83",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "4.03",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.5",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "1.61",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "0.07",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "2.98",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "0.36",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.59",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "4.61",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "11.64",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "6.33",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0.01",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "4.77",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.01",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "10.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "8.47",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.79",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "3.42",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "5.96",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "1.52",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "43.48",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "0.6",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "0.95",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.83",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "5.17",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.54",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "3.97",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.57",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "56.52",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.75",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "3.92",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.46",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "1.57",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "0.07",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "2.9",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "0.36",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.53",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "4.48",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "12.86",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal",
+      "value": "3.21",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "3.87",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.18",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Conveyance",
+      "value": "9.99",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Durable Goods",
+      "value": "6.9",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.63",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Education",
+      "value": "5.28",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "4.69",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Entertainment",
+      "value": "1.74",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Food Total",
+      "value": "38.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Footwear",
+      "value": "0.52",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "1.06",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.75",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Fuel and Light",
+      "value": "4.91",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Gram",
+      "value": "0.12",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.1",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "3.87",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.53",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Non-Food Total",
+      "value": "61.86",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.45",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "2.02",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Rent",
+      "value": "10.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Salt",
+      "value": "0.05",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Spices",
+      "value": "2.24",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Sugar",
+      "value": "0.28",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.76",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "item_category": "Vegetables",
+      "value": "3.58",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Beverages, Processed Food, etc.",
+      "value": "12.67",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal",
+      "value": "4.47",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Cereal Substitutes",
+      "value": "0",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Clothing & Bedding",
+      "value": "3.86",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Consumer Services Excluding Conveyance",
+      "value": "5.11",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Conveyance",
+      "value": "9.85",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Durable Goods",
+      "value": "6.86",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Edible Oil",
+      "value": "1.62",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Education",
+      "value": "5.2",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Egg, Fish & Meat",
+      "value": "4.63",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Entertainment",
+      "value": "1.71",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Food Total",
+      "value": "38.92",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Footwear",
+      "value": "0.51",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (dry)",
+      "value": "1.04",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fruits (fresh)",
+      "value": "2.71",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Fuel and Light",
+      "value": "4.83",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Gram",
+      "value": "0.12",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Hospitalization)",
+      "value": "2.07",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Medical (Non- Hospitalization)",
+      "value": "3.81",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Milk and Milk Products",
+      "value": "4.46",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Non-Food Total",
+      "value": "61.08",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Household Consumables",
+      "value": "2.42",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Other Taxes & Cesses",
+      "value": "0.14",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pan, Tobacco & Intoxicants",
+      "value": "1.99",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Pulses and Pulse Products",
+      "value": "1.12",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Rent",
+      "value": "9.99",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Salt",
+      "value": "0.05",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Spices",
+      "value": "2.2",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Sugar",
+      "value": "0.29",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Toilet Articles",
+      "value": "2.72",
+      "unit": "%"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Percentage Share of Monthly Per Capita Consumption Expenditure (MPCE) over Broad Categories in 30 Days",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "item_category": "Vegetables",
+      "value": "3.52",
+      "unit": "%"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "value": "0.21",
+      "unit": "-"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "value": "0.203",
+      "unit": "-"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "value": "0.249",
+      "unit": "-"
+    },
+    {
+      "year": "2023-24",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "value": "0.242",
+      "unit": "-"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Rural",
+      "imputation_type": "Without Imputation",
+      "value": "0.245",
+      "unit": "-"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Rural",
+      "imputation_type": "With Imputation",
+      "value": "0.238",
+      "unit": "-"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Urban",
+      "imputation_type": "Without Imputation",
+      "value": "0.28",
+      "unit": "-"
+    },
+    {
+      "year": "2022-23",
+      "state": "Tamil Nadu",
+      "indicator": "Gini Coefficient for Per Capita Consumption Expenditure",
+      "sector": "Urban",
+      "imputation_type": "With Imputation",
+      "value": "0.275",
+      "unit": "-"
+    }
+  ]
+}

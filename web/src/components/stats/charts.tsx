@@ -5,11 +5,12 @@ import { cn } from "@/lib/utils";
 export type ChartPoint = { x: string; values: Record<string, number | null> };
 export type ChartBar = { label: string; value: number };
 
-/** Categorical slots 1-3 of the validated reference palette (light / dark steps). */
+/** Categorical slots 1-4 of the validated reference palette (light / dark steps). */
 const SERIES_TONES = [
   { stroke: "stroke-[#257de0] dark:stroke-[#338ced]", fill: "fill-[#257de0] dark:fill-[#338ced]", bg: "bg-[#257de0] dark:bg-[#338ced]" },
   { stroke: "stroke-[#f47230] dark:stroke-[#e76624]", fill: "fill-[#f47230] dark:fill-[#e76624]", bg: "bg-[#f47230] dark:bg-[#e76624]" },
   { stroke: "stroke-[#00b894] dark:stroke-[#00a888]", fill: "fill-[#00b894] dark:fill-[#00a888]", bg: "bg-[#00b894] dark:bg-[#00a888]" },
+  { stroke: "stroke-[#f2a600] dark:stroke-[#d28e05]", fill: "fill-[#f2a600] dark:fill-[#d28e05]", bg: "bg-[#f2a600] dark:bg-[#d28e05]" },
 ] as const;
 
 export type Series = { key: string; label: string };

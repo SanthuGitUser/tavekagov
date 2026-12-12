@@ -86,7 +86,14 @@
         "asi": 1904,
         "plfs": 5427
       },
-      "last_item_count": 9533,
+      "last_item_count": 12754,
+      "health_status": "ok"
+    },
+    "rbi_state_finances": {
+      "last_sync_at": "2026-12-12T16:48:47+05:30",
+      "edition": "2026-01",
+      "values": 1042,
+      "last_item_count": 1042,
       "health_status": "ok"
     }
   },

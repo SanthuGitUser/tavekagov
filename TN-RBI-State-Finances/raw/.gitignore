@@ -1,0 +1,5 @@
+# Only the numbered statements (NN_ST*.XLSX) are converted and kept in git.
+# Appendix tables and browser duplicates stay local.
+*APP*
+*(1)*
+ESTATES*

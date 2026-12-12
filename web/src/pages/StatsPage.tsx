@@ -1,5 +1,18 @@
 import { format, parseISO } from "date-fns";
-import { BriefcaseBusiness, Factory, IndianRupee, ShoppingCart, type LucideIcon } from "lucide-react";
+import {
+  ArrowDownRight,
+  ArrowUpRight,
+  BriefcaseBusiness,
+  Factory,
+  GraduationCap,
+  HeartPulse,
+  Landmark,
+  IndianRupee,
+  ShoppingBasket,
+  ShoppingCart,
+  Sun,
+  type LucideIcon,
+} from "lucide-react";
 import type { ReactNode } from "react";
 import stats from "virtual:tn-stats";
 
@@ -32,13 +45,23 @@ function StatTile({ label, value, note }: Tile) {
   return (
     <div className="min-w-0 rounded-xl border border-border bg-card p-4 shadow-card">
       <div className="text-xs font-medium text-muted-foreground">{label}</div>
-      <div className="mt-1 text-2xl font-semibold tracking-tight tabular-nums text-foreground">{value}</div>
+      <div className="mt-1 text-2xl font-semibold tracking-tight tabular-nums text-foreground">
+        {value}
+      </div>
       <div className="mt-0.5 text-xs text-muted-foreground">{note}</div>
     </div>
   );
 }
 
-function ChartCard({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
+function ChartCard({
+  title,
+  note,
+  children,
+}: {
+  title: string;
+  note?: string;
+  children: ReactNode;
+}) {
   return (
     <section className="min-w-0 rounded-xl border border-border bg-card p-4 shadow-card sm:p-5">
       <h3 className="text-sm font-semibold text-foreground">{title}</h3>
@@ -48,12 +71,25 @@ function ChartCard({ title, note, children }: { title: string; note?: string; ch
   );
 }
 
-function Section({ icon: Icon, title, source, children }: { icon: LucideIcon; title: string; source: string; children: ReactNode }) {
+function Section({
+  icon: Icon,
+  title,
+  source,
+  children,
+}: {
+  icon: LucideIcon;
+  title: string;
+  source: string;
+  children: ReactNode;
+}) {
   return (
     <section className="space-y-3">
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
         <h2 className="flex items-center gap-2 text-lg font-semibold text-foreground">
-          <Icon aria-hidden className="size-5 text-teal-600 dark:text-teal-400" />
+          <Icon
+            aria-hidden
+            className="size-5 text-teal-600 dark:text-teal-400"
+          />
           {title}
         </h2>
         <span className="text-xs text-muted-foreground">{source}</span>
@@ -67,6 +103,225 @@ const PRICE_SERIES = [
   { key: "current", label: "Current prices" },
   { key: "constant", label: "Constant prices (2011-12)" },
 ];
+const SPENDING_SERIES = [
+  { key: "rural", label: "Rural" },
+  { key: "urban", label: "Urban" },
+];
+const ENERGY_SERIES = [
+  { key: "solar", label: "Solar" },
+  { key: "wind", label: "Wind" },
+  { key: "bio", label: "Bio power" },
+  { key: "hydro", label: "Small hydro" },
+];
+const gw = (v: number) => `${dec2.format(v)} GW`;
+const lakh = (v: number) => `${dec2.format(v)}L`;
+
+type HealthRow = (typeof stats.health)[number];
+type Finance = NonNullable<typeof stats.finance>;
+
+const VS_ALL_STATES = [
+  { key: "tn", label: "Tamil Nadu" },
+  { key: "all", label: "All states" },
+];
+/** "2024-25 (Revised Estimates)" -> "2024-25 revised": actual accounts, revised or budget estimates. */
+const shortYear = (y: string) =>
+  y.replace(
+    /\s*\((Accounts|Revised Estimates|Budget Estimates|RE|BE)\)/,
+    (_, k: string) =>
+      k.startsWith("Acc")
+        ? " actual"
+        : k.startsWith("Rev") || k === "RE"
+          ? " revised"
+          : " budget",
+  );
+
+function BudgetTable({ finance }: { finance: Finance }) {
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <caption className="sr-only">
+          Tamil Nadu budget at a glance, ₹ crore
+        </caption>
+        <thead>
+          <tr className="border-b border-border text-left text-xs text-muted-foreground">
+            <th scope="col" className="py-2 pr-3 font-medium">
+              ₹ crore
+            </th>
+            {finance.budgetYears.map((y) => (
+              <th
+                key={y}
+                scope="col"
+                className="whitespace-nowrap px-3 py-2 text-right font-medium last:pr-0"
+              >
+                {shortYear(y)}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {finance.budget.map((row) => (
+            <tr
+              key={row.label}
+              className="border-b border-border/60 last:border-0"
+            >
+              <th
+                scope="row"
+                className="py-2 pr-3 text-left font-normal text-foreground"
+              >
+                {row.label}
+              </th>
+              {row.values.map((v, i) => (
+                <td
+                  key={finance.budgetYears[i]}
+                  className="px-3 py-2 text-right tabular-nums text-foreground last:pr-0"
+                >
+                  {v === null ? "–" : inr.format(v)}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function RatiosTable({ finance }: { finance: Finance }) {
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <caption className="sr-only">
+          Tamil Nadu fiscal ratios compared with all states,{" "}
+          {finance.ratiosYear}
+        </caption>
+        <thead>
+          <tr className="border-b border-border text-left text-xs text-muted-foreground">
+            <th scope="col" className="py-2 pr-3 font-medium">
+              Per cent
+            </th>
+            <th scope="col" className="px-3 py-2 text-right font-medium">
+              Tamil Nadu
+            </th>
+            <th scope="col" className="py-2 pl-3 text-right font-medium">
+              All states
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {finance.ratios.map((r) => (
+            <tr
+              key={r.label}
+              className="border-b border-border/60 last:border-0"
+            >
+              <th
+                scope="row"
+                className="py-2 pr-3 text-left font-normal text-foreground"
+              >
+                {r.label}
+              </th>
+              <td className="px-3 py-2 text-right font-medium tabular-nums text-foreground">
+                {r.tn === null ? "–" : percent(r.tn)}
+              </td>
+              <td className="py-2 pl-3 text-right tabular-nums text-muted-foreground">
+                {r.all === null ? "–" : percent(r.all)}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/** NFHS-4 vs NFHS-5 as a table: two survey rounds are a before/after, not a time series. */
+function HealthTable({ rows }: { rows: HealthRow[] }) {
+  const fmt = (v: number | null, unit: string) =>
+    v === null ? "–" : `${dec1.format(v)}${unit}`;
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <caption className="sr-only">
+          Tamil Nadu health indicators, NFHS-4 (2015-16) and NFHS-5 (2019-21)
+        </caption>
+        <thead>
+          <tr className="border-b border-border text-left text-xs text-muted-foreground">
+            <th scope="col" className="py-2 pr-3 font-medium">
+              Indicator
+            </th>
+            <th scope="col" className="px-3 py-2 text-right font-medium">
+              2015-16
+            </th>
+            <th scope="col" className="px-3 py-2 text-right font-medium">
+              2019-21
+            </th>
+            <th scope="col" className="py-2 pl-3 text-right font-medium">
+              Change
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => {
+            const change =
+              r.nfhs4 !== null && r.nfhs5 !== null ? r.nfhs5 - r.nfhs4 : null;
+            const better =
+              change === null || Math.abs(change) < 0.05
+                ? null
+                : change < 0 === r.lowerIsBetter;
+            const Arrow =
+              change !== null && change < 0 ? ArrowDownRight : ArrowUpRight;
+            return (
+              <tr
+                key={r.label}
+                className="border-b border-border/60 last:border-0"
+              >
+                <th
+                  scope="row"
+                  className="py-2 pr-3 text-left font-normal text-foreground"
+                >
+                  {r.label}
+                </th>
+                <td className="px-3 py-2 text-right tabular-nums text-muted-foreground">
+                  {fmt(r.nfhs4, r.unit)}
+                </td>
+                <td className="px-3 py-2 text-right font-medium tabular-nums text-foreground">
+                  {fmt(r.nfhs5, r.unit)}
+                </td>
+                <td className="whitespace-nowrap py-2 pl-3 text-right tabular-nums">
+                  {change === null ? (
+                    "–"
+                  ) : (
+                    <span
+                      className={
+                        better === null
+                          ? "text-muted-foreground"
+                          : better
+                            ? "text-emerald-700 dark:text-emerald-400"
+                            : "text-red-700 dark:text-red-400"
+                      }
+                    >
+                      {better !== null && (
+                        <Arrow
+                          aria-hidden
+                          className="mr-0.5 inline size-3.5 align-[-2px]"
+                        />
+                      )}
+                      {change > 0 ? "+" : ""}
+                      {dec1.format(change)}
+                      <span className="sr-only">
+                        {better === null ? "" : better ? ", better" : ", worse"}
+                      </span>
+                    </span>
+                  )}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 const GENDER_SERIES = [
   { key: "person", label: "All persons" },
   { key: "male", label: "Men" },
@@ -74,31 +329,85 @@ const GENDER_SERIES = [
 ];
 
 export default function StatsPage() {
-  const { nas, cpi, plfs, asi } = stats;
+  const {
+    nas,
+    cpi,
+    plfs,
+    asi,
+    schools,
+    higher,
+    spending,
+    health,
+    energy,
+    finance,
+  } = stats;
   const gsdp = last(nas.gsdp);
   const growth = last(nas.growth);
   const perCapita = last(nas.perCapita);
   const inflation = last(cpi.inflation);
-  const latestInflation = inflation?.values.base2024 ?? inflation?.values.base2012 ?? null;
+  const latestInflation =
+    inflation?.values.base2024 ?? inflation?.values.base2012 ?? null;
   const factories = last(asi.factories);
-  const updated = stats.fetchedAt ? format(parseISO(stats.fetchedAt), "d MMM yyyy") : "";
+  const updated = stats.fetchedAt
+    ? format(parseISO(stats.fetchedAt), "d MMM yyyy")
+    : "";
 
   const tiles: Tile[] = [
-    { label: "State GDP (GSDP)", value: gsdp?.values.current != null ? lakhCrore(gsdp.values.current) : "–", note: `${gsdp?.x ?? ""}, current prices` },
-    { label: "GSDP growth", value: growth?.values.constant != null ? percent(growth.values.constant) : "–", note: `${growth?.x ?? ""}, real (constant prices)` },
-    { label: "Income per person", value: perCapita?.values.current != null ? rupees(perCapita.values.current) : "–", note: `${perCapita?.x ?? ""}, per-capita NSDP` },
-    { label: "Inflation", value: latestInflation != null ? percent(latestInflation) : "–", note: `${inflation ? monthLabel(inflation.x) : ""}, consumer prices` },
-    { label: "Unemployment", value: plfs.latestCalendar.unemployment != null ? percent(plfs.latestCalendar.unemployment) : "–", note: `${plfs.latestCalendar.year}, age 15+` },
-    { label: "Factories", value: factories?.values.value != null ? inr.format(factories.values.value) : "–", note: `${factories?.x ?? ""}, registered factories` },
+    {
+      label: "State GDP (GSDP)",
+      value:
+        gsdp?.values.current != null ? lakhCrore(gsdp.values.current) : "–",
+      note: `${gsdp?.x ?? ""}, current prices`,
+    },
+    {
+      label: "GSDP growth",
+      value:
+        growth?.values.constant != null ? percent(growth.values.constant) : "–",
+      note: `${growth?.x ?? ""}, real (constant prices)`,
+    },
+    {
+      label: "Income per person",
+      value:
+        perCapita?.values.current != null
+          ? rupees(perCapita.values.current)
+          : "–",
+      note: `${perCapita?.x ?? ""}, per-capita NSDP`,
+    },
+    {
+      label: "Inflation",
+      value: latestInflation != null ? percent(latestInflation) : "–",
+      note: `${inflation ? monthLabel(inflation.x) : ""}, consumer prices`,
+    },
+    {
+      label: "Unemployment",
+      value:
+        plfs.latestCalendar.unemployment != null
+          ? percent(plfs.latestCalendar.unemployment)
+          : "–",
+      note: `${plfs.latestCalendar.year}, age 15+`,
+    },
+    {
+      label: "Factories",
+      value:
+        factories?.values.value != null
+          ? inr.format(factories.values.value)
+          : "–",
+      note: `${factories?.x ?? ""}, registered factories`,
+    },
   ];
 
   return (
     <div className="mx-auto w-full max-w-6xl space-y-8 px-4 py-6 sm:px-6">
       <header className="space-y-2">
-        <h1 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">Tamil Nadu in numbers</h1>
+        <h1 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+          Tamil Nadu in numbers
+        </h1>
         <p className="max-w-3xl text-sm text-muted-foreground">
-          The state's economy, prices, jobs and industries, from the Ministry of Statistics and Programme
-          Implementation (MoSPI). Refreshed monthly{updated ? `; last fetched ${updated}` : ""}.
+          The state's economy, government finances, prices, jobs, industries,
+          schools, health, household spending and clean energy, from the
+          Ministry of Statistics and Programme Implementation (MoSPI). Refreshed
+          monthly
+          {updated ? `; last fetched ${updated}` : ""}.
         </p>
       </header>
 
@@ -108,22 +417,128 @@ export default function StatsPage() {
         ))}
       </div>
 
-      <Section icon={IndianRupee} title="Economy" source="National Accounts Statistics, base year 2011-12">
-        <ChartCard title="Gross State Domestic Product" note="₹ lakh crore. Constant prices remove the effect of inflation.">
-          <LineChart label="Tamil Nadu GSDP by year" data={nas.gsdp} series={PRICE_SERIES} format={lakhCrore} />
+      <Section
+        icon={IndianRupee}
+        title="Economy"
+        source="National Accounts Statistics, base year 2011-12"
+      >
+        <ChartCard
+          title="Gross State Domestic Product"
+          note="₹ lakh crore. Constant prices remove the effect of inflation."
+        >
+          <LineChart
+            label="Tamil Nadu GSDP by year"
+            data={nas.gsdp}
+            series={PRICE_SERIES}
+            format={lakhCrore}
+          />
         </ChartCard>
-        <ChartCard title="GSDP growth rate" note="Year-on-year change, per cent.">
-          <LineChart label="Tamil Nadu GSDP growth rate by year" data={nas.growth} series={PRICE_SERIES} format={percent} />
+        <ChartCard
+          title="GSDP growth rate"
+          note="Year-on-year change, per cent."
+        >
+          <LineChart
+            label="Tamil Nadu GSDP growth rate by year"
+            data={nas.growth}
+            series={PRICE_SERIES}
+            format={percent}
+          />
         </ChartCard>
-        <ChartCard title="Income per person" note="Per-capita net state domestic product, ₹ per year.">
-          <LineChart label="Tamil Nadu per-capita NSDP by year" data={nas.perCapita} series={PRICE_SERIES} format={rupees} />
+        <ChartCard
+          title="Income per person"
+          note="Per-capita net state domestic product, ₹ per year."
+        >
+          <LineChart
+            label="Tamil Nadu per-capita NSDP by year"
+            data={nas.perCapita}
+            series={PRICE_SERIES}
+            format={rupees}
+          />
         </ChartCard>
-        <ChartCard title="Output by sector" note={`Gross state value added, ${nas.sectorsYear}, current prices.`}>
-          <BarList label={`Tamil Nadu gross state value added by sector, ${nas.sectorsYear}`} data={nas.sectors} format={crore} />
+        <ChartCard
+          title="Output by sector"
+          note={`Gross state value added, ${nas.sectorsYear}, current prices.`}
+        >
+          <BarList
+            label={`Tamil Nadu gross state value added by sector, ${nas.sectorsYear}`}
+            data={nas.sectors}
+            format={crore}
+          />
         </ChartCard>
       </Section>
 
-      <Section icon={ShoppingCart} title="Prices" source="Consumer Price Index, rural and urban combined">
+      {finance && (
+        <Section
+          icon={Landmark}
+          title="State finances"
+          source={`RBI, State Finances: A Study of Budgets${finance.edition ? `, ${format(parseISO(`${finance.edition}-01`), "MMM yyyy")} edition` : ""}`}
+        >
+          <ChartCard
+            title="Outstanding debt"
+            note="Total outstanding liabilities at the end of March, ₹ lakh crore. The last two years are revised and budget estimates."
+          >
+            <LineChart
+              label="Tamil Nadu outstanding liabilities by year"
+              data={finance.debt}
+              series={[{ key: "tn", label: "Tamil Nadu" }]}
+              format={lakhCrore}
+            />
+          </ChartCard>
+          <ChartCard
+            title="Debt compared with the economy"
+            note="Outstanding liabilities as a share of GSDP, per cent."
+          >
+            <LineChart
+              label="Debt to GSDP ratio, Tamil Nadu and all states"
+              data={finance.debtGsdp}
+              series={VS_ALL_STATES}
+              format={percent}
+            />
+          </ChartCard>
+          <ChartCard
+            title="Budget at a glance"
+            note="Actual accounts, revised estimates and budget estimates."
+          >
+            <BudgetTable finance={finance} />
+          </ChartCard>
+          <ChartCard
+            title="How Tamil Nadu compares"
+            note={`${shortYear(finance.ratiosYear)} figures.`}
+          >
+            <RatiosTable finance={finance} />
+          </ChartCard>
+          <ChartCard
+            title="Spending on education"
+            note="Share of all state spending, per cent."
+          >
+            <LineChart
+              label="Education spending as a share of total spending, Tamil Nadu and all states"
+              data={finance.education}
+              series={VS_ALL_STATES}
+              format={percent}
+              zero={false}
+            />
+          </ChartCard>
+          <ChartCard
+            title="Spending on health"
+            note="Medical, public health and family welfare, share of all state spending, per cent."
+          >
+            <LineChart
+              label="Health spending as a share of total spending, Tamil Nadu and all states"
+              data={finance.health}
+              series={VS_ALL_STATES}
+              format={percent}
+              zero={false}
+            />
+          </ChartCard>
+        </Section>
+      )}
+
+      <Section
+        icon={ShoppingCart}
+        title="Prices"
+        source="Consumer Price Index, rural and urban combined"
+      >
         <ChartCard
           title="Inflation"
           note="Change in consumer prices against the same month a year earlier. MoSPI moved to a new 2024 base in 2025."
@@ -139,38 +554,286 @@ export default function StatsPage() {
             formatX={monthLabel}
           />
         </ChartCard>
-        <ChartCard title="Inflation by category" note={`${monthLabel(cpi.divisionsMonth)}, per cent.`}>
-          <BarList label={`Tamil Nadu inflation by category, ${monthLabel(cpi.divisionsMonth)}`} data={cpi.divisions} format={percent} />
+        <ChartCard
+          title="Inflation by category"
+          note={`${monthLabel(cpi.divisionsMonth)}, per cent.`}
+        >
+          <BarList
+            label={`Tamil Nadu inflation by category, ${monthLabel(cpi.divisionsMonth)}`}
+            data={cpi.divisions}
+            format={percent}
+          />
         </ChartCard>
       </Section>
 
-      <Section icon={BriefcaseBusiness} title="Jobs" source="Periodic Labour Force Survey, age 15+, usual status, July–June years">
-        <ChartCard title="Unemployment rate" note="Share of the labour force without work, per cent.">
-          <LineChart label="Tamil Nadu unemployment rate by year" data={plfs.unemployment} series={GENDER_SERIES} format={percent} />
+      <Section
+        icon={BriefcaseBusiness}
+        title="Jobs"
+        source="Periodic Labour Force Survey, age 15+, usual status, July–June years"
+      >
+        <ChartCard
+          title="Unemployment rate"
+          note="Share of the labour force without work, per cent."
+        >
+          <LineChart
+            label="Tamil Nadu unemployment rate by year"
+            data={plfs.unemployment}
+            series={GENDER_SERIES}
+            format={percent}
+          />
         </ChartCard>
-        <ChartCard title="Labour force participation" note="Share of people working or looking for work, per cent.">
-          <LineChart label="Tamil Nadu labour force participation rate by year" data={plfs.participation} series={GENDER_SERIES} format={percent} />
+        <ChartCard
+          title="Labour force participation"
+          note="Share of people working or looking for work, per cent."
+        >
+          <LineChart
+            label="Tamil Nadu labour force participation rate by year"
+            data={plfs.participation}
+            series={GENDER_SERIES}
+            format={percent}
+          />
         </ChartCard>
       </Section>
 
-      <Section icon={Factory} title="Industries" source="Annual Survey of Industries, all registered factories">
+      <Section
+        icon={Factory}
+        title="Industries"
+        source="Annual Survey of Industries, all registered factories"
+      >
         <ChartCard title="Number of factories">
-          <LineChart label="Tamil Nadu number of factories by year" data={asi.factories} series={[{ key: "value", label: "Factories" }]} format={(v) => inr.format(v)} />
+          <LineChart
+            label="Tamil Nadu number of factories by year"
+            data={asi.factories}
+            series={[{ key: "value", label: "Factories" }]}
+            format={(v) => inr.format(v)}
+          />
         </ChartCard>
         <ChartCard title="People employed in factories" note="Lakh persons.">
-          <LineChart label="People employed in Tamil Nadu factories by year" data={asi.persons} series={[{ key: "value", label: "Persons" }]} format={(v) => `${dec2.format(v)}L`} />
+          <LineChart
+            label="People employed in Tamil Nadu factories by year"
+            data={asi.persons}
+            series={[{ key: "value", label: "Persons" }]}
+            format={(v) => `${dec2.format(v)}L`}
+          />
         </ChartCard>
-        <ChartCard title="Value added by factories" note="Gross value added, ₹ lakh crore, current prices.">
-          <LineChart label="Gross value added by Tamil Nadu factories by year" data={asi.gva} series={[{ key: "value", label: "Value added" }]} format={lakhCrore} />
+        <ChartCard
+          title="Value added by factories"
+          note="Gross value added, ₹ lakh crore, current prices."
+        >
+          <LineChart
+            label="Gross value added by Tamil Nadu factories by year"
+            data={asi.gva}
+            series={[{ key: "value", label: "Value added" }]}
+            format={lakhCrore}
+          />
         </ChartCard>
+      </Section>
+
+      <Section
+        icon={GraduationCap}
+        title="Education"
+        source="UDISE+ (schools) and AISHE (higher education)"
+      >
+        <ChartCard
+          title="Students in school"
+          note="Lakh students, pre-primary to class 12, all managements."
+        >
+          <LineChart
+            label="Students enrolled in Tamil Nadu schools by year"
+            data={schools.counts}
+            series={[{ key: "students", label: "Students" }]}
+            format={lakh}
+            zero={false}
+          />
+        </ChartCard>
+        <ChartCard
+          title="Schools and pupils per teacher"
+          note="Number of schools; pupil-teacher ratio below."
+        >
+          <LineChart
+            label="Number of schools in Tamil Nadu by year"
+            data={schools.counts}
+            series={[{ key: "schools", label: "Schools" }]}
+            format={(v) => inr.format(v)}
+            zero={false}
+            height={150}
+          />
+          <div className="mt-4">
+            <p className="mb-1 text-xs font-medium text-muted-foreground">
+              Pupils per teacher
+            </p>
+            <LineChart
+              label="Pupil-teacher ratio in Tamil Nadu schools by year"
+              data={schools.ptr}
+              series={[{ key: "value", label: "Pupils per teacher" }]}
+              format={(v) => inr.format(v)}
+              height={130}
+            />
+          </div>
+        </ChartCard>
+        <ChartCard
+          title="Gross enrolment ratio by level"
+          note={`${schools.gerYear}. Students at each level as a share of children of that age, per cent.`}
+        >
+          <BarList
+            label={`Tamil Nadu school gross enrolment ratio by level, ${schools.gerYear}`}
+            data={schools.ger}
+            format={percent}
+          />
+        </ChartCard>
+        <ChartCard
+          title="Dropout rate by level"
+          note={`${schools.dropoutYear}, per cent of students in the year.`}
+        >
+          <BarList
+            label={`Tamil Nadu school dropout rate by level, ${schools.dropoutYear}`}
+            data={schools.dropout}
+            format={percent}
+          />
+        </ChartCard>
+        <ChartCard
+          title="Colleges"
+          note={`Colleges recognised by AISHE. ${last(higher.institutions)?.values.universities ?? "–"} universities in ${last(higher.institutions)?.x ?? ""}.`}
+        >
+          <LineChart
+            label="Colleges in Tamil Nadu by year"
+            data={higher.institutions}
+            series={[{ key: "colleges", label: "Colleges" }]}
+            format={(v) => inr.format(v)}
+            zero={false}
+          />
+        </ChartCard>
+        <ChartCard
+          title="Higher education enrolment ratio"
+          note="Students aged 18–23 in higher education, per cent."
+        >
+          <LineChart
+            label="Tamil Nadu higher education gross enrolment ratio by year"
+            data={higher.ger}
+            series={GENDER_SERIES}
+            format={percent}
+            zero={false}
+          />
+        </ChartCard>
+      </Section>
+
+      <Section
+        icon={ShoppingBasket}
+        title="Household spending"
+        source={`Household Consumption Expenditure Survey ${spending.year}`}
+      >
+        <div className="lg:col-span-2">
+          <ChartCard
+            title="Monthly spending per person"
+            note="Average monthly per capita consumption expenditure (MPCE)."
+          >
+            <div className="grid grid-cols-2 gap-3 lg:max-w-xl">
+              {SPENDING_SERIES.map(({ key, label }) => {
+                const k = key as "rural" | "urban";
+                return (
+                  <div key={key} className="rounded-lg bg-muted/50 p-3">
+                    <div className="text-xs text-muted-foreground">{label}</div>
+                    <div className="text-xl font-semibold tabular-nums text-foreground">
+                      {spending.mpce[k] != null
+                        ? rupees(spending.mpce[k])
+                        : "–"}
+                    </div>
+                    <div className="mt-1 text-xs text-muted-foreground">
+                      Inequality (Gini):{" "}
+                      {spending.gini[k] != null
+                        ? dec2.format(spending.gini[k])
+                        : "–"}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+            <p className="mt-3 text-xs text-muted-foreground">
+              The Gini coefficient runs from 0 (everyone spends the same) to 1
+              (one household spends everything). Figures leave out free items
+              received from government schemes.
+            </p>
+          </ChartCard>
+        </div>
+        {SPENDING_SERIES.map(({ key, label }) => (
+          <ChartCard
+            key={key}
+            title={`Where the money goes: ${label.toLowerCase()}`}
+            note="Share of monthly spending, per cent."
+          >
+            <BarList
+              label={`${label} Tamil Nadu household spending by category, ${spending.year}`}
+              data={spending.shares
+                .map((s) => ({
+                  label: s.label,
+                  value: s[key as "rural" | "urban"],
+                }))
+                .sort((a, b) => b.value - a.value)
+                .slice(0, 10)}
+              format={percent}
+            />
+          </ChartCard>
+        ))}
+      </Section>
+
+      <Section
+        icon={HeartPulse}
+        title="Health"
+        source="National Family Health Survey, NFHS-4 (2015-16) and NFHS-5 (2019-21)"
+      >
+        <div className="lg:col-span-2">
+          <ChartCard
+            title="Health, nutrition and living conditions"
+            note="Then and now. Green means the change is an improvement."
+          >
+            <HealthTable rows={health} />
+          </ChartCard>
+        </div>
+      </Section>
+
+      <Section
+        icon={Sun}
+        title="Clean energy"
+        source="Ministry of New and Renewable Energy, installed capacity"
+      >
+        <div className="lg:col-span-2">
+          <ChartCard
+            title={`Renewable power capacity: ${energy.total != null ? gw(energy.total) : "–"}`}
+            note={`Gigawatts installed, monthly, to ${energy.latestMonth ? monthLabel(energy.latestMonth) : ""}. Excludes large hydro (about 2.2 GW), which MoSPI reports only from 2024.`}
+          >
+            <LineChart
+              label="Tamil Nadu installed renewable power capacity by source, monthly"
+              data={energy.capacity}
+              series={ENERGY_SERIES}
+              format={gw}
+              formatX={monthLabel}
+              height={260}
+            />
+          </ChartCard>
+        </div>
       </Section>
 
       <p className="text-xs text-muted-foreground">
         Source:{" "}
-        <a className="underline hover:text-foreground" href="https://esankhyiki.mospi.gov.in/" target="_blank" rel="noreferrer">
+        <a
+          className="underline hover:text-foreground"
+          href="https://esankhyiki.mospi.gov.in/"
+          target="_blank"
+          rel="noreferrer"
+        >
           MoSPI eSankhyiki
         </a>
-        . Figures are as published by MoSPI; recent years are often provisional estimates and get revised.
+        , which republishes UDISE+, AISHE, NFHS and MNRE figures, and the{" "}
+        <a
+          className="underline hover:text-foreground"
+          href="https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State%20Finances%20:%20A%20Study%20of%20Budgets"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Reserve Bank of India
+        </a>
+        . Figures are as published by MoSPI; recent years are often provisional
+        estimates and get revised.
       </p>
     </div>
   );
