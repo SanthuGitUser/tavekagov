@@ -64,3 +64,8 @@ declare module "virtual:tn-district-income" {
   const districts: import("../build/tnStatsPlugin").DistrictIncome | null;
   export default districts;
 }
+
+declare module "virtual:tn-district-elections" {
+  const elections: import("../build/districtElections").DistrictElections | null;
+  export default elections;
+}

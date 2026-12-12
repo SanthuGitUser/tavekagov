@@ -2,6 +2,7 @@ import { ExternalLink, MapPin } from "lucide-react";
 import { useMemo, useState } from "react";
 
 import { DistrictEconomyCard } from "@/components/districts/DistrictEconomyCard";
+import { DistrictElectionCard } from "@/components/districts/DistrictElectionCard";
 import { DistrictMapPanel } from "@/components/districts/DistrictMapPanel";
 import type { DistrictMapMode } from "@/components/districts/DistrictMapModeTabs";
 import { DistrictWeatherIcon } from "@/components/districts/DistrictWeatherIcon";
@@ -279,7 +280,12 @@ export function DistrictsPage() {
       {mapColumn}
 
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain pr-1">
-        {selectedDistrictName ? <DistrictEconomyCard name={selectedDistrictName} /> : null}
+        {selectedDistrictName ? (
+          <>
+            <DistrictEconomyCard name={selectedDistrictName} />
+            <DistrictElectionCard name={selectedDistrictName} />
+          </>
+        ) : null}
         <DistrictTilesGrid
           districts={visibleDistricts}
           selectedDistrictName={selectedDistrictName}

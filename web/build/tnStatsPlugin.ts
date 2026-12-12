@@ -4,11 +4,14 @@ import { fileURLToPath } from "node:url";
 
 import type { Plugin } from "vite";
 
+import { readDistrictElections } from "./districtElections.ts";
+
 const TN_STATS_ID = "virtual:tn-stats";
 const TN_STATS_HEADLINE_ID = "virtual:tn-stats-headline";
 /** Only the district income summary, for the districts page. */
 const TN_DISTRICT_INCOME_ID = "virtual:tn-district-income";
-const TN_IDS = [TN_STATS_ID, TN_STATS_HEADLINE_ID, TN_DISTRICT_INCOME_ID];
+const TN_DISTRICT_ELECTIONS_ID = "virtual:tn-district-elections";
+const TN_IDS = [TN_STATS_ID, TN_STATS_HEADLINE_ID, TN_DISTRICT_INCOME_ID, TN_DISTRICT_ELECTIONS_ID];
 const MONTHS = [
   "January",
   "February",
@@ -1095,6 +1098,10 @@ export function tnStatsPlugin(): Plugin {
     },
     load(id) {
       if (!id.startsWith("\0") || !TN_IDS.includes(id.slice(1))) return null;
+      if (id === `\0${TN_DISTRICT_ELECTIONS_ID}`) {
+        const elections = readDistrictElections(repoRoot, (file: string) => this.addWatchFile(file));
+        return `export default JSON.parse(${JSON.stringify(JSON.stringify(elections))});`;
+      }
       const full = buildTnStats(repoRoot, (file) => this.addWatchFile(file));
       const stats =
         id === `\0${TN_STATS_ID}`
