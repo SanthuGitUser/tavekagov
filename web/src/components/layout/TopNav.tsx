@@ -323,9 +323,12 @@ export function TopNav() {
                         : tabIdleClass,
                   )}
                   aria-current={isActive ? "page" : undefined}
+                  title={item.label}
                 >
                   {Icon ? <Icon className="h-4 w-4 shrink-0" /> : null}
-                  {item.label}
+                  {/* From tablet width up to 1440px, other sections show their icon only, so the
+                      menu fits without scrolling. Phones keep labels and scroll sideways. */}
+                  <span className={cn(!isActive && Icon && "md:max-[1440px]:sr-only")}>{item.label}</span>
                 </Link>
                 {inlineSubs.length > 0 ? (
                   <div
@@ -360,8 +363,8 @@ export function TopNav() {
                           title={`${item.label}: ${sub.label}`}
                         >
                           {SubIcon ? <SubIcon className="h-3 w-3 shrink-0" /> : null}
-                          {/* Other sections' sub-tabs are icon-only until there is room. */}
-                          <span className={cn(!isActive && SubIcon && "sr-only 2xl:not-sr-only")}>
+                          {/* Other sections' sub-tabs are icon-only until there is room; the open section's too on tablets. */}
+                          <span className={cn(SubIcon && (isActive ? "md:max-lg:sr-only" : "sr-only 2xl:not-sr-only"))}>
                             {sub.label}
                           </span>
                         </Link>
