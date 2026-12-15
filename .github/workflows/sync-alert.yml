@@ -1,0 +1,74 @@
+name: Sync Alert
+
+# Every morning, checks that last night's sync on the Oracle Cloud VM ran and every
+# live feed is healthy (Sync-Config/check_sync_alerts.py). On a problem it opens an
+# issue labelled sync-alert, assigned to the repo owner so GitHub emails them, or
+# comments on the one already open. It closes that issue on the first healthy morning.
+# It only reads the repo, so the TN portals blocking GitHub's runners doesn't matter.
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # 07:00 IST, about 8 hours after the 23:00 IST sync
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sync-alert
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check last night's sync
+        id: check
+        working-directory: Sync-Config
+        run: |
+          if python check_sync_alerts.py --report "$RUNNER_TEMP/sync-report.md"; then
+            echo "healthy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "healthy=false" >> "$GITHUB_OUTPUT"
+          fi
+          cat "$RUNNER_TEMP/sync-report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open, update or close the alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEALTHY: ${{ steps.check.outputs.healthy }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          report="$RUNNER_TEMP/sync-report.md"
+          gh label create sync-alert --color D93F0B \
+            --description "Nightly data sync missed or unhealthy" --force >/dev/null
+          open=$(gh issue list --label sync-alert --state open --limit 1 --json number --jq '.[0].number // empty')
+
+          if [ "$HEALTHY" = "true" ]; then
+            if [ -n "$open" ]; then
+              gh issue comment "$open" --body-file "$report"
+              gh issue close "$open" --reason completed
+              echo "Closed #$open: sync healthy again."
+            else
+              echo "Sync healthy; no open alert."
+            fi
+          elif [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$report"
+            echo "Still failing; commented on #$open."
+          else
+            gh issue create --title "Nightly data sync problem" --label sync-alert \
+              --assignee "$OWNER" --body-file "$report"
+          fi
+
+      # Red run in the Actions tab too, so the problem is visible there.
+      - name: Fail when unhealthy
+        if: steps.check.outputs.healthy != 'true'
+        run: exit 1

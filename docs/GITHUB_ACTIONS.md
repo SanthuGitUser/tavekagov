@@ -49,7 +49,7 @@ There is **no scheduled sync workflow** on GitHub: Tamil Nadu government portals
 The `tnsync` user's crontab (VM time zone is IST):
 
 ```cron
-0 23 * * * cd $HOME/tavekagov && flock -n /tmp/tavekagov-sync.lock $HOME/.local/bin/pwsh scripts/sync-all.ps1 -SkipInstall -Stage -Commit -Push >> logs/sync-cron.log 2>&1
+0 23 * * * cd $HOME/tavekagov && { flock -n /tmp/tavekagov-sync.lock $HOME/.local/bin/pwsh scripts/sync-all.ps1 -SkipInstall -FailOnError -Stage -Commit -Push || echo "SYNC FAILED (exit $?) at $(date "+\%F \%T")"; } >> logs/sync-cron.log 2>&1
 ```
 
 Each night at 23:00 IST:
@@ -60,6 +60,17 @@ Each night at 23:00 IST:
 4. Old daily files are archived, sync health is refreshed and the RSS feeds are rebuilt.
 5. Only data outputs are staged and committed as `chore: sync data through <date>` by `tavekagov-sync-bot`. These are `TN-*/Response-JSON`, `manifests` and `archive` (except `TN-Election-Results`), `Sync-Config/last-sync.json`, `data-version.json`, map manifests and `web/public/rss/`. If nothing changed, nothing is committed.
 6. The push uses a **deploy key** with write access to this repo only (Settings → Deploy keys → `oracle-sync`). A push made with an SSH key starts [deploy-web.yml](../.github/workflows/deploy-web.yml), so the site updates a few minutes later. Ignore the "start deploy manually" hint in the log: it appears because `gh` isn't installed on the VM.
+
+`-FailOnError` makes the script exit non-zero when any scraper failed. It does this at the very end, so whatever did sync is still committed and pushed, and a `SYNC FAILED` line is written to the log.
+
+### Failure alerts
+
+[sync-alert.yml](../.github/workflows/sync-alert.yml) runs every morning at 07:00 IST on GitHub, plus on demand from the Actions tab. It runs [Sync-Config/check_sync_alerts.py](../Sync-Config/check_sync_alerts.py), which reads `last-sync.json` and reports:
+
+- **Missed syncs:** a nightly job that hasn't succeeded in 26 hours, or MoSPI after 35 days. Each scraper records `last_sync_at` only when it succeeds, so this catches a VM that is down, a scraper that failed and a push that never arrived.
+- **Unhealthy feeds:** a live feed that `sync_health.py` marks stale or empty.
+
+When there is a problem it opens an issue labelled `sync-alert`, assigned to the repo owner so GitHub sends an email. If an alert is already open it adds a comment instead. It closes the issue on the first healthy morning. The check only reads the repo, so the portals blocking GitHub's runners doesn't affect it.
 
 ### VM layout
 
