@@ -2,7 +2,7 @@
   "version": 1,
   "jobs": {
     "dipr_press_releases": {
-      "last_sync_at": "2026-12-15T11:43:19+05:30",
+      "last_sync_at": "2026-12-15T11:51:17+05:30",
       "synced_through": "2026-12-15",
       "last_item_count": 1404,
       "health_status": "ok"
@@ -30,7 +30,7 @@
       "health_status": "ok"
     },
     "districts": {
-      "last_sync_at": "2026-12-15T11:44:46+05:30",
+      "last_sync_at": "2026-12-15T11:54:39+05:30",
       "last_item_count": 38,
       "health_status": "ok"
     },
@@ -41,12 +41,12 @@
       "health_status": "stale"
     },
     "constituencies": {
-      "last_sync_at": "2026-12-15T11:44:59+05:30",
+      "last_sync_at": "2026-12-15T11:55:31+05:30",
       "last_item_count": 234,
       "health_status": "ok"
     },
     "gov_press_release_images": {
-      "last_sync_at": "2026-12-15T11:44:05+05:30",
+      "last_sync_at": "2026-12-15T11:51:28+05:30",
       "synced_through": "2026-12-15",
       "last_item_count": 956,
       "health_status": "ok"
@@ -90,17 +90,22 @@
       "health_status": "ok"
     },
     "rbi_state_finances": {
-      "last_sync_at": "2026-12-12T16:48:47+05:30",
+      "last_sync_at": "2026-12-15T11:51:35+05:30",
       "edition": "2026-01",
       "values": 1042,
       "last_item_count": 1042,
       "health_status": "ok"
     },
     "district_income": {
+      "last_sync_at": "2026-12-15T11:52:06+05:30",
+      "edition": "2023-24",
+      "values": 1716,
       "last_item_count": 1716,
       "health_status": "ok"
     },
     "district_inflation": {
+      "last_sync_at": "2026-12-15T11:53:03+05:30",
+      "latest_month": "2026-05",
       "last_item_count": 32,
       "health_status": "ok"
     }
