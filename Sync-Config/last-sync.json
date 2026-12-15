@@ -2,9 +2,9 @@
   "version": 1,
   "jobs": {
     "dipr_press_releases": {
-      "last_sync_at": "2026-12-11T23:36:00+05:30",
-      "synced_through": "2026-12-11",
-      "last_item_count": 1398,
+      "last_sync_at": "2026-12-15T11:43:19+05:30",
+      "synced_through": "2026-12-15",
+      "last_item_count": 1404,
       "health_status": "ok"
     },
     "government_orders": {
@@ -30,7 +30,7 @@
       "health_status": "ok"
     },
     "districts": {
-      "last_sync_at": "2026-12-10T08:53:57+05:30",
+      "last_sync_at": "2026-12-15T11:44:46+05:30",
       "last_item_count": 38,
       "health_status": "ok"
     },
@@ -41,14 +41,14 @@
       "health_status": "stale"
     },
     "constituencies": {
-      "last_sync_at": "2026-12-10T08:53:58+05:30",
+      "last_sync_at": "2026-12-15T11:44:59+05:30",
       "last_item_count": 234,
       "health_status": "ok"
     },
     "gov_press_release_images": {
-      "last_sync_at": "2026-12-11T23:36:01+05:30",
-      "synced_through": "2026-12-11",
-      "last_item_count": 953,
+      "last_sync_at": "2026-12-15T11:44:05+05:30",
+      "synced_through": "2026-12-15",
+      "last_item_count": 956,
       "health_status": "ok"
     },
     "govt_schemes": {
@@ -58,9 +58,9 @@
       "health_status": "ok"
     },
     "dvac_press_releases": {
-      "last_sync_at": "2026-12-10T08:52:44+05:30",
-      "synced_through": "2026-12-09",
-      "last_item_count": 113,
+      "last_sync_at": "2026-12-15T11:44:09+05:30",
+      "synced_through": "2026-12-14",
+      "last_item_count": 115,
       "health_status": "ok"
     },
     "finance_notifications": {
@@ -95,7 +95,15 @@
       "values": 1042,
       "last_item_count": 1042,
       "health_status": "ok"
+    },
+    "district_income": {
+      "last_item_count": 1716,
+      "health_status": "ok"
+    },
+    "district_inflation": {
+      "last_item_count": 32,
+      "health_status": "ok"
     }
   },
-  "health_refreshed_at": "2026-12-12"
+  "health_refreshed_at": "2026-12-15"
 }

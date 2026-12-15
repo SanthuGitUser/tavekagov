@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-15T11:43:18.071599+05:30",
+  "lastFetchedAt": "2026-12-15T11:43:18.071599+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-12"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23193,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1223_-_Hon_ble_Minister_for_Rural_Development_and_Water_Resources_-_Vetri_Veedu_Thittam_Press_Release_-_Date.12.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1223 - Hon'ble Minister for Rural Development and Water Resources - Vetri Veedu Thittam Press Release - Date.12.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-12",
+        "language": "en"
+      }
+    ]
+  }
+}

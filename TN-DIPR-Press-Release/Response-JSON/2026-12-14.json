@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "fetchedAt": "2026-12-15T11:43:18.572178+05:30",
+  "lastFetchedAt": "2026-12-15T11:43:18.572178+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-14"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23195,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1225-Hon_ble_Minister_for_Finance__Planning_and_Development_Press_Release_-_Date.14.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1225-Hon'ble Minister for Finance, Planning and Development Press Release - Date.14.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-14",
+        "language": "en"
+      },
+      {
+        "id": 23196,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1226_-_Water_Resources_Dept_Press_Release_-_Date.14.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1226 - Water Resources Dept Press Release - Date.14.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-14",
+        "language": "en"
+      },
+      {
+        "id": 23197,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1227_-_Hon_ble_Minister_for_Food_and_Civil_Supplies_Press_Release_-_Date.14.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1227 - Hon'ble Minister for Food and Civil Supplies Press Release - Date.14.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-14",
+        "language": "en"
+      }
+    ]
+  }
+}

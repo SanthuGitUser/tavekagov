@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "fetchedAt": "2026-12-15T11:43:18.322436+05:30",
+  "lastFetchedAt": "2026-12-15T11:43:18.322436+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-13"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23194,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1224-SDAT-Transgender_Games-Press_Release-Date_13.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-14",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1224-SDAT-Transgender Games-Press Release-Date 13.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-13",
+        "language": "en"
+      }
+    ]
+  }
+}

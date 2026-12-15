@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "fetchedAt": "2026-12-11T20:52:56.666659+05:30",
-  "lastFetchedAt": "2026-12-11T20:52:56.666659+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-15T11:43:17.356698+05:30",
+  "fetchCount": 2,
   "request": {
     "method": "GET",
     "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
@@ -152,6 +152,17 @@
         "uploaded_date": "2026-12-11",
         "press_release_no": null,
         "press_name": "DIPR-P.R.No.1221 - Hon'ble Minister for Public Works and Sports Development Press Release - Date-11.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-11",
+        "language": "en"
+      },
+      {
+        "id": 23192,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1222-Employment_and_Training_Dept_Press_Release_-_Date-11.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-12",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1222-Employment and Training Dept Press Release - Date-11.12.2026.pdf",
         "mimetype": "application/pdf",
         "pr_date": "2026-12-11",
         "language": "en"
