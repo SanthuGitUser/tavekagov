@@ -985,9 +985,6 @@ export default function StatsPage() {
   const latestInflation =
     inflation?.values.base2024 ?? inflation?.values.base2012 ?? null;
   const factories = last(asi.factories);
-  const updated = stats.fetchedAt
-    ? format(parseISO(stats.fetchedAt), "d MMM yyyy")
-    : "";
 
   const tiles: Tile[] = [
     {
@@ -1144,8 +1141,7 @@ export default function StatsPage() {
         <p className="max-w-3xl text-sm text-muted-foreground">
           Official statistics on the state's economy, finances, people and
           environment, from MoSPI, the RBI and the state's Department of
-          Economics and Statistics
-          {updated ? `. Last fetched ${updated}` : ""}.
+          Economics and Statistics.
         </p>
       </header>
 
