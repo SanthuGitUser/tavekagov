@@ -7,6 +7,7 @@ import {
   Image as ImageIcon,
   Search,
   ShieldCheck,
+  Sparkles,
   Vote,
   type LucideIcon,
 } from "lucide-react";
@@ -15,6 +16,7 @@ import summary from "virtual:home-summary";
 import headline from "virtual:tn-stats-headline";
 
 import { openCommandPalette } from "@/lib/commandPalette";
+import { formatAgo, formatDateTimeIst, whatsNew } from "@/lib/dataFreshness";
 import { cn } from "@/lib/utils";
 
 type Feed = (typeof summary)["dipr"];
@@ -153,6 +155,67 @@ function Hero() {
           <kbd className="hidden rounded border border-border bg-muted px-1.5 py-0.5 text-[11px] font-medium sm:inline">Ctrl K</kbd>
         </button>
       </div>
+    </section>
+  );
+}
+
+/** What the latest nightly sync added, from Sync-Config/last-sync.json. */
+function WhatsNew() {
+  const { runAt, items } = whatsNew();
+  if (!runAt) return null;
+  return (
+    <section
+      aria-labelledby="whats-new-heading"
+      className="flex flex-col gap-3 rounded-xl border border-border/70 bg-card p-4 shadow-card sm:flex-row sm:items-center"
+    >
+      <div className="flex min-w-0 items-center gap-3 sm:w-64 sm:shrink-0">
+        <IconTile icon={Sparkles} tone="emerald" />
+        <div className="min-w-0">
+          <h2 id="whats-new-heading" className="font-semibold leading-tight text-foreground">What's new</h2>
+          <p className="text-xs text-muted-foreground">
+            <span title={formatDateTimeIst(runAt)}>Last sync {formatAgo(runAt)}</span>
+          </p>
+        </div>
+      </div>
+      {items.length > 0 ? (
+        <ul className="flex min-w-0 flex-1 flex-wrap gap-2">
+          {items.map(({ source, text }) => {
+            const chip = (
+              <>
+                <span className="font-semibold text-foreground">{text}</span>
+                {!source.unit && <span className="text-muted-foreground">{source.label}</span>}
+              </>
+            );
+            const className =
+              "inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1 text-sm";
+            return (
+              <li key={`${source.id}-${text}`}>
+                {source.page ? (
+                  <Link
+                    to={source.page.to}
+                    viewTransition
+                    className={cn(className, "transition-colors hover:border-emerald-400/70")}
+                  >
+                    {chip}
+                  </Link>
+                ) : (
+                  <span className={className}>{chip}</span>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      ) : (
+        <p className="flex-1 text-sm text-muted-foreground">Nothing new in the last sync.</p>
+      )}
+      <Link
+        to="/data-freshness"
+        viewTransition
+        className={cn("inline-flex shrink-0 items-center gap-1 text-sm font-semibold", TONES.emerald.link)}
+      >
+        Data freshness
+        <ArrowRight className="h-4 w-4" />
+      </Link>
     </section>
   );
 }
@@ -354,6 +417,7 @@ export function HomePage() {
   return (
     <div className="mx-auto flex w-full max-w-7xl flex-col gap-5 pb-6">
       <Hero />
+      <WhatsNew />
       <NumbersStrip />
       <Stats />
       <section aria-label="Latest from each source" className="grid min-w-0 grid-cols-1 gap-4 lg:grid-cols-3">

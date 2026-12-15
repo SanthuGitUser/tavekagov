@@ -36,6 +36,8 @@ export type FreshnessSource = {
   check: CheckCadence;
   /** Extra detail on how it is checked, shown on the freshness page. */
   checkNote?: string;
+  /** What one item is called, for counts of new items ("press release", "press releases"). */
+  unit?: readonly [singular: string, plural: string];
 };
 
 export const NIGHTLY_HOUR_IST = 23;
@@ -52,6 +54,7 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     source: { name: "dipr.tn.gov.in", href: "https://dipr.tn.gov.in/press-release1.html" },
     publishes: "Daily",
     check: "nightly",
+    unit: ["press release", "press releases"],
   },
   {
     id: "gov-press-images",
@@ -62,6 +65,7 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     source: { name: "tn.gov.in", href: "https://www.tn.gov.in/press_release.php" },
     publishes: "Daily",
     check: "nightly",
+    unit: ["press release image", "press release images"],
   },
   {
     id: "dvac",
@@ -72,6 +76,7 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     source: { name: "dvac.tn.gov.in", href: "https://www.dvac.tn.gov.in/Press_Release.html" },
     publishes: "A few times a month",
     check: "nightly",
+    unit: ["DVAC release", "DVAC releases"],
   },
   {
     id: "districts",
@@ -247,6 +252,10 @@ export type SyncJob = {
   health_status?: string;
   edition?: string;
   latest_month?: string;
+  /** Items the job's latest run added (sync_health.py). */
+  last_added?: number;
+  previous_edition?: string;
+  previous_latest_month?: string;
 };
 
 const JOBS = (lastSync as { jobs: Record<string, SyncJob> }).jobs;
@@ -405,4 +414,52 @@ export function formatNextCheck(date: Date, now: Date = new Date()): string {
   if (diff === 0) return `tonight, ${time}`;
   if (diff === 1) return `tomorrow, ${time}`;
   return `${formatDateIst(date)}, ${time}`;
+}
+
+export type WhatsNewItem = {
+  source: FreshnessSource;
+  /** "3 press releases", "New figures for May 2026". */
+  text: string;
+};
+
+export type WhatsNew = {
+  /** When the latest sync run happened, or null when nothing has been synced. */
+  runAt: Date | null;
+  items: WhatsNewItem[];
+};
+
+/** Jobs that recorded within this long of the latest one belong to the same run. */
+const RUN_WINDOW_MS = 3 * HOUR;
+
+/**
+ * What the latest sync run added: new items in the daily feeds, and new months or
+ * editions of the statistics. Paused and fixed sources are left out.
+ */
+export function whatsNew(jobs: Record<string, SyncJob> = JOBS): WhatsNew {
+  const live = FRESHNESS_SOURCES.filter(
+    (s) => s.job && s.check !== "paused" && s.check !== "fixed" && jobs[s.job],
+  );
+  const times = live
+    .map((s) => parseDate(jobs[s.job!].last_sync_at))
+    .filter((d): d is Date => d !== null);
+  if (times.length === 0) return { runAt: null, items: [] };
+  const runAt = new Date(Math.max(...times.map((d) => d.getTime())));
+
+  const items: WhatsNewItem[] = [];
+  for (const source of live) {
+    const job = jobs[source.job!];
+    const at = parseDate(job.last_sync_at);
+    if (!at || runAt.getTime() - at.getTime() > RUN_WINDOW_MS) continue;
+    if (source.unit && job.last_added && job.last_added > 0) {
+      const [one, many] = source.unit;
+      items.push({ source, text: `${job.last_added} ${job.last_added === 1 ? one : many}` });
+    }
+    if (job.latest_month && job.previous_latest_month && job.latest_month !== job.previous_latest_month) {
+      items.push({ source, text: `New month: ${formatMonth(job.latest_month)}` });
+    }
+    if (job.edition && job.previous_edition && job.edition !== job.previous_edition) {
+      items.push({ source, text: `New edition: ${formatEdition(job.edition)}` });
+    }
+  }
+  return { runAt, items };
 }

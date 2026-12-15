@@ -8,6 +8,7 @@ import {
   getFreshness,
   getFreshnessById,
   nextNightlyRun,
+  whatsNew,
 } from "@/lib/dataFreshness";
 import lastSync from "../../../Sync-Config/last-sync.json";
 
@@ -128,5 +129,33 @@ describe("registry", () => {
     for (const s of FRESHNESS_SOURCES) {
       if (s.job) expect(jobs, `${s.id} -> ${s.job}`).toContain(s.job);
     }
+  });
+});
+
+describe("whatsNew", () => {
+  it("lists what the latest run added and ignores older runs and paused feeds", () => {
+    const result = whatsNew({
+      dipr_press_releases: { last_sync_at: "2026-12-15T23:04:00+05:30", last_added: 3 },
+      dvac_press_releases: { last_sync_at: "2026-12-15T23:02:00+05:30", last_added: 1 },
+      gov_press_release_images: { last_sync_at: "2026-12-15T23:03:00+05:30", last_added: 0 },
+      district_inflation: {
+        last_sync_at: "2026-12-15T23:05:00+05:30",
+        latest_month: "2026-06",
+        previous_latest_month: "2026-05",
+      },
+      rbi_state_finances: { last_sync_at: "2026-12-15T23:06:00+05:30", edition: "2026-01", previous_edition: "2026-01" },
+      mospi_stats: { last_sync_at: "2026-12-01T23:06:00+05:30", last_added: 50 },
+      government_orders: { last_sync_at: "2026-12-15T23:06:00+05:30", last_added: 9 },
+    });
+    expect(result.runAt?.toISOString()).toBe("2026-12-15T17:36:00.000Z");
+    expect(result.items.map((i) => `${i.source.id}: ${i.text}`)).toEqual([
+      "dipr: 3 press releases",
+      "dvac: 1 DVAC release",
+      "district-inflation: New month: Jun 2026",
+    ]);
+  });
+
+  it("is empty before any sync", () => {
+    expect(whatsNew({})).toEqual({ runAt: null, items: [] });
   });
 });

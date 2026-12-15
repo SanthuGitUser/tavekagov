@@ -278,6 +278,30 @@ def resolve_since_date(
     return default_start
 
 
+# Values a job reports that the "What's new" panel compares between runs.
+_TRACKED_KEYS = ("edition", "latest_month")
+
+
+def _with_baseline(previous: Any, entry: dict[str, Any]) -> dict[str, Any]:
+    """Carry the last run's figures into a new entry as `previous_*`.
+
+    Entries are replaced on every run, so without this the item count (written later
+    by sync_health.py) and edition of the run before would be lost. With it,
+    sync_health.py can tell what each run added. Repeated runs before a health refresh
+    keep the oldest baseline, so nothing added in between is hidden.
+    """
+    if not isinstance(previous, dict):
+        return entry
+    count = previous.get("last_item_count", previous.get("previous_item_count"))
+    if isinstance(count, int):
+        entry["previous_item_count"] = count
+    for key in _TRACKED_KEYS:
+        value = previous.get(key, previous.get(f"previous_{key}"))
+        if value is not None:
+            entry[f"previous_{key}"] = value
+    return entry
+
+
 def record_date_range_sync(
     job_key: str,
     *,
@@ -292,7 +316,7 @@ def record_date_range_sync(
     }
     if extra:
         entry.update(extra)
-    jobs[job_key] = entry
+    jobs[job_key] = _with_baseline(jobs.get(job_key), entry)
     return save_sync_state(state)
 
 
@@ -304,7 +328,7 @@ def record_sync(job_key: str, *, extra: dict[str, Any] | None = None) -> Path:
     }
     if extra:
         entry.update(extra)
-    jobs[job_key] = entry
+    jobs[job_key] = _with_baseline(jobs.get(job_key), entry)
     return save_sync_state(state)
 
 

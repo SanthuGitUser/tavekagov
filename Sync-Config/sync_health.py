@@ -156,6 +156,10 @@ def _merge_job_health(
     if not isinstance(entry, dict):
         entry = {}
     entry["last_item_count"] = item_count
+    baseline = entry.get("previous_item_count")
+    if isinstance(baseline, int):
+        # Items the latest run added (never negative: data_retention.py archives old files).
+        entry["last_added"] = max(0, item_count - baseline)
     entry["health_status"] = _health_status(
         item_count=item_count,
         synced_through=synced_through,
