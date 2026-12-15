@@ -125,6 +125,8 @@ export type BoothSummary = {
   votes: number;
   nota: number;
   rejected: number;
+  /** Read by OCR from a scanned sheet; booths that could not be read are left out. */
+  fromScan: boolean;
 };
 
 /** Booth-level summary of a Form 20 return. */
@@ -154,6 +156,7 @@ export function summariseBooths(form20: TnForm20ConstituencyData | null): BoothS
     votes,
     nota,
     rejected,
+    fromScan: form20.layout === "ocr",
   };
 }
 

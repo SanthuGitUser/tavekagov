@@ -35,3 +35,4 @@ if (!$DryRun) {
 }
 
 Write-Host "Done. Commit TN-Election-Results/ when outputs change."
+Write-Host "Scanned Form 20 PDFs (AC 151-159) are read separately: TN-Election-Results/form20_ocr.py (needs Tesseract)."

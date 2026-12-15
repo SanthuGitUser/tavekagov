@@ -24,6 +24,7 @@ python tn_dept_sync.py
 | `Sync-Config/sync_health.py` | `Sync-Config/` | Refresh `last-sync.json` health metadata (`--fail-on-stale` exits 2 when a feed is stale or empty) |
 | `Sync-Config/data_retention.py` | `Sync-Config/` | Move daily files older than N months to `<feed>/archive/YYYY/` (`--dry-run`, `--keep-months`) |
 | `Sync-Config/check_reachable.py` | `Sync-Config/` | Check source portals respond (`dipr`, `tn-gov`, `ias`, `magazine`; default all) |
+| `form20_ocr.py` | [TN-Election-Results](../TN-Election-Results/) | `manifests/tn_assembly_2026_form20/ac/NNN.json` for scanned (image-only) Form 20 PDFs, AC 151-159. One-off and run by hand: needs Tesseract plus `opencv-python-headless pymupdf pytesseract`. Rows whose votes don't add up are left out, so a seat may miss a few booths. `import_form20_once.py` keeps these files |
 | `build_final_round_results.py` | [TN-Election-Results](../TN-Election-Results/) | `manifests/*_final_round.json` (dashboard copy of round-wise results; re-run after any round-wise import, `--check` in CI) |
 | `tn_dvac_press_release_sync.py` | [TN-DVAC-Press-Release](../TN-DVAC-Press-Release/) | `Response-JSON/YYYY-MM-DD.json` |
 | `tn_finance_notifications_sync.py` | [TN-Finance-Notifications](../TN-Finance-Notifications/) | `manifests/notifications.json` |

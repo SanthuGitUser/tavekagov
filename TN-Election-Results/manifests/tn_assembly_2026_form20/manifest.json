@@ -2,7 +2,7 @@
   "election_id": "tn-assembly-2026-form20",
   "source_index": "https://www.elections.tn.gov.in/Form20_TNLA2026.aspx",
   "fetchedAt": "2026-12-15T20:48:41.401687+05:30",
-  "count": 225,
+  "count": 234,
   "constituencies": [
     {
       "ac_number": 1,
@@ -1055,6 +1055,69 @@
       "layout": "sum-anchored"
     },
     {
+      "ac_number": 151,
+      "source_url": "",
+      "booth_count": 274,
+      "candidate_count": 14,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 152,
+      "source_url": "",
+      "booth_count": 308,
+      "candidate_count": 18,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 153,
+      "source_url": "",
+      "booth_count": 256,
+      "candidate_count": 11,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 154,
+      "source_url": "",
+      "booth_count": 302,
+      "candidate_count": 9,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 155,
+      "source_url": "",
+      "booth_count": 256,
+      "candidate_count": 15,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 156,
+      "source_url": "",
+      "booth_count": 278,
+      "candidate_count": 11,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 157,
+      "source_url": "",
+      "booth_count": 276,
+      "candidate_count": 13,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 158,
+      "source_url": "",
+      "booth_count": 300,
+      "candidate_count": 11,
+      "layout": "ocr"
+    },
+    {
+      "ac_number": 159,
+      "source_url": "",
+      "booth_count": 290,
+      "candidate_count": 11,
+      "layout": "ocr"
+    },
+    {
       "ac_number": 160,
       "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt38/AC160.pdf",
       "booth_count": 305,
@@ -1580,42 +1643,5 @@
       "layout": "sum-anchored"
     }
   ],
-  "errors": [
-    {
-      "ac_number": 151,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 152,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 153,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 154,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 155,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 156,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 157,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 158,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    },
-    {
-      "ac_number": 159,
-      "error": "image-only PDF (no extractable text; OCR not configured)"
-    }
-  ]
+  "errors": []
 }

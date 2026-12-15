@@ -12,6 +12,9 @@ Usage:
   python import_form20_once.py --ac 20
   python import_form20_once.py
   python import_form20_once.py --bye-only
+
+Scanned (image-only) PDFs are read by form20_ocr.py instead; this importer keeps
+the seats that script wrote.
 """
 
 from __future__ import annotations
@@ -85,6 +88,14 @@ def load_manifest(path: Path) -> dict:
         return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return {}
+
+
+def _is_ocr_file(path: Path) -> bool:
+    """Whether a seat's file came from form20_ocr.py (scanned PDFs this importer cannot read)."""
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("layout") == "ocr"
+    except (OSError, json.JSONDecodeError):
+        return False
 
 
 def load_official_candidates(path: Path) -> dict[int, list[dict]]:
@@ -180,7 +191,10 @@ def main() -> int:
                 parsed = parse_form20_pdf(response.content)
                 if not parsed["booths"]:
                     if not pdf_has_extractable_grid(response.content):
-                        message = "image-only PDF (no extractable text; OCR not configured)"
+                        if _is_ocr_file(ac_path):
+                            print(f"[{index}/{len(ac_numbers)}] AC {ac}: image-only, kept OCR import", flush=True)
+                            continue
+                        message = "image-only PDF (no extractable text; run form20_ocr.py)"
                     else:
                         message = "no booths parsed"
                     errors.append({"ac_number": ac, "error": message})

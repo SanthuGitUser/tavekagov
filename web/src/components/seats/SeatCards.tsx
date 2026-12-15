@@ -192,7 +192,12 @@ export function BoothCard({
     <SectionCard
       icon={MapPin}
       title="Booth by booth"
-      note={`Polling stations each candidate won, from the Form 20 return for the ${election}.`}
+      note={
+        `Polling stations each candidate won, from the Form 20 return for the ${election}.` +
+        (booths.fromScan
+          ? ` The return is a scanned sheet read by OCR; the ${booths.booths} booths whose figures could be checked against their totals are shown.`
+          : "")
+      }
     >
       <ul className="space-y-2">
         {booths.led.map((c) => (
