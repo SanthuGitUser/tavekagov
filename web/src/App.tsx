@@ -34,6 +34,9 @@ const SearchPage = lazy(() =>
 const AboutPage = lazy(() =>
   import("@/pages/AboutPage").then((module) => ({ default: module.AboutPage })),
 );
+const DistrictPage = lazy(() =>
+  import("@/pages/DistrictPage").then((module) => ({ default: module.DistrictPage })),
+);
 const DataFreshnessPage = lazy(() =>
   import("@/pages/DataFreshnessPage").then((module) => ({ default: module.DataFreshnessPage })),
 );
@@ -391,6 +394,16 @@ export default function App() {
             element={
               <LazyRoute>
                 <DistrictsPage />
+              </LazyRoute>
+            }
+          />
+        </Route>
+        <Route path="/districts/:slug" element={<AppLayout hidePageHeader title="District" />}>
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <DistrictPage />
               </LazyRoute>
             }
           />

@@ -1,4 +1,5 @@
-import { ExternalLink, MapPin } from "lucide-react";
+import { ArrowRight, ExternalLink, MapPin } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useMemo, useState } from "react";
 
 import { DistrictEconomyCard } from "@/components/districts/DistrictEconomyCard";
@@ -17,6 +18,7 @@ import {
 import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
 import { getDistrictImageUrl } from "@/lib/districtImageUtils";
 import { districtIncomeRow, shortRupees } from "@/lib/districtIncome";
+import { districtPath } from "@/lib/districtPages";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
 import type { TnDistrict } from "@/types/models";
 
@@ -140,6 +142,13 @@ function DistrictTile({
         >
           {content}
         </button>
+        <Link
+          to={districtPath(district.name)}
+          className="flex items-center justify-between border-t border-border px-1.5 py-1 text-[10px] font-medium text-teal-700 hover:bg-teal-500/5 sm:px-2 sm:text-xs dark:text-teal-400"
+          aria-label={`Open the ${district.name} district page`}
+        >
+          Full page <ArrowRight className="size-3" aria-hidden />
+        </Link>
         {/* A sibling of the tile button, not inside it: a link can't sit in a button. */}
         {websiteHref ? (
           <a
@@ -282,6 +291,15 @@ export function DistrictsPage() {
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain pr-1">
         {selectedDistrictName ? (
           <>
+            <Link
+              to={districtPath(selectedDistrictName)}
+              className="mb-3 flex items-center justify-between rounded-xl border border-teal-500/30 bg-teal-500/5 px-4 py-3 text-sm font-medium text-teal-800 transition-colors hover:bg-teal-500/10 dark:text-teal-300"
+            >
+              <span>
+                Everything about {selectedDistrictName}: economy, election, MLAs and press releases
+              </span>
+              <ArrowRight className="size-4 shrink-0" aria-hidden />
+            </Link>
             <DistrictEconomyCard name={selectedDistrictName} />
             <DistrictElectionCard name={selectedDistrictName} />
           </>

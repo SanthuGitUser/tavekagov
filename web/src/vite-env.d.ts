@@ -65,6 +65,12 @@ declare module "virtual:tn-district-income" {
   export default districts;
 }
 
+// Latest press releases naming each district (see build/districtMentions.ts).
+declare module "virtual:district-mentions" {
+  const mentions: import("../build/districtMentions").DistrictMentions;
+  export default mentions;
+}
+
 declare module "virtual:tn-district-elections" {
   const elections: import("../build/districtElections").DistrictElections | null;
   export default elections;
