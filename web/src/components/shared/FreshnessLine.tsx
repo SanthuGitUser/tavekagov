@@ -23,7 +23,7 @@ function summary(f: Freshness, now: Date): string {
   const parts: string[] = [];
   if (f.dataAsOf) parts.push(`Data as of ${f.dataAsOf}`);
   if (f.status === "fixed") {
-    parts.push("not updated");
+    parts.push(parts.length ? "not updated" : "Fixed dataset, not updated");
     return parts.join(" · ");
   }
   if (f.lastChecked) parts.push(`checked ${formatAgo(f.lastChecked, now)}`);

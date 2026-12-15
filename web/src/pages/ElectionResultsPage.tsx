@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 
+import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { ElectionResultsPanel } from "@/components/election-results/ElectionResultsPanel";
 import { ElectionResultsToolbar } from "@/components/election-results/ElectionResultsToolbar";
 import type { ElectionResultsViewTab } from "@/components/election-results/ElectionResultsViewTabs";
@@ -62,6 +63,7 @@ export function ElectionResultsPage() {
     <div className="flex h-full min-h-0 flex-1 flex-col gap-2">
       <div className="shrink-0 space-y-1 border-b border-border pb-2">
         <h1 className="text-lg font-bold leading-tight tracking-tight">Election Results</h1>
+        <FreshnessLine source="election-results" />
         <ElectionResultsToolbar
           activeTab={activeTab}
           onTabChange={setActiveTab}
