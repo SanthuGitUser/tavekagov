@@ -40,6 +40,9 @@ const ConstituencyPage = lazy(() =>
 const MlaProfilePage = lazy(() =>
   import("@/pages/MlaProfilePage").then((module) => ({ default: module.MlaProfilePage })),
 );
+const MinisterPage = lazy(() =>
+  import("@/pages/MinisterPage").then((module) => ({ default: module.MinisterPage })),
+);
 const DistrictPage = lazy(() =>
   import("@/pages/DistrictPage").then((module) => ({ default: module.DistrictPage })),
 );
@@ -420,6 +423,16 @@ export default function App() {
             element={
               <LazyRoute>
                 <MlaProfilePage />
+              </LazyRoute>
+            }
+          />
+        </Route>
+        <Route path="/ministers/:minister" element={<AppLayout hidePageHeader title="Minister" />}>
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <MinisterPage />
               </LazyRoute>
             }
           />

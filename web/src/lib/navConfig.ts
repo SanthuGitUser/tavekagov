@@ -193,6 +193,13 @@ export const primaryNav: NavPrimaryItem[] = [
     tone: "amber",
     to: "/dvac-press-releases",
   },
+  {
+    id: "ministers",
+    label: "Ministers",
+    icon: Landmark,
+    tone: "teal",
+    to: "/ministers",
+  },
   // Paused publications (web/src/lib/pausedSections.ts); kept so they are easy to bring back.
   {
     id: "publications",
@@ -211,7 +218,6 @@ export const primaryNav: NavPrimaryItem[] = [
     label: t("nav.administration"),
     hidden: true,
     items: [
-      { to: "/ministers", label: "Ministers" },
       { to: "/departments", label: "Departments" },
     ],
   },

@@ -231,9 +231,10 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     job: "ministers",
     label: "Ministers",
     covers: "Council of Ministers and portfolios",
-    source: { name: "tn.gov.in", href: "https://www.tn.gov.in/" },
-    publishes: "Occasionally",
-    check: "paused",
+    page: { to: "/ministers", label: "Ministers" },
+    source: { name: "tn.gov.in", href: "https://www.tn.gov.in/minister_list.php" },
+    publishes: "When the cabinet changes",
+    check: "nightly",
   },
   {
     id: "departments",

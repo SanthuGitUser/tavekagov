@@ -250,12 +250,14 @@ if ($IncludePaused) {
   # Government administration
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_dept_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_wiki_departments_ministers_sync.py") @()
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_sync.py") @()
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_wikipedia_portfolios_sync.py") @()
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_merge_wiki_portfolios.py") @()
 } else {
-  Write-Host "Paused: Finance, Government Orders, IAS Transfers, Magazines, Schemes and Government administration sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
+  Write-Host "Paused: Finance, Government Orders, IAS Transfers, Magazines, Schemes and Departments sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
 }
+
+# Council of ministers (live again on the site, with a page per minister)
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_sync.py") @()
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_wikipedia_portfolios_sync.py") @()
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_merge_wiki_portfolios.py") @()
 
 # District profiles and constituencies (live again on the site)
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()

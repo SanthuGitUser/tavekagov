@@ -31,6 +31,7 @@ from sync_state import (
     JOB_DISTRICTS,
     JOB_DVAC_PRESS_RELEASES,
     JOB_GOV_PRESS_RELEASE_IMAGES,
+    JOB_MINISTERS,
     JOB_MOSPI_STATS,
     JOB_RBI_STATE_FINANCES,
     kolkata_now,
@@ -47,6 +48,7 @@ NIGHTLY_JOBS = (
     JOB_DISTRICT_INCOME,
     JOB_DISTRICT_INFLATION,
     JOB_RBI_STATE_FINANCES,
+    JOB_MINISTERS,
 )
 NIGHTLY_MAX_AGE = timedelta(hours=26)
 # MoSPI skips itself for 28 days after a run; allow a week's grace.

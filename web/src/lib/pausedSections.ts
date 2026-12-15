@@ -11,7 +11,6 @@ export const PAUSED_PATHS: readonly string[] = [
   "/news",
   // Government administration
   "/government",
-  "/ministers",
   "/departments",
   "/tvk-manifesto",
   // Publications sub-tabs
