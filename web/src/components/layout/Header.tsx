@@ -2,6 +2,7 @@ import { lazy, Suspense, type ReactNode } from "react";
 import { Search } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useLocation, useSearchParams } from "react-router-dom";
+import { cn } from "@/lib/utils";
 import { NewsDatePicker } from "@/components/news/NewsDatePicker";
 import { GovernmentOrdersViewTabs } from "@/components/government-orders/GovernmentOrdersViewTabs";
 import { formatReleaseCount } from "@/components/press-releases/pressReleaseUtils";
@@ -115,6 +116,9 @@ function TVKManifestoHeader({
 
 export function Header({ title, description }: HeaderProps) {
   const dvacPressReleaseSearch = useDvacPressReleaseSearch();
+  // The month, search and counts filter the release list, not the tracker view.
+  const [searchParams] = useSearchParams();
+  const dvacTracker = searchParams.get("view") === "tracker";
   const pressReleaseSearch = usePressReleaseSearch();
   const pressReleaseView = usePressReleaseView();
   const govPressReleaseSearch = useGovPressReleaseSearch();
@@ -254,7 +258,7 @@ export function Header({ title, description }: HeaderProps) {
       <HeaderShell>
         <div className={headerInnerClassName}>
           <HeaderTitleBlock title={title} description={description} />
-          <div className="flex w-full min-w-0 flex-wrap items-center gap-2 sm:w-auto sm:flex-1 sm:justify-end">
+          <div className={cn("flex w-full min-w-0 flex-wrap items-center gap-2 sm:w-auto sm:flex-1 sm:justify-end", dvacTracker && "hidden")}>
             <MonthPicker
               value={selectedMonth}
               onChange={dvacPressReleaseSearch.setSelectedMonth}

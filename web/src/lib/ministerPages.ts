@@ -29,10 +29,10 @@ export function findMinisterByParam(param: string | undefined): TnMinister | nul
  * a minister's departments, never cases against the minister.
  */
 const DVAC_POSTS: readonly [RegExp, string][] = [
-  [/village administrative|revenue inspector|tahsildar|firka|survey|surveyor|deputy collector/i, "Revenue"],
-  [/commercial tax/i, "Commercial Taxes"],
+  [/village administrative|\bVAO\b|village assistant|revenue inspector|tahsildar|firka|survey|surveyor|deputy collector/i, "Revenue"],
+  [/commercial tax|state tax/i, "Commercial Taxes"],
   [/sub[- ]?registrar|registration|stamps?\b/i, "Registration"],
-  [/panchayat (union|secretary)|block development|rural development|village panchayat|panchayat secretary/i, "Rural Development"],
+  [/panchayat (union|secretary)|block development|rural development|village panchayat|panchayat secretary|rural welfare/i, "Rural Development"],
   [/municipal|corporation|town panchayat|bill collector|sanitary/i, "Municipal Administration"],
   [/tnpdcl|tangedco|tneb|electricity|lineman|wireman|assessor.*(electric|tnpdcl)/i, "Energy"],
   [/police|sub[- ]?inspector of police|inspector of police|constable/i, "Police"],
@@ -41,17 +41,20 @@ const DVAC_POSTS: readonly [RegExp, string][] = [
   [/hospital|health|medical|doctor|nurse/i, "Health"],
   [/school|teacher|headmaster|education officer/i, "School Education"],
   [/highways?/i, "Highways"],
+  [/water resources/i, "Water Resources"],
   [/public works|\bpwd\b/i, "Public Works"],
   [/tasmac|prohibition|excise/i, "Prohibition"],
   [/co-?operative/i, "Co-operation"],
   [/agricultur/i, "Agriculture"],
   [/forest/i, "Forests"],
   [/housing|tnhb/i, "Housing"],
-  [/civil supplies|ration|tncsc/i, "Food and Civil Supplies"],
+  [/civil supplies|ration|tncsc|supply office/i, "Food and Civil Supplies"],
   [/labour/i, "Labour"],
   [/fisheries/i, "Fisheries"],
   [/animal husbandry|veterinary/i, "Animal Husbandry"],
-  [/twad|water supply/i, "Water Supply"],
+  [/twad|water supply|cmwssb|metro water/i, "Water Supply"],
+  [/noon meal|social welfare/i, "Social Welfare"],
+  [/adi dravidar/i, "Adi Dravidar"],
 ];
 
 /** Portfolio words a DVAC release title points to (empty when it names no post we know). */
