@@ -1,14 +1,13 @@
+import { loadSearchDocuments } from "virtual:search-index";
+
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
 import { tamilNaduGovtSchemesFeed } from "@/lib/tamilNaduGovtSchemesFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
-import { ensureDashboardPublicationFeedsLoaded } from "@/lib/publicationFeedsLoader";
-import {
-  tamilNaduGovPressReleaseFeed,
-  tamilNaduGovernmentOrdersFeed,
-  tamilNaduPressReleaseFeed,
-} from "@/lib/dashboardWidgetData";
+import { districtPath } from "@/lib/districtPages";
+import { ministerDisplayName, ministerPath } from "@/lib/ministerPages";
+import { seatPath } from "@/lib/seatPages";
 import { buildSearchIndex, type SearchDocument } from "@/lib/siteSearchIndex";
 import { isPausedPath } from "@/lib/pausedSections";
 
@@ -27,108 +26,70 @@ const STATS_TOPICS: [tab: string, title: string, subtitle: string][] = [
   ["energy", "Clean energy: renewable power", "Solar, wind, renewable energy capacity, MNRE"],
 ];
 
-let loadPromise: Promise<SearchDocument[]> | null = null;
+/**
+ * The pages people look for by name: ministers, districts, seats, topics. Press
+ * releases come from the index made at build time (build/searchIndexPlugin.ts).
+ */
+export function staticSearchDocuments(): SearchDocument[] {
+  const docs: SearchDocument[] = [];
 
-export async function loadSiteSearchDocuments(): Promise<SearchDocument[]> {
-  if (loadPromise) return loadPromise;
+  for (const minister of tamilNaduMinistersFeed.ministers) {
+    docs.push({
+      id: `minister-${minister.id}`,
+      title: ministerDisplayName(minister),
+      subtitle: [minister.designation, ...minister.portfolios].join(" · "),
+      href: ministerPath(minister),
+      dataset: "Ministers",
+    });
+  }
 
-  loadPromise = (async () => {
-    await ensureDashboardPublicationFeedsLoaded();
+  for (const district of tamilNaduDistrictsFeed.districts) {
+    docs.push({
+      id: `district-${district.id}`,
+      title: district.name,
+      subtitle: district.population ?? "",
+      href: districtPath(district.name),
+      dataset: "Districts",
+    });
+  }
 
-    const docs: SearchDocument[] = [];
+  for (const constituency of tamilNaduAssemblyConstituenciesFeed.constituencies) {
+    docs.push({
+      id: `ac-${constituency.ac_number}`,
+      title: constituency.name,
+      subtitle: [`Seat ${constituency.ac_number}`, constituency.party].filter(Boolean).join(" · "),
+      href: seatPath(constituency),
+      dataset: "Constituencies",
+    });
+  }
 
-    for (const release of tamilNaduPressReleaseFeed.results.slice(0, 500)) {
-      docs.push({
-        id: `dipr-${release.id}`,
-        title: release.name,
-        subtitle: release.department_name ?? release.pr_date,
-        href: "/press-releases",
-        dataset: "DIPR Press Releases",
-      });
-    }
+  for (const dept of tamilNaduDepartmentsFeed.departments) {
+    docs.push({ id: `dept-${dept.id}`, title: dept.name, subtitle: dept.minister_name ?? "", href: "/departments", dataset: "Departments" });
+  }
 
-    for (const release of tamilNaduGovPressReleaseFeed.releases.slice(0, 300)) {
-      docs.push({
-        id: `govpr-${release.id}`,
-        title: release.title ?? "Press release image",
-        subtitle: release.release_date,
-        href: "/gov-press-releases",
-        dataset: "Press Release Images",
-      });
-    }
+  for (const scheme of tamilNaduGovtSchemesFeed.schemes.slice(0, 400)) {
+    docs.push({ id: `scheme-${scheme.id}`, title: scheme.title, subtitle: scheme.category ?? "", href: "/govt-schemes", dataset: "Government Schemes" });
+  }
 
-    // G.O. results link to PDFs, so the href filter below can't catch them.
-    const orders = isPausedPath("/government-orders") ? [] : tamilNaduGovernmentOrdersFeed.orders;
-    for (const order of orders.slice(0, 500)) {
-      docs.push({
-        id: `go-${order.id}`,
-        title: order.go_name || order.go_number,
-        subtitle: order.department_name,
-        href: order.pdf_url,
-        dataset: "Government Orders",
-      });
-    }
+  for (const [tab, title, subtitle] of STATS_TOPICS) {
+    docs.push({ id: `stats-${tab || "overview"}`, title, subtitle, href: tab ? `/stats?tab=${tab}` : "/stats", dataset: "TN in Numbers" });
+  }
 
-    for (const dept of tamilNaduDepartmentsFeed.departments) {
-      docs.push({
-        id: `dept-${dept.id}`,
-        title: dept.name,
-        subtitle: dept.minister_name ?? "",
-        href: "/departments",
-        dataset: "Departments",
-      });
-    }
+  // Paused sections stay out of search (see pausedSections.ts).
+  return docs.filter((doc) => !isPausedPath(doc.href));
+}
 
-    for (const minister of tamilNaduMinistersFeed.ministers) {
-      docs.push({
-        id: `minister-${minister.id}`,
-        title: minister.name,
-        subtitle: minister.designation,
-        href: "/ministers",
-        dataset: "Ministers",
-      });
-    }
+let loadPromise: Promise<void> | null = null;
 
-    for (const district of tamilNaduDistrictsFeed.districts) {
-      docs.push({
-        id: `district-${district.id}`,
-        title: district.name,
-        subtitle: district.population ?? "",
-        href: "/districts",
-        dataset: "Districts",
-      });
-    }
-
-    for (const constituency of tamilNaduAssemblyConstituenciesFeed.constituencies) {
-      docs.push({
-        id: `ac-${constituency.ac_number}`,
-        title: constituency.name,
-        subtitle: constituency.party ?? "",
-        href: "/constituencies",
-        dataset: "Constituencies",
-      });
-    }
-
-    for (const scheme of tamilNaduGovtSchemesFeed.schemes.slice(0, 400)) {
-      docs.push({
-        id: `scheme-${scheme.id}`,
-        title: scheme.title,
-        subtitle: scheme.category ?? "",
-        href: "/govt-schemes",
-        dataset: "Government Schemes",
-      });
-    }
-
-    for (const [tab, title, subtitle] of STATS_TOPICS) {
-      docs.push({ id: `stats-${tab || "overview"}`, title, subtitle, href: tab ? `/stats?tab=${tab}` : "/stats", dataset: "TN in Numbers" });
-    }
-
-    // Paused sections stay out of search (see pausedSections.ts). Filter before
-    // indexing, since results come from the index, not from this list.
-    const visible = docs.filter((doc) => !isPausedPath(doc.href));
-    buildSearchIndex(visible);
-    return visible;
-  })();
-
+/** Indexes the press releases made at build time together with the static pages. */
+export function loadSiteSearchDocuments(): Promise<void> {
+  loadPromise ??= loadSearchDocuments()
+    .then((releases) => buildSearchIndex([...staticSearchDocuments(), ...releases]))
+    .catch((error: unknown) => {
+      // Still search the pages if the index can't be fetched (offline, say).
+      buildSearchIndex(staticSearchDocuments());
+      loadPromise = null;
+      throw error;
+    });
   return loadPromise;
 }

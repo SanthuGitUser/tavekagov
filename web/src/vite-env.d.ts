@@ -75,3 +75,9 @@ declare module "virtual:tn-district-elections" {
   const elections: import("../build/districtElections").DistrictElections | null;
   export default elections;
 }
+
+// Build-time search index of all press releases (see build/searchIndexPlugin.ts).
+declare module "virtual:search-index" {
+  type SearchDocument = { id: string; title: string; subtitle: string; href: string; dataset: string };
+  export function loadSearchDocuments(): Promise<SearchDocument[]>;
+}

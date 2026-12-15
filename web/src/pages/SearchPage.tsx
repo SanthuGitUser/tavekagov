@@ -52,9 +52,15 @@ export function SearchPage() {
         >
           {results.map((result) => (
             <li key={result.id} className="px-3 py-2 text-sm">
-              <Link to={result.href.startsWith("/") ? result.href : "/government-orders"} className="font-medium text-primary hover:underline">
-                {result.title}
-              </Link>
+              {result.href.startsWith("/") ? (
+                <Link to={result.href} className="font-medium text-primary hover:underline">
+                  {result.title}
+                </Link>
+              ) : (
+                <a href={result.href} target="_blank" rel="noreferrer" className="font-medium text-primary hover:underline">
+                  {result.title}
+                </a>
+              )}
               <p className="text-xs text-muted-foreground">
                 {result.dataset}
                 {result.subtitle ? ` · ${result.subtitle}` : ""}

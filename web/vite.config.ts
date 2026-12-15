@@ -9,6 +9,7 @@ import { defineConfig, loadEnv, type Plugin } from "vite";
 import { dailyJsonBundlePlugin, homeSummaryPlugin } from "./build/dailyJsonBundlePlugin.ts";
 import { districtMentionsPlugin } from "./build/districtMentions.ts";
 import { tnStatsPlugin } from "./build/tnStatsPlugin.ts";
+import { searchIndexPlugin } from "./build/searchIndexPlugin.ts";
 
 function geojsonPlugin(): Plugin {
   return {
@@ -72,6 +73,7 @@ export default defineConfig(({ mode }) => {
       homeSummaryPlugin(),
       districtMentionsPlugin(),
       tnStatsPlugin(),
+      searchIndexPlugin(),
       VitePWA({
         registerType: "autoUpdate",
         includeAssets: ["favicon.svg"],
