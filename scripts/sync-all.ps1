@@ -70,9 +70,9 @@ function Get-DateOverrideArgs {
 
 function Ensure-VenvPython([string]$repoRoot, [bool]$skipInstall) {
   $venvDir = Join-Path $repoRoot ".venv"
-  $isWindows = ($env:OS -eq "Windows_NT")
+  $onWindows = ($env:OS -eq "Windows_NT")
   $py =
-    if ($isWindows) { Join-Path $venvDir "Scripts\\python.exe" }
+    if ($onWindows) { Join-Path $venvDir "Scripts\\python.exe" }
     else { Join-Path $venvDir "bin/python" }
 
   if (!(Test-Path -LiteralPath $py)) {
