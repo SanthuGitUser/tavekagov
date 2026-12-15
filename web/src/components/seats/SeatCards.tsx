@@ -165,14 +165,73 @@ export function SeatResultCard({
 }
 
 /** Where each candidate came first, from the booth-level Form 20. */
+/** Party code per candidate name, matched loosely (Form 20 and result names share spelling). */
+function partyByName(result: SeatResult | null | undefined): (name: string) => string | null {
+  const key = (n: string) => n.toUpperCase().replace(/[^A-Z]/g, "");
+  const map = new Map((result?.candidates ?? []).map((c) => [key(c.name), c.code]));
+  return (name) => map.get(key(name)) ?? null;
+}
+
+/**
+ * One square per polling station in serial order, coloured by the party that came
+ * first there. Serials roughly follow the ground, so blocks of colour show where a
+ * party was strong. Form 20 has no booth coordinates, so this is a grid, not a map.
+ */
+function BoothGrid({ booths, result }: { booths: BoothSummary; result?: SeatResult | null }) {
+  const party = partyByName(result);
+  const parties = new Map<string, number>();
+  for (const b of booths.grid) {
+    const code = b.winner ? (party(b.winner) ?? "Other") : "None";
+    parties.set(code, (parties.get(code) ?? 0) + 1);
+  }
+  const colour = (code: string) =>
+    code === "None" ? "var(--color-muted)" : code === "Other" ? "#94a3b8" : getPartyFillColor(code);
+  return (
+    <div className="mt-4">
+      <p className="text-xs font-medium text-muted-foreground">Who led each booth, in polling-station order</p>
+      <ul className="mt-2 flex flex-wrap gap-[3px]" aria-label="Booth winners">
+        {booths.grid.map((b) => {
+          const code = b.winner ? (party(b.winner) ?? "Other") : "None";
+          const label = b.winner
+            ? `Booth ${b.serial}: ${b.winner} (${code}), ahead by ${inr.format(b.margin)} of ${inr.format(b.votes)} votes`
+            : `Booth ${b.serial}: no votes recorded`;
+          return (
+            <li
+              key={b.serial}
+              title={label}
+              aria-label={label}
+              className="size-2.5 rounded-[2px]"
+              style={{ backgroundColor: colour(code), opacity: b.winner && b.votes > 0 && b.margin / b.votes < 0.05 ? 0.45 : 1 }}
+            />
+          );
+        })}
+      </ul>
+      <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground">
+        {[...parties.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .map(([code, count]) => (
+            <li key={code} className="inline-flex items-center gap-1">
+              <span aria-hidden className="inline-block size-2.5 rounded-[2px]" style={{ backgroundColor: colour(code) }} />
+              {code === "None" ? "No votes" : code} {inr.format(count)}
+            </li>
+          ))}
+        <li>Faded: lead under 5%</li>
+      </ul>
+    </div>
+  );
+}
+
 export function BoothCard({
   booths,
   election,
   unreliable = false,
+  result,
 }: {
   booths: BoothSummary | null;
   election: string;
   unreliable?: boolean;
+  /** The election's result, to colour booths by party. */
+  result?: SeatResult | null;
 }) {
   if (!booths) {
     return unreliable ? (
@@ -217,6 +276,7 @@ export function BoothCard({
           </li>
         ))}
       </ul>
+      {booths.grid.length > 0 && <BoothGrid booths={booths} result={result} />}
       <p className="mt-3 text-xs text-muted-foreground">
         {inr.format(booths.booths)} polling stations · NOTA {inr.format(booths.nota)} · rejected{" "}
         {inr.format(booths.rejected)}.{" "}

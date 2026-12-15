@@ -127,6 +127,17 @@ export type BoothSummary = {
   rejected: number;
   /** Read by OCR from a scanned sheet; booths that could not be read are left out. */
   fromScan: boolean;
+  /** Each polling station in serial order, with the candidate who came first there. */
+  grid: BoothWinner[];
+};
+
+export type BoothWinner = {
+  serial: number;
+  /** Candidate with the most votes, or null for a booth with no votes. */
+  winner: string | null;
+  /** Lead over the second candidate at this booth. */
+  margin: number;
+  votes: number;
 };
 
 /** Booth-level summary of a Form 20 return. */
@@ -136,6 +147,7 @@ export function summariseBooths(form20: TnForm20ConstituencyData | null): BoothS
   let nota = 0;
   let rejected = 0;
   let votes = 0;
+  const grid: BoothWinner[] = [];
   for (const booth of form20.booths) {
     votes += booth.votes.slice(0, led.length).reduce((sum, v) => sum + (v || 0), 0);
     nota += booth.nota ?? 0;
@@ -149,7 +161,16 @@ export function summariseBooths(form20: TnForm20ConstituencyData | null): BoothS
       }
     });
     if (best >= 0 && bestVotes > 0) led[best].booths += 1;
+    const counts = booth.votes.slice(0, led.length).map((v) => v || 0);
+    const second = [...counts].sort((a, b) => b - a)[1] ?? 0;
+    grid.push({
+      serial: booth.polling_station_serial,
+      winner: best >= 0 && bestVotes > 0 ? led[best].name : null,
+      margin: bestVotes > 0 ? bestVotes - second : 0,
+      votes: counts.reduce((sum, v) => sum + v, 0),
+    });
   }
+  grid.sort((a, b) => a.serial - b.serial);
   return {
     booths: form20.booths.length,
     led: led.filter((c) => c.booths > 0).sort((a, b) => b.booths - a.booths),
@@ -157,6 +178,7 @@ export function summariseBooths(form20: TnForm20ConstituencyData | null): BoothS
     nota,
     rejected,
     fromScan: form20.layout === "ocr",
+    grid,
   };
 }
 

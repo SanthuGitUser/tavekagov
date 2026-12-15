@@ -127,6 +127,11 @@ describe("booths", () => {
     ]);
     expect(summary.nota).toBe(6);
     expect(summary.fromScan).toBe(false);
+    expect(summary.grid.map((b) => [b.winner, b.margin])).toEqual([
+      ["A", 5],
+      ["B", 6],
+      ["A", 6],
+    ]);
     expect(summariseBooths(null)).toBeNull();
   });
 
@@ -135,7 +140,7 @@ describe("booths", () => {
       feed([{ ac: 1, votes: [["A", "Tamilaga Vettri Kazhagam", 600], ["B", "Dravida Munnetra Kazhagam", 400]] }]),
       1,
     );
-    const booths = (votes: number) => ({ booths: 10, led: [], votes, nota: 0, rejected: 0, fromScan: false });
+    const booths = (votes: number) => ({ booths: 10, led: [], votes, nota: 0, rejected: 0, fromScan: false, grid: [] });
     expect(boothsMatchResult(booths(960), result)).toBe(true);
     expect(boothsMatchResult(booths(30), result)).toBe(false);
     expect(boothsMatchResult(booths(5_000_000), result)).toBe(false);

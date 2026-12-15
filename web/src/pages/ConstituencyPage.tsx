@@ -174,6 +174,7 @@ export function ConstituencyPage() {
           <BoothCard
             booths={election.booths}
             unreliable={election.boothsUnreliable}
+            result={election.boothsFrom === "bye" ? election.bye : election.may}
             election={election.boothsFrom === "bye" ? "October 2026 bye-election" : "May 2026 election"}
           />
           <DistrictCard seat={seat} />
