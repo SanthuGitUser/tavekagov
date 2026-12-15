@@ -71,7 +71,7 @@ Optional flags:
 .\scripts\sync-all.ps1 -SkipRetention # don't archive old daily files
 ```
 
-Sync is run **manually** (there is no scheduled workflow). Each run:
+Sync runs **nightly at 23:00 IST on an Oracle Cloud VM** (cron, with `-SkipInstall -Stage -Commit -Push`; see [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md#data-sync-nightly-on-an-oracle-cloud-vm)). You can also run it manually. Each run:
 
 1. Pulls the latest commit (`git pull --ff-only`, skipped with a warning if you have local changes)
 2. Runs every scraper from its last checkpoint up to today (IST). A failing scraper doesn't stop the rest; failures are listed at the end

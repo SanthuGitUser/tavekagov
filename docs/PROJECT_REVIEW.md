@@ -139,7 +139,7 @@ Manual sync works but depends on someone remembering to run it. Free or cheap op
 
 1. **Windows Task Scheduler on your PC** (free, simplest): run `scripts\setup-scheduled-sync.ps1` (as Administrator) to register a nightly task that runs `scripts\sync-all.ps1 -SkipInstall -FailOnError -Stage -Commit` and optionally `-Push`. Only runs while the PC is on. Logs to `logs/sync-scheduled.log`
 2. **Self-hosted GitHub runner on your PC** (free; self-hosted runners use no paid minutes): restores a workflow and run history, but the PC must be on and it's more setup than option 1.
-3. **Always-free cloud VM in an Indian region** (e.g. Oracle Cloud's Mumbai/Hyderabad regions) with a cron job: always on, but cloud IPs may also be blocked, so test with `check_reachable.py` first.
+3. **Always-free cloud VM in an Indian region** with a cron job. **In use since 15-12-2026:** an Oracle Cloud VM in Hyderabad runs the sync nightly at 23:00 IST and pushes the data. All portals are reachable from it. See [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md#data-sync-nightly-on-an-oracle-cloud-vm).
 
 ### Navigation redesign (next step after the quick wins)
 
@@ -202,7 +202,7 @@ Tests: `Sync-Config/test_exports.py` (9 tests). Seven of them fail on the old co
 - Offer the fixed RSS and CSV output as an open dataset (Kaggle, Hugging Face) and use the RSS for alerts (for example "new G.O. from department X").
 - Fetch JSON at runtime so data updates don't need a rebuild.
 - Carry out the planned sidebar and combined publications timeline.
-- A free cloud VM hosted in India could run the sync without the maintainer's PC.
+- Done: a free Oracle Cloud VM in India runs the sync nightly without the maintainer's PC.
 
 **Threats**
 - Source sites change without notice; a parser can return valid-looking empty data.

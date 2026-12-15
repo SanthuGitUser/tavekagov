@@ -40,16 +40,56 @@ Pushes from an external terminal with SSH or a personal access token usually aut
 - Node.js 22
 - `VITE_BASE_PATH=/tavekagov/` (project site URL)
 
-## Data sync (manual, no workflow)
+## Data sync (nightly on an Oracle Cloud VM)
 
-There is **no scheduled sync workflow**. Tamil Nadu government portals block GitHub-hosted runners, and the workarounds (a self-hosted runner in India or a paid proxy) cost money. Data is refreshed locally:
+There is **no scheduled sync workflow** on GitHub: Tamil Nadu government portals block GitHub-hosted runners. Instead, an Oracle Cloud **Always Free** VM in the Hyderabad region (Ubuntu 24.04, ARM) runs the sync every night from cron. The portals accept requests from it (`check_reachable.py` passes).
 
-```powershell
-.\scripts\sync-all.ps1      # pulls latest, syncs up to today, archives old daily files
-git add -A
-git commit -m "chore: sync data through <date>"
-git push                     # triggers deploy-web.yml
+### What runs
+
+The `tnsync` user's crontab (VM time zone is IST):
+
+```cron
+0 23 * * * cd $HOME/tavekagov && flock -n /tmp/tavekagov-sync.lock $HOME/.local/bin/pwsh scripts/sync-all.ps1 -SkipInstall -Stage -Commit -Push >> logs/sync-cron.log 2>&1
 ```
+
+Each night at 23:00 IST:
+
+1. `flock` stops a second run from starting while one is still going.
+2. `git pull --ff-only` picks up anything pushed from elsewhere.
+3. The scrapers fetch from each feed's checkpoint in `Sync-Config/last-sync.json` up to today. Paused sections are skipped (see [SYNC_SCRIPTS.md](SYNC_SCRIPTS.md)).
+4. Old daily files are archived, sync health is refreshed and the RSS feeds are rebuilt.
+5. Only data outputs are staged and committed as `chore: sync data through <date>` by `tavekagov-sync-bot`. These are `TN-*/Response-JSON`, `manifests` and `archive` (except `TN-Election-Results`), `Sync-Config/last-sync.json`, `data-version.json`, map manifests and `web/public/rss/`. If nothing changed, nothing is committed.
+6. The push uses a **deploy key** with write access to this repo only (Settings → Deploy keys → `oracle-sync`). A push made with an SSH key starts [deploy-web.yml](../.github/workflows/deploy-web.yml), so the site updates a few minutes later. Ignore the "start deploy manually" hint in the log: it appears because `gh` isn't installed on the VM.
+
+### VM layout
+
+| Path | What |
+|---|---|
+| `~/tavekagov` | Clone of this repo; `origin` is `git@github-tavekagov:SanthuGitUser/tavekagov.git` |
+| `~/tavekagov/.venv` | Python environment for the scrapers |
+| `~/.local/bin/pwsh` | PowerShell 7, installed in the home folder (the user has no sudo) |
+| `~/.ssh/tavekagov_deploy` | Deploy key; the `github-tavekagov` host alias in `~/.ssh/config` uses it |
+| `~/tavekagov/logs/sync-cron.log` | Output of every nightly run (VM only, not committed) |
+
+### Disk use
+
+Each sync commit adds about 0.1–0.35 MB of JSON, so the clone grows by roughly 50–130 MB a year. The fixed setup (PowerShell about 190 MB, `.venv` about 25 MB) doesn't grow. The VM has well over 100 GB free.
+
+Don't delete synced files on the VM after a commit. They are tracked files, so deleting them would make the next nightly commit delete them from the repo and from the site. The scrapers also read them to resume. To reclaim space, run `git gc` or shorten the retention window in `Sync-Config/data_retention.py`.
+
+### Operating it
+
+```bash
+ssh tnsync@<vm-ip>
+tail -50 ~/tavekagov/logs/sync-cron.log      # last run
+crontab -l                                   # schedule
+cd ~/tavekagov && .venv/bin/python Sync-Config/check_reachable.py   # portals still reachable?
+```
+
+- **Run a sync now:** `cd ~/tavekagov && ~/.local/bin/pwsh scripts/sync-all.ps1 -SkipInstall -Stage -Commit -Push`
+- **Pull first:** the VM commits to `main` every night, so run `git pull` before you commit from your PC.
+- **Local fallback:** you can still sync manually on a PC with `.\scripts\sync-all.ps1` and then commit and push, or use [scripts/setup-scheduled-sync.ps1](../scripts/setup-scheduled-sync.ps1) for Windows Task Scheduler.
+- **New VM:** clone the repo, create `.venv` from `requirements-sync.txt`, install PowerShell, add a deploy key and the SSH host alias, run `check_reachable.py`, then add the crontab line above.
 
 If the push does not start a deploy, run `pwsh scripts/trigger-deploy.ps1` (see above).
 

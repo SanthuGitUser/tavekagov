@@ -135,7 +135,7 @@ Recommended: run all sync jobs in one command:
 .\scripts\sync-all.ps1
 ```
 
-Data sync is **manual**: there is no scheduled GitHub workflow (the TN government portals block GitHub's runners, and a self-hosted runner or proxy would cost money). `sync-all.ps1` pulls the latest commit, fetches everything new up to today, archives old daily files, and leaves the changes for you to review and commit:
+Data syncs **nightly at 23:00 IST on an Oracle Cloud Always Free VM in India**, which commits and pushes the new data and starts the deploy (the TN government portals block GitHub's own runners). See [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md#data-sync-nightly-on-an-oracle-cloud-vm). To sync manually, `sync-all.ps1` pulls the latest commit, fetches everything new up to today, archives old daily files, and leaves the changes for you to review and commit:
 
 ```powershell
 git status
