@@ -1,7 +1,7 @@
 import { segmentedGroupClass, segmentedItemClass } from "@/lib/navStyles";
 import { cn } from "@/lib/utils";
 
-export type ElectionResultsViewTab = "may-2026" | "bye-2026";
+export type ElectionResultsViewTab = "may-2026" | "bye-2026" | "margins";
 
 type ElectionResultsViewTabsProps = {
   activeTab: ElectionResultsViewTab;
@@ -12,6 +12,7 @@ type ElectionResultsViewTabsProps = {
 const TAB_OPTIONS: { id: ElectionResultsViewTab; label: string }[] = [
   { id: "may-2026", label: "May 2026" },
   { id: "bye-2026", label: "By-election 2026" },
+  { id: "margins", label: "Margins" },
 ];
 
 export function ElectionResultsViewTabs({
