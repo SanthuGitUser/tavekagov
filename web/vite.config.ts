@@ -10,6 +10,7 @@ import { dailyJsonBundlePlugin, homeSummaryPlugin } from "./build/dailyJsonBundl
 import { districtMentionsPlugin } from "./build/districtMentions.ts";
 import { tnStatsPlugin } from "./build/tnStatsPlugin.ts";
 import { searchIndexPlugin } from "./build/searchIndexPlugin.ts";
+import { electionRoundsPlugin } from "./build/electionRoundsPlugin.ts";
 
 function geojsonPlugin(): Plugin {
   return {
@@ -74,6 +75,7 @@ export default defineConfig(({ mode }) => {
       districtMentionsPlugin(),
       tnStatsPlugin(),
       searchIndexPlugin(),
+      electionRoundsPlugin(),
       VitePWA({
         registerType: "autoUpdate",
         includeAssets: ["favicon.svg"],

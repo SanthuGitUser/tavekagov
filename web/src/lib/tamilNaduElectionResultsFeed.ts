@@ -40,10 +40,6 @@ export type TnElectionResultsFeedData = {
   results: TnElectionConstituencyResult[];
 };
 
-// Large files: shipped as separate .json assets and fetched on demand (see vite.config.ts).
-import mayRoundwiseUrl from "../../../TN-Election-Results/manifests/tn_assembly_2026_roundwise.json?json-asset";
-import byeRoundwiseUrl from "../../../TN-Election-Results/manifests/tn_assembly_2026_bye_roundwise.json?json-asset";
-
 async function fetchManifest(url: string): Promise<TnElectionResultsManifest> {
   const response = await fetch(url);
   if (!response.ok) {
@@ -52,10 +48,6 @@ async function fetchManifest(url: string): Promise<TnElectionResultsManifest> {
   return (await response.json()) as TnElectionResultsManifest;
 }
 
-let cachedMayFeed: TnElectionResultsFeedData | null = null;
-let loadMayPromise: Promise<TnElectionResultsFeedData> | null = null;
-let cachedByeFeed: TnElectionResultsFeedData | null = null;
-let loadByePromise: Promise<TnElectionResultsFeedData> | null = null;
 function normalizeManifest(
   raw: TnElectionResultsManifest,
   defaults: { electionId: string; electionLabel: string; sourceBase: string },
@@ -72,44 +64,8 @@ function normalizeManifest(
   };
 }
 
-export async function loadTamilNaduElectionResultsFeed(): Promise<TnElectionResultsFeedData> {
-  if (cachedMayFeed) return cachedMayFeed;
-  if (loadMayPromise) return loadMayPromise;
-
-  loadMayPromise = fetchManifest(mayRoundwiseUrl).then((manifest) => {
-    cachedMayFeed = normalizeManifest(manifest, {
-      electionId: "tn-assembly-2026",
-      electionLabel: "Tamil Nadu Legislative Assembly — May 2026",
-      sourceBase: "https://results.eci.gov.in/ResultAcGenMay2026/",
-    });
-    return cachedMayFeed;
-  });
-  // Allow a retry after a network error instead of caching the rejection.
-  loadMayPromise.catch(() => {
-    loadMayPromise = null;
-  });
-
-  return loadMayPromise;
-}
-
-export async function loadTamilNaduElectionByeResultsFeed(): Promise<TnElectionResultsFeedData> {
-  if (cachedByeFeed) return cachedByeFeed;
-  if (loadByePromise) return loadByePromise;
-
-  loadByePromise = fetchManifest(byeRoundwiseUrl).then((manifest) => {
-    cachedByeFeed = normalizeManifest(manifest, {
-      electionId: "tn-assembly-2026-bye",
-      electionLabel: "Assembly bye-election — October 2026",
-      sourceBase: "https://results.eci.gov.in/ResultAcByeOct2026/",
-    });
-    return cachedByeFeed;
-  });
-  loadByePromise.catch(() => {
-    loadByePromise = null;
-  });
-
-  return loadByePromise;
-}
+// The full round-wise files are split per seat at build time and fetched one seat
+// at a time (loadSeatRounds in build/electionRoundsPlugin.ts).
 
 // Final-round-only copies (built by TN-Election-Results/build_final_round_results.py).
 // Enough for seat/vote summaries; ~500 KB instead of the full round-wise data.

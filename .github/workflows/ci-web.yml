@@ -47,6 +47,9 @@ jobs:
           VITE_BASE_PATH: /tavekagov/
         run: npm run build
 
+      - name: Size budget
+        run: npm run size
+
       - name: Test
         run: npm run test
 

@@ -81,3 +81,9 @@ declare module "virtual:search-index" {
   type SearchDocument = { id: string; title: string; subtitle: string; href: string; dataset: string };
   export function loadSearchDocuments(): Promise<SearchDocument[]>;
 }
+
+// One seat's round-wise election result, split per seat at build time (see build/electionRoundsPlugin.ts).
+declare module "virtual:election-rounds" {
+  import type { TnElectionConstituencyResult } from "@/lib/tamilNaduElectionResultsFeed";
+  export function loadSeatRounds(kind: "may" | "bye", ac: number): Promise<TnElectionConstituencyResult | null>;
+}

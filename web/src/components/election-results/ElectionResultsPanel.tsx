@@ -1,5 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { loadSeatRounds } from "virtual:election-rounds";
 
 import { ElectionForm20BoothPanel } from "@/components/election-results/ElectionForm20BoothPanel";
 import { ElectionRoundSlider } from "@/components/election-results/ElectionRoundSlider";
@@ -88,6 +89,30 @@ type ElectionResultsPanelProps = {
   electionTab: ElectionResultsViewTab;
 };
 
+/** The seat's round-wise result, once fetched; null until then or if it fails. */
+function useSeatRounds(
+  kind: "may" | "bye",
+  summary: TnElectionConstituencyResult | null,
+): TnElectionConstituencyResult | null {
+  const [loaded, setLoaded] = useState<{ key: string; result: TnElectionConstituencyResult } | null>(null);
+  const ac = summary?.ac_number ?? null;
+  const key = `${kind}-${ac}`;
+  const needsRounds = Boolean(summary && summary.total_rounds > summary.rounds.length);
+  useEffect(() => {
+    if (ac === null || !needsRounds) return;
+    let cancelled = false;
+    loadSeatRounds(kind, ac)
+      .then((result) => {
+        if (!cancelled && result) setLoaded({ key, result });
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [kind, ac, key, needsRounds]);
+  return loaded?.key === key ? loaded.result : null;
+}
+
 export function ElectionResultsPanel({
   feed,
   loadError,
@@ -128,10 +153,13 @@ export function ElectionResultsPanel({
     });
   }, [feed, search, constituencyMeta]);
 
-  const selectedResult: TnElectionConstituencyResult | null = useMemo(() => {
+  const summaryResult: TnElectionConstituencyResult | null = useMemo(() => {
     if (!feed || selectedAc === null) return null;
     return feed.results.find((row) => row.ac_number === selectedAc) ?? null;
   }, [feed, selectedAc]);
+  // The feed has only the final round; fetch this seat's full rounds.
+  const seatRounds = useSeatRounds(electionTab === "bye-2026" ? "bye" : "may", summaryResult);
+  const selectedResult = seatRounds ?? summaryResult;
 
   const finalRound = selectedResult ? getFinalRound(selectedResult) : null;
 

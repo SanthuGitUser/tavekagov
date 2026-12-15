@@ -7,8 +7,8 @@ import { ElectionResultsToolbar } from "@/components/election-results/ElectionRe
 import type { ElectionResultsViewTab } from "@/components/election-results/ElectionResultsViewTabs";
 import { computePartySeatCounts } from "@/lib/electionResultsUtils";
 import {
-  loadTamilNaduElectionByeResultsFeed,
-  loadTamilNaduElectionResultsFeed,
+  loadTamilNaduElectionByeFinalRoundFeed,
+  loadTamilNaduElectionFinalRoundFeed,
   type TnElectionResultsFeedData,
 } from "@/lib/tamilNaduElectionResultsFeed";
 
@@ -26,7 +26,7 @@ export function ElectionResultsPage() {
 
   useEffect(() => {
     let cancelled = false;
-    loadTamilNaduElectionResultsFeed()
+    loadTamilNaduElectionFinalRoundFeed()
       .then((data) => {
         if (!cancelled) setMayFeed(data);
       })
@@ -43,7 +43,7 @@ export function ElectionResultsPage() {
     if (activeTab !== "bye-2026" || byeFeed || byeError) return;
 
     let cancelled = false;
-    loadTamilNaduElectionByeResultsFeed()
+    loadTamilNaduElectionByeFinalRoundFeed()
       .then((data) => {
         if (!cancelled) setByeFeed(data);
       })
