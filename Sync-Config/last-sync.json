@@ -2,9 +2,21 @@
   "version": 1,
   "jobs": {
     "dipr_press_releases": {
-      "last_sync_at": "2026-12-15T23:00:09+05:30",
-      "synced_through": "2026-12-15",
-      "last_item_count": 1413,
+      "last_sync_at": "2026-12-16T00:15:30+05:30",
+      "synced_through": "2026-12-16",
+      "quality": {
+        "checked_through": "2026-12-16",
+        "missing_numbers": 24,
+        "recent_missing_numbers": [
+          1183,
+          1191
+        ],
+        "recent_empty_weekdays": [],
+        "duplicates": 0
+      },
+      "previous_item_count": 1413,
+      "last_item_count": 1443,
+      "last_added": 30,
       "health_status": "ok"
     },
     "government_orders": {
@@ -110,5 +122,5 @@
       "health_status": "ok"
     }
   },
-  "health_refreshed_at": "2026-12-15"
+  "health_refreshed_at": "2026-12-16"
 }

@@ -69,6 +69,7 @@ Each night at 23:00 IST:
 
 - **Missed syncs:** a nightly job that hasn't succeeded in 26 hours, or MoSPI after 35 days. Each scraper records `last_sync_at` only when it succeeds, so this catches a VM that is down, a scraper that failed and a push that never arrived.
 - **Unhealthy feeds:** a live feed that `sync_health.py` marks stale or empty.
+- **DIPR data quality:** two or more weekdays in the last 14 days with no press releases, or a release saved twice ([dipr_quality.py](../TN-DIPR-Press-Release/dipr_quality.py)). The nightly DIPR sync fetches the last 14 days again, because DIPR uploads some releases days late under their own date. Gaps in the P.R. numbers that the re-fetch can't fill are releases the portal doesn't serve; the report notes them without raising an alert.
 
 When there is a problem it opens an issue labelled `sync-alert`, assigned to the repo owner so GitHub sends an email. If an alert is already open it adds a comment instead. It closes the issue on the first healthy morning. The check only reads the repo, so the portals blocking GitHub's runners doesn't affect it.
 

@@ -1,8 +1,8 @@
 {
   "date": "2026-08-06",
   "fetchedAt": "2026-08-07T01:11:27.389203+05:30",
-  "lastFetchedAt": "2026-08-07T01:11:27.389203+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-16T00:15:01.093906+05:30",
+  "fetchCount": 2,
   "request": {
     "method": "GET",
     "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
@@ -64,6 +64,50 @@
         "uploaded_date": "2026-08-06",
         "press_release_no": null,
         "press_name": "DIPR - P.R.NO.505 - Hon'ble CM Press Release - HCM Meeting with Tamil Nadu MPs reg Delimitation - Date - 6.8.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-06",
+        "language": "en"
+      },
+      {
+        "id": 22293,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.507_-_Hon_ble_CM_Message_-_National_Handlooms_Day_-_Date_-_06.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-07",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.507 - Hon'ble CM Message - National Handlooms Day - Date - 06.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-06",
+        "language": "en"
+      },
+      {
+        "id": 22294,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.508_-_Finance_Department_Press_Release__Revenue_Augmentation_Committee_invite_views_and_suggestions__-_English_-_Date_-_06.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-07",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.508 - Finance Department Press Release  Revenue Augmentation Committee invite views and suggestions  - English - Date - 06.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-06",
+        "language": "en"
+      },
+      {
+        "id": 22295,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.508_-_Finance_Department_Press_Release__Revenue_Augmentation_Committee_invite_views_and_suggestions__-_Tamil_-_Date_-_06.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-07",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.508 - Finance Department Press Release  Revenue Augmentation Committee invite views and suggestions  - Tamil - Date - 06.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-06",
+        "language": "en"
+      },
+      {
+        "id": 22296,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.NO.509_-Higher_Education_Department_Press_Release_-_Date_-_06.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-07",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.NO.509 -Higher Education Department Press Release - Date - 06.08.2026.pdf",
         "mimetype": "application/pdf",
         "pr_date": "2026-08-06",
         "language": "en"

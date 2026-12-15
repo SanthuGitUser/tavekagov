@@ -1,8 +1,8 @@
 {
   "date": "2026-08-17",
   "fetchedAt": "2026-08-17T15:12:46.899131+05:30",
-  "lastFetchedAt": "2026-08-17T15:12:46.899131+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-16T00:15:03.927005+05:30",
+  "fetchCount": 2,
   "request": {
     "method": "GET",
     "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
@@ -53,6 +53,28 @@
         "uploaded_date": "2026-08-17",
         "press_release_no": null,
         "press_name": "TNLA.No.08 - Hon'ble CM Assembly Speech - 110 statement  for Waiver of Farmers Loan - Date.17.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-17",
+        "language": "en"
+      },
+      {
+        "id": 22348,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.550-Hon_ble_Minister_for_Environment_and_Climate_Change-Press_Release-English-Date_17.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-18",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.550-Hon'ble Minister for Environment and Climate Change-Press Release-English-Date 17.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-17",
+        "language": "en"
+      },
+      {
+        "id": 22349,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.550-Hon_ble_Minister_for_Environment_and_Climate_Change-Press_Release-Tamil-Date_17.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-18",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.550-Hon'ble Minister for Environment and Climate Change-Press Release-Tamil-Date 17.08.2026.pdf",
         "mimetype": "application/pdf",
         "pr_date": "2026-08-17",
         "language": "en"

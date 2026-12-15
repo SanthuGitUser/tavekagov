@@ -255,7 +255,9 @@ def main() -> int:
     if str(_SYNC_CONFIG) not in sys.path:
         sys.path.insert(0, str(_SYNC_CONFIG))
     from http_client import DEFAULT_CONNECT_READ_TIMEOUT, build_retry_session
-    from sync_state import JOB_DIPR_PRESS_RELEASES, record_date_range_sync, resolve_date_range
+    from sync_state import JOB_DIPR_PRESS_RELEASES, kolkata_today, record_date_range_sync, resolve_date_range
+
+    from dipr_quality import LOOKBACK_DAYS, quality_report
 
     start_date, end_date = resolve_date_range(
         JOB_DIPR_PRESS_RELEASES,
@@ -263,6 +265,8 @@ def main() -> int:
         default_start_display=default_start_date,
         explicit_start=args.start_date,
         explicit_end=args.end_date,
+        # DIPR uploads some releases days late under their own date; fetch recent days again.
+        lookback_days=LOOKBACK_DAYS,
     )
     if start_date > end_date:
         print(
@@ -285,7 +289,13 @@ def main() -> int:
     written = [path for path in saved_paths if path.exists()]
     if written:
         print(f"Latest file: {written[-1]}")
-    record_date_range_sync(JOB_DIPR_PRESS_RELEASES, synced_through=end_date)
+    report = quality_report(output_dir, kolkata_today())
+    print(
+        f"Quality: {report['missing_numbers']} missing P.R. numbers in all "
+        f"({len(report['recent_missing_numbers'])} in the last {LOOKBACK_DAYS} days), "
+        f"{len(report['recent_empty_weekdays'])} recent empty weekdays, {report['duplicates']} duplicates."
+    )
+    record_date_range_sync(JOB_DIPR_PRESS_RELEASES, synced_through=end_date, extra={"quality": report})
     return 0
 
 

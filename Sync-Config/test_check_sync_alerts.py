@@ -54,3 +54,25 @@ def test_report() -> None:
     assert "**Missed syncs**" in bad and "`dvac_press_releases`" in bad
     assert "**Unhealthy feeds**" in bad and "`districts` is empty" in bad
     assert "sync-cron.log" in bad
+
+
+def test_dipr_quality_problems_and_notes() -> None:
+    from check_sync_alerts import quality_problems
+
+    ok = {"dipr_press_releases": {"quality": {"recent_empty_weekdays": ["2026-12-14"], "duplicates": 0}}}
+    assert quality_problems(ok) == ({}, [])
+    bad = {
+        "dipr_press_releases": {
+            "quality": {
+                "recent_empty_weekdays": ["2026-12-14", "2026-12-15"],
+                "duplicates": 2,
+                "recent_missing_numbers": [1183],
+            }
+        }
+    }
+    problems, notes = quality_problems(bad)
+    assert set(problems) == {"dipr_press_releases", "dipr_press_releases (duplicates)"}
+    assert "1183" in notes[0]
+    report = build_report({}, {}, NOW, problems, notes)
+    assert "**Data quality**" in report and "Note: DIPR" in report
+    assert quality_problems({}) == ({}, [])

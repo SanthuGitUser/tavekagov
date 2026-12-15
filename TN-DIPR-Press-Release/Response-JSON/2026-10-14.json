@@ -1,8 +1,8 @@
 {
   "date": "2026-10-14",
   "fetchedAt": "2026-10-15T11:56:04.937304+05:30",
-  "lastFetchedAt": "2026-10-15T11:56:04.937304+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-16T00:15:15.630457+05:30",
+  "fetchCount": 2,
   "request": {
     "method": "GET",
     "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
@@ -64,6 +64,39 @@
         "uploaded_date": "2026-10-14",
         "press_release_no": null,
         "press_name": "DIPR-P.R.No.842-Finance Dept-Revenue Augmentation Committee-Press Release-Tamil-Date 14.10.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-10-14",
+        "language": "en"
+      },
+      {
+        "id": 22736,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.P.R.No_843-Public_Dept-Kottai_Ameer_Award-Presss_Release-Date-14.10.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-10-15",
+        "press_release_no": null,
+        "press_name": "DIPR.P.R.No 843-Public Dept-Kottai Ameer Award-Presss Release-Date-14.10.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-10-14",
+        "language": "en"
+      },
+      {
+        "id": 22737,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.844-Hon_ble_Minister_for_Food_and_Civil_Supplies-BIS__Day_2026-Press_Release_-Date_14.10.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-10-15",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.844-Hon'ble Minister for Food and Civil Supplies-BIS  Day 2026-Press Release -Date 14.10.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-10-14",
+        "language": "en"
+      },
+      {
+        "id": 22738,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.845-CRA_Press_Release-Census_2027-English-Date_14.10.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-10-15",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.845-CRA Press Release-Census 2027-English-Date 14.10.2026.pdf",
         "mimetype": "application/pdf",
         "pr_date": "2026-10-14",
         "language": "en"

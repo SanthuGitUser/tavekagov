@@ -1,8 +1,8 @@
 {
   "date": "2026-08-19",
   "fetchedAt": "2026-08-19T16:14:42.788930+05:30",
-  "lastFetchedAt": "2026-08-19T16:14:42.788930+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-16T00:15:04.392481+05:30",
+  "fetchCount": 2,
   "request": {
     "method": "GET",
     "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
@@ -53,6 +53,28 @@
         "uploaded_date": "2026-08-19",
         "press_release_no": null,
         "press_name": "DIPR - P.R.NO.555 - Tourism Department - Tamil Nadu Tourism Awards-2026-Application Inviting-Press Release - Date - 19.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-19",
+        "language": "en"
+      },
+      {
+        "id": 22359,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.556-Hon_ble_CM_Social_Media_Message_-_World_Photography_Day_2026-Date_19.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-19",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.556-Hon'ble CM Social Media Message - World Photography Day 2026-Date 19.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-19",
+        "language": "en"
+      },
+      {
+        "id": 22360,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.557-PWD_Dept_Press_Release-CM_Office-Tender-Date_19.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.557-PWD Dept Press Release-CM Office-Tender-Date 19.08.2026.pdf",
         "mimetype": "application/pdf",
         "pr_date": "2026-08-19",
         "language": "en"

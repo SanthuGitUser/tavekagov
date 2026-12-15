@@ -76,11 +76,46 @@ def missed_jobs(jobs: dict[str, Any], now: datetime) -> dict[str, str]:
     return problems
 
 
-def build_report(missed: dict[str, str], unhealthy: dict[str, str], now: datetime) -> str:
+def quality_problems(jobs: dict[str, Any]) -> tuple[dict[str, str], list[str]]:
+    """Problems in the DIPR press releases (TN-DIPR-Press-Release/dipr_quality.py), and notes.
+
+    Two or more recent weekdays without a single release, or a release saved twice, is
+    a problem. Gaps in the P.R. numbers that the nightly re-fetch could not fill are
+    releases the portal does not serve; they are noted, not raised.
+    """
+    entry = jobs.get("dipr_press_releases")
+    quality = entry.get("quality") if isinstance(entry, dict) else None
+    if not isinstance(quality, dict):
+        return {}, []
+    problems: dict[str, str] = {}
+    empty = quality.get("recent_empty_weekdays") or []
+    if len(empty) >= 2:
+        problems["dipr_press_releases"] = f"has no releases on {len(empty)} recent weekdays ({', '.join(empty)})"
+    dupes = quality.get("duplicates") or 0
+    if dupes:
+        problems["dipr_press_releases (duplicates)"] = f"has {dupes} release(s) saved more than once"
+    notes = []
+    missing = quality.get("recent_missing_numbers") or []
+    if missing:
+        numbers = ", ".join(str(n) for n in missing)
+        notes.append(f"DIPR P.R. numbers {numbers} are not on the portal (likely withdrawn or skipped).")
+    return problems, notes
+
+
+def build_report(
+    missed: dict[str, str],
+    unhealthy: dict[str, str],
+    now: datetime,
+    quality: dict[str, str] | None = None,
+    notes: list[str] | None = None,
+) -> str:
+    quality = quality or {}
     lines = [f"Sync check at {now:%d %b %Y %H:%M} IST."]
-    if not missed and not unhealthy:
+    if not missed and not unhealthy and not quality:
         lines.append("")
         lines.append("All live feeds synced last night and are healthy.")
+        if notes:
+            lines += ["", *[f"Note: {n}" for n in notes]]
         return "\n".join(lines)
     if missed:
         lines += ["", "**Missed syncs**", ""]
@@ -88,6 +123,11 @@ def build_report(missed: dict[str, str], unhealthy: dict[str, str], now: datetim
     if unhealthy:
         lines += ["", "**Unhealthy feeds** (from `sync_health.py`)", ""]
         lines += [f"- `{key}` is {status}" for key, status in sorted(unhealthy.items())]
+    if quality:
+        lines += ["", "**Data quality**", ""]
+        lines += [f"- `{key}` {reason}" for key, reason in sorted(quality.items())]
+    if notes:
+        lines += ["", *[f"Note: {n}" for n in notes]]
     lines += [
         "",
         "**What to check**",
@@ -113,12 +153,13 @@ def main() -> int:
     _, jobs = refresh_sync_health()
     missed = missed_jobs(jobs, now)
     unhealthy = unhealthy_jobs(jobs)
-    report = build_report(missed, unhealthy, now)
+    quality, notes = quality_problems(jobs)
+    report = build_report(missed, unhealthy, now, quality, notes)
 
     print(report)
     if args.report:
         args.report.write_text(report + "\n", encoding="utf-8")
-    return 1 if missed or unhealthy else 0
+    return 1 if missed or unhealthy or quality else 0
 
 
 if __name__ == "__main__":

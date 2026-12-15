@@ -1,8 +1,8 @@
 {
   "date": "2026-08-14",
   "fetchedAt": "2026-08-14T15:35:03.731616+05:30",
-  "lastFetchedAt": "2026-08-14T15:35:03.731616+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-16T00:15:03.256047+05:30",
+  "fetchCount": 2,
   "request": {
     "method": "GET",
     "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
@@ -75,6 +75,28 @@
         "uploaded_date": "2026-08-14",
         "press_release_no": null,
         "press_name": "DIPR - P.R.No.540 - EDII - Drone Training Press Release - Tamil - Date.14.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-14",
+        "language": "en"
+      },
+      {
+        "id": 22339,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.-542_-Hon_ble__Food_and_Civil_Supplies__Minister_Press_release_-_Inspection_-Date_14.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-14",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.-542 -Hon'ble  Food and Civil Supplies  Minister Press release - Inspection -Date 14.08.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-08-14",
+        "language": "en"
+      },
+      {
+        "id": 22340,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No._543_-Hon_ble__Labour_Welfare_and_Skill_DevelopmentI_Minister_-ITI_Inauguration-Date_14.08.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-08-14",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No. 543 -Hon'ble  Labour Welfare and Skill DevelopmentI Minister -ITI Inauguration-Date 14.08.2026.pdf",
         "mimetype": "application/pdf",
         "pr_date": "2026-08-14",
         "language": "en"
