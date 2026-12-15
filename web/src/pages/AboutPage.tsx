@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export function AboutPage() {
@@ -36,8 +38,11 @@ export function AboutPage() {
                 <p>
                   Large publication datasets (press releases, G.O.s, transfers, magazine daily JSON) load
                   on demand via Vite code splitting. Use <strong>Search</strong> for cross-dataset lookup.
-                  Sync health metadata lives in <code>Sync-Config/last-sync.json</code> (see{" "}
-                  <code>sync_health.py</code>).
+                  Data is refreshed every night at 11 pm IST. See{" "}
+                  <Link to="/data-freshness" className="text-primary hover:underline">
+                    Data freshness
+                  </Link>{" "}
+                  for when each source was last checked and when it is checked next.
                 </p>
               </CardContent>
             </Card>

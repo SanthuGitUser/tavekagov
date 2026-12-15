@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
+  History,
   Info,
   Moon,
   Search,
@@ -203,6 +204,15 @@ export function TopNav() {
               <CommandPalette open={paletteOpen} onOpenChange={setPaletteOpen} />
             </Suspense>
           ) : null}
+          <Link
+            to="/data-freshness"
+            className={cn(iconLinkClass, "w-8 justify-center px-0", location.pathname === "/data-freshness" && "bg-muted text-foreground")}
+            aria-label="Data freshness: when each source was last updated"
+            title="Data freshness"
+            onMouseEnter={() => prefetchRoute("/data-freshness")}
+          >
+            <History className="h-4 w-4" />
+          </Link>
           <Link
             to="/about"
             className={cn(iconLinkClass, "w-8 justify-center px-0", location.pathname === "/about" && "bg-muted text-foreground")}

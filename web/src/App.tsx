@@ -4,6 +4,7 @@ import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { ConstituencySearchProvider } from "@/context/ConstituencySearchContext";
 
 import { AppLayout, RootLayout } from "@/components/layout/AppLayout";
+import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { SourceLink } from "@/components/shared/SourceLink";
 import { DashboardDateRangeProvider } from "@/context/DashboardDateRangeProvider";
 import { GovernmentSearchProvider } from "@/context/GovernmentSearchContext";
@@ -32,6 +33,9 @@ const SearchPage = lazy(() =>
 );
 const AboutPage = lazy(() =>
   import("@/pages/AboutPage").then((module) => ({ default: module.AboutPage })),
+);
+const DataFreshnessPage = lazy(() =>
+  import("@/pages/DataFreshnessPage").then((module) => ({ default: module.DataFreshnessPage })),
 );
 const NewsPage = lazy(() =>
   import("@/pages/NewsPage").then((module) => ({ default: module.NewsPage })),
@@ -136,6 +140,7 @@ export default function App() {
                         dipr.tn.gov.in
                       </SourceLink>
                       .
+                      <FreshnessLine source="dipr" className="mt-0.5" />
                     </>
                   }
                 />
@@ -167,6 +172,7 @@ export default function App() {
                         tn.gov.in
                       </SourceLink>
                       .
+                      <FreshnessLine source="gov-press-images" className="mt-0.5" />
                     </>
                   }
                 />
@@ -197,6 +203,7 @@ export default function App() {
                       dvac.tn.gov.in
                     </SourceLink>
                     .
+                    <FreshnessLine source="dvac" className="mt-0.5" />
                   </>
                 }
               />
@@ -372,6 +379,7 @@ export default function App() {
                       tn.gov.in
                     </SourceLink>
                     .
+                    <FreshnessLine source="districts" className="mt-0.5" />
                   </>
                 }
               />
@@ -401,6 +409,7 @@ export default function App() {
                       assembly.tn.gov.in
                     </SourceLink>
                     .
+                    <FreshnessLine source="constituencies" className="mt-0.5" />
                   </>
                 }
               />
@@ -430,6 +439,7 @@ export default function App() {
                       myneta.info
                     </SourceLink>
                     .
+                    <FreshnessLine source="mla" className="mt-0.5" />
                   </>
                 }
               />
@@ -586,6 +596,24 @@ export default function App() {
           }
         >
           <Route index element={<SearchPage />} />
+        </Route>
+        <Route
+          path="/data-freshness"
+          element={
+            <AppLayout
+              title="Data freshness"
+              description="When each source was last checked, how often it updates, and when it is checked next."
+            />
+          }
+        >
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <DataFreshnessPage />
+              </LazyRoute>
+            }
+          />
         </Route>
         <Route
           path="/about"

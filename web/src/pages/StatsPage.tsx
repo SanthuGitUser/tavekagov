@@ -2,19 +2,24 @@ import { format, parseISO } from "date-fns";
 import {
   ArrowDownRight,
   ArrowUpRight,
+  Baby,
   BriefcaseBusiness,
   ChevronRight,
   Download,
+  Coins,
   Factory,
   GraduationCap,
   HeartPulse,
   LayoutGrid,
   MapPin,
   Landmark,
+  Percent,
   IndianRupee,
   ShoppingBasket,
   ShoppingCart,
   Sun,
+  TrendingUp,
+  UserRound,
   type LucideIcon,
 } from "lucide-react";
 import {
@@ -32,6 +37,7 @@ import stats from "virtual:tn-stats";
 
 import { BarList, LineChart } from "@/components/stats/charts";
 import { DistrictMap } from "@/components/stats/DistrictMap";
+import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { downloadCsv } from "@/lib/downloadCsv";
 import { cn } from "@/lib/utils";
 
@@ -209,9 +215,15 @@ function last<T>(items: T[]): T | undefined {
   return items[items.length - 1];
 }
 
-type Tile = { label: string; value: string; note: string; tab: TabId };
+type Tile = {
+  label: string;
+  value: string;
+  note: string;
+  tab: TabId;
+  icon: LucideIcon;
+};
 
-function StatTile({ label, value, note, tab }: Tile) {
+function StatTile({ label, value, note, tab, icon: Icon }: Tile) {
   const target = TABS.find((t) => t.id === tab);
   return (
     <Link
@@ -219,7 +231,15 @@ function StatTile({ label, value, note, tab }: Tile) {
       className="group block min-w-0 rounded-xl border border-border bg-card p-4 shadow-card transition-colors hover:border-teal-500/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
       aria-label={`${label}: ${value}, ${note}. Open ${target?.label ?? ""}`}
     >
-      <div className="text-xs font-medium text-muted-foreground">{label}</div>
+      <div className="flex items-start justify-between gap-2">
+        <div className="text-xs font-medium text-muted-foreground">{label}</div>
+        <span
+          aria-hidden="true"
+          className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-teal-500/10 text-teal-700 transition-colors group-hover:bg-teal-500/20 dark:text-teal-400"
+        >
+          <Icon className="size-4" />
+        </span>
+      </div>
       <div className="mt-1 text-2xl font-semibold tracking-tight tabular-nums text-foreground">
         {value}
       </div>
@@ -267,6 +287,20 @@ type TabId = (typeof TABS)[number]["id"];
 const ActiveTab = createContext<TabId>("overview");
 
 /** One topic; rendered only while its tab is open. */
+/** Sync sources behind each tab, for the freshness line under its heading. */
+const SECTION_FRESHNESS: Partial<Record<TabId, string[]>> = {
+  economy: ["mospi"],
+  prices: ["mospi"],
+  jobs: ["mospi"],
+  industries: ["mospi"],
+  education: ["mospi"],
+  spending: ["mospi"],
+  health: ["mospi"],
+  energy: ["mospi"],
+  districts: ["district-income", "district-inflation"],
+  finance: ["rbi"],
+};
+
 function Section({
   id,
   icon: Icon,
@@ -292,6 +326,11 @@ function Section({
           {title}
         </h2>
         <span className="text-xs text-muted-foreground">{source}</span>
+      </div>
+      <div className="-mt-2 space-y-0.5">
+        {(SECTION_FRESHNESS[id] ?? []).map((key, _, keys) => (
+          <FreshnessLine key={key} source={key} showLabel={keys.length > 1} />
+        ))}
       </div>
       <div className="grid gap-4 lg:grid-cols-2">{children}</div>
     </section>
@@ -953,6 +992,7 @@ export default function StatsPage() {
   const tiles: Tile[] = [
     {
       label: "State GDP (GSDP)",
+      icon: IndianRupee,
       tab: "economy",
       value:
         gsdp?.values.current != null ? lakhCrore(gsdp.values.current) : "–",
@@ -960,6 +1000,7 @@ export default function StatsPage() {
     },
     {
       label: "GSDP growth",
+      icon: TrendingUp,
       tab: "economy",
       value:
         growth?.values.constant != null ? percent(growth.values.constant) : "–",
@@ -967,6 +1008,7 @@ export default function StatsPage() {
     },
     {
       label: "Income per person",
+      icon: UserRound,
       tab: "economy",
       value:
         perCapita?.values.current != null
@@ -976,12 +1018,14 @@ export default function StatsPage() {
     },
     {
       label: "Inflation",
+      icon: ShoppingCart,
       tab: "prices",
       value: latestInflation != null ? percent(latestInflation) : "–",
       note: `${inflation ? monthLabel(inflation.x) : ""}, consumer prices`,
     },
     {
       label: "Unemployment",
+      icon: BriefcaseBusiness,
       tab: "jobs",
       value:
         plfs.latestCalendar.unemployment != null
@@ -991,6 +1035,7 @@ export default function StatsPage() {
     },
     {
       label: "Factories",
+      icon: Factory,
       tab: "industries",
       value:
         factories?.values.value != null
@@ -1007,12 +1052,14 @@ export default function StatsPage() {
       0,
       {
         label: "State debt",
+        icon: Landmark,
         value: debt?.values.tn != null ? lakhCrore(debt.values.tn) : "–",
         note: `March ${debt?.x ?? ""}, outstanding liabilities`,
         tab: "finance",
       },
       {
         label: "Debt to GSDP",
+        icon: Percent,
         value: debtGsdp?.values.tn != null ? percent(debtGsdp.values.tn) : "–",
         note: `March ${debtGsdp?.x ?? ""}; all states ${debtGsdp?.values.all != null ? percent(debtGsdp.values.all) : "–"}`,
         tab: "finance",
@@ -1026,6 +1073,7 @@ export default function StatsPage() {
   tiles.push(
     {
       label: "Students in school",
+      icon: GraduationCap,
       value:
         last(schools.counts)?.values.students != null
           ? `${dec1.format(last(schools.counts)!.values.students!)} lakh`
@@ -1035,6 +1083,7 @@ export default function StatsPage() {
     },
     {
       label: "Spending per person",
+      icon: Coins,
       value:
         spending.mpce.urban != null ? `${rupees(spending.mpce.urban)}` : "–",
       note: `a month, urban; rural ${spending.mpce.rural != null ? rupees(spending.mpce.rural) : "–"} (${spending.year})`,
@@ -1042,12 +1091,14 @@ export default function StatsPage() {
     },
     {
       label: "Infant deaths",
+      icon: Baby,
       value: imr?.nfhs5 != null ? dec1.format(imr.nfhs5) : "–",
       note: "per 1,000 births, 2019-21",
       tab: "health",
     },
     {
       label: "Renewable capacity",
+      icon: Sun,
       value: energy.total != null ? `${dec1.format(energy.total)} GW` : "–",
       note: `${energy.latestMonth ? monthLabel(energy.latestMonth) : ""}, excluding large hydro`,
       tab: "energy",
@@ -1063,6 +1114,7 @@ export default function StatsPage() {
     if (top && bottom)
       tiles.splice(3, 0, {
         label: "District incomes",
+        icon: MapPin,
         value: rupees(top.perCapita!),
         note: `per person in ${top.district}; ${bottom.district} ${rupees(bottom.perCapita!)} (${districts.year})`,
         tab: "districts",
