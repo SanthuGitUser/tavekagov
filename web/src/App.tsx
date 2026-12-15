@@ -34,6 +34,12 @@ const SearchPage = lazy(() =>
 const AboutPage = lazy(() =>
   import("@/pages/AboutPage").then((module) => ({ default: module.AboutPage })),
 );
+const ConstituencyPage = lazy(() =>
+  import("@/pages/ConstituencyPage").then((module) => ({ default: module.ConstituencyPage })),
+);
+const MlaProfilePage = lazy(() =>
+  import("@/pages/MlaProfilePage").then((module) => ({ default: module.MlaProfilePage })),
+);
 const DistrictPage = lazy(() =>
   import("@/pages/DistrictPage").then((module) => ({ default: module.DistrictPage })),
 );
@@ -394,6 +400,26 @@ export default function App() {
             element={
               <LazyRoute>
                 <DistrictsPage />
+              </LazyRoute>
+            }
+          />
+        </Route>
+        <Route path="/constituencies/:seat" element={<AppLayout hidePageHeader title="Constituency" />}>
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <ConstituencyPage />
+              </LazyRoute>
+            }
+          />
+        </Route>
+        <Route path="/mla/:seat" element={<AppLayout hidePageHeader title="MLA" />}>
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <MlaProfilePage />
               </LazyRoute>
             }
           />

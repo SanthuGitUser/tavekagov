@@ -1,5 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 
 import {
   Table,
@@ -10,11 +11,20 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
-import {
-  tamilNaduMlaFeed,
-} from "@/lib/tamilNaduMlaFeed";
+import { mlaPath, seatForMla } from "@/lib/seatPages";
+import { tamilNaduMlaFeed, type TnMlaCandidateSummary } from "@/lib/tamilNaduMlaFeed";
 import { Button } from "@/components/ui/button";
 import { useMlaSearch } from "@/context/MlaSearchContext";
+
+function MlaNameLink({ mla }: { mla: TnMlaCandidateSummary }) {
+  const seat = seatForMla(mla);
+  if (!seat) return <>{mla.candidate_name}</>;
+  return (
+    <Link to={mlaPath(seat)} className="text-primary hover:underline">
+      {mla.candidate_name}
+    </Link>
+  );
+}
 
 export function MlaPage() {
   const mlaSearch = useMlaSearch();
@@ -180,7 +190,9 @@ export function MlaPage() {
               {pagedRows.length ? (
                 pagedRows.map((m) => (
                   <TableRow key={m.candidate_id} className={cn("hover:bg-muted/50")}>
-                    <TableCell className="font-medium">{m.candidate_name}</TableCell>
+                    <TableCell className="font-medium">
+                      <MlaNameLink mla={m} />
+                    </TableCell>
                     <TableCell className="font-medium">{m.constituency_name}</TableCell>
                     <TableCell>{m.party}</TableCell>
                     <TableCell className="text-right tabular-nums">{m.criminal_case || "0"}</TableCell>

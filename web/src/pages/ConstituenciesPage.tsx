@@ -1,6 +1,7 @@
 import { ChevronDown, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
+import { mlaPath, seatPath } from "@/lib/seatPages";
 
 import { ConstituencyMapPanel } from "@/components/constituencies/TamilNaduConstituencyMap2D";
 import { Badge } from "@/components/ui/badge";
@@ -149,7 +150,19 @@ function ConstituencyTile({
               </p>
             ) : null}
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-x-4 gap-y-2">
+            <Link
+              to={seatPath(constituency)}
+              className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
+            >
+              Constituency page →
+            </Link>
+            <Link
+              to={mlaPath(constituency)}
+              className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
+            >
+              MLA profile →
+            </Link>
             {tamilNaduAssemblyConstituenciesFeed.sourceUrls.map((url) => (
               <a
                 key={url}

@@ -86,16 +86,16 @@ export type DistrictSeat = {
 export function districtSeats(name: string): DistrictSeat[] {
   const seats = tamilNaduAssemblyConstituenciesFeed.constituencies.filter((c) => c.district === name);
   return seats
-    .map((seat) => {
-      const key = seatKey(seat.name);
-      const candidates = tamilNaduMlaFeed.mlas.filter((m) => seatKey(m.constituency_name) === key);
-      const mla =
-        candidates.length > 1
-          ? (candidates.find((m) => mlaDistrict(m) === name) ?? null)
-          : (candidates[0] ?? null);
-      return { seat, mla };
-    })
+    .map((seat) => ({ seat, mla: seatMla(seat) }))
     .sort((a, b) => a.seat.name.localeCompare(b.seat.name));
+}
+
+/** The MyNeta record of the seat's MLA, or null when none matches. */
+export function seatMla(seat: TnConstituency): TnMlaCandidateSummary | null {
+  const key = seatKey(seat.name);
+  const candidates = tamilNaduMlaFeed.mlas.filter((m) => seatKey(m.constituency_name) === key);
+  if (candidates.length > 1) return candidates.find((m) => mlaDistrict(m) === seat.district) ?? null;
+  return candidates[0] ?? null;
 }
 
 /** "4 Crore+" style MyNeta asset text, or "Rs 12,34,56,789 ~ 12 Crore+" -> the short part. */

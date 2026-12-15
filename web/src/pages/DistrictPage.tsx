@@ -33,6 +33,7 @@ import {
   formatTemperature,
 } from "@/lib/districtWeatherUtils";
 import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
+import { memberName, mlaPath, seatPath } from "@/lib/seatPages";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 import type { TnMlaCandidateSummary } from "@/lib/tamilNaduMlaFeed";
 import type { TnConstituency, TnDistrict } from "@/types/models";
@@ -147,11 +148,9 @@ function DistrictHero({ district }: { district: TnDistrict }) {
   );
 }
 
-/** MyNeta's name for the MLA, else the Assembly's without its "(Party) (Seat)" notes. */
-function memberName(seat: TnConstituency, mla: TnMlaCandidateSummary | null): string {
-  if (mla?.candidate_name) return mla.candidate_name;
-  const display = (seat.member_display_name ?? "").replace(/(\s*\((?:[^()]|\([^()]*\))*\))+\s*$/, "").trim();
-  return display || seat.member_name;
+/** MyNeta's name for the MLA, else the Assembly's (see memberName). */
+function mlaName(seat: TnConstituency, mla: TnMlaCandidateSummary | null): string {
+  return mla?.candidate_name || memberName(seat);
 }
 
 function MlaCard({ name }: { name: string }) {
@@ -200,22 +199,15 @@ function MlaCard({ name }: { name: string }) {
           <tbody>
             {seats.map(({ seat, mla }) => (
               <tr key={seat.ac_number} className="border-t border-border align-top">
-                <td className="py-2 pr-3">{seat.name}</td>
                 <td className="py-2 pr-3">
-                  {mla ? (
-                    <a
-                      href={mla.candidate_url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="font-medium text-foreground hover:underline"
-                    >
-                      {memberName(seat, mla)}
-                    </a>
-                  ) : (
-                    <span className="font-medium text-foreground">
-                      {memberName(seat, mla)}
-                    </span>
-                  )}
+                  <Link to={seatPath(seat)} className="text-foreground hover:underline">
+                    {seat.name}
+                  </Link>
+                </td>
+                <td className="py-2 pr-3">
+                  <Link to={mlaPath(seat)} className="font-medium text-foreground hover:underline">
+                    {mlaName(seat, mla)}
+                  </Link>
                   {seat.is_minister ? (
                     <span className="ml-1.5 rounded-full bg-teal-500/10 px-1.5 py-0.5 text-[10px] font-medium text-teal-700 dark:text-teal-300">
                       Minister
