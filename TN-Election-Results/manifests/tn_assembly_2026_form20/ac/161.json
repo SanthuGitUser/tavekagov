@@ -2,7 +2,7 @@
   "ac_number": 161,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt38/AC161.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "KASIRAMAN. K",
     "VENKATESAN. K",
@@ -10,7 +10,7 @@
     "ARAVAAZHI. K",
     "KARTHICK. A",
     "SARAVANAN. K",
-    "PALANISAMY. A M.COM.",
+    "PALANISAMY. A   M.COM.",
     "MANIMARAN",
     "HAROON RASHEED. S.S",
     "ANANTHAKUMAR. R",

@@ -2,7 +2,7 @@
   "ac_number": 82,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt9/AC082.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "ARTHANARI. S.K.",
     "SELLAMMAL. V.M.",
@@ -10,8 +10,8 @@
     "JAYASANKARAN. A.P.",
     "SELVABHARATHI. R.",
     "PALANIYAMMAL. S.",
-    "RAMESH. G.",
     "SELVAKANNAN. L.",
+    "RAMESH. G.",
     "POOMALAI. C.",
     "MANIKANDAN. M.",
     "MANIMARAN. A.",

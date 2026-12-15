@@ -2,7 +2,7 @@
   "ac_number": 108,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt12/AC108.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "BHOJARAJAN.M",
     "RAGUPATHY.B",

@@ -2,7 +2,7 @@
   "ac_number": 176,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt21/AC176.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "ANNADURAI K",
     "KANNAN S",
@@ -12,8 +12,8 @@
     "ANNADURAI C N",
     "SURESH M R",
     "SURESH R",
-    "MOHAMED SHARIF M",
     "MUTHUKUMAR D",
+    "MOHAMED SHARIF M",
     "ZIAUDEEN A J"
   ],
   "booth_count": 301,

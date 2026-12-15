@@ -2,12 +2,12 @@
   "ac_number": 110,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt12/AC110.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "K. DEENU",
-    "A. RAMU",
-    "M. RAJU",
     "C. THANGARAJU",
+    "M. RAJU",
+    "A. RAMU",
     "C. DINESH KUMAR",
     "D. VIDHYASAGAR"
   ],

@@ -2,7 +2,7 @@
   "ac_number": 206,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt26/AC206.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "GANESAN V.G.",
     "LAKSHMANAN",
@@ -10,15 +10,15 @@
     "SELVAM P",
     "BALASUBRAMANIAM M",
     "RATHINARAJA S",
+    "RANJITH S",
     "VIKRAMAN N",
-    "AMIRTHA PANDI M.V",
     "AJAY I",
     "GUNASUNDARAM R",
     "GURUSAMY S",
     "SANTHOSH KUMAR R",
     "SUBBURAJ K",
     "MUTHUVEL S",
-    "RANJITH S"
+    "AMIRTHA PANDI M.V"
   ],
   "booth_count": 275,
   "booths": [

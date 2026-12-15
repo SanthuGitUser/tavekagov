@@ -2,7 +2,7 @@
   "ac_number": 207,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt26/AC207.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "RAMACHANDRAN. K.K.S.S.R",
     "SETHUPATHY. S",
@@ -10,7 +10,7 @@
     "ELANGO. G",
     "GANESAN. V",
     "KARTHIK KUMAR. K",
-    "SANJAY GANDHI. V",
+    "RAMAKRISHNAN. S",
     "DHARMARAJ. P",
     "RAGUPATHI. K",
     "ARUMUGAM. V",
@@ -25,7 +25,7 @@
     "PALANIKUMAR. M",
     "MARIVEL. K",
     "MUNIYANDI. M",
-    "RAMAKRISHNAN. S",
+    "SANJAY GANDHI.  V",
     "RAMAMOORTHY. G",
     "VEERARAJ. R",
     "VENKATESAN. P.S"

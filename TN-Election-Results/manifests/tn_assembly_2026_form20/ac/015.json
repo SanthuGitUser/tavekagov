@@ -2,7 +2,7 @@
   "ac_number": 15,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt2/AC015.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "K. S. RAVICHANDRAN",
     "PORKODI ARMSTRONG",
@@ -19,8 +19,8 @@
     "S. SENTHAMIZHAN",
     "G. J. DHARANIRAJ",
     "S. PARTHIBAN",
-    "PRAKASH ARUNACHALAM",
     "PRASANTH. D",
+    "PRAKASH ARUNACHALAM",
     "PRAVEEN THIYAGARAJAN",
     "R. MURUGAN",
     "M. MOHAN",

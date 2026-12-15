@@ -2,7 +2,7 @@
   "ac_number": 6,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt1/AC006.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "S. CHARLES",
     "S.M.NASAR",

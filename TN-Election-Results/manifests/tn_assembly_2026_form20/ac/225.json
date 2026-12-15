@@ -2,7 +2,7 @@
   "ac_number": 225,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt29/AC225.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "DR.ESAKKI SUBAYA",
     "R.ESAIKANNAN",

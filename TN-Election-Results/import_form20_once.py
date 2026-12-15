@@ -29,7 +29,7 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 from curl_cffi import requests
 
-from form20_parser import parse_form20_pdf, pdf_has_extractable_grid
+from form20_parser import apply_official_names, parse_form20_pdf, pdf_has_extractable_grid
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _SYNC_CONFIG = _REPO_ROOT / "Sync-Config"
@@ -87,6 +87,20 @@ def load_manifest(path: Path) -> dict:
         return {}
 
 
+def load_official_candidates(path: Path) -> dict[int, list[dict]]:
+    """Final-round candidates per AC, used to give Form 20 columns their official names."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    out: dict[int, list[dict]] = {}
+    for result in data.get("results") or []:
+        rounds = result.get("rounds") or []
+        if isinstance(result.get("ac_number"), int) and rounds:
+            out[result["ac_number"]] = rounds[-1].get("candidates") or []
+    return out
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Import TN Form 20 booth-wise PDFs.")
     parser.add_argument("--ac", type=int, help="Import only this assembly constituency.")
@@ -142,6 +156,10 @@ def main() -> int:
                 continue
             ac_numbers = [args.ac]
 
+        official = load_official_candidates(
+            _MANIFESTS_DIR
+            / ("tn_assembly_2026_final_round.json" if label == "general" else "tn_assembly_2026_bye_final_round.json")
+        )
         manifest = load_manifest(manifest_path)
         constituencies: list[dict] = list(manifest.get("constituencies") or [])
         by_ac_meta = {row["ac_number"]: row for row in constituencies if isinstance(row.get("ac_number"), int)}
@@ -169,6 +187,10 @@ def main() -> int:
                     print(f"[{index}/{len(ac_numbers)}] AC {ac}: {message}", file=sys.stderr)
                     exit_code = 1
                     continue
+
+                renamed = apply_official_names(parsed, official.get(ac) or [])
+                if parsed.get("names_mirrored") and not renamed:
+                    print(f"[{index}/{len(ac_numbers)}] AC {ac}: names left mirrored", file=sys.stderr)
 
                 payload = {
                     "ac_number": ac,

@@ -2,7 +2,7 @@
   "ac_number": 160,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt38/AC160.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "GAJENDRAN.KANAGA",
     "SAKTHI.M",

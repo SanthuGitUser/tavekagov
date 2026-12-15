@@ -2,31 +2,31 @@
   "ac_number": 97,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt10/AC097.pdf",
-  "layout": "indexed",
+  "layout": "sum-anchored",
   "candidates": [
-    "AMAGNAHT.P IN",
-    "ULAB.S",
-    "INARAVU HSERUS",
-    "IHTRAK.J",
-    "YMASINALAP",
-    "ESREENNAP MAVL",
-    "KALAYAJIV.C IMHS",
-    "NILAHTRIMA MAG",
-    "IHTRAK",
-    "ASERAMUK.R N",
-    "SIRKALAPOG NANH",
-    "NANAVARAS",
-    "LEUMAS.G JAR",
-    "JARAVIS",
-    "UKLIHTNES.P RAM",
-    "JARAVLES",
-    "LEVINALAP.K",
-    "NAGURUM.A NAHDNA",
-    "AJAR.R",
-    "HCATAKNEV MALA",
-    "LEVAYAJ.S"
+    "P.THANGAMANI",
+    "S.BALU",
+    "UVARANI SURESH",
+    "J KARTHI",
+    "G. SAMUELRAJ",
+    "PANNERSELVAM",
+    "C.VIJAYALAKSHMI",
+    "AMIRTHALINGAM",
+    "KARTHI",
+    "R.KUMARESAN",
+    "GOPALAKRISHNAN",
+    "SARAVANAN",
+    "PALANISAMY",
+    "SIVARAJ",
+    "P.SENTHILKUMAR",
+    "SELVARAJ",
+    "K. PALANIVEL",
+    "A.MURUGANANDHAN",
+    "R.RAJA",
+    "VENKATACHALAM",
+    "S JAYAVEL"
   ],
-  "booth_count": 312,
+  "booth_count": 288,
   "booths": [
     {
       "polling_station_serial": 1,
@@ -755,72 +755,6 @@
       "tendered_votes": 0
     },
     {
-      "polling_station_serial": 24,
-      "location": null,
-      "electors": null,
-      "votes": [
-        151,
-        119,
-        7,
-        0,
-        0,
-        0,
-        190,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 468,
-      "rejected_votes": 0,
-      "nota": 1,
-      "total": 469,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 25,
-      "location": null,
-      "electors": null,
-      "votes": [
-        163,
-        110,
-        7,
-        0,
-        0,
-        0,
-        163,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 444,
-      "rejected_votes": 0,
-      "nota": 1,
-      "total": 445,
-      "tendered_votes": 0
-    },
-    {
       "polling_station_serial": 26,
       "location": null,
       "electors": null,
@@ -850,7 +784,7 @@
       "valid_votes": 577,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 579,
+      "total": 577,
       "tendered_votes": 0
     },
     {
@@ -916,7 +850,7 @@
       "valid_votes": 730,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 731,
+      "total": 730,
       "tendered_votes": 0
     },
     {
@@ -949,7 +883,7 @@
       "valid_votes": 678,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 681,
+      "total": 678,
       "tendered_votes": 0
     },
     {
@@ -982,7 +916,7 @@
       "valid_votes": 402,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 405,
+      "total": 402,
       "tendered_votes": 0
     },
     {
@@ -1015,7 +949,7 @@
       "valid_votes": 861,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 863,
+      "total": 861,
       "tendered_votes": 0
     },
     {
@@ -1048,7 +982,7 @@
       "valid_votes": 665,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 666,
+      "total": 665,
       "tendered_votes": 0
     },
     {
@@ -1081,7 +1015,7 @@
       "valid_votes": 734,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 735,
+      "total": 734,
       "tendered_votes": 0
     },
     {
@@ -1114,7 +1048,7 @@
       "valid_votes": 636,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 642,
+      "total": 636,
       "tendered_votes": 0
     },
     {
@@ -1147,7 +1081,7 @@
       "valid_votes": 635,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 638,
+      "total": 635,
       "tendered_votes": 0
     },
     {
@@ -1180,7 +1114,7 @@
       "valid_votes": 852,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 854,
+      "total": 852,
       "tendered_votes": 0
     },
     {
@@ -1213,7 +1147,7 @@
       "valid_votes": 764,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 767,
+      "total": 764,
       "tendered_votes": 0
     },
     {
@@ -1246,7 +1180,7 @@
       "valid_votes": 881,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 887,
+      "total": 881,
       "tendered_votes": 0
     },
     {
@@ -1279,7 +1213,7 @@
       "valid_votes": 709,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 710,
+      "total": 709,
       "tendered_votes": 0
     },
     {
@@ -1345,7 +1279,7 @@
       "valid_votes": 836,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 839,
+      "total": 836,
       "tendered_votes": 0
     },
     {
@@ -1378,7 +1312,7 @@
       "valid_votes": 529,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 530,
+      "total": 529,
       "tendered_votes": 0
     },
     {
@@ -1444,7 +1378,7 @@
       "valid_votes": 856,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 859,
+      "total": 856,
       "tendered_votes": 0
     },
     {
@@ -1477,7 +1411,7 @@
       "valid_votes": 656,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 659,
+      "total": 656,
       "tendered_votes": 0
     },
     {
@@ -1543,7 +1477,7 @@
       "valid_votes": 594,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 596,
+      "total": 594,
       "tendered_votes": 0
     },
     {
@@ -1576,7 +1510,7 @@
       "valid_votes": 495,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 496,
+      "total": 495,
       "tendered_votes": 0
     },
     {
@@ -1613,72 +1547,6 @@
       "tendered_votes": 0
     },
     {
-      "polling_station_serial": 51,
-      "location": null,
-      "electors": null,
-      "votes": [
-        167,
-        129,
-        11,
-        0,
-        0,
-        1,
-        216,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 525,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 525,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 52,
-      "location": null,
-      "electors": null,
-      "votes": [
-        280,
-        97,
-        22,
-        0,
-        0,
-        0,
-        318,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 722,
-      "rejected_votes": 0,
-      "nota": 2,
-      "total": 724,
-      "tendered_votes": 0
-    },
-    {
       "polling_station_serial": 53,
       "location": null,
       "electors": null,
@@ -1708,7 +1576,7 @@
       "valid_votes": 402,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 403,
+      "total": 402,
       "tendered_votes": 0
     },
     {
@@ -1741,7 +1609,7 @@
       "valid_votes": 701,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 703,
+      "total": 701,
       "tendered_votes": 0
     },
     {
@@ -1774,7 +1642,7 @@
       "valid_votes": 587,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 589,
+      "total": 587,
       "tendered_votes": 0
     },
     {
@@ -1807,7 +1675,7 @@
       "valid_votes": 481,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 487,
+      "total": 481,
       "tendered_votes": 0
     },
     {
@@ -1840,7 +1708,7 @@
       "valid_votes": 793,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 795,
+      "total": 793,
       "tendered_votes": 0
     },
     {
@@ -1906,7 +1774,7 @@
       "valid_votes": 727,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 728,
+      "total": 727,
       "tendered_votes": 0
     },
     {
@@ -1939,7 +1807,7 @@
       "valid_votes": 680,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 682,
+      "total": 680,
       "tendered_votes": 0
     },
     {
@@ -2005,7 +1873,7 @@
       "valid_votes": 500,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 502,
+      "total": 500,
       "tendered_votes": 0
     },
     {
@@ -2038,7 +1906,7 @@
       "valid_votes": 472,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 474,
+      "total": 472,
       "tendered_votes": 0
     },
     {
@@ -2071,7 +1939,7 @@
       "valid_votes": 756,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 759,
+      "total": 756,
       "tendered_votes": 0
     },
     {
@@ -2104,7 +1972,7 @@
       "valid_votes": 652,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 653,
+      "total": 652,
       "tendered_votes": 0
     },
     {
@@ -2137,7 +2005,7 @@
       "valid_votes": 728,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 732,
+      "total": 728,
       "tendered_votes": 0
     },
     {
@@ -2170,7 +2038,7 @@
       "valid_votes": 608,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 610,
+      "total": 608,
       "tendered_votes": 0
     },
     {
@@ -2203,7 +2071,7 @@
       "valid_votes": 579,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 581,
+      "total": 579,
       "tendered_votes": 0
     },
     {
@@ -2236,7 +2104,7 @@
       "valid_votes": 939,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 942,
+      "total": 939,
       "tendered_votes": 0
     },
     {
@@ -2302,7 +2170,7 @@
       "valid_votes": 520,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 523,
+      "total": 520,
       "tendered_votes": 0
     },
     {
@@ -2335,7 +2203,7 @@
       "valid_votes": 317,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 318,
+      "total": 317,
       "tendered_votes": 0
     },
     {
@@ -2368,7 +2236,7 @@
       "valid_votes": 380,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 381,
+      "total": 380,
       "tendered_votes": 0
     },
     {
@@ -2401,7 +2269,7 @@
       "valid_votes": 459,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 460,
+      "total": 459,
       "tendered_votes": 0
     },
     {
@@ -2471,72 +2339,6 @@
       "tendered_votes": 0
     },
     {
-      "polling_station_serial": 78,
-      "location": null,
-      "electors": null,
-      "votes": [
-        183,
-        101,
-        25,
-        0,
-        0,
-        0,
-        295,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        2,
-        1,
-        0,
-        0
-      ],
-      "valid_votes": 611,
-      "rejected_votes": 0,
-      "nota": 3,
-      "total": 614,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 79,
-      "location": null,
-      "electors": null,
-      "votes": [
-        107,
-        70,
-        11,
-        0,
-        0,
-        1,
-        94,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 287,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 287,
-      "tendered_votes": 0
-    },
-    {
       "polling_station_serial": 80,
       "location": null,
       "electors": null,
@@ -2566,7 +2368,7 @@
       "valid_votes": 717,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 718,
+      "total": 717,
       "tendered_votes": 0
     },
     {
@@ -2599,7 +2401,7 @@
       "valid_votes": 448,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 451,
+      "total": 448,
       "tendered_votes": 0
     },
     {
@@ -2632,7 +2434,7 @@
       "valid_votes": 382,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 384,
+      "total": 382,
       "tendered_votes": 0
     },
     {
@@ -2665,7 +2467,7 @@
       "valid_votes": 702,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 705,
+      "total": 702,
       "tendered_votes": 0
     },
     {
@@ -2698,7 +2500,7 @@
       "valid_votes": 709,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 710,
+      "total": 709,
       "tendered_votes": 0
     },
     {
@@ -2731,7 +2533,7 @@
       "valid_votes": 577,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 579,
+      "total": 577,
       "tendered_votes": 0
     },
     {
@@ -2764,7 +2566,7 @@
       "valid_votes": 681,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 682,
+      "total": 681,
       "tendered_votes": 0
     },
     {
@@ -2797,7 +2599,7 @@
       "valid_votes": 1013,
       "rejected_votes": 0,
       "nota": 7,
-      "total": 1020,
+      "total": 1013,
       "tendered_votes": 0
     },
     {
@@ -2830,7 +2632,7 @@
       "valid_votes": 970,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 975,
+      "total": 970,
       "tendered_votes": 0
     },
     {
@@ -2863,7 +2665,7 @@
       "valid_votes": 628,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 634,
+      "total": 628,
       "tendered_votes": 0
     },
     {
@@ -2896,7 +2698,7 @@
       "valid_votes": 466,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 468,
+      "total": 466,
       "tendered_votes": 0
     },
     {
@@ -2929,7 +2731,7 @@
       "valid_votes": 791,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 795,
+      "total": 791,
       "tendered_votes": 0
     },
     {
@@ -2962,7 +2764,7 @@
       "valid_votes": 879,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 881,
+      "total": 879,
       "tendered_votes": 0
     },
     {
@@ -2995,7 +2797,7 @@
       "valid_votes": 423,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 426,
+      "total": 423,
       "tendered_votes": 0
     },
     {
@@ -3061,7 +2863,7 @@
       "valid_votes": 760,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 763,
+      "total": 760,
       "tendered_votes": 0
     },
     {
@@ -3094,7 +2896,7 @@
       "valid_votes": 869,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 875,
+      "total": 869,
       "tendered_votes": 0
     },
     {
@@ -3127,7 +2929,7 @@
       "valid_votes": 815,
       "rejected_votes": 0,
       "nota": 7,
-      "total": 822,
+      "total": 815,
       "tendered_votes": 0
     },
     {
@@ -3160,7 +2962,7 @@
       "valid_votes": 662,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 667,
+      "total": 662,
       "tendered_votes": 0
     },
     {
@@ -3193,7 +2995,7 @@
       "valid_votes": 626,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 629,
+      "total": 626,
       "tendered_votes": 0
     },
     {
@@ -3226,7 +3028,7 @@
       "valid_votes": 691,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 693,
+      "total": 691,
       "tendered_votes": 0
     },
     {
@@ -3292,7 +3094,7 @@
       "valid_votes": 555,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 556,
+      "total": 555,
       "tendered_votes": 0
     },
     {
@@ -3325,73 +3127,7 @@
       "valid_votes": 834,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 835,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 105,
-      "location": null,
-      "electors": null,
-      "votes": [
-        328,
-        138,
-        27,
-        0,
-        0,
-        1,
-        301,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        1,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 802,
-      "rejected_votes": 0,
-      "nota": 3,
-      "total": 805,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 106,
-      "location": null,
-      "electors": null,
-      "votes": [
-        244,
-        183,
-        33,
-        0,
-        0,
-        2,
-        322,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        3,
-        1,
-        0,
-        0,
-        2
-      ],
-      "valid_votes": 793,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 793,
+      "total": 834,
       "tendered_votes": 0
     },
     {
@@ -3424,7 +3160,7 @@
       "valid_votes": 811,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 813,
+      "total": 811,
       "tendered_votes": 0
     },
     {
@@ -3457,7 +3193,7 @@
       "valid_votes": 641,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 642,
+      "total": 641,
       "tendered_votes": 0
     },
     {
@@ -3490,7 +3226,7 @@
       "valid_votes": 595,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 598,
+      "total": 595,
       "tendered_votes": 0
     },
     {
@@ -3523,7 +3259,7 @@
       "valid_votes": 477,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 478,
+      "total": 477,
       "tendered_votes": 0
     },
     {
@@ -3589,7 +3325,7 @@
       "valid_votes": 621,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 624,
+      "total": 621,
       "tendered_votes": 0
     },
     {
@@ -3655,7 +3391,7 @@
       "valid_votes": 706,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 710,
+      "total": 706,
       "tendered_votes": 0
     },
     {
@@ -3688,7 +3424,7 @@
       "valid_votes": 577,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 580,
+      "total": 577,
       "tendered_votes": 0
     },
     {
@@ -3721,7 +3457,7 @@
       "valid_votes": 511,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 514,
+      "total": 511,
       "tendered_votes": 0
     },
     {
@@ -3754,7 +3490,7 @@
       "valid_votes": 844,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 847,
+      "total": 844,
       "tendered_votes": 0
     },
     {
@@ -3787,7 +3523,7 @@
       "valid_votes": 606,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 611,
+      "total": 606,
       "tendered_votes": 0
     },
     {
@@ -3820,7 +3556,7 @@
       "valid_votes": 592,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 595,
+      "total": 592,
       "tendered_votes": 0
     },
     {
@@ -3886,7 +3622,7 @@
       "valid_votes": 750,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 752,
+      "total": 750,
       "tendered_votes": 0
     },
     {
@@ -3919,7 +3655,7 @@
       "valid_votes": 919,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 920,
+      "total": 919,
       "tendered_votes": 0
     },
     {
@@ -3952,7 +3688,7 @@
       "valid_votes": 484,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 487,
+      "total": 484,
       "tendered_votes": 0
     },
     {
@@ -3985,7 +3721,7 @@
       "valid_votes": 729,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 733,
+      "total": 729,
       "tendered_votes": 0
     },
     {
@@ -4018,7 +3754,7 @@
       "valid_votes": 715,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 716,
+      "total": 715,
       "tendered_votes": 0
     },
     {
@@ -4051,7 +3787,7 @@
       "valid_votes": 519,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 520,
+      "total": 519,
       "tendered_votes": 0
     },
     {
@@ -4084,7 +3820,7 @@
       "valid_votes": 431,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 432,
+      "total": 431,
       "tendered_votes": 0
     },
     {
@@ -4117,7 +3853,7 @@
       "valid_votes": 736,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 742,
+      "total": 736,
       "tendered_votes": 0
     },
     {
@@ -4150,7 +3886,7 @@
       "valid_votes": 645,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 648,
+      "total": 645,
       "tendered_votes": 0
     },
     {
@@ -4183,73 +3919,7 @@
       "valid_votes": 917,
       "rejected_votes": 0,
       "nota": 8,
-      "total": 925,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 132,
-      "location": null,
-      "electors": null,
-      "votes": [
-        143,
-        97,
-        3,
-        0,
-        0,
-        0,
-        148,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 392,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 392,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 133,
-      "location": null,
-      "electors": null,
-      "votes": [
-        197,
-        117,
-        13,
-        1,
-        0,
-        3,
-        237,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        2,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "valid_votes": 573,
-      "rejected_votes": 0,
-      "nota": 1,
-      "total": 574,
+      "total": 917,
       "tendered_votes": 0
     },
     {
@@ -4282,7 +3952,7 @@
       "valid_votes": 592,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 596,
+      "total": 592,
       "tendered_votes": 0
     },
     {
@@ -4315,7 +3985,7 @@
       "valid_votes": 557,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 558,
+      "total": 557,
       "tendered_votes": 0
     },
     {
@@ -4348,7 +4018,7 @@
       "valid_votes": 778,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 782,
+      "total": 778,
       "tendered_votes": 0
     },
     {
@@ -4414,7 +4084,7 @@
       "valid_votes": 695,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 697,
+      "total": 695,
       "tendered_votes": 0
     },
     {
@@ -4447,7 +4117,7 @@
       "valid_votes": 701,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 702,
+      "total": 701,
       "tendered_votes": 0
     },
     {
@@ -4480,7 +4150,7 @@
       "valid_votes": 825,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 831,
+      "total": 825,
       "tendered_votes": 0
     },
     {
@@ -4513,7 +4183,7 @@
       "valid_votes": 641,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 645,
+      "total": 641,
       "tendered_votes": 0
     },
     {
@@ -4546,7 +4216,7 @@
       "valid_votes": 436,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 437,
+      "total": 436,
       "tendered_votes": 0
     },
     {
@@ -4579,7 +4249,7 @@
       "valid_votes": 590,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 595,
+      "total": 590,
       "tendered_votes": 0
     },
     {
@@ -4612,7 +4282,7 @@
       "valid_votes": 682,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 685,
+      "total": 682,
       "tendered_votes": 0
     },
     {
@@ -4645,7 +4315,7 @@
       "valid_votes": 939,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 941,
+      "total": 939,
       "tendered_votes": 0
     },
     {
@@ -4678,7 +4348,7 @@
       "valid_votes": 1022,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 1023,
+      "total": 1022,
       "tendered_votes": 0
     },
     {
@@ -4777,7 +4447,7 @@
       "valid_votes": 571,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 572,
+      "total": 571,
       "tendered_votes": 0
     },
     {
@@ -4843,7 +4513,7 @@
       "valid_votes": 506,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 507,
+      "total": 506,
       "tendered_votes": 0
     },
     {
@@ -4909,7 +4579,7 @@
       "valid_votes": 704,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 706,
+      "total": 704,
       "tendered_votes": 0
     },
     {
@@ -4942,7 +4612,7 @@
       "valid_votes": 678,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 681,
+      "total": 678,
       "tendered_votes": 0
     },
     {
@@ -5008,7 +4678,7 @@
       "valid_votes": 575,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 577,
+      "total": 575,
       "tendered_votes": 0
     },
     {
@@ -5041,73 +4711,7 @@
       "valid_votes": 495,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 496,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 159,
-      "location": null,
-      "electors": null,
-      "votes": [
-        251,
-        139,
-        45,
-        2,
-        0,
-        4,
-        421,
-        2,
-        2,
-        0,
-        1,
-        0,
-        0,
-        0,
-        2,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 870,
-      "rejected_votes": 0,
-      "nota": 2,
-      "total": 872,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 160,
-      "location": null,
-      "electors": null,
-      "votes": [
-        150,
-        107,
-        24,
-        0,
-        0,
-        2,
-        226,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 513,
-      "rejected_votes": 0,
-      "nota": 1,
-      "total": 514,
+      "total": 495,
       "tendered_votes": 0
     },
     {
@@ -5206,7 +4810,7 @@
       "valid_votes": 589,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 590,
+      "total": 589,
       "tendered_votes": 0
     },
     {
@@ -5239,7 +4843,7 @@
       "valid_votes": 515,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 518,
+      "total": 515,
       "tendered_votes": 0
     },
     {
@@ -5272,7 +4876,7 @@
       "valid_votes": 479,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 481,
+      "total": 479,
       "tendered_votes": 0
     },
     {
@@ -5371,7 +4975,7 @@
       "valid_votes": 488,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 489,
+      "total": 488,
       "tendered_votes": 0
     },
     {
@@ -5404,7 +5008,7 @@
       "valid_votes": 842,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 847,
+      "total": 842,
       "tendered_votes": 0
     },
     {
@@ -5437,7 +5041,7 @@
       "valid_votes": 622,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 624,
+      "total": 622,
       "tendered_votes": 0
     },
     {
@@ -5470,7 +5074,7 @@
       "valid_votes": 514,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 515,
+      "total": 514,
       "tendered_votes": 0
     },
     {
@@ -5503,7 +5107,7 @@
       "valid_votes": 862,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 866,
+      "total": 862,
       "tendered_votes": 0
     },
     {
@@ -5536,7 +5140,7 @@
       "valid_votes": 1038,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 1041,
+      "total": 1038,
       "tendered_votes": 0
     },
     {
@@ -5569,7 +5173,7 @@
       "valid_votes": 930,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 933,
+      "total": 930,
       "tendered_votes": 0
     },
     {
@@ -5602,7 +5206,7 @@
       "valid_votes": 734,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 735,
+      "total": 734,
       "tendered_votes": 0
     },
     {
@@ -5635,7 +5239,7 @@
       "valid_votes": 876,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 878,
+      "total": 876,
       "tendered_votes": 0
     },
     {
@@ -5668,7 +5272,7 @@
       "valid_votes": 549,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 550,
+      "total": 549,
       "tendered_votes": 0
     },
     {
@@ -5800,7 +5404,7 @@
       "valid_votes": 505,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 507,
+      "total": 505,
       "tendered_votes": 0
     },
     {
@@ -5833,7 +5437,7 @@
       "valid_votes": 805,
       "rejected_votes": 0,
       "nota": 7,
-      "total": 812,
+      "total": 805,
       "tendered_votes": 0
     },
     {
@@ -5866,7 +5470,7 @@
       "valid_votes": 417,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 418,
+      "total": 417,
       "tendered_votes": 0
     },
     {
@@ -5899,73 +5503,7 @@
       "valid_votes": 482,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 485,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 186,
-      "location": null,
-      "electors": null,
-      "votes": [
-        165,
-        63,
-        23,
-        0,
-        2,
-        1,
-        189,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        1
-      ],
-      "valid_votes": 447,
-      "rejected_votes": 0,
-      "nota": 3,
-      "total": 450,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 187,
-      "location": null,
-      "electors": null,
-      "votes": [
-        183,
-        95,
-        32,
-        0,
-        0,
-        0,
-        249,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        2,
-        0,
-        1,
-        0,
-        0
-      ],
-      "valid_votes": 565,
-      "rejected_votes": 0,
-      "nota": 2,
-      "total": 567,
+      "total": 482,
       "tendered_votes": 0
     },
     {
@@ -5998,7 +5536,7 @@
       "valid_votes": 614,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 616,
+      "total": 614,
       "tendered_votes": 0
     },
     {
@@ -6031,7 +5569,7 @@
       "valid_votes": 581,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 586,
+      "total": 581,
       "tendered_votes": 0
     },
     {
@@ -6097,7 +5635,7 @@
       "valid_votes": 585,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 589,
+      "total": 585,
       "tendered_votes": 0
     },
     {
@@ -6130,7 +5668,7 @@
       "valid_votes": 521,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 523,
+      "total": 521,
       "tendered_votes": 0
     },
     {
@@ -6163,7 +5701,7 @@
       "valid_votes": 597,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 600,
+      "total": 597,
       "tendered_votes": 0
     },
     {
@@ -6196,7 +5734,7 @@
       "valid_votes": 859,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 863,
+      "total": 859,
       "tendered_votes": 0
     },
     {
@@ -6229,7 +5767,7 @@
       "valid_votes": 863,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 868,
+      "total": 863,
       "tendered_votes": 0
     },
     {
@@ -6295,7 +5833,7 @@
       "valid_votes": 285,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 286,
+      "total": 285,
       "tendered_votes": 0
     },
     {
@@ -6328,7 +5866,7 @@
       "valid_votes": 733,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 735,
+      "total": 733,
       "tendered_votes": 0
     },
     {
@@ -6427,7 +5965,7 @@
       "valid_votes": 821,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 826,
+      "total": 821,
       "tendered_votes": 0
     },
     {
@@ -6493,7 +6031,7 @@
       "valid_votes": 916,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 920,
+      "total": 916,
       "tendered_votes": 0
     },
     {
@@ -6559,7 +6097,7 @@
       "valid_votes": 442,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 444,
+      "total": 442,
       "tendered_votes": 0
     },
     {
@@ -6592,7 +6130,7 @@
       "valid_votes": 990,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 993,
+      "total": 990,
       "tendered_votes": 0
     },
     {
@@ -6658,7 +6196,7 @@
       "valid_votes": 910,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 914,
+      "total": 910,
       "tendered_votes": 0
     },
     {
@@ -6691,7 +6229,7 @@
       "valid_votes": 833,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 836,
+      "total": 833,
       "tendered_votes": 0
     },
     {
@@ -6724,7 +6262,7 @@
       "valid_votes": 269,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 270,
+      "total": 269,
       "tendered_votes": 0
     },
     {
@@ -6757,73 +6295,7 @@
       "valid_votes": 770,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 771,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 213,
-      "location": null,
-      "electors": null,
-      "votes": [
-        83,
-        56,
-        5,
-        0,
-        0,
-        1,
-        80,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 226,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 226,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 214,
-      "location": null,
-      "electors": null,
-      "votes": [
-        205,
-        130,
-        23,
-        1,
-        0,
-        0,
-        345,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        4,
-        0,
-        0,
-        1,
-        0,
-        1
-      ],
-      "valid_votes": 711,
-      "rejected_votes": 0,
-      "nota": 4,
-      "total": 715,
+      "total": 770,
       "tendered_votes": 0
     },
     {
@@ -6856,7 +6328,7 @@
       "valid_votes": 549,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 553,
+      "total": 549,
       "tendered_votes": 0
     },
     {
@@ -6889,7 +6361,7 @@
       "valid_votes": 474,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 475,
+      "total": 474,
       "tendered_votes": 0
     },
     {
@@ -6922,7 +6394,7 @@
       "valid_votes": 573,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 576,
+      "total": 573,
       "tendered_votes": 0
     },
     {
@@ -6988,7 +6460,7 @@
       "valid_votes": 485,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 486,
+      "total": 485,
       "tendered_votes": 0
     },
     {
@@ -7021,7 +6493,7 @@
       "valid_votes": 391,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 392,
+      "total": 391,
       "tendered_votes": 0
     },
     {
@@ -7054,7 +6526,7 @@
       "valid_votes": 559,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 564,
+      "total": 559,
       "tendered_votes": 0
     },
     {
@@ -7087,7 +6559,7 @@
       "valid_votes": 639,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 640,
+      "total": 639,
       "tendered_votes": 0
     },
     {
@@ -7120,7 +6592,7 @@
       "valid_votes": 533,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 534,
+      "total": 533,
       "tendered_votes": 0
     },
     {
@@ -7153,7 +6625,7 @@
       "valid_votes": 512,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 514,
+      "total": 512,
       "tendered_votes": 0
     },
     {
@@ -7186,7 +6658,7 @@
       "valid_votes": 827,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 831,
+      "total": 827,
       "tendered_votes": 0
     },
     {
@@ -7219,7 +6691,7 @@
       "valid_votes": 644,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 645,
+      "total": 644,
       "tendered_votes": 0
     },
     {
@@ -7252,7 +6724,7 @@
       "valid_votes": 495,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 496,
+      "total": 495,
       "tendered_votes": 0
     },
     {
@@ -7285,7 +6757,7 @@
       "valid_votes": 687,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 689,
+      "total": 687,
       "tendered_votes": 0
     },
     {
@@ -7318,7 +6790,7 @@
       "valid_votes": 633,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 636,
+      "total": 633,
       "tendered_votes": 0
     },
     {
@@ -7351,7 +6823,7 @@
       "valid_votes": 850,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 852,
+      "total": 850,
       "tendered_votes": 0
     },
     {
@@ -7384,7 +6856,7 @@
       "valid_votes": 527,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 529,
+      "total": 527,
       "tendered_votes": 0
     },
     {
@@ -7417,7 +6889,7 @@
       "valid_votes": 517,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 521,
+      "total": 517,
       "tendered_votes": 0
     },
     {
@@ -7483,7 +6955,7 @@
       "valid_votes": 636,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 642,
+      "total": 636,
       "tendered_votes": 0
     },
     {
@@ -7516,7 +6988,7 @@
       "valid_votes": 614,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 617,
+      "total": 614,
       "tendered_votes": 0
     },
     {
@@ -7549,7 +7021,7 @@
       "valid_votes": 692,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 696,
+      "total": 692,
       "tendered_votes": 0
     },
     {
@@ -7582,7 +7054,7 @@
       "valid_votes": 719,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 721,
+      "total": 719,
       "tendered_votes": 0
     },
     {
@@ -7615,73 +7087,7 @@
       "valid_votes": 806,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 811,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 240,
-      "location": null,
-      "electors": null,
-      "votes": [
-        132,
-        50,
-        16,
-        0,
-        0,
-        0,
-        174,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 377,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 377,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 241,
-      "location": null,
-      "electors": null,
-      "votes": [
-        184,
-        83,
-        13,
-        0,
-        0,
-        0,
-        227,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 511,
-      "rejected_votes": 0,
-      "nota": 1,
-      "total": 512,
+      "total": 806,
       "tendered_votes": 0
     },
     {
@@ -7714,7 +7120,7 @@
       "valid_votes": 528,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 529,
+      "total": 528,
       "tendered_votes": 0
     },
     {
@@ -7879,7 +7285,7 @@
       "valid_votes": 770,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 773,
+      "total": 770,
       "tendered_votes": 0
     },
     {
@@ -7945,7 +7351,7 @@
       "valid_votes": 613,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 615,
+      "total": 613,
       "tendered_votes": 0
     },
     {
@@ -7978,7 +7384,7 @@
       "valid_votes": 565,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 566,
+      "total": 565,
       "tendered_votes": 0
     },
     {
@@ -8011,7 +7417,7 @@
       "valid_votes": 610,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 613,
+      "total": 610,
       "tendered_votes": 0
     },
     {
@@ -8077,7 +7483,7 @@
       "valid_votes": 647,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 650,
+      "total": 647,
       "tendered_votes": 0
     },
     {
@@ -8110,7 +7516,7 @@
       "valid_votes": 597,
       "rejected_votes": 0,
       "nota": 9,
-      "total": 606,
+      "total": 597,
       "tendered_votes": 0
     },
     {
@@ -8143,7 +7549,7 @@
       "valid_votes": 407,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 409,
+      "total": 407,
       "tendered_votes": 0
     },
     {
@@ -8176,7 +7582,7 @@
       "valid_votes": 719,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 720,
+      "total": 719,
       "tendered_votes": 0
     },
     {
@@ -8209,7 +7615,7 @@
       "valid_votes": 708,
       "rejected_votes": 0,
       "nota": 5,
-      "total": 713,
+      "total": 708,
       "tendered_votes": 0
     },
     {
@@ -8242,7 +7648,7 @@
       "valid_votes": 650,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 652,
+      "total": 650,
       "tendered_votes": 0
     },
     {
@@ -8275,7 +7681,7 @@
       "valid_votes": 561,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 564,
+      "total": 561,
       "tendered_votes": 0
     },
     {
@@ -8308,7 +7714,7 @@
       "valid_votes": 340,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 343,
+      "total": 340,
       "tendered_votes": 0
     },
     {
@@ -8341,7 +7747,7 @@
       "valid_votes": 532,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 534,
+      "total": 532,
       "tendered_votes": 0
     },
     {
@@ -8374,7 +7780,7 @@
       "valid_votes": 627,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 629,
+      "total": 627,
       "tendered_votes": 0
     },
     {
@@ -8407,7 +7813,7 @@
       "valid_votes": 627,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 630,
+      "total": 627,
       "tendered_votes": 0
     },
     {
@@ -8440,7 +7846,7 @@
       "valid_votes": 289,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 290,
+      "total": 289,
       "tendered_votes": 0
     },
     {
@@ -8477,72 +7883,6 @@
       "tendered_votes": 0
     },
     {
-      "polling_station_serial": 267,
-      "location": null,
-      "electors": null,
-      "votes": [
-        208,
-        61,
-        11,
-        0,
-        0,
-        0,
-        209,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 492,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 492,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 268,
-      "location": null,
-      "electors": null,
-      "votes": [
-        240,
-        96,
-        9,
-        0,
-        1,
-        1,
-        146,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8,
-        1,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 504,
-      "rejected_votes": 0,
-      "nota": 2,
-      "total": 506,
-      "tendered_votes": 0
-    },
-    {
       "polling_station_serial": 269,
       "location": null,
       "electors": null,
@@ -8572,7 +7912,7 @@
       "valid_votes": 848,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 850,
+      "total": 848,
       "tendered_votes": 0
     },
     {
@@ -8605,7 +7945,7 @@
       "valid_votes": 700,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 701,
+      "total": 700,
       "tendered_votes": 0
     },
     {
@@ -8671,7 +8011,7 @@
       "valid_votes": 713,
       "rejected_votes": 0,
       "nota": 6,
-      "total": 719,
+      "total": 713,
       "tendered_votes": 0
     },
     {
@@ -8704,7 +8044,7 @@
       "valid_votes": 538,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 540,
+      "total": 538,
       "tendered_votes": 0
     },
     {
@@ -8737,7 +8077,7 @@
       "valid_votes": 517,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 518,
+      "total": 517,
       "tendered_votes": 0
     },
     {
@@ -8803,7 +8143,7 @@
       "valid_votes": 473,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 476,
+      "total": 473,
       "tendered_votes": 0
     },
     {
@@ -8836,7 +8176,7 @@
       "valid_votes": 782,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 785,
+      "total": 782,
       "tendered_votes": 0
     },
     {
@@ -8869,7 +8209,7 @@
       "valid_votes": 551,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 555,
+      "total": 551,
       "tendered_votes": 0
     },
     {
@@ -8902,7 +8242,7 @@
       "valid_votes": 755,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 757,
+      "total": 755,
       "tendered_votes": 0
     },
     {
@@ -8935,7 +8275,7 @@
       "valid_votes": 825,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 827,
+      "total": 825,
       "tendered_votes": 0
     },
     {
@@ -8968,7 +8308,7 @@
       "valid_votes": 491,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 494,
+      "total": 491,
       "tendered_votes": 0
     },
     {
@@ -9001,7 +8341,7 @@
       "valid_votes": 653,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 655,
+      "total": 653,
       "tendered_votes": 0
     },
     {
@@ -9067,7 +8407,7 @@
       "valid_votes": 741,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 743,
+      "total": 741,
       "tendered_votes": 0
     },
     {
@@ -9100,7 +8440,7 @@
       "valid_votes": 659,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 663,
+      "total": 659,
       "tendered_votes": 0
     },
     {
@@ -9133,7 +8473,7 @@
       "valid_votes": 574,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 576,
+      "total": 574,
       "tendered_votes": 0
     },
     {
@@ -9199,7 +8539,7 @@
       "valid_votes": 608,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 609,
+      "total": 608,
       "tendered_votes": 0
     },
     {
@@ -9232,7 +8572,7 @@
       "valid_votes": 589,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 591,
+      "total": 589,
       "tendered_votes": 0
     },
     {
@@ -9298,7 +8638,7 @@
       "valid_votes": 929,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 931,
+      "total": 929,
       "tendered_votes": 0
     },
     {
@@ -9335,72 +8675,6 @@
       "tendered_votes": 0
     },
     {
-      "polling_station_serial": 294,
-      "location": null,
-      "electors": null,
-      "votes": [
-        175,
-        82,
-        18,
-        1,
-        0,
-        0,
-        214,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 493,
-      "rejected_votes": 0,
-      "nota": 2,
-      "total": 495,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 295,
-      "location": null,
-      "electors": null,
-      "votes": [
-        162,
-        89,
-        25,
-        1,
-        0,
-        0,
-        226,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 508,
-      "rejected_votes": 0,
-      "nota": 1,
-      "total": 509,
-      "tendered_votes": 0
-    },
-    {
       "polling_station_serial": 296,
       "location": null,
       "electors": null,
@@ -9430,7 +8704,7 @@
       "valid_votes": 682,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 684,
+      "total": 682,
       "tendered_votes": 0
     },
     {
@@ -9496,7 +8770,7 @@
       "valid_votes": 699,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 703,
+      "total": 699,
       "tendered_votes": 0
     },
     {
@@ -9562,7 +8836,7 @@
       "valid_votes": 791,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 794,
+      "total": 791,
       "tendered_votes": 0
     },
     {
@@ -9628,7 +8902,7 @@
       "valid_votes": 743,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 746,
+      "total": 743,
       "tendered_votes": 0
     },
     {
@@ -9661,7 +8935,7 @@
       "valid_votes": 698,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 702,
+      "total": 698,
       "tendered_votes": 0
     },
     {
@@ -9694,7 +8968,7 @@
       "valid_votes": 698,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 699,
+      "total": 698,
       "tendered_votes": 0
     },
     {
@@ -9727,7 +9001,7 @@
       "valid_votes": 644,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 647,
+      "total": 644,
       "tendered_votes": 0
     },
     {
@@ -9760,7 +9034,7 @@
       "valid_votes": 840,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 842,
+      "total": 840,
       "tendered_votes": 0
     },
     {
@@ -9793,7 +9067,7 @@
       "valid_votes": 581,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 583,
+      "total": 581,
       "tendered_votes": 0
     },
     {
@@ -9826,7 +9100,7 @@
       "valid_votes": 448,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 449,
+      "total": 448,
       "tendered_votes": 0
     },
     {
@@ -9859,7 +9133,7 @@
       "valid_votes": 757,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 760,
+      "total": 757,
       "tendered_votes": 0
     },
     {
@@ -9892,7 +9166,7 @@
       "valid_votes": 717,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 719,
+      "total": 717,
       "tendered_votes": 0
     },
     {
@@ -9925,7 +9199,7 @@
       "valid_votes": 685,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 688,
+      "total": 685,
       "tendered_votes": 0
     },
     {
@@ -9958,7 +9232,7 @@
       "valid_votes": 265,
       "rejected_votes": 0,
       "nota": 3,
-      "total": 268,
+      "total": 265,
       "tendered_votes": 0
     },
     {
@@ -10057,7 +9331,7 @@
       "valid_votes": 606,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 607,
+      "total": 606,
       "tendered_votes": 0
     },
     {
@@ -10090,7 +9364,7 @@
       "valid_votes": 878,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 879,
+      "total": 878,
       "tendered_votes": 0
     },
     {
@@ -10123,7 +9397,7 @@
       "valid_votes": 935,
       "rejected_votes": 0,
       "nota": 4,
-      "total": 939,
+      "total": 935,
       "tendered_votes": 0
     },
     {
@@ -10156,7 +9430,7 @@
       "valid_votes": 668,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 669,
+      "total": 668,
       "tendered_votes": 0
     },
     {
@@ -10189,73 +9463,7 @@
       "valid_votes": 589,
       "rejected_votes": 0,
       "nota": 2,
-      "total": 591,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 321,
-      "location": null,
-      "electors": null,
-      "votes": [
-        345,
-        239,
-        20,
-        2,
-        1,
-        2,
-        264,
-        2,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        5,
-        7,
-        1,
-        3,
-        0,
-        1,
-        1
-      ],
-      "valid_votes": 895,
-      "rejected_votes": 0,
-      "nota": 3,
-      "total": 898,
-      "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 322,
-      "location": null,
-      "electors": null,
-      "votes": [
-        188,
-        124,
-        15,
-        0,
-        0,
-        0,
-        213,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        1,
-        0,
-        0,
-        0,
-        1
-      ],
-      "valid_votes": 547,
-      "rejected_votes": 0,
-      "nota": 6,
-      "total": 553,
+      "total": 589,
       "tendered_votes": 0
     },
     {
@@ -10288,7 +9496,7 @@
       "valid_votes": 848,
       "rejected_votes": 0,
       "nota": 1,
-      "total": 849,
+      "total": 848,
       "tendered_votes": 0
     },
     {

@@ -2,7 +2,7 @@
   "ac_number": 91,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt9/AC091.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "THARUN. A.K",
     "RAJESHKUMAR. S",
@@ -13,7 +13,7 @@
     "BRAMAMOORTHI. M",
     "INDRAJITH GUPTHA. G",
     "KAVITHA. M.P",
-    "KARTHI. R",
+    "JAYAVEL. M",
     "GOPI. R",
     "GOPINATH. B",
     "SENTHILKUMAR. M",
@@ -23,7 +23,7 @@
     "PRABHU. V",
     "RANGANATHAN. D",
     "VAIDESSWARA PRASAD. N",
-    "JAYAVEL. M"
+    "KARTHI. R"
   ],
   "booth_count": 307,
   "booths": [

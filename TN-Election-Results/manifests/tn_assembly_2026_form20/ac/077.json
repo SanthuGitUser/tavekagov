@@ -2,32 +2,30 @@
   "ac_number": 77,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt33/AC077.pdf",
-  "layout": "indexed",
+  "layout": "sum-anchored",
   "candidates": [
-    "R URUGARAMUK",
-    "S IRAWHSEGOL",
-    "R G LEVAHTNASAV",
-    "R RAMUKAYAHDU",
-    "M RAKAHDUS",
-    "K NANHSIRKALAB",
-    "K NASARA",
-    "V YHTROOMANHSIRK",
-    "S RAKNAS",
-    "N RAMUKISAS",
-    "P LIHTNES",
-    "V NABIHTRAP",
-    "P NADNAKINAM",
-    "R NANHSIRKAMAR"
+    "KUMARAGURU R",
+    "LOGESHWARI S",
+    "VASANTHAVEL G R",
+    "UDHAYAKUMAR R",
+    "SUDHAKAR M",
+    "BALAKRISHNAN K",
+    "ARASAN K",
+    "KRISHNAMOORTHY V",
+    "SANKAR S",
+    "SASIKUMAR N",
+    "SENTHIL P",
+    "PARTHIBAN V",
+    "MANIKANDAN P",
+    "RAMAKRISHNAN R"
   ],
   "booth_count": 375,
   "booths": [
     {
       "polling_station_serial": 1,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Wing, Kattuedaiyar-605751",
+      "electors": 965,
       "votes": [
-        605751,
-        965,
         428,
         32,
         192,
@@ -39,7 +37,9 @@
         1,
         0,
         1,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 856,
       "rejected_votes": 0,
@@ -49,37 +49,35 @@
     },
     {
       "polling_station_serial": 2,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Wing, Kattuedaiyar-605751",
+      "electors": 975,
       "votes": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
+        419,
+        18,
+        223,
+        2,
+        229,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
       ],
-      "valid_votes": 26,
-      "rejected_votes": 27,
-      "nota": 28,
-      "total": 29,
-      "tendered_votes": 30
+      "valid_votes": 897,
+      "rejected_votes": 0,
+      "nota": 6,
+      "total": 903,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 3,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Kattuedaiyar- 605751",
+      "electors": 1180,
       "votes": [
-        605751,
-        1180,
         422,
         17,
         357,
@@ -91,7 +89,9 @@
         0,
         1,
         0,
-        1
+        1,
+        9,
+        0
       ],
       "valid_votes": 1024,
       "rejected_votes": 0,
@@ -101,11 +101,9 @@
     },
     {
       "polling_station_serial": 4,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Kattuedaiyar- 605751",
+      "electors": 1189,
       "votes": [
-        605751,
-        1189,
         345,
         35,
         336,
@@ -117,7 +115,9 @@
         0,
         0,
         3,
-        1
+        1,
+        3,
+        2
       ],
       "valid_votes": 1075,
       "rejected_votes": 0,
@@ -127,11 +127,9 @@
     },
     {
       "polling_station_serial": 5,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kattusellur-605751",
+      "electors": 976,
       "votes": [
-        605751,
-        976,
         279,
         12,
         370,
@@ -143,6 +141,8 @@
         0,
         0,
         1,
+        1,
+        0,
         1
       ],
       "valid_votes": 904,
@@ -153,11 +153,9 @@
     },
     {
       "polling_station_serial": 6,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, West Wing, Kattusellur- 605751",
+      "electors": 1068,
       "votes": [
-        605751,
-        1068,
         303,
         11,
         361,
@@ -169,6 +167,8 @@
         0,
         0,
         1,
+        1,
+        1,
         1
       ],
       "valid_votes": 978,
@@ -179,11 +179,9 @@
     },
     {
       "polling_station_serial": 7,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Wing, Kattusellur- 605751",
+      "electors": 478,
       "votes": [
-        605751,
-        478,
         149,
         21,
         146,
@@ -195,7 +193,9 @@
         0,
         0,
         1,
-        1
+        1,
+        4,
+        3
       ],
       "valid_votes": 442,
       "rejected_votes": 0,
@@ -205,11 +205,9 @@
     },
     {
       "polling_station_serial": 8,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Kommasamuthiram-605751",
+      "electors": 653,
       "votes": [
-        605751,
-        653,
         164,
         14,
         214,
@@ -221,6 +219,8 @@
         0,
         0,
         1,
+        1,
+        2,
         1
       ],
       "valid_votes": 577,
@@ -231,11 +231,9 @@
     },
     {
       "polling_station_serial": 9,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Thanam-607201",
+      "electors": 1144,
       "votes": [
-        607201,
-        1144,
         314,
         27,
         400,
@@ -247,7 +245,9 @@
         0,
         0,
         3,
-        4
+        4,
+        4,
+        1
       ],
       "valid_votes": 1028,
       "rejected_votes": 0,
@@ -257,11 +257,9 @@
     },
     {
       "polling_station_serial": 10,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional (Near By) Building, Pallavadi-607201",
+      "electors": 998,
       "votes": [
-        607201,
-        998,
         359,
         30,
         299,
@@ -273,6 +271,8 @@
         0,
         0,
         2,
+        1,
+        0,
         1
       ],
       "valid_votes": 904,
@@ -283,11 +283,9 @@
     },
     {
       "polling_station_serial": 11,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pallavadi-607201",
+      "electors": 1024,
       "votes": [
-        607201,
-        1024,
         395,
         32,
         267,
@@ -299,7 +297,9 @@
         0,
         4,
         4,
-        3
+        3,
+        2,
+        2
       ],
       "valid_votes": 922,
       "rejected_votes": 0,
@@ -309,16 +309,16 @@
     },
     {
       "polling_station_serial": 12,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pallavadi-607201",
+      "electors": 365,
       "votes": [
-        607201,
-        365,
         94,
         15,
         111,
         1,
         103,
+        0,
+        0,
         0,
         0,
         0,
@@ -335,11 +335,9 @@
     },
     {
       "polling_station_serial": 13,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Periyakurukkai-607201",
+      "electors": 622,
       "votes": [
-        607201,
-        622,
         219,
         13,
         153,
@@ -351,7 +349,9 @@
         0,
         0,
         2,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 549,
       "rejected_votes": 0,
@@ -361,11 +361,9 @@
     },
     {
       "polling_station_serial": 14,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Wing,South facing,Periyakurukkai-607201",
+      "electors": 587,
       "votes": [
-        607201,
-        587,
         184,
         6,
         177,
@@ -377,7 +375,9 @@
         0,
         0,
         1,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 518,
       "rejected_votes": 0,
@@ -387,11 +387,9 @@
     },
     {
       "polling_station_serial": 15,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Periyakurukkai-607201",
+      "electors": 809,
       "votes": [
-        607201,
-        809,
         236,
         16,
         219,
@@ -403,6 +401,8 @@
         0,
         1,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 678,
@@ -413,11 +413,9 @@
     },
     {
       "polling_station_serial": 16,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Periyakurukkai-607201",
+      "electors": 687,
       "votes": [
-        607201,
-        687,
         186,
         35,
         167,
@@ -429,7 +427,9 @@
         0,
         1,
         0,
-        2
+        2,
+        1,
+        0
       ],
       "valid_votes": 594,
       "rejected_votes": 0,
@@ -439,11 +439,9 @@
     },
     {
       "polling_station_serial": 17,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, West Wing, Koothanur- 607201",
+      "electors": 828,
       "votes": [
-        607201,
-        828,
         216,
         43,
         207,
@@ -455,6 +453,8 @@
         0,
         1,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 730,
@@ -465,11 +465,9 @@
     },
     {
       "polling_station_serial": 18,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Wing, Koothanur- 607201",
+      "electors": 832,
       "votes": [
-        607201,
-        832,
         208,
         35,
         200,
@@ -481,7 +479,9 @@
         1,
         1,
         4,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 737,
       "rejected_votes": 0,
@@ -491,11 +491,9 @@
     },
     {
       "polling_station_serial": 19,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Ellaigramam-607201",
+      "electors": 681,
       "votes": [
-        607201,
-        681,
         255,
         14,
         180,
@@ -507,7 +505,9 @@
         0,
         0,
         2,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 629,
       "rejected_votes": 0,
@@ -517,16 +517,16 @@
     },
     {
       "polling_station_serial": 20,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School,North Wing,South Facing,Ellaigramam-607201",
+      "electors": 512,
       "votes": [
-        607201,
-        512,
         162,
         10,
         159,
         0,
         121,
+        0,
+        0,
         0,
         0,
         0,
@@ -543,11 +543,9 @@
     },
     {
       "polling_station_serial": 21,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Ellaigramam-607201",
+      "electors": 634,
       "votes": [
-        607201,
-        634,
         134,
         19,
         170,
@@ -559,6 +557,8 @@
         1,
         0,
         2,
+        1,
+        0,
         1
       ],
       "valid_votes": 567,
@@ -569,11 +569,9 @@
     },
     {
       "polling_station_serial": 22,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Side North Wing, Koovadu-607201",
+      "electors": 763,
       "votes": [
-        607201,
-        763,
         265,
         12,
         254,
@@ -585,6 +583,8 @@
         0,
         1,
         0,
+        1,
+        3,
         1
       ],
       "valid_votes": 697,
@@ -595,11 +595,9 @@
     },
     {
       "polling_station_serial": 23,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Side South Wing, Koovadu-607201",
+      "electors": 811,
       "votes": [
-        607201,
-        811,
         275,
         42,
         264,
@@ -611,7 +609,9 @@
         0,
         0,
         1,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 752,
       "rejected_votes": 0,
@@ -621,11 +621,9 @@
     },
     {
       "polling_station_serial": 24,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Thengunam- 607201",
+      "electors": 1077,
       "votes": [
-        607201,
-        1077,
         335,
         30,
         336,
@@ -637,7 +635,9 @@
         2,
         0,
         2,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 1011,
       "rejected_votes": 0,
@@ -647,17 +647,17 @@
     },
     {
       "polling_station_serial": 25,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Wing, Neivanai-607201",
+      "electors": 653,
       "votes": [
-        607201,
-        653,
         232,
         7,
         222,
         1,
         136,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -673,11 +673,9 @@
     },
     {
       "polling_station_serial": 26,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Wing, Neivanai-607201",
+      "electors": 946,
       "votes": [
-        607201,
-        946,
         312,
         19,
         235,
@@ -689,6 +687,8 @@
         0,
         1,
         1,
+        1,
+        5,
         1
       ],
       "valid_votes": 850,
@@ -699,11 +699,9 @@
     },
     {
       "polling_station_serial": 27,
-      "location": null,
-      "electors": null,
+      "location": "Village Panchayat Office, New Building, Neivanai-607201",
+      "electors": 843,
       "votes": [
-        607201,
-        843,
         281,
         21,
         206,
@@ -715,7 +713,9 @@
         1,
         1,
         0,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 740,
       "rejected_votes": 0,
@@ -725,11 +725,9 @@
     },
     {
       "polling_station_serial": 28,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building East Facing South Wing, Vadakurumbur-607201",
+      "electors": 1055,
       "votes": [
-        607201,
-        1055,
         320,
         19,
         246,
@@ -741,6 +739,8 @@
         0,
         0,
         0,
+        1,
+        1,
         1
       ],
       "valid_votes": 924,
@@ -751,11 +751,9 @@
     },
     {
       "polling_station_serial": 29,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Vadakurumbur-607201",
+      "electors": 1006,
       "votes": [
-        607201,
-        1006,
         279,
         20,
         289,
@@ -767,7 +765,9 @@
         0,
         0,
         1,
-        1
+        1,
+        3,
+        3
       ],
       "valid_votes": 806,
       "rejected_votes": 0,
@@ -777,11 +777,9 @@
     },
     {
       "polling_station_serial": 30,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, Eraiyur-607201",
+      "electors": 842,
       "votes": [
-        607201,
-        842,
         237,
         23,
         246,
@@ -793,7 +791,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 734,
       "rejected_votes": 0,
@@ -803,11 +803,9 @@
     },
     {
       "polling_station_serial": 31,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, Eraiyur-607201",
+      "electors": 1052,
       "votes": [
-        607201,
-        1052,
         260,
         36,
         341,
@@ -819,7 +817,9 @@
         0,
         0,
         1,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 916,
       "rejected_votes": 0,
@@ -829,11 +829,9 @@
     },
     {
       "polling_station_serial": 32,
-      "location": null,
-      "electors": null,
+      "location": "Saint Joseph R.C. Boys Primary School, Eraiyur-607201",
+      "electors": 745,
       "votes": [
-        607201,
-        745,
         228,
         39,
         130,
@@ -845,7 +843,9 @@
         1,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 653,
       "rejected_votes": 0,
@@ -855,11 +855,9 @@
     },
     {
       "polling_station_serial": 33,
-      "location": null,
-      "electors": null,
+      "location": "Saint Annes Girls Higher Secondary School, West WingEast FacingEraiyur-607201",
+      "electors": 553,
       "votes": [
-        607201,
-        553,
         187,
         12,
         106,
@@ -871,6 +869,8 @@
         1,
         0,
         2,
+        0,
+        0,
         0
       ],
       "valid_votes": 482,
@@ -881,11 +881,9 @@
     },
     {
       "polling_station_serial": 34,
-      "location": null,
-      "electors": null,
+      "location": "Saint Joseph R.C. Boy Primary School, Eraiyur-607201",
+      "electors": 782,
       "votes": [
-        607201,
-        782,
         200,
         22,
         198,
@@ -897,7 +895,9 @@
         0,
         1,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 676,
       "rejected_votes": 0,
@@ -907,11 +907,9 @@
     },
     {
       "polling_station_serial": 35,
-      "location": null,
-      "electors": null,
+      "location": "St. Annes Girls High School, South Street, North Building, Eraiyur-607201",
+      "electors": 870,
       "votes": [
-        607201,
-        870,
         148,
         30,
         312,
@@ -923,7 +921,9 @@
         0,
         2,
         2,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 735,
       "rejected_votes": 0,
@@ -933,11 +933,9 @@
     },
     {
       "polling_station_serial": 36,
-      "location": null,
-      "electors": null,
+      "location": "St. Annes Girls High School, Eraiyur-607201",
+      "electors": 959,
       "votes": [
-        607201,
-        959,
         209,
         20,
         293,
@@ -949,6 +947,8 @@
         0,
         1,
         0,
+        0,
+        0,
         0
       ],
       "valid_votes": 852,
@@ -959,11 +959,9 @@
     },
     {
       "polling_station_serial": 37,
-      "location": null,
-      "electors": null,
+      "location": "Saint Joseph R.C. Boy Primary School, Eraiyur-607201",
+      "electors": 917,
       "votes": [
-        607201,
-        917,
         278,
         26,
         258,
@@ -975,6 +973,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 817,
@@ -985,11 +985,9 @@
     },
     {
       "polling_station_serial": 38,
-      "location": null,
-      "electors": null,
+      "location": "Saint Joseph R.C. Boys Primary School, Eraiyur-607201",
+      "electors": 218,
       "votes": [
-        607201,
-        218,
         41,
         8,
         90,
@@ -1001,7 +999,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 196,
       "rejected_votes": 0,
@@ -1011,11 +1011,9 @@
     },
     {
       "polling_station_serial": 39,
-      "location": null,
-      "electors": null,
+      "location": "Saint Joseph R.C. Boys Primary School, Eraiyur-607201",
+      "electors": 1028,
       "votes": [
-        607201,
-        1028,
         182,
         35,
         283,
@@ -1027,6 +1025,8 @@
         0,
         0,
         0,
+        1,
+        0,
         1
       ],
       "valid_votes": 885,
@@ -1037,11 +1037,9 @@
     },
     {
       "polling_station_serial": 40,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kunjaram-607201",
+      "electors": 826,
       "votes": [
-        607201,
-        826,
         196,
         12,
         304,
@@ -1053,7 +1051,9 @@
         1,
         0,
         1,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 659,
       "rejected_votes": 0,
@@ -1063,11 +1063,9 @@
     },
     {
       "polling_station_serial": 41,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kunjaram-607201",
+      "electors": 1063,
       "votes": [
-        607201,
-        1063,
         386,
         31,
         260,
@@ -1079,7 +1077,9 @@
         0,
         0,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 946,
       "rejected_votes": 0,
@@ -1089,11 +1089,9 @@
     },
     {
       "polling_station_serial": 42,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Wing, Kunjaram- 607201",
+      "electors": 981,
       "votes": [
-        607201,
-        981,
         201,
         13,
         395,
@@ -1105,6 +1103,8 @@
         0,
         1,
         0,
+        1,
+        3,
         1
       ],
       "valid_votes": 893,
@@ -1115,11 +1115,9 @@
     },
     {
       "polling_station_serial": 43,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secoundary School, East Wing, Adhaiyur-607201",
+      "electors": 791,
       "votes": [
-        607201,
-        791,
         254,
         20,
         218,
@@ -1131,6 +1129,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0
       ],
       "valid_votes": 652,
@@ -1141,16 +1141,16 @@
     },
     {
       "polling_station_serial": 44,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secoundary School, Additional Building, Athaiyur-607201",
+      "electors": 468,
       "votes": [
-        607201,
-        468,
         176,
         14,
         123,
         0,
         87,
+        0,
+        0,
         0,
         0,
         0,
@@ -1167,11 +1167,9 @@
     },
     {
       "polling_station_serial": 45,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secoundary School, Athaiyur- 607201",
+      "electors": 711,
       "votes": [
-        607201,
-        711,
         183,
         36,
         205,
@@ -1183,6 +1181,8 @@
         0,
         0,
         0,
+        1,
+        1,
         1
       ],
       "valid_votes": 635,
@@ -1193,11 +1193,9 @@
     },
     {
       "polling_station_serial": 46,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Pillaiyarpalayam- 607201",
+      "electors": 501,
       "votes": [
-        607201,
-        501,
         75,
         13,
         265,
@@ -1209,7 +1207,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 418,
       "rejected_votes": 0,
@@ -1219,11 +1219,9 @@
     },
     {
       "polling_station_serial": 47,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Poondi-606205",
+      "electors": 1054,
       "votes": [
-        606205,
-        1054,
         351,
         25,
         308,
@@ -1235,6 +1233,8 @@
         0,
         0,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 1006,
@@ -1245,11 +1245,9 @@
     },
     {
       "polling_station_serial": 48,
-      "location": null,
-      "electors": null,
+      "location": "R.C Elementary School, West Building East Facing Middle Wing, Savariyarpuram - 606205",
+      "electors": 841,
       "votes": [
-        606205,
-        841,
         133,
         25,
         215,
@@ -1261,6 +1259,8 @@
         0,
         1,
         2,
+        0,
+        0,
         0
       ],
       "valid_votes": 721,
@@ -1271,16 +1271,16 @@
     },
     {
       "polling_station_serial": 49,
-      "location": null,
+      "location": "- 539",
       "electors": null,
       "votes": [
-        606205,
-        539,
         184,
         20,
         120,
         2,
         157,
+        0,
+        0,
         0,
         0,
         0,
@@ -1297,11 +1297,9 @@
     },
     {
       "polling_station_serial": 50,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, A.Kolathur-606205",
+      "electors": 423,
       "votes": [
-        606205,
-        423,
         76,
         18,
         88,
@@ -1313,6 +1311,8 @@
         0,
         0,
         0,
+        1,
+        0,
         1
       ],
       "valid_votes": 331,
@@ -1323,11 +1323,9 @@
     },
     {
       "polling_station_serial": 51,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School,South Wing,North facing,A.Kolathur- 606205",
+      "electors": 894,
       "votes": [
-        606205,
-        894,
         210,
         26,
         187,
@@ -1339,7 +1337,9 @@
         1,
         0,
         4,
-        2
+        2,
+        10,
+        5
       ],
       "valid_votes": 784,
       "rejected_votes": 0,
@@ -1349,11 +1349,9 @@
     },
     {
       "polling_station_serial": 52,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, Sikkadu-606205",
+      "electors": 854,
       "votes": [
-        606205,
-        854,
         368,
         16,
         184,
@@ -1365,7 +1363,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 759,
       "rejected_votes": 0,
@@ -1375,11 +1375,9 @@
     },
     {
       "polling_station_serial": 53,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, South Face North Building East Side, Chikkadu-606205",
+      "electors": 754,
       "votes": [
-        606205,
-        754,
         268,
         27,
         194,
@@ -1391,7 +1389,9 @@
         0,
         0,
         1,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 682,
       "rejected_votes": 0,
@@ -1401,11 +1401,9 @@
     },
     {
       "polling_station_serial": 54,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Sirunagalur-606205",
+      "electors": 641,
       "votes": [
-        606205,
-        641,
         295,
         13,
         118,
@@ -1417,7 +1415,9 @@
         0,
         0,
         1,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 581,
       "rejected_votes": 0,
@@ -1427,11 +1427,9 @@
     },
     {
       "polling_station_serial": 55,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, West Wing,South Facing,Sirunagalur606205",
+      "electors": 647,
       "votes": [
-        606205,
-        647,
         230,
         29,
         155,
@@ -1443,6 +1441,8 @@
         0,
         0,
         2,
+        1,
+        3,
         1
       ],
       "valid_votes": 581,
@@ -1453,11 +1453,9 @@
     },
     {
       "polling_station_serial": 56,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Pazhangunam- 607202",
+      "electors": 509,
       "votes": [
-        607202,
-        509,
         168,
         29,
         113,
@@ -1469,6 +1467,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 462,
@@ -1479,11 +1479,9 @@
     },
     {
       "polling_station_serial": 57,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Wing, Pugaipatti- 607202",
+      "electors": 693,
       "votes": [
-        607202,
-        693,
         242,
         38,
         125,
@@ -1495,7 +1493,9 @@
         0,
         0,
         3,
-        0
+        0,
+        1,
+        2
       ],
       "valid_votes": 614,
       "rejected_votes": 0,
@@ -1505,11 +1505,9 @@
     },
     {
       "polling_station_serial": 58,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Wing, Pugaipatti- 607202",
+      "electors": 847,
       "votes": [
-        607202,
-        847,
         261,
         37,
         137,
@@ -1521,6 +1519,8 @@
         0,
         0,
         1,
+        0,
+        3,
         0
       ],
       "valid_votes": 734,
@@ -1531,11 +1531,9 @@
     },
     {
       "polling_station_serial": 59,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Wing, Pugaipatti- 607202",
+      "electors": 1023,
       "votes": [
-        607202,
-        1023,
         355,
         27,
         152,
@@ -1547,7 +1545,9 @@
         0,
         0,
         3,
-        0
+        0,
+        4,
+        1
       ],
       "valid_votes": 886,
       "rejected_votes": 0,
@@ -1557,11 +1557,9 @@
     },
     {
       "polling_station_serial": 60,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Side, Pugaipatti- 607202",
+      "electors": 635,
       "votes": [
-        607202,
-        635,
         181,
         21,
         150,
@@ -1573,6 +1571,8 @@
         0,
         0,
         1,
+        1,
+        2,
         1
       ],
       "valid_votes": 528,
@@ -1583,11 +1583,9 @@
     },
     {
       "polling_station_serial": 61,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, New Building North Wing, S. Malaiyanur-607107",
+      "electors": 1031,
       "votes": [
-        607107,
-        1031,
         302,
         39,
         272,
@@ -1599,7 +1597,9 @@
         1,
         1,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 866,
       "rejected_votes": 0,
@@ -1609,11 +1609,9 @@
     },
     {
       "polling_station_serial": 62,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, North Wing, S. Malaiyanur-607107",
+      "electors": 628,
       "votes": [
-        607107,
-        628,
         213,
         13,
         146,
@@ -1625,6 +1623,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 536,
@@ -1635,11 +1635,9 @@
     },
     {
       "polling_station_serial": 63,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, New Building, Anganur- 606107",
+      "electors": 1194,
       "votes": [
-        606107,
-        1194,
         384,
         20,
         306,
@@ -1651,7 +1649,9 @@
         1,
         0,
         1,
-        0
+        0,
+        4,
+        2
       ],
       "valid_votes": 1066,
       "rejected_votes": 0,
@@ -1661,11 +1661,9 @@
     },
     {
       "polling_station_serial": 64,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Emam-606107",
+      "electors": 837,
       "votes": [
-        606107,
-        837,
         232,
         15,
         223,
@@ -1677,6 +1675,8 @@
         1,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 760,
@@ -1687,11 +1687,9 @@
     },
     {
       "polling_station_serial": 65,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, New Building,South wing, East Facing, Emam-606107",
+      "electors": 465,
       "votes": [
-        606107,
-        465,
         205,
         9,
         115,
@@ -1703,6 +1701,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 439,
@@ -1713,11 +1713,9 @@
     },
     {
       "polling_station_serial": 66,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, North Building, South Face, Pidagam-607202",
+      "electors": 764,
       "votes": [
-        607202,
-        764,
         55,
         5,
         417,
@@ -1729,7 +1727,9 @@
         0,
         0,
         1,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 619,
       "rejected_votes": 0,
@@ -1739,11 +1739,9 @@
     },
     {
       "polling_station_serial": 67,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, south Building , North Face, Pidagam-607202",
+      "electors": 1002,
       "votes": [
-        607202,
-        1002,
         166,
         17,
         443,
@@ -1755,7 +1753,9 @@
         1,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 797,
       "rejected_votes": 0,
@@ -1765,11 +1765,9 @@
     },
     {
       "polling_station_serial": 68,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School Urudu, Veeramangalam-607202",
+      "electors": 540,
       "votes": [
-        607202,
-        540,
         85,
         9,
         205,
@@ -1781,6 +1779,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 432,
@@ -1791,11 +1791,9 @@
     },
     {
       "polling_station_serial": 69,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School Urudu, Arumbalavadi-607202",
+      "electors": 631,
       "votes": [
-        607202,
-        631,
         85,
         23,
         290,
@@ -1807,7 +1805,9 @@
         0,
         1,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 534,
       "rejected_votes": 0,
@@ -1817,11 +1817,9 @@
     },
     {
       "polling_station_serial": 70,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Ellappanayakanpalayam-607202",
+      "electors": 1153,
       "votes": [
-        607202,
-        1153,
         192,
         13,
         379,
@@ -1833,7 +1831,9 @@
         0,
         0,
         1,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 878,
       "rejected_votes": 0,
@@ -1843,17 +1843,17 @@
     },
     {
       "polling_station_serial": 71,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Pidagam-607202",
+      "electors": 952,
       "votes": [
-        607202,
-        952,
         186,
         17,
         306,
         2,
         251,
         2,
+        0,
+        0,
         0,
         0,
         0,
@@ -1869,17 +1869,17 @@
     },
     {
       "polling_station_serial": 72,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Pidagam-607202",
+      "electors": 972,
       "votes": [
-        607202,
-        972,
         194,
         12,
         405,
         0,
         163,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -1895,11 +1895,9 @@
     },
     {
       "polling_station_serial": 73,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Pidagam-607202",
+      "electors": 1058,
       "votes": [
-        607202,
-        1058,
         390,
         12,
         210,
@@ -1911,7 +1909,9 @@
         0,
         0,
         3,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 903,
       "rejected_votes": 0,
@@ -1921,11 +1921,9 @@
     },
     {
       "polling_station_serial": 74,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, South Wing, Pidagam-607202",
+      "electors": 1125,
       "votes": [
-        607202,
-        1125,
         427,
         99,
         239,
@@ -1937,6 +1935,8 @@
         0,
         0,
         2,
+        0,
+        4,
         0
       ],
       "valid_votes": 941,
@@ -1947,11 +1947,9 @@
     },
     {
       "polling_station_serial": 75,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, North Wing, Pidagam-607202",
+      "electors": 691,
       "votes": [
-        607202,
-        691,
         153,
         16,
         261,
@@ -1963,7 +1961,9 @@
         0,
         0,
         0,
-        2
+        2,
+        5,
+        1
       ],
       "valid_votes": 606,
       "rejected_votes": 0,
@@ -1973,11 +1973,9 @@
     },
     {
       "polling_station_serial": 76,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, North Building, South Face Keezhappalayam-607202",
+      "electors": 583,
       "votes": [
-        607202,
-        583,
         188,
         11,
         167,
@@ -1989,6 +1987,8 @@
         0,
         0,
         0,
+        0,
+        4,
         0
       ],
       "valid_votes": 521,
@@ -1999,11 +1999,9 @@
     },
     {
       "polling_station_serial": 77,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West facing South Building, Keezhappalayam-607202",
+      "electors": 686,
       "votes": [
-        607202,
-        686,
         191,
         10,
         217,
@@ -2015,7 +2013,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 604,
       "rejected_votes": 0,
@@ -2025,11 +2025,9 @@
     },
     {
       "polling_station_serial": 78,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Pidagam-607202",
+      "electors": 1014,
       "votes": [
-        607202,
-        1014,
         283,
         25,
         279,
@@ -2041,6 +2039,8 @@
         0,
         0,
         2,
+        1,
+        2,
         1
       ],
       "valid_votes": 850,
@@ -2051,11 +2051,9 @@
     },
     {
       "polling_station_serial": 79,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Facing North Wing, Pinnalavadi- 607202",
+      "electors": 786,
       "votes": [
-        607202,
-        786,
         158,
         39,
         234,
@@ -2067,7 +2065,9 @@
         0,
         0,
         0,
-        1
+        1,
+        3,
+        2
       ],
       "valid_votes": 697,
       "rejected_votes": 0,
@@ -2077,11 +2077,9 @@
     },
     {
       "polling_station_serial": 80,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Facing ,North Building, Pinnalavadi- 607202",
+      "electors": 715,
       "votes": [
-        607202,
-        715,
         196,
         28,
         161,
@@ -2093,7 +2091,9 @@
         3,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 634,
       "rejected_votes": 0,
@@ -2103,11 +2103,9 @@
     },
     {
       "polling_station_serial": 81,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pinnalavadi-607202",
+      "electors": 647,
       "votes": [
-        607202,
-        647,
         146,
         22,
         205,
@@ -2119,6 +2117,8 @@
         1,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 552,
@@ -2129,11 +2129,9 @@
     },
     {
       "polling_station_serial": 82,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Alangiri-607202",
+      "electors": 867,
       "votes": [
-        607202,
-        867,
         206,
         26,
         281,
@@ -2145,6 +2143,8 @@
         1,
         0,
         1,
+        1,
+        3,
         1
       ],
       "valid_votes": 778,
@@ -2155,11 +2155,9 @@
     },
     {
       "polling_station_serial": 83,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Alangiri-607202",
+      "electors": 930,
       "votes": [
-        607202,
-        930,
         258,
         16,
         272,
@@ -2171,6 +2169,8 @@
         0,
         0,
         1,
+        0,
+        5,
         0
       ],
       "valid_votes": 769,
@@ -2181,11 +2181,9 @@
     },
     {
       "polling_station_serial": 84,
-      "location": null,
-      "electors": null,
+      "location": "Rajan Aided Elementary School, Sembiyanmadevi- 607202",
+      "electors": 942,
       "votes": [
-        607202,
-        942,
         282,
         31,
         244,
@@ -2197,6 +2195,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 834,
@@ -2207,11 +2207,9 @@
     },
     {
       "polling_station_serial": 85,
-      "location": null,
-      "electors": null,
+      "location": "Rajan Aided Elementary School, Sembiyanmadevi- 607202",
+      "electors": 693,
       "votes": [
-        607202,
-        693,
         216,
         30,
         178,
@@ -2223,7 +2221,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 591,
       "rejected_votes": 0,
@@ -2233,11 +2233,9 @@
     },
     {
       "polling_station_serial": 86,
-      "location": null,
-      "electors": null,
+      "location": "Rajan Aided Elementary School, Sembiyanmadevi- 607202",
+      "electors": 927,
       "votes": [
-        607202,
-        927,
         239,
         25,
         223,
@@ -2249,7 +2247,9 @@
         0,
         0,
         2,
-        0
+        0,
+        5,
+        2
       ],
       "valid_votes": 739,
       "rejected_votes": 0,
@@ -2259,11 +2259,9 @@
     },
     {
       "polling_station_serial": 87,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, Pu.Malaiyanur-607202",
+      "electors": 540,
       "votes": [
-        607202,
-        540,
         106,
         12,
         173,
@@ -2273,6 +2271,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0
@@ -2285,11 +2285,9 @@
     },
     {
       "polling_station_serial": 88,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, North Facing, South Building Pu.Malaiyanur-607202",
+      "electors": 742,
       "votes": [
-        607202,
-        742,
         135,
         16,
         273,
@@ -2301,6 +2299,8 @@
         1,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 621,
@@ -2311,11 +2311,9 @@
     },
     {
       "polling_station_serial": 89,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Nonaiyavadi- 607202",
+      "electors": 992,
       "votes": [
-        607202,
-        992,
         342,
         21,
         228,
@@ -2327,6 +2325,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 885,
@@ -2337,11 +2337,9 @@
     },
     {
       "polling_station_serial": 90,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Side, Puthamangalam-606305",
+      "electors": 1190,
       "votes": [
-        606305,
-        1190,
         413,
         21,
         264,
@@ -2353,7 +2351,9 @@
         1,
         1,
         1,
-        0
+        0,
+        4,
+        3
       ],
       "valid_votes": 1055,
       "rejected_votes": 0,
@@ -2363,11 +2363,9 @@
     },
     {
       "polling_station_serial": 91,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Wing, Siruvathur-607202",
+      "electors": 511,
       "votes": [
-        607202,
-        511,
         146,
         12,
         177,
@@ -2379,7 +2377,9 @@
         1,
         0,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 453,
       "rejected_votes": 0,
@@ -2389,11 +2389,9 @@
     },
     {
       "polling_station_serial": 92,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, Nedumanur-606305",
+      "electors": 1108,
       "votes": [
-        606305,
-        1108,
         402,
         27,
         241,
@@ -2405,7 +2403,9 @@
         0,
         0,
         1,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 998,
       "rejected_votes": 0,
@@ -2415,11 +2415,9 @@
     },
     {
       "polling_station_serial": 93,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Parindal-606305",
+      "electors": 798,
       "votes": [
-        606305,
-        798,
         271,
         18,
         205,
@@ -2431,7 +2429,9 @@
         0,
         0,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 669,
       "rejected_votes": 0,
@@ -2441,11 +2441,9 @@
     },
     {
       "polling_station_serial": 94,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building North, Parindal-606305",
+      "electors": 855,
       "votes": [
-        606305,
-        855,
         203,
         48,
         220,
@@ -2455,6 +2453,8 @@
         0,
         1,
         0,
+        0,
+        2,
         0,
         2,
         0
@@ -2467,11 +2467,9 @@
     },
     {
       "polling_station_serial": 95,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Mettu Colony, Parindal- 606305",
+      "electors": 776,
       "votes": [
-        606305,
-        776,
         159,
         29,
         212,
@@ -2483,7 +2481,9 @@
         0,
         0,
         2,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 670,
       "rejected_votes": 0,
@@ -2493,11 +2493,9 @@
     },
     {
       "polling_station_serial": 96,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Thiruppayar- 606305",
+      "electors": 1075,
       "votes": [
-        606305,
-        1075,
         301,
         60,
         354,
@@ -2509,7 +2507,9 @@
         0,
         1,
         1,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 958,
       "rejected_votes": 0,
@@ -2519,11 +2519,9 @@
     },
     {
       "polling_station_serial": 97,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Thiruppayar-606305",
+      "electors": 739,
       "votes": [
-        606305,
-        739,
         280,
         26,
         203,
@@ -2535,7 +2533,9 @@
         0,
         1,
         1,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 662,
       "rejected_votes": 0,
@@ -2545,11 +2545,9 @@
     },
     {
       "polling_station_serial": 98,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School, South Facing, Puthukazhani-606305",
+      "electors": 573,
       "votes": [
-        606305,
-        573,
         142,
         14,
         150,
@@ -2561,7 +2559,9 @@
         0,
         1,
         1,
-        0
+        0,
+        4,
+        1
       ],
       "valid_votes": 543,
       "rejected_votes": 0,
@@ -2571,11 +2571,9 @@
     },
     {
       "polling_station_serial": 99,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, A.Mazhavarayanur- 606305",
+      "electors": 952,
       "votes": [
-        606305,
-        952,
         277,
         38,
         235,
@@ -2587,7 +2585,9 @@
         0,
         0,
         1,
-        2
+        2,
+        1,
+        0
       ],
       "valid_votes": 834,
       "rejected_votes": 0,
@@ -2597,11 +2597,9 @@
     },
     {
       "polling_station_serial": 100,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Side, Asanur- 606305",
+      "electors": 696,
       "votes": [
-        606305,
-        696,
         149,
         11,
         238,
@@ -2613,7 +2611,9 @@
         0,
         0,
         1,
-        0
+        0,
+        1,
+        2
       ],
       "valid_votes": 591,
       "rejected_votes": 0,
@@ -2623,11 +2623,9 @@
     },
     {
       "polling_station_serial": 101,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Side, Asanur- 606305",
+      "electors": 721,
       "votes": [
-        606305,
-        721,
         211,
         23,
         163,
@@ -2639,6 +2637,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 607,
@@ -2649,11 +2649,9 @@
     },
     {
       "polling_station_serial": 102,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Asanur-606305",
+      "electors": 930,
       "votes": [
-        606305,
-        930,
         209,
         18,
         284,
@@ -2665,7 +2663,9 @@
         0,
         0,
         1,
-        3
+        3,
+        0,
+        0
       ],
       "valid_votes": 770,
       "rejected_votes": 0,
@@ -2675,11 +2675,9 @@
     },
     {
       "polling_station_serial": 103,
-      "location": null,
-      "electors": null,
+      "location": "Government Rehabilitation Centre, Edaikal-606107",
+      "electors": 22,
       "votes": [
-        606107,
-        22,
         1,
         0,
         17,
@@ -2688,6 +2686,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -2701,11 +2701,9 @@
     },
     {
       "polling_station_serial": 104,
-      "location": null,
-      "electors": null,
+      "location": "Adidiravidar welfare School, SSA Building, Edaikkal- 606107",
+      "electors": 775,
       "votes": [
-        606107,
-        775,
         106,
         47,
         250,
@@ -2717,6 +2715,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0
       ],
       "valid_votes": 615,
@@ -2727,11 +2727,9 @@
     },
     {
       "polling_station_serial": 105,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Library,west building,south facing, Agis Nagar,Edaikkal606104",
+      "electors": 335,
       "votes": [
-        606104,
-        335,
         56,
         10,
         135,
@@ -2743,6 +2741,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0
       ],
       "valid_votes": 280,
@@ -2753,11 +2753,9 @@
     },
     {
       "polling_station_serial": 106,
-      "location": null,
-      "electors": null,
+      "location": "Adidiravidar welfare School, SSA Building, Edaikkal- 606107",
+      "electors": 554,
       "votes": [
-        606107,
-        554,
         91,
         19,
         189,
@@ -2769,6 +2767,8 @@
         0,
         1,
         1,
+        0,
+        1,
         0
       ],
       "valid_votes": 474,
@@ -2779,11 +2779,9 @@
     },
     {
       "polling_station_serial": 107,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, New Building, A Sathanur-606104",
+      "electors": 847,
       "votes": [
-        606104,
-        847,
         259,
         21,
         180,
@@ -2795,6 +2793,8 @@
         0,
         0,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 717,
@@ -2805,11 +2805,9 @@
     },
     {
       "polling_station_serial": 108,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, New Building, A Sathanur-606104",
+      "electors": 944,
       "votes": [
-        606104,
-        944,
         436,
         15,
         180,
@@ -2821,6 +2819,8 @@
         2,
         0,
         0,
+        0,
+        5,
         0
       ],
       "valid_votes": 856,
@@ -2831,11 +2831,9 @@
     },
     {
       "polling_station_serial": 109,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Old Building, Pali- 606104",
+      "electors": 795,
       "votes": [
-        606104,
-        795,
         189,
         19,
         291,
@@ -2847,6 +2845,8 @@
         1,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 660,
@@ -2857,11 +2857,9 @@
     },
     {
       "polling_station_serial": 110,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, S.S.A New Building, Pali-606104",
+      "electors": 731,
       "votes": [
-        606104,
-        731,
         201,
         20,
         247,
@@ -2873,6 +2871,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 609,
@@ -2883,11 +2883,9 @@
     },
     {
       "polling_station_serial": 111,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School Urudu, New Building Room No.1, Sheik Hussain Pettai Pali-606104",
+      "electors": 877,
       "votes": [
-        1606104,
-        877,
         132,
         14,
         315,
@@ -2897,6 +2895,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0
@@ -2909,11 +2909,9 @@
     },
     {
       "polling_station_serial": 112,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School,West Facing, East Wing,Middle Room,Pali-606104",
+      "electors": 678,
       "votes": [
-        606104,
-        678,
         194,
         21,
         166,
@@ -2925,6 +2923,8 @@
         0,
         1,
         0,
+        0,
+        0,
         0
       ],
       "valid_votes": 585,
@@ -2935,11 +2935,9 @@
     },
     {
       "polling_station_serial": 113,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, S.S.A Building, Pullur-606104",
+      "electors": 1009,
       "votes": [
-        606104,
-        1009,
         292,
         22,
         263,
@@ -2951,6 +2949,8 @@
         0,
         0,
         1,
+        0,
+        3,
         0
       ],
       "valid_votes": 838,
@@ -2961,11 +2961,9 @@
     },
     {
       "polling_station_serial": 114,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, S.S.A Building, Pullur-606104",
+      "electors": 773,
       "votes": [
-        606104,
-        773,
         238,
         13,
         210,
@@ -2977,7 +2975,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 652,
       "rejected_votes": 0,
@@ -2987,11 +2987,9 @@
     },
     {
       "polling_station_serial": 115,
-      "location": null,
-      "electors": null,
+      "location": "Adidiravidar welfare School, Kattunemili-606104",
+      "electors": 960,
       "votes": [
-        606104,
-        960,
         441,
         33,
         199,
@@ -3003,6 +3001,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0
       ],
       "valid_votes": 849,
@@ -3013,11 +3013,9 @@
     },
     {
       "polling_station_serial": 116,
-      "location": null,
-      "electors": null,
+      "location": "Adidiravidar welfare School, Kattunemili-606104",
+      "electors": 463,
       "votes": [
-        606104,
-        463,
         138,
         4,
         182,
@@ -3029,7 +3027,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 433,
       "rejected_votes": 0,
@@ -3039,11 +3039,9 @@
     },
     {
       "polling_station_serial": 117,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, A Kurumbur- 606104",
+      "electors": 1080,
       "votes": [
-        606104,
-        1080,
         337,
         37,
         365,
@@ -3055,7 +3053,9 @@
         0,
         0,
         1,
-        2
+        2,
+        2,
+        4
       ],
       "valid_votes": 943,
       "rejected_votes": 0,
@@ -3065,11 +3065,9 @@
     },
     {
       "polling_station_serial": 118,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Natchiyarpettai- 606107",
+      "electors": 885,
       "votes": [
-        606107,
-        885,
         304,
         13,
         324,
@@ -3081,6 +3079,8 @@
         0,
         0,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 827,
@@ -3091,11 +3091,9 @@
     },
     {
       "polling_station_serial": 119,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Meppuliyar- 606107",
+      "electors": 1043,
       "votes": [
-        606107,
-        1043,
         293,
         29,
         377,
@@ -3107,7 +3105,9 @@
         0,
         0,
         0,
-        0
+        0,
+        6,
+        1
       ],
       "valid_votes": 912,
       "rejected_votes": 0,
@@ -3117,11 +3117,9 @@
     },
     {
       "polling_station_serial": 120,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building North Wing, Pu.Killanur-606107",
+      "electors": 960,
       "votes": [
-        606107,
-        960,
         426,
         19,
         230,
@@ -3133,6 +3131,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 875,
@@ -3143,11 +3143,9 @@
     },
     {
       "polling_station_serial": 121,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional. Building South Wing, Pu.Killanur-606107",
+      "electors": 575,
       "votes": [
-        606107,
-        575,
         228,
         11,
         148,
@@ -3159,7 +3157,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 533,
       "rejected_votes": 0,
@@ -3169,11 +3169,9 @@
     },
     {
       "polling_station_serial": 122,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, BRC, Ulundurpet- 606107",
+      "electors": 821,
       "votes": [
-        606107,
-        821,
         191,
         20,
         239,
@@ -3185,6 +3183,8 @@
         0,
         0,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 633,
@@ -3195,11 +3195,9 @@
     },
     {
       "polling_station_serial": 123,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, BRC, South wing, West facing, Ulundurpet-606107",
+      "electors": 594,
       "votes": [
-        606107,
-        594,
         140,
         6,
         223,
@@ -3211,7 +3209,9 @@
         0,
         1,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 526,
       "rejected_votes": 0,
@@ -3221,11 +3221,9 @@
     },
     {
       "polling_station_serial": 124,
-      "location": null,
-      "electors": null,
+      "location": "GOVERNMENT GIRLS HIGH SCHOOL, SOUTH BUILDING NORTH FACE WEST PART, Ulundurpet- 606107",
+      "electors": 1139,
       "votes": [
-        606107,
-        1139,
         216,
         14,
         436,
@@ -3237,7 +3235,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 893,
       "rejected_votes": 0,
@@ -3247,11 +3247,9 @@
     },
     {
       "polling_station_serial": 125,
-      "location": null,
-      "electors": null,
+      "location": "Government Girls Higher Secondary School, South Building North Face East Side, Ulundurpet-606107",
+      "electors": 637,
       "votes": [
-        606107,
-        637,
         121,
         6,
         199,
@@ -3263,7 +3261,9 @@
         1,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 495,
       "rejected_votes": 0,
@@ -3273,11 +3273,9 @@
     },
     {
       "polling_station_serial": 126,
-      "location": null,
-      "electors": null,
+      "location": "Government Girls Higher Secondary School,West wing North Facing, Ulundurpet - 606107",
+      "electors": 499,
       "votes": [
-        606107,
-        499,
         134,
         10,
         151,
@@ -3289,7 +3287,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 401,
       "rejected_votes": 0,
@@ -3299,11 +3299,9 @@
     },
     {
       "polling_station_serial": 127,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School, Ulundurpet- 606107",
+      "electors": 939,
       "votes": [
-        606107,
-        939,
         280,
         15,
         263,
@@ -3315,6 +3313,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 803,
@@ -3325,16 +3325,16 @@
     },
     {
       "polling_station_serial": 128,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School,East wing, South Facing Ulundurpet-606107",
+      "electors": 179,
       "votes": [
-        606107,
-        179,
         36,
         10,
         58,
         0,
         40,
+        0,
+        0,
         0,
         0,
         0,
@@ -3351,11 +3351,9 @@
     },
     {
       "polling_station_serial": 129,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School, Ulundurpet- 606107",
+      "electors": 869,
       "votes": [
-        606107,
-        869,
         160,
         26,
         361,
@@ -3367,7 +3365,9 @@
         1,
         0,
         0,
-        0
+        0,
+        3,
+        2
       ],
       "valid_votes": 744,
       "rejected_votes": 0,
@@ -3377,11 +3377,9 @@
     },
     {
       "polling_station_serial": 130,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Ulundhandar Koil Ulundurpet-606107",
+      "electors": 654,
       "votes": [
-        606107,
-        654,
         188,
         15,
         197,
@@ -3393,7 +3391,9 @@
         2,
         0,
         0,
-        0
+        0,
+        3,
+        3
       ],
       "valid_votes": 576,
       "rejected_votes": 0,
@@ -3403,11 +3403,9 @@
     },
     {
       "polling_station_serial": 131,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School,North wing, South Facing, Ulundhandar Koil ,Ulundurpet-606107",
+      "electors": 565,
       "votes": [
-        606107,
-        565,
         149,
         7,
         218,
@@ -3419,7 +3417,9 @@
         0,
         1,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 529,
       "rejected_votes": 0,
@@ -3429,11 +3429,9 @@
     },
     {
       "polling_station_serial": 132,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Old Building East Said, Ulundhandar Koil Ulundurpet-606107",
+      "electors": 692,
       "votes": [
-        606107,
-        692,
         334,
         21,
         167,
@@ -3445,7 +3443,9 @@
         0,
         0,
         1,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 643,
       "rejected_votes": 0,
@@ -3455,11 +3455,9 @@
     },
     {
       "polling_station_serial": 133,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Old Building West Side, Ulundhandar Koil Ulundurpet-606107",
+      "electors": 835,
       "votes": [
-        606107,
-        835,
         315,
         34,
         240,
@@ -3471,7 +3469,9 @@
         0,
         1,
         3,
-        1
+        1,
+        5,
+        0
       ],
       "valid_votes": 788,
       "rejected_votes": 0,
@@ -3481,11 +3481,9 @@
     },
     {
       "polling_station_serial": 134,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, BRC, Ulundurpet- 606107",
+      "electors": 779,
       "votes": [
-        606107,
-        779,
         240,
         8,
         285,
@@ -3497,7 +3495,9 @@
         1,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 715,
       "rejected_votes": 0,
@@ -3507,11 +3507,9 @@
     },
     {
       "polling_station_serial": 135,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, BRC, Ulundurpet- 606107",
+      "electors": 936,
       "votes": [
-        606107,
-        936,
         230,
         18,
         313,
@@ -3521,6 +3519,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0
@@ -3533,11 +3533,9 @@
     },
     {
       "polling_station_serial": 136,
-      "location": null,
-      "electors": null,
+      "location": "Government Girls Higher Secondary School, North Building South Face East Side, Ulundurpet-606107",
+      "electors": 1144,
       "votes": [
-        606107,
-        1144,
         230,
         20,
         376,
@@ -3549,7 +3547,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 874,
       "rejected_votes": 0,
@@ -3559,16 +3559,16 @@
     },
     {
       "polling_station_serial": 137,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School, Room No2, Ulundurpet-606107",
+      "electors": 592,
       "votes": [
-        2606107,
-        592,
         153,
         10,
         213,
         0,
         120,
+        0,
+        0,
         0,
         0,
         0,
@@ -3585,11 +3585,9 @@
     },
     {
       "polling_station_serial": 138,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School,East wing, North Facing, Ulundurpet-606107",
+      "electors": 573,
       "votes": [
-        606107,
-        573,
         111,
         15,
         173,
@@ -3601,6 +3599,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 439,
@@ -3611,11 +3611,9 @@
     },
     {
       "polling_station_serial": 139,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School, Ulundurpet- 606107",
+      "electors": 589,
       "votes": [
-        606107,
-        589,
         124,
         13,
         167,
@@ -3627,7 +3625,9 @@
         1,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 403,
       "rejected_votes": 0,
@@ -3637,11 +3637,9 @@
     },
     {
       "polling_station_serial": 140,
-      "location": null,
-      "electors": null,
+      "location": "Government Boys Higher Secondary School, East side Building,North Facing,Ulundurpet-606107",
+      "electors": 724,
       "votes": [
-        606107,
-        724,
         133,
         10,
         280,
@@ -3653,7 +3651,9 @@
         0,
         0,
         2,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 607,
       "rejected_votes": 0,
@@ -3663,11 +3663,9 @@
     },
     {
       "polling_station_serial": 141,
-      "location": null,
-      "electors": null,
+      "location": "GOVERNMENT GIRLS HIGH SCHOOL, NORTH BUILDING, SOUTH FACE WEST PART, ULUNDURPET- 606107",
+      "electors": 1101,
       "votes": [
-        606107,
-        1101,
         418,
         28,
         287,
@@ -3679,6 +3677,8 @@
         0,
         0,
         2,
+        0,
+        1,
         0
       ],
       "valid_votes": 998,
@@ -3689,11 +3689,9 @@
     },
     {
       "polling_station_serial": 142,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementry School, Ulundurpet-606107",
+      "electors": 917,
       "votes": [
-        606107,
-        917,
         252,
         18,
         254,
@@ -3705,6 +3703,8 @@
         0,
         1,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 795,
@@ -3715,11 +3715,9 @@
     },
     {
       "polling_station_serial": 143,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementry School, South Wing, Ulundurpet-606107",
+      "electors": 638,
       "votes": [
-        606107,
-        638,
         141,
         3,
         206,
@@ -3731,7 +3729,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 515,
       "rejected_votes": 0,
@@ -3741,11 +3741,9 @@
     },
     {
       "polling_station_serial": 144,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementry School, Noth Wing, Ulundurpet-606107",
+      "electors": 788,
       "votes": [
-        606107,
-        788,
         202,
         7,
         246,
@@ -3757,7 +3755,9 @@
         0,
         1,
         1,
-        0
+        0,
+        1,
+        2
       ],
       "valid_votes": 681,
       "rejected_votes": 0,
@@ -3767,11 +3767,9 @@
     },
     {
       "polling_station_serial": 145,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, BRC, Ulundurpet- 606107",
+      "electors": 931,
       "votes": [
-        606107,
-        931,
         373,
         19,
         223,
@@ -3780,6 +3778,8 @@
         0,
         0,
         3,
+        0,
+        0,
         0,
         0,
         0,
@@ -3793,11 +3793,9 @@
     },
     {
       "polling_station_serial": 146,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, BRC,North wing,East Facing Ulundurpet-606107",
+      "electors": 395,
       "votes": [
-        606107,
-        395,
         123,
         4,
         126,
@@ -3809,6 +3807,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0
       ],
       "valid_votes": 330,
@@ -3819,11 +3819,9 @@
     },
     {
       "polling_station_serial": 147,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elecmentry School, East Wing, Nagar- 606107",
+      "electors": 488,
       "votes": [
-        606107,
-        488,
         164,
         9,
         160,
@@ -3835,7 +3833,9 @@
         1,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 444,
       "rejected_votes": 0,
@@ -3845,11 +3845,9 @@
     },
     {
       "polling_station_serial": 148,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Wing, Nagar- 606107",
+      "electors": 927,
       "votes": [
-        606107,
-        927,
         238,
         22,
         346,
@@ -3861,7 +3859,9 @@
         1,
         0,
         1,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 829,
       "rejected_votes": 0,
@@ -3871,11 +3871,9 @@
     },
     {
       "polling_station_serial": 149,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Library Building, Semmanangur- 606107",
+      "electors": 913,
       "votes": [
-        606107,
-        913,
         355,
         12,
         307,
@@ -3887,7 +3885,9 @@
         0,
         0,
         0,
-        2
+        2,
+        2,
+        3
       ],
       "valid_votes": 823,
       "rejected_votes": 0,
@@ -3897,11 +3897,9 @@
     },
     {
       "polling_station_serial": 150,
-      "location": null,
-      "electors": null,
+      "location": "Adidiravidar welfare School, South Wing, West Building, East Face, Room No.1, Semmanangur-60107",
+      "electors": 580,
       "votes": [
-        160107,
-        580,
         124,
         8,
         259,
@@ -3913,7 +3911,9 @@
         0,
         0,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 523,
       "rejected_votes": 0,
@@ -3923,11 +3923,9 @@
     },
     {
       "polling_station_serial": 151,
-      "location": null,
-      "electors": null,
+      "location": "Adi dravidar welfare School, South Wing, West Building, East Face, Room No.2, Semmanangur-606107",
+      "electors": 802,
       "votes": [
-        2606107,
-        802,
         189,
         28,
         309,
@@ -3939,6 +3937,8 @@
         0,
         0,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 730,
@@ -3949,11 +3949,9 @@
     },
     {
       "polling_station_serial": 152,
-      "location": null,
-      "electors": null,
+      "location": "Panchayath Union Primary School, South Facing, West Wing, Moolasamuthiram - 606107",
+      "electors": 1092,
       "votes": [
-        606107,
-        1092,
         334,
         9,
         269,
@@ -3965,6 +3963,8 @@
         0,
         0,
         3,
+        0,
+        1,
         0
       ],
       "valid_votes": 857,
@@ -3975,16 +3975,16 @@
     },
     {
       "polling_station_serial": 153,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School Urudu, Moolasamuthiram-606107",
+      "electors": 763,
       "votes": [
-        606107,
-        763,
         146,
         5,
         349,
         2,
         128,
+        0,
+        0,
         0,
         0,
         0,
@@ -4001,11 +4001,9 @@
     },
     {
       "polling_station_serial": 154,
-      "location": null,
-      "electors": null,
+      "location": "Adi diravidar welfare School, Olaiyanur-606107",
+      "electors": 857,
       "votes": [
-        606107,
-        857,
         183,
         19,
         224,
@@ -4017,7 +4015,9 @@
         0,
         1,
         0,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 692,
       "rejected_votes": 0,
@@ -4027,11 +4027,9 @@
     },
     {
       "polling_station_serial": 155,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, R.R.Kuppam-606107",
+      "electors": 721,
       "votes": [
-        606107,
-        721,
         140,
         16,
         237,
@@ -4043,7 +4041,9 @@
         0,
         0,
         2,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 570,
       "rejected_votes": 0,
@@ -4053,11 +4053,9 @@
     },
     {
       "polling_station_serial": 156,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School,North wing, East Facing, R.R.Kuppam-606107",
+      "electors": 555,
       "votes": [
-        606107,
-        555,
         152,
         12,
         208,
@@ -4069,7 +4067,9 @@
         0,
         1,
         2,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 470,
       "rejected_votes": 0,
@@ -4079,11 +4079,9 @@
     },
     {
       "polling_station_serial": 157,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, East Side, Kunamangalam- 606107",
+      "electors": 648,
       "votes": [
-        606107,
-        648,
         55,
         10,
         287,
@@ -4095,7 +4093,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        3
       ],
       "valid_votes": 478,
       "rejected_votes": 0,
@@ -4105,11 +4105,9 @@
     },
     {
       "polling_station_serial": 158,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, West Side, Gunamangalam- 606107",
+      "electors": 872,
       "votes": [
-        606107,
-        872,
         242,
         23,
         202,
@@ -4121,7 +4119,9 @@
         0,
         0,
         0,
-        2
+        2,
+        4,
+        0
       ],
       "valid_votes": 784,
       "rejected_votes": 0,
@@ -4131,11 +4131,9 @@
     },
     {
       "polling_station_serial": 159,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Buliding, A.Kumaramangalam-606107",
+      "electors": 963,
       "votes": [
-        606107,
-        963,
         199,
         23,
         246,
@@ -4147,6 +4145,8 @@
         0,
         1,
         1,
+        0,
+        1,
         0
       ],
       "valid_votes": 792,
@@ -4157,11 +4157,9 @@
     },
     {
       "polling_station_serial": 160,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kanaiyar-606107",
+      "electors": 1088,
       "votes": [
-        606107,
-        1088,
         203,
         21,
         376,
@@ -4173,7 +4171,9 @@
         1,
         1,
         0,
-        1
+        1,
+        7,
+        0
       ],
       "valid_votes": 929,
       "rejected_votes": 0,
@@ -4183,11 +4183,9 @@
     },
     {
       "polling_station_serial": 161,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Sirupakkam- 606107",
+      "electors": 1109,
       "votes": [
-        606107,
-        1109,
         304,
         14,
         365,
@@ -4199,7 +4197,9 @@
         3,
         0,
         2,
-        1
+        1,
+        5,
+        0
       ],
       "valid_votes": 1000,
       "rejected_votes": 0,
@@ -4209,16 +4209,16 @@
     },
     {
       "polling_station_serial": 162,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Wing, Vellaiyur-606107",
+      "electors": 506,
       "votes": [
-        606107,
-        506,
         204,
         8,
         103,
         1,
         107,
+        0,
+        0,
         0,
         0,
         0,
@@ -4235,11 +4235,9 @@
     },
     {
       "polling_station_serial": 163,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Wing, Vellaiyur-606107",
+      "electors": 926,
       "votes": [
-        606107,
-        926,
         270,
         18,
         248,
@@ -4251,7 +4249,9 @@
         0,
         1,
         2,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 754,
       "rejected_votes": 0,
@@ -4261,11 +4261,9 @@
     },
     {
       "polling_station_serial": 164,
-      "location": null,
-      "electors": null,
+      "location": "Adidravidar Welfare School, North Facing,West Wing,Vellaiyur-606107",
+      "electors": 1054,
       "votes": [
-        606107,
-        1054,
         314,
         21,
         242,
@@ -4277,7 +4275,9 @@
         1,
         1,
         0,
-        0
+        0,
+        4,
+        2
       ],
       "valid_votes": 862,
       "rejected_votes": 0,
@@ -4287,11 +4287,9 @@
     },
     {
       "polling_station_serial": 165,
-      "location": null,
-      "electors": null,
+      "location": "Adidradidar Welfare School, East Wing,North Facing,Vellaiyur-606107",
+      "electors": 124,
       "votes": [
-        606107,
-        124,
         24,
         2,
         25,
@@ -4303,7 +4301,9 @@
         0,
         1,
         1,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 102,
       "rejected_votes": 0,
@@ -4313,11 +4313,9 @@
     },
     {
       "polling_station_serial": 166,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pu.Konalavadi-606107",
+      "electors": 475,
       "votes": [
-        606107,
-        475,
         234,
         3,
         80,
@@ -4329,7 +4327,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 401,
       "rejected_votes": 0,
@@ -4339,11 +4339,9 @@
     },
     {
       "polling_station_serial": 167,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, south wing,west facing,Pu.Konalavadi-606107",
+      "electors": 669,
       "votes": [
-        606107,
-        669,
         320,
         9,
         138,
@@ -4355,6 +4353,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 582,
@@ -4365,11 +4365,9 @@
     },
     {
       "polling_station_serial": 168,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pu.Konalavadi-606107",
+      "electors": 547,
       "votes": [
-        606107,
-        547,
         103,
         7,
         194,
@@ -4381,6 +4379,8 @@
         0,
         1,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 463,
@@ -4391,11 +4391,9 @@
     },
     {
       "polling_station_serial": 169,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, East wing South Facing, Pandur-606102",
+      "electors": 897,
       "votes": [
-        606102,
-        897,
         285,
         21,
         258,
@@ -4407,6 +4405,8 @@
         1,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 741,
@@ -4417,11 +4417,9 @@
     },
     {
       "polling_station_serial": 170,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, East West Building West Wing, Pandur-606102",
+      "electors": 844,
       "votes": [
-        606102,
-        844,
         277,
         10,
         270,
@@ -4433,7 +4431,9 @@
         0,
         0,
         0,
-        0
+        0,
+        6,
+        1
       ],
       "valid_votes": 741,
       "rejected_votes": 0,
@@ -4443,11 +4443,9 @@
     },
     {
       "polling_station_serial": 171,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Arali-606102",
+      "electors": 661,
       "votes": [
-        606102,
-        661,
         257,
         24,
         196,
@@ -4459,6 +4457,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 611,
@@ -4469,11 +4469,9 @@
     },
     {
       "polling_station_serial": 172,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School, South Facing, Pandur-606102",
+      "electors": 383,
       "votes": [
-        606102,
-        383,
         103,
         6,
         141,
@@ -4485,6 +4483,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 355,
@@ -4495,11 +4495,9 @@
     },
     {
       "polling_station_serial": 173,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Kalavanur-606102",
+      "electors": 890,
       "votes": [
-        606102,
-        890,
         371,
         15,
         337,
@@ -4511,6 +4509,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 828,
@@ -4521,11 +4521,9 @@
     },
     {
       "polling_station_serial": 174,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, U.Nemili-606102",
+      "electors": 984,
       "votes": [
-        606102,
-        984,
         332,
         11,
         285,
@@ -4537,6 +4535,8 @@
         0,
         0,
         0,
+        1,
+        1,
         1
       ],
       "valid_votes": 843,
@@ -4547,11 +4547,9 @@
     },
     {
       "polling_station_serial": 175,
-      "location": null,
-      "electors": null,
+      "location": "Aided Elementary School, U.Sellur-606102",
+      "electors": 970,
       "votes": [
-        606102,
-        970,
         358,
         13,
         333,
@@ -4563,7 +4561,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        2
       ],
       "valid_votes": 869,
       "rejected_votes": 0,
@@ -4573,11 +4573,9 @@
     },
     {
       "polling_station_serial": 176,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Buliing, U.Sellur-606102",
+      "electors": 700,
       "votes": [
-        606102,
-        700,
         199,
         8,
         256,
@@ -4589,7 +4587,9 @@
         0,
         0,
         0,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 637,
       "rejected_votes": 0,
@@ -4599,11 +4599,9 @@
     },
     {
       "polling_station_serial": 177,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kilapalayam-606102",
+      "electors": 954,
       "votes": [
-        606102,
-        954,
         323,
         11,
         437,
@@ -4615,7 +4613,9 @@
         0,
         0,
         2,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 870,
       "rejected_votes": 0,
@@ -4625,11 +4625,9 @@
     },
     {
       "polling_station_serial": 178,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kilapalayam-606102",
+      "electors": 978,
       "votes": [
-        606102,
-        978,
         354,
         30,
         352,
@@ -4641,6 +4639,8 @@
         1,
         0,
         1,
+        0,
+        3,
         0
       ],
       "valid_votes": 886,
@@ -4651,11 +4651,9 @@
     },
     {
       "polling_station_serial": 179,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Kampattu-606107",
+      "electors": 946,
       "votes": [
-        606107,
-        946,
         268,
         31,
         314,
@@ -4667,7 +4665,9 @@
         1,
         0,
         2,
-        1
+        1,
+        3,
+        3
       ],
       "valid_votes": 806,
       "rejected_votes": 0,
@@ -4677,11 +4677,9 @@
     },
     {
       "polling_station_serial": 180,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East wing,South Facing,Kampattu-606102",
+      "electors": 313,
       "votes": [
-        606102,
-        313,
         51,
         2,
         105,
@@ -4693,6 +4691,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 269,
@@ -4703,11 +4703,9 @@
     },
     {
       "polling_station_serial": 181,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pachapalayam-606102",
+      "electors": 1068,
       "votes": [
-        606102,
-        1068,
         332,
         19,
         392,
@@ -4719,7 +4717,9 @@
         1,
         0,
         1,
-        1
+        1,
+        4,
+        0
       ],
       "valid_votes": 960,
       "rejected_votes": 0,
@@ -4729,11 +4729,9 @@
     },
     {
       "polling_station_serial": 182,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pachapalayam-606102",
+      "electors": 1066,
       "votes": [
-        606102,
-        1066,
         329,
         26,
         353,
@@ -4745,7 +4743,9 @@
         1,
         1,
         0,
-        0
+        0,
+        4,
+        1
       ],
       "valid_votes": 968,
       "rejected_votes": 0,
@@ -4755,11 +4755,9 @@
     },
     {
       "polling_station_serial": 183,
-      "location": null,
-      "electors": null,
+      "location": "Government HigherSecondary School, New Add Building Ground Floor Room No1, Kalamarudhur-606102",
+      "electors": 904,
       "votes": [
-        1606102,
-        904,
         178,
         16,
         345,
@@ -4771,7 +4769,9 @@
         0,
         2,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 725,
       "rejected_votes": 0,
@@ -4781,11 +4781,9 @@
     },
     {
       "polling_station_serial": 184,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, New Building Ground Floor Room No2, Kalamarudhur-606102",
+      "electors": 683,
       "votes": [
-        2606102,
-        683,
         159,
         17,
         277,
@@ -4794,6 +4792,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -4807,11 +4807,9 @@
     },
     {
       "polling_station_serial": 185,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, Kalamarudhur- 606102",
+      "electors": 552,
       "votes": [
-        606102,
-        552,
         138,
         6,
         148,
@@ -4823,7 +4821,9 @@
         0,
         0,
         1,
-        2
+        2,
+        1,
+        0
       ],
       "valid_votes": 481,
       "rejected_votes": 0,
@@ -4833,11 +4833,9 @@
     },
     {
       "polling_station_serial": 186,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, west wing,south facing,Kalamaruthur 606102",
+      "electors": 764,
       "votes": [
-        606102,
-        764,
         181,
         16,
         248,
@@ -4849,7 +4847,9 @@
         0,
         0,
         1,
-        1
+        1,
+        5,
+        0
       ],
       "valid_votes": 666,
       "rejected_votes": 0,
@@ -4859,11 +4859,9 @@
     },
     {
       "polling_station_serial": 187,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, Kalamarudhur- 606102",
+      "electors": 934,
       "votes": [
-        606102,
-        934,
         396,
         16,
         264,
@@ -4873,6 +4871,8 @@
         1,
         2,
         0,
+        0,
+        1,
         0,
         1,
         0
@@ -4885,11 +4885,9 @@
     },
     {
       "polling_station_serial": 188,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Wing, Athur- 606102",
+      "electors": 578,
       "votes": [
-        606102,
-        578,
         197,
         16,
         204,
@@ -4901,6 +4899,8 @@
         0,
         1,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 518,
@@ -4911,11 +4911,9 @@
     },
     {
       "polling_station_serial": 189,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Wing, Athur- 606102",
+      "electors": 885,
       "votes": [
-        606102,
-        885,
         300,
         20,
         249,
@@ -4927,7 +4925,9 @@
         0,
         1,
         0,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 775,
       "rejected_votes": 0,
@@ -4937,11 +4937,9 @@
     },
     {
       "polling_station_serial": 190,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission School, Athur-606102",
+      "electors": 787,
       "votes": [
-        606102,
-        787,
         269,
         16,
         275,
@@ -4953,7 +4951,9 @@
         0,
         0,
         0,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 715,
       "rejected_votes": 0,
@@ -4963,11 +4963,9 @@
     },
     {
       "polling_station_serial": 191,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pillayarkuppam Athur- 606102",
+      "electors": 747,
       "votes": [
-        606102,
-        747,
         320,
         13,
         263,
@@ -4979,7 +4977,9 @@
         0,
         0,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 705,
       "rejected_votes": 0,
@@ -4989,11 +4989,9 @@
     },
     {
       "polling_station_serial": 192,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pillayarkuppam Athur- 606102",
+      "electors": 973,
       "votes": [
-        606102,
-        973,
         329,
         15,
         430,
@@ -5005,7 +5003,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 896,
       "rejected_votes": 0,
@@ -5015,11 +5015,9 @@
     },
     {
       "polling_station_serial": 193,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Keezhakuppam Vellore-606102",
+      "electors": 695,
       "votes": [
-        606102,
-        695,
         274,
         10,
         250,
@@ -5031,7 +5029,9 @@
         0,
         1,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 643,
       "rejected_votes": 0,
@@ -5041,11 +5041,9 @@
     },
     {
       "polling_station_serial": 194,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat union Elimentary School, Anganvadi centre,West side south facing,Keezhakuppam Vellore- 606102",
+      "electors": 623,
       "votes": [
-        606102,
-        623,
         248,
         11,
         223,
@@ -5057,6 +5055,8 @@
         0,
         1,
         0,
+        1,
+        2,
         1
       ],
       "valid_votes": 573,
@@ -5067,11 +5067,9 @@
     },
     {
       "polling_station_serial": 195,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, North Wing South Facing, Vaniyankuppam-606102",
+      "electors": 567,
       "votes": [
-        606102,
-        567,
         217,
         8,
         192,
@@ -5083,6 +5081,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 520,
@@ -5093,11 +5093,9 @@
     },
     {
       "polling_station_serial": 196,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Vellore-606102",
+      "electors": 680,
       "votes": [
-        606102,
-        680,
         244,
         5,
         240,
@@ -5109,6 +5107,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 622,
@@ -5119,11 +5119,9 @@
     },
     {
       "polling_station_serial": 197,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Ayan Vellore-606102",
+      "electors": 1184,
       "votes": [
-        606102,
-        1184,
         374,
         35,
         423,
@@ -5135,6 +5133,8 @@
         0,
         1,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 1063,
@@ -5145,11 +5145,9 @@
     },
     {
       "polling_station_serial": 198,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Thirunarankonrai- 606102",
+      "electors": 766,
       "votes": [
-        606102,
-        766,
         314,
         15,
         178,
@@ -5161,7 +5159,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 679,
       "rejected_votes": 0,
@@ -5171,11 +5171,9 @@
     },
     {
       "polling_station_serial": 199,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School, West Side New Building South Wing, Nannaram-606102",
+      "electors": 757,
       "votes": [
-        606102,
-        757,
         294,
         17,
         256,
@@ -5187,7 +5185,9 @@
         1,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 672,
       "rejected_votes": 0,
@@ -5197,11 +5197,9 @@
     },
     {
       "polling_station_serial": 200,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School, West Side New Building North Wing, Nannaram-606102",
+      "electors": 983,
       "votes": [
-        606102,
-        983,
         343,
         21,
         276,
@@ -5213,7 +5211,9 @@
         0,
         0,
         1,
-        1
+        1,
+        2,
+        2
       ],
       "valid_votes": 925,
       "rejected_votes": 0,
@@ -5223,11 +5223,9 @@
     },
     {
       "polling_station_serial": 201,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, M.Kunnathur- 606102",
+      "electors": 1080,
       "votes": [
-        606102,
-        1080,
         411,
         35,
         344,
@@ -5239,7 +5237,9 @@
         0,
         0,
         2,
-        2
+        2,
+        1,
+        0
       ],
       "valid_votes": 963,
       "rejected_votes": 0,
@@ -5249,11 +5249,9 @@
     },
     {
       "polling_station_serial": 202,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, M.Kunnathur- 606102",
+      "electors": 624,
       "votes": [
-        606102,
-        624,
         299,
         16,
         149,
@@ -5265,7 +5263,9 @@
         0,
         0,
         0,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 559,
       "rejected_votes": 0,
@@ -5275,11 +5275,9 @@
     },
     {
       "polling_station_serial": 203,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat union Elimentary School,North Buiding,South Facing, M Kunnathur606102",
+      "electors": 662,
       "votes": [
-        606102,
-        662,
         258,
         10,
         186,
@@ -5291,6 +5289,8 @@
         0,
         0,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 585,
@@ -5301,11 +5301,9 @@
     },
     {
       "polling_station_serial": 204,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, New Building East Facing, M.Kunnathur-606102",
+      "electors": 1139,
       "votes": [
-        606102,
-        1139,
         450,
         38,
         380,
@@ -5317,6 +5315,8 @@
         0,
         1,
         2,
+        0,
+        1,
         0
       ],
       "valid_votes": 1037,
@@ -5327,11 +5327,9 @@
     },
     {
       "polling_station_serial": 205,
-      "location": null,
-      "electors": null,
+      "location": "Anganvadi centre,South facing,M.Kunnathur-606102",
+      "electors": 960,
       "votes": [
-        606102,
-        960,
         218,
         17,
         239,
@@ -5343,7 +5341,9 @@
         0,
         1,
         0,
-        2
+        2,
+        0,
+        3
       ],
       "valid_votes": 829,
       "rejected_votes": 0,
@@ -5353,11 +5353,9 @@
     },
     {
       "polling_station_serial": 206,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, Kiliyur-606102",
+      "electors": 680,
       "votes": [
-        606102,
-        680,
         290,
         7,
         212,
@@ -5369,7 +5367,9 @@
         0,
         1,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 636,
       "rejected_votes": 0,
@@ -5379,11 +5379,9 @@
     },
     {
       "polling_station_serial": 207,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, East Side Building Room No 9, Killiyur-606102",
+      "electors": 928,
       "votes": [
-        9606102,
-        928,
         326,
         14,
         298,
@@ -5395,6 +5393,8 @@
         0,
         0,
         1,
+        2,
+        1,
         2
       ],
       "valid_votes": 850,
@@ -5405,11 +5405,9 @@
     },
     {
       "polling_station_serial": 208,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, West Wing, Kiliyur-606102",
+      "electors": 698,
       "votes": [
-        606102,
-        698,
         294,
         12,
         200,
@@ -5421,6 +5419,8 @@
         0,
         1,
         1,
+        0,
+        2,
         0
       ],
       "valid_votes": 655,
@@ -5431,11 +5431,9 @@
     },
     {
       "polling_station_serial": 209,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, East Wing, Kiliyur-606102",
+      "electors": 811,
       "votes": [
-        606102,
-        811,
         324,
         23,
         220,
@@ -5447,6 +5445,8 @@
         0,
         0,
         3,
+        3,
+        6,
         3
       ],
       "valid_votes": 766,
@@ -5457,11 +5457,9 @@
     },
     {
       "polling_station_serial": 210,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, Kiliyur-606102",
+      "electors": 758,
       "votes": [
-        606102,
-        758,
         225,
         13,
         255,
@@ -5473,7 +5471,9 @@
         0,
         0,
         0,
-        1
+        1,
+        6,
+        0
       ],
       "valid_votes": 693,
       "rejected_votes": 0,
@@ -5483,11 +5483,9 @@
     },
     {
       "polling_station_serial": 211,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, Ragunathapuram- 606102",
+      "electors": 603,
       "votes": [
-        606102,
-        603,
         208,
         13,
         169,
@@ -5499,6 +5497,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 541,
@@ -5509,11 +5509,9 @@
     },
     {
       "polling_station_serial": 212,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Wing, A.Athipakkam-607201",
+      "electors": 962,
       "votes": [
-        607201,
-        962,
         299,
         20,
         294,
@@ -5525,6 +5523,8 @@
         0,
         1,
         1,
+        3,
+        3,
         3
       ],
       "valid_votes": 894,
@@ -5535,11 +5535,9 @@
     },
     {
       "polling_station_serial": 213,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Wing, A.Athipakkam-607201",
+      "electors": 564,
       "votes": [
-        607201,
-        564,
         196,
         9,
         172,
@@ -5551,7 +5549,9 @@
         0,
         0,
         0,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 517,
       "rejected_votes": 0,
@@ -5561,11 +5561,9 @@
     },
     {
       "polling_station_serial": 214,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Side New Building West Position, Nathamur-606102",
+      "electors": 685,
       "votes": [
-        606102,
-        685,
         225,
         7,
         163,
@@ -5575,6 +5573,8 @@
         1,
         1,
         1,
+        0,
+        2,
         0,
         2,
         0
@@ -5587,11 +5587,9 @@
     },
     {
       "polling_station_serial": 215,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Side New Building East Position, Nathamur-606102",
+      "electors": 789,
       "votes": [
-        606102,
-        789,
         264,
         21,
         181,
@@ -5601,6 +5599,8 @@
         0,
         4,
         1,
+        0,
+        3,
         0,
         3,
         0
@@ -5613,11 +5613,9 @@
     },
     {
       "polling_station_serial": 216,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Nathamur-606102",
+      "electors": 781,
       "votes": [
-        606102,
-        781,
         195,
         42,
         155,
@@ -5629,7 +5627,9 @@
         0,
         0,
         1,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 700,
       "rejected_votes": 0,
@@ -5639,11 +5639,9 @@
     },
     {
       "polling_station_serial": 217,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Poovanur-606102",
+      "electors": 1048,
       "votes": [
-        606102,
-        1048,
         407,
         10,
         299,
@@ -5655,7 +5653,9 @@
         0,
         1,
         1,
-        0
+        0,
+        2,
+        2
       ],
       "valid_votes": 944,
       "rejected_votes": 0,
@@ -5665,11 +5665,9 @@
     },
     {
       "polling_station_serial": 218,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Vadamapakkam- 606102",
+      "electors": 1103,
       "votes": [
-        606102,
-        1103,
         385,
         13,
         362,
@@ -5681,7 +5679,9 @@
         2,
         0,
         2,
-        0
+        0,
+        3,
+        2
       ],
       "valid_votes": 1006,
       "rejected_votes": 0,
@@ -5691,11 +5691,9 @@
     },
     {
       "polling_station_serial": 219,
-      "location": null,
-      "electors": null,
+      "location": "Noon-Meal Centre, Seekkampattu-606102",
+      "electors": 1030,
       "votes": [
-        606102,
-        1030,
         349,
         8,
         344,
@@ -5707,6 +5705,8 @@
         0,
         2,
         1,
+        1,
+        2,
         1
       ],
       "valid_votes": 933,
@@ -5717,11 +5717,9 @@
     },
     {
       "polling_station_serial": 220,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Thamal-606102",
+      "electors": 731,
       "votes": [
-        606102,
-        731,
         271,
         17,
         243,
@@ -5733,6 +5731,8 @@
         0,
         1,
         1,
+        0,
+        1,
         0
       ],
       "valid_votes": 668,
@@ -5743,11 +5743,9 @@
     },
     {
       "polling_station_serial": 221,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Thamal-606102",
+      "electors": 930,
       "votes": [
-        606102,
-        930,
         255,
         23,
         282,
@@ -5759,7 +5757,9 @@
         0,
         0,
         1,
-        1
+        1,
+        4,
+        0
       ],
       "valid_votes": 834,
       "rejected_votes": 0,
@@ -5769,11 +5769,9 @@
     },
     {
       "polling_station_serial": 222,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, East Wing, Kondasamuthiram-607209",
+      "electors": 779,
       "votes": [
-        607209,
-        779,
         291,
         12,
         217,
@@ -5785,7 +5783,9 @@
         1,
         0,
         1,
-        0
+        0,
+        4,
+        3
       ],
       "valid_votes": 673,
       "rejected_votes": 0,
@@ -5795,11 +5795,9 @@
     },
     {
       "polling_station_serial": 223,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, West Wing, Kondasamuthiram-607209",
+      "electors": 585,
       "votes": [
-        607209,
-        585,
         242,
         7,
         154,
@@ -5811,7 +5809,9 @@
         0,
         0,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 498,
       "rejected_votes": 0,
@@ -5821,11 +5821,9 @@
     },
     {
       "polling_station_serial": 224,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building East Side, T.Kolathur-607209",
+      "electors": 852,
       "votes": [
-        607209,
-        852,
         318,
         23,
         268,
@@ -5837,7 +5835,9 @@
         0,
         0,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 794,
       "rejected_votes": 0,
@@ -5847,11 +5847,9 @@
     },
     {
       "polling_station_serial": 225,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building West Side, T.Kolathur-607209",
+      "electors": 671,
       "votes": [
-        607209,
-        671,
         254,
         21,
         241,
@@ -5863,6 +5861,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0
       ],
       "valid_votes": 618,
@@ -5873,11 +5873,9 @@
     },
     {
       "polling_station_serial": 226,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Ottananthal-607209",
+      "electors": 939,
       "votes": [
-        607209,
-        939,
         389,
         29,
         236,
@@ -5889,6 +5887,8 @@
         2,
         0,
         3,
+        0,
+        1,
         0
       ],
       "valid_votes": 851,
@@ -5899,11 +5899,9 @@
     },
     {
       "polling_station_serial": 227,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Wing, Amoor- 607209",
+      "electors": 758,
       "votes": [
-        607209,
-        758,
         312,
         11,
         250,
@@ -5915,7 +5913,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 681,
       "rejected_votes": 0,
@@ -5925,11 +5925,9 @@
     },
     {
       "polling_station_serial": 228,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Wing, Amoor- 607209",
+      "electors": 705,
       "votes": [
-        607209,
-        705,
         249,
         10,
         283,
@@ -5941,7 +5939,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 671,
       "rejected_votes": 0,
@@ -5951,11 +5951,9 @@
     },
     {
       "polling_station_serial": 229,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School. East Building East Facing, Amur-607209",
+      "electors": 941,
       "votes": [
-        607209,
-        941,
         342,
         10,
         299,
@@ -5967,7 +5965,9 @@
         0,
         3,
         1,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 826,
       "rejected_votes": 0,
@@ -5977,11 +5977,9 @@
     },
     {
       "polling_station_serial": 230,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Amoor-607209",
+      "electors": 907,
       "votes": [
-        607209,
-        907,
         347,
         23,
         284,
@@ -5993,7 +5991,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 829,
       "rejected_votes": 0,
@@ -6003,11 +6003,9 @@
     },
     {
       "polling_station_serial": 231,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Building West Face, Thulangampattu-607209",
+      "electors": 788,
       "votes": [
-        607209,
-        788,
         232,
         30,
         259,
@@ -6019,7 +6017,9 @@
         0,
         2,
         1,
-        0
+        0,
+        5,
+        1
       ],
       "valid_votes": 747,
       "rejected_votes": 0,
@@ -6029,11 +6029,9 @@
     },
     {
       "polling_station_serial": 232,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, West Building East Facing, Thulangampatu-607209",
+      "electors": 650,
       "votes": [
-        607209,
-        650,
         215,
         19,
         255,
@@ -6045,7 +6043,9 @@
         0,
         0,
         1,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 606,
       "rejected_votes": 0,
@@ -6055,11 +6055,9 @@
     },
     {
       "polling_station_serial": 233,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, Main Building South Wing West Facing, Periyasevalai-607209",
+      "electors": 695,
       "votes": [
-        607209,
-        695,
         275,
         20,
         274,
@@ -6071,6 +6069,8 @@
         0,
         0,
         0,
+        1,
+        1,
         1
       ],
       "valid_votes": 667,
@@ -6081,11 +6081,9 @@
     },
     {
       "polling_station_serial": 234,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, Main Building East Side North Wing West Facing, Periyasevalai-607209",
+      "electors": 933,
       "votes": [
-        607209,
-        933,
         426,
         19,
         313,
@@ -6097,7 +6095,9 @@
         0,
         0,
         1,
-        0
+        0,
+        6,
+        2
       ],
       "valid_votes": 874,
       "rejected_votes": 0,
@@ -6107,11 +6107,9 @@
     },
     {
       "polling_station_serial": 235,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, SSA Building East Wing South Facing, Periyasevalai-607209",
+      "electors": 854,
       "votes": [
-        607209,
-        854,
         362,
         22,
         288,
@@ -6123,7 +6121,9 @@
         1,
         1,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 799,
       "rejected_votes": 0,
@@ -6133,11 +6133,9 @@
     },
     {
       "polling_station_serial": 236,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, Additional Building East Facing, Periyasevalai-607209",
+      "electors": 1023,
       "votes": [
-        607209,
-        1023,
         213,
         36,
         368,
@@ -6149,7 +6147,9 @@
         0,
         2,
         3,
-        0
+        0,
+        6,
+        3
       ],
       "valid_votes": 941,
       "rejected_votes": 0,
@@ -6159,11 +6159,9 @@
     },
     {
       "polling_station_serial": 237,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, SSA Building North Side Building West Wing South Facing, Periyasevalai-607209",
+      "electors": 669,
       "votes": [
-        607209,
-        669,
         280,
         7,
         182,
@@ -6175,7 +6173,9 @@
         0,
         2,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 613,
       "rejected_votes": 0,
@@ -6185,11 +6185,9 @@
     },
     {
       "polling_station_serial": 238,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Old Building, Saravanapakkam-607209",
+      "electors": 878,
       "votes": [
-        607209,
-        878,
         382,
         12,
         244,
@@ -6201,6 +6199,8 @@
         0,
         6,
         1,
+        1,
+        1,
         1
       ],
       "valid_votes": 815,
@@ -6211,11 +6211,9 @@
     },
     {
       "polling_station_serial": 239,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Old Building,",
+      "electors": 755,
       "votes": [
-        0,
-        755,
         311,
         6,
         224,
@@ -6227,7 +6225,9 @@
         0,
         1,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 704,
       "rejected_votes": 0,
@@ -6237,11 +6237,9 @@
     },
     {
       "polling_station_serial": 240,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Side Addl Building, Saravanapakkam-607209",
+      "electors": 739,
       "votes": [
-        607209,
-        739,
         349,
         16,
         179,
@@ -6253,7 +6251,9 @@
         0,
         1,
         1,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 690,
       "rejected_votes": 0,
@@ -6263,11 +6263,9 @@
     },
     {
       "polling_station_serial": 241,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Side Addl Building, Saravanapakkam-607209",
+      "electors": 804,
       "votes": [
-        607209,
-        804,
         249,
         8,
         289,
@@ -6279,7 +6277,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 752,
       "rejected_votes": 0,
@@ -6289,11 +6289,9 @@
     },
     {
       "polling_station_serial": 242,
-      "location": null,
-      "electors": null,
+      "location": "Roman Catholic School, Mathampattu-607204",
+      "electors": 704,
       "votes": [
-        607204,
-        704,
         182,
         12,
         229,
@@ -6305,6 +6303,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 656,
@@ -6315,16 +6315,16 @@
     },
     {
       "polling_station_serial": 243,
-      "location": null,
-      "electors": null,
+      "location": "Roman Catholic School,South Facing Buiding, Mathampattu-607204",
+      "electors": 568,
       "votes": [
-        607204,
-        568,
         111,
         15,
         196,
         0,
         159,
+        0,
+        0,
         0,
         0,
         0,
@@ -6341,11 +6341,9 @@
     },
     {
       "polling_station_serial": 244,
-      "location": null,
-      "electors": null,
+      "location": "Noon Meal Centre, Chinna Anaivari North Wing, Anaivari- 607204",
+      "electors": 511,
       "votes": [
-        607204,
-        511,
         181,
         7,
         178,
@@ -6357,6 +6355,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 483,
@@ -6367,11 +6367,9 @@
     },
     {
       "polling_station_serial": 245,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Side Building North Facing West Wing, Anaivari-607204",
+      "electors": 1032,
       "votes": [
-        607204,
-        1032,
         279,
         20,
         296,
@@ -6383,6 +6381,8 @@
         1,
         1,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 913,
@@ -6393,11 +6393,9 @@
     },
     {
       "polling_station_serial": 246,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Parugampattu- 607204",
+      "electors": 732,
       "votes": [
-        607204,
-        732,
         119,
         9,
         254,
@@ -6409,6 +6407,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 641,
@@ -6419,17 +6419,17 @@
     },
     {
       "polling_station_serial": 247,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Samathuvapuram, Arumpattu-607107",
+      "electors": 560,
       "votes": [
-        607107,
-        560,
         227,
         15,
         217,
         1,
         68,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -6445,11 +6445,9 @@
     },
     {
       "polling_station_serial": 248,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Facing Building,Samathuvapuram, Arumpattu-607107",
+      "electors": 709,
       "votes": [
-        607107,
-        709,
         267,
         10,
         239,
@@ -6461,7 +6459,9 @@
         0,
         0,
         1,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 661,
       "rejected_votes": 0,
@@ -6471,11 +6471,9 @@
     },
     {
       "polling_station_serial": 249,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Keerimedu-607107",
+      "electors": 1153,
       "votes": [
-        607107,
-        1153,
         445,
         20,
         379,
@@ -6487,7 +6485,9 @@
         1,
         0,
         0,
-        0
+        0,
+        4,
+        3
       ],
       "valid_votes": 1086,
       "rejected_votes": 0,
@@ -6497,11 +6497,9 @@
     },
     {
       "polling_station_serial": 250,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Sithanangur-607107",
+      "electors": 592,
       "votes": [
-        607107,
-        592,
         220,
         8,
         162,
@@ -6513,6 +6511,8 @@
         0,
         0,
         1,
+        0,
+        4,
         0
       ],
       "valid_votes": 546,
@@ -6523,11 +6523,9 @@
     },
     {
       "polling_station_serial": 251,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Sinthanangur-607107",
+      "electors": 851,
       "votes": [
-        607107,
-        851,
         259,
         50,
         277,
@@ -6539,7 +6537,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 794,
       "rejected_votes": 0,
@@ -6549,11 +6549,9 @@
     },
     {
       "polling_station_serial": 252,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Facing, Mamanthur -607107",
+      "electors": 889,
       "votes": [
-        607107,
-        889,
         308,
         16,
         319,
@@ -6565,7 +6563,9 @@
         1,
         1,
         2,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 847,
       "rejected_votes": 0,
@@ -6575,11 +6575,9 @@
     },
     {
       "polling_station_serial": 253,
-      "location": null,
-      "electors": null,
+      "location": "Arutkodi Aided Middle School, Alanguppam-607107",
+      "electors": 931,
       "votes": [
-        607107,
-        931,
         334,
         17,
         280,
@@ -6591,7 +6589,9 @@
         0,
         0,
         0,
-        2
+        2,
+        0,
+        0
       ],
       "valid_votes": 842,
       "rejected_votes": 0,
@@ -6601,11 +6601,9 @@
     },
     {
       "polling_station_serial": 254,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Thirumundeecharam-607203",
+      "electors": 941,
       "votes": [
-        607203,
-        941,
         330,
         11,
         392,
@@ -6617,6 +6615,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 885,
@@ -6627,11 +6627,9 @@
     },
     {
       "polling_station_serial": 255,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Building, Thirumundeecharam-607203",
+      "electors": 747,
       "votes": [
-        607203,
-        747,
         343,
         9,
         213,
@@ -6643,7 +6641,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 672,
       "rejected_votes": 0,
@@ -6653,11 +6653,9 @@
     },
     {
       "polling_station_serial": 256,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Building, Thirumundeecharam-607203",
+      "electors": 755,
       "votes": [
-        607203,
-        755,
         347,
         7,
         259,
@@ -6669,7 +6667,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        3
       ],
       "valid_votes": 704,
       "rejected_votes": 0,
@@ -6679,11 +6679,9 @@
     },
     {
       "polling_station_serial": 257,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Kannarampattu- 607203",
+      "electors": 736,
       "votes": [
-        607203,
-        736,
         355,
         12,
         198,
@@ -6695,7 +6693,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        2
       ],
       "valid_votes": 678,
       "rejected_votes": 0,
@@ -6705,11 +6705,9 @@
     },
     {
       "polling_station_serial": 258,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Kannarampattu- 607203",
+      "electors": 896,
       "votes": [
-        607203,
-        896,
         269,
         12,
         308,
@@ -6721,6 +6719,8 @@
         0,
         0,
         2,
+        0,
+        3,
         0
       ],
       "valid_votes": 846,
@@ -6731,11 +6731,9 @@
     },
     {
       "polling_station_serial": 259,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, West Building North Facing, Thenmangalam-607203",
+      "electors": 980,
       "votes": [
-        607203,
-        980,
         457,
         11,
         317,
@@ -6747,6 +6745,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 930,
@@ -6757,11 +6757,9 @@
     },
     {
       "polling_station_serial": 260,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, East Building South Room, Thenmangalam-607203",
+      "electors": 688,
       "votes": [
-        607203,
-        688,
         334,
         8,
         224,
@@ -6773,7 +6771,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 656,
       "rejected_votes": 0,
@@ -6783,11 +6783,9 @@
     },
     {
       "polling_station_serial": 261,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Karadipakkam- 607107",
+      "electors": 935,
       "votes": [
-        607107,
-        935,
         426,
         20,
         284,
@@ -6799,6 +6797,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 891,
@@ -6809,11 +6809,9 @@
     },
     {
       "polling_station_serial": 262,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Perangiyur-607107",
+      "electors": 976,
       "votes": [
-        607107,
-        976,
         321,
         7,
         392,
@@ -6825,7 +6823,9 @@
         1,
         0,
         1,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 908,
       "rejected_votes": 0,
@@ -6835,11 +6835,9 @@
     },
     {
       "polling_station_serial": 263,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Building West Wing South Facing, Perangiyur-607107",
+      "electors": 928,
       "votes": [
-        607107,
-        928,
         405,
         24,
         283,
@@ -6851,6 +6849,8 @@
         0,
         0,
         1,
+        1,
+        2,
         1
       ],
       "valid_votes": 843,
@@ -6861,11 +6861,9 @@
     },
     {
       "polling_station_serial": 264,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Perangiyur-607107",
+      "electors": 905,
       "votes": [
-        607107,
-        905,
         401,
         10,
         282,
@@ -6877,6 +6875,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 800,
@@ -6887,11 +6887,9 @@
     },
     {
       "polling_station_serial": 265,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Iruvelpattu- 607107",
+      "electors": 981,
       "votes": [
-        607107,
-        981,
         428,
         23,
         307,
@@ -6903,6 +6901,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 896,
@@ -6913,11 +6913,9 @@
     },
     {
       "polling_station_serial": 266,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South East Building, East Wing, Iruvelpattu-607107",
+      "electors": 798,
       "votes": [
-        607107,
-        798,
         203,
         10,
         341,
@@ -6929,6 +6927,8 @@
         0,
         0,
         1,
+        1,
+        2,
         1
       ],
       "valid_votes": 752,
@@ -6939,11 +6939,9 @@
     },
     {
       "polling_station_serial": 267,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Facing South South Wing, Karapattu-607107",
+      "electors": 576,
       "votes": [
-        607107,
-        576,
         264,
         9,
         185,
@@ -6955,7 +6953,9 @@
         1,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 547,
       "rejected_votes": 0,
@@ -6965,11 +6965,9 @@
     },
     {
       "polling_station_serial": 268,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Facing South North Wing, Karapattu-607107",
+      "electors": 949,
       "votes": [
-        607107,
-        949,
         256,
         16,
         378,
@@ -6981,7 +6979,9 @@
         0,
         0,
         1,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 883,
       "rejected_votes": 0,
@@ -6991,11 +6991,9 @@
     },
     {
       "polling_station_serial": 269,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building, Melthaniyalampattu-607101",
+      "electors": 521,
       "votes": [
-        607101,
-        521,
         248,
         6,
         152,
@@ -7007,6 +7005,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 480,
@@ -7017,16 +7017,16 @@
     },
     {
       "polling_station_serial": 270,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School,East Facing, Melthaniyalampattu-607101",
+      "electors": 779,
       "votes": [
-        607101,
-        779,
         286,
         9,
         322,
         4,
         135,
+        0,
+        0,
         0,
         0,
         0,
@@ -7043,11 +7043,9 @@
     },
     {
       "polling_station_serial": 271,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School,East Facing, North Wing, Semangalam-607101",
+      "electors": 548,
       "votes": [
-        607101,
-        548,
         202,
         6,
         154,
@@ -7059,6 +7057,8 @@
         0,
         1,
         0,
+        1,
+        2,
         1
       ],
       "valid_votes": 525,
@@ -7069,11 +7069,9 @@
     },
     {
       "polling_station_serial": 272,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Facing North West Wing, Semangalam-607101",
+      "electors": 824,
       "votes": [
-        607101,
-        824,
         322,
         14,
         222,
@@ -7085,7 +7083,9 @@
         0,
         1,
         0,
-        0
+        0,
+        2,
+        2
       ],
       "valid_votes": 736,
       "rejected_votes": 0,
@@ -7095,11 +7095,9 @@
     },
     {
       "polling_station_serial": 273,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, SSA Building East Facing South Wing, Anathur - 607101",
+      "electors": 772,
       "votes": [
-        607101,
-        772,
         370,
         15,
         201,
@@ -7111,6 +7109,8 @@
         0,
         0,
         1,
+        1,
+        3,
         1
       ],
       "valid_votes": 734,
@@ -7121,11 +7121,9 @@
     },
     {
       "polling_station_serial": 274,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, SSA Building East Facing North Wing, Anathur - 607101",
+      "electors": 591,
       "votes": [
-        607101,
-        591,
         245,
         9,
         178,
@@ -7135,6 +7133,8 @@
         0,
         2,
         0,
+        0,
+        1,
         0,
         1,
         0
@@ -7147,11 +7147,9 @@
     },
     {
       "polling_station_serial": 275,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Old Building Room No4 West Wing, Anathur-607101",
+      "electors": 639,
       "votes": [
-        4607101,
-        639,
         327,
         7,
         116,
@@ -7163,7 +7161,9 @@
         0,
         0,
         1,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 549,
       "rejected_votes": 0,
@@ -7173,11 +7173,9 @@
     },
     {
       "polling_station_serial": 276,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Old Building Room No7 East Wing, Anathur-607101",
+      "electors": 748,
       "votes": [
-        7607101,
-        748,
         400,
         9,
         190,
@@ -7189,6 +7187,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 693,
@@ -7199,11 +7199,9 @@
     },
     {
       "polling_station_serial": 277,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Anathur-607101",
+      "electors": 688,
       "votes": [
-        607101,
-        688,
         140,
         15,
         313,
@@ -7211,6 +7209,8 @@
         161,
         1,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -7225,11 +7225,9 @@
     },
     {
       "polling_station_serial": 278,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, North Facing Buiding,Anathur-607101",
+      "electors": 804,
       "votes": [
-        607101,
-        804,
         303,
         7,
         318,
@@ -7241,7 +7239,9 @@
         0,
         1,
         0,
-        1
+        1,
+        2,
+        2
       ],
       "valid_votes": 753,
       "rejected_votes": 0,
@@ -7251,11 +7251,9 @@
     },
     {
       "polling_station_serial": 279,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, T.Kumaramangalam-607101",
+      "electors": 1094,
       "votes": [
-        607101,
-        1094,
         372,
         9,
         328,
@@ -7267,7 +7265,9 @@
         1,
         2,
         0,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 1008,
       "rejected_votes": 0,
@@ -7277,11 +7277,9 @@
     },
     {
       "polling_station_serial": 280,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Poiyarasur-607107",
+      "electors": 1056,
       "votes": [
-        607107,
-        1056,
         281,
         18,
         355,
@@ -7293,7 +7291,9 @@
         0,
         0,
         0,
-        1
+        1,
+        4,
+        0
       ],
       "valid_votes": 915,
       "rejected_votes": 0,
@@ -7303,11 +7303,9 @@
     },
     {
       "polling_station_serial": 281,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Arasur-607107",
+      "electors": 898,
       "votes": [
-        607107,
-        898,
         314,
         18,
         208,
@@ -7316,6 +7314,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -7329,16 +7329,16 @@
     },
     {
       "polling_station_serial": 282,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Arasur-607107",
+      "electors": 456,
       "votes": [
-        607107,
-        456,
         251,
         2,
         113,
         0,
         55,
+        0,
+        0,
         0,
         0,
         0,
@@ -7355,11 +7355,9 @@
     },
     {
       "polling_station_serial": 283,
-      "location": null,
-      "electors": null,
+      "location": "Government High School, Arasur-607107",
+      "electors": 1184,
       "votes": [
-        607107,
-        1184,
         386,
         4,
         496,
@@ -7371,7 +7369,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 1125,
       "rejected_votes": 0,
@@ -7381,11 +7381,9 @@
     },
     {
       "polling_station_serial": 284,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building North Wing, Kanthalavadi-607107",
+      "electors": 943,
       "votes": [
-        607107,
-        943,
         351,
         17,
         371,
@@ -7397,7 +7395,9 @@
         0,
         1,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 884,
       "rejected_votes": 0,
@@ -7407,11 +7407,9 @@
     },
     {
       "polling_station_serial": 285,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School, South Facing, Kanthalavadi Colony - 607107",
+      "electors": 1052,
       "votes": [
-        607107,
-        1052,
         514,
         9,
         350,
@@ -7423,6 +7421,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 980,
@@ -7433,11 +7433,9 @@
     },
     {
       "polling_station_serial": 286,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Karuvepilaipalayam- 607204",
+      "electors": 1095,
       "votes": [
-        607204,
-        1095,
         381,
         19,
         391,
@@ -7449,7 +7447,9 @@
         0,
         1,
         1,
-        2
+        2,
+        2,
+        3
       ],
       "valid_votes": 1012,
       "rejected_votes": 0,
@@ -7459,11 +7459,9 @@
     },
     {
       "polling_station_serial": 287,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Madapattu-607204",
+      "electors": 614,
       "votes": [
-        607204,
-        614,
         254,
         2,
         220,
@@ -7475,7 +7473,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 575,
       "rejected_votes": 0,
@@ -7485,11 +7485,9 @@
     },
     {
       "polling_station_serial": 288,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat union elementary school,East Wing,South Facing,Madapattu - 606104",
+      "electors": 630,
       "votes": [
-        606104,
-        630,
         210,
         6,
         235,
@@ -7501,7 +7499,9 @@
         0,
         0,
         1,
-        2
+        2,
+        0,
+        1
       ],
       "valid_votes": 602,
       "rejected_votes": 0,
@@ -7511,11 +7511,9 @@
     },
     {
       "polling_station_serial": 289,
-      "location": null,
-      "electors": null,
+      "location": "Roman Catholic Primary School, Siruthanur-607204",
+      "electors": 737,
       "votes": [
-        607204,
-        737,
         131,
         10,
         300,
@@ -7527,6 +7525,8 @@
         0,
         1,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 652,
@@ -7537,11 +7537,9 @@
     },
     {
       "polling_station_serial": 290,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Karuvepilaipalayam- 607204",
+      "electors": 1137,
       "votes": [
-        607204,
-        1137,
         398,
         11,
         447,
@@ -7553,7 +7551,9 @@
         0,
         0,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 1042,
       "rejected_votes": 0,
@@ -7563,11 +7563,9 @@
     },
     {
       "polling_station_serial": 291,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Mettathur-607204",
+      "electors": 1110,
       "votes": [
-        607204,
-        1110,
         283,
         26,
         491,
@@ -7577,6 +7575,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0,
         1,
         0
@@ -7589,11 +7589,9 @@
     },
     {
       "polling_station_serial": 292,
-      "location": null,
-      "electors": null,
+      "location": "E Service Centre Building South Wing, Amsa Kovil Street, Irunthai-607204",
+      "electors": 707,
       "votes": [
-        607204,
-        707,
         268,
         14,
         190,
@@ -7602,6 +7600,8 @@
         0,
         0,
         3,
+        0,
+        0,
         0,
         0,
         0,
@@ -7615,11 +7615,9 @@
     },
     {
       "polling_station_serial": 293,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Facing, Irunthai-607204",
+      "electors": 650,
       "votes": [
-        607204,
-        650,
         141,
         21,
         213,
@@ -7631,7 +7629,9 @@
         0,
         1,
         1,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 551,
       "rejected_votes": 0,
@@ -7641,11 +7641,9 @@
     },
     {
       "polling_station_serial": 294,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Facing North East Wing, Irunthai-607204",
+      "electors": 808,
       "votes": [
-        607204,
-        808,
         123,
         33,
         263,
@@ -7657,7 +7655,9 @@
         1,
         1,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 697,
       "rejected_votes": 0,
@@ -7667,11 +7667,9 @@
     },
     {
       "polling_station_serial": 295,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Korattur-606102",
+      "electors": 880,
       "votes": [
-        606102,
-        880,
         307,
         14,
         329,
@@ -7683,6 +7681,8 @@
         0,
         1,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 817,
@@ -7693,11 +7693,9 @@
     },
     {
       "polling_station_serial": 296,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Korattur-606102",
+      "electors": 799,
       "votes": [
-        606102,
-        799,
         187,
         11,
         351,
@@ -7709,7 +7707,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 743,
       "rejected_votes": 0,
@@ -7719,11 +7719,9 @@
     },
     {
       "polling_station_serial": 297,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Wing,East Facing,korattur -606102",
+      "electors": 437,
       "votes": [
-        606102,
-        437,
         157,
         11,
         145,
@@ -7735,7 +7733,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 410,
       "rejected_votes": 0,
@@ -7745,11 +7745,9 @@
     },
     {
       "polling_station_serial": 298,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Building, Koovagam-606102",
+      "electors": 737,
       "votes": [
-        606102,
-        737,
         293,
         23,
         209,
@@ -7761,7 +7759,9 @@
         1,
         0,
         0,
-        1
+        1,
+        5,
+        0
       ],
       "valid_votes": 649,
       "rejected_votes": 0,
@@ -7771,11 +7771,9 @@
     },
     {
       "polling_station_serial": 299,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Souh Building North Facing, Koovagam-606102",
+      "electors": 642,
       "votes": [
-        606102,
-        642,
         175,
         10,
         225,
@@ -7787,7 +7785,9 @@
         0,
         0,
         1,
-        1
+        1,
+        2,
+        2
       ],
       "valid_votes": 550,
       "rejected_votes": 0,
@@ -7797,11 +7797,9 @@
     },
     {
       "polling_station_serial": 300,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Koovagam-606102",
+      "electors": 677,
       "votes": [
-        606102,
-        677,
         310,
         13,
         206,
@@ -7813,7 +7811,9 @@
         0,
         0,
         1,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 637,
       "rejected_votes": 0,
@@ -7823,16 +7823,16 @@
     },
     {
       "polling_station_serial": 301,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, East Wing,North Facing,koovagam-606102",
+      "electors": 542,
       "votes": [
-        606102,
-        542,
         196,
         6,
         212,
         0,
         86,
+        0,
+        0,
         0,
         0,
         0,
@@ -7849,11 +7849,9 @@
     },
     {
       "polling_station_serial": 302,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementry School, Perumpakkam- 607204",
+      "electors": 1171,
       "votes": [
-        607204,
-        1171,
         489,
         20,
         412,
@@ -7865,6 +7863,8 @@
         0,
         0,
         0,
+        1,
+        2,
         1
       ],
       "valid_votes": 1073,
@@ -7875,11 +7875,9 @@
     },
     {
       "polling_station_serial": 303,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementry School, Old Building East Wing Facing North, Perumpakkam-607204",
+      "electors": 863,
       "votes": [
-        607204,
-        863,
         261,
         25,
         307,
@@ -7891,7 +7889,9 @@
         1,
         0,
         0,
-        3
+        3,
+        0,
+        1
       ],
       "valid_votes": 780,
       "rejected_votes": 0,
@@ -7901,11 +7901,9 @@
     },
     {
       "polling_station_serial": 304,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementry School, New Building East Wing Facing North, Perumpakkam-607204",
+      "electors": 778,
       "votes": [
-        607204,
-        778,
         263,
         16,
         288,
@@ -7917,7 +7915,9 @@
         0,
         0,
         0,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 725,
       "rejected_votes": 0,
@@ -7927,11 +7927,9 @@
     },
     {
       "polling_station_serial": 305,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Perumpattu-607204",
+      "electors": 1155,
       "votes": [
-        607204,
-        1155,
         517,
         17,
         350,
@@ -7940,6 +7938,8 @@
         0,
         1,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -7953,11 +7953,9 @@
     },
     {
       "polling_station_serial": 306,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Maranodai-607204",
+      "electors": 833,
       "votes": [
-        607204,
-        833,
         153,
         18,
         279,
@@ -7969,7 +7967,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 696,
       "rejected_votes": 0,
@@ -7979,11 +7979,9 @@
     },
     {
       "polling_station_serial": 307,
-      "location": null,
-      "electors": null,
+      "location": "R.C.Primary School, Middle Room No.2, Maranodai- 607204",
+      "electors": 882,
       "votes": [
-        2607204,
-        882,
         127,
         20,
         319,
@@ -7995,7 +7993,9 @@
         0,
         1,
         1,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 760,
       "rejected_votes": 0,
@@ -8005,11 +8005,9 @@
     },
     {
       "polling_station_serial": 308,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union PrimarySchool, Pa.kilanur-607204",
+      "electors": 812,
       "votes": [
-        607204,
-        812,
         274,
         27,
         257,
@@ -8021,6 +8019,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 717,
@@ -8031,11 +8031,9 @@
     },
     {
       "polling_station_serial": 309,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, T.Orathur-607204",
+      "electors": 810,
       "votes": [
-        607204,
-        810,
         196,
         27,
         285,
@@ -8047,7 +8045,9 @@
         0,
         0,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 755,
       "rejected_votes": 0,
@@ -8057,11 +8057,9 @@
     },
     {
       "polling_station_serial": 310,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School,North Facing ,South Building, T.Orathur-606102",
+      "electors": 410,
       "votes": [
-        606102,
-        410,
         120,
         8,
         132,
@@ -8073,7 +8071,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        2
       ],
       "valid_votes": 376,
       "rejected_votes": 0,
@@ -8083,11 +8083,9 @@
     },
     {
       "polling_station_serial": 311,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, Additional Building, Bhadur-606115",
+      "electors": 877,
       "votes": [
-        606115,
-        877,
         343,
         10,
         304,
@@ -8099,6 +8097,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 761,
@@ -8109,11 +8109,9 @@
     },
     {
       "polling_station_serial": 312,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Padur-606115",
+      "electors": 963,
       "votes": [
-        606115,
-        963,
         340,
         14,
         365,
@@ -8125,7 +8123,9 @@
         0,
         0,
         0,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 854,
       "rejected_votes": 0,
@@ -8135,11 +8135,9 @@
     },
     {
       "polling_station_serial": 313,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Padur-606115",
+      "electors": 769,
       "votes": [
-        606115,
-        769,
         326,
         15,
         204,
@@ -8151,7 +8149,9 @@
         1,
         0,
         0,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 677,
       "rejected_votes": 0,
@@ -8161,11 +8161,9 @@
     },
     {
       "polling_station_serial": 314,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, South Building North Facing, Padur-606115",
+      "electors": 466,
       "votes": [
-        606115,
-        466,
         197,
         9,
         117,
@@ -8177,6 +8175,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 410,
@@ -8187,11 +8187,9 @@
     },
     {
       "polling_station_serial": 315,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, North Facing South Building, Padur-606115",
+      "electors": 875,
       "votes": [
-        606115,
-        875,
         163,
         22,
         386,
@@ -8203,7 +8201,9 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 781,
       "rejected_votes": 0,
@@ -8213,11 +8213,9 @@
     },
     {
       "polling_station_serial": 316,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Senthamangalam- 607204",
+      "electors": 912,
       "votes": [
-        607204,
-        912,
         286,
         15,
         371,
@@ -8229,7 +8227,9 @@
         0,
         4,
         1,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 820,
       "rejected_votes": 0,
@@ -8239,11 +8239,9 @@
     },
     {
       "polling_station_serial": 317,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Senthamangalam- 607204",
+      "electors": 743,
       "votes": [
-        607204,
-        743,
         197,
         31,
         306,
@@ -8255,7 +8253,9 @@
         0,
         0,
         2,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 675,
       "rejected_votes": 0,
@@ -8265,11 +8265,9 @@
     },
     {
       "polling_station_serial": 318,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementry School, West Wing,East Facing,Angavandi Centre Senthamangalam-607204",
+      "electors": 516,
       "votes": [
-        607204,
-        516,
         134,
         27,
         180,
@@ -8281,6 +8279,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 467,
@@ -8291,11 +8291,9 @@
     },
     {
       "polling_station_serial": 319,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, North Wing, Mailangkuppam-607204",
+      "electors": 891,
       "votes": [
-        607204,
-        891,
         346,
         17,
         300,
@@ -8307,6 +8305,8 @@
         0,
         0,
         0,
+        0,
+        4,
         0
       ],
       "valid_votes": 796,
@@ -8317,11 +8317,9 @@
     },
     {
       "polling_station_serial": 320,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, South Wing, Mailangkuppam-607204",
+      "electors": 792,
       "votes": [
-        607204,
-        792,
         284,
         13,
         336,
@@ -8333,6 +8331,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 754,
@@ -8343,11 +8343,9 @@
     },
     {
       "polling_station_serial": 321,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Additional Building, V Periyakuppam-607204",
+      "electors": 781,
       "votes": [
-        607204,
-        781,
         339,
         10,
         286,
@@ -8359,7 +8357,9 @@
         0,
         0,
         0,
-        1
+        1,
+        1,
+        0
       ],
       "valid_votes": 734,
       "rejected_votes": 0,
@@ -8369,11 +8369,9 @@
     },
     {
       "polling_station_serial": 322,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, V Periyakuppam- 607204",
+      "electors": 928,
       "votes": [
-        607204,
-        928,
         305,
         15,
         352,
@@ -8385,6 +8383,8 @@
         0,
         0,
         1,
+        0,
+        6,
         0
       ],
       "valid_votes": 840,
@@ -8395,11 +8395,9 @@
     },
     {
       "polling_station_serial": 323,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, V Periyakuppam- 607204",
+      "electors": 1039,
       "votes": [
-        607204,
-        1039,
         361,
         21,
         356,
@@ -8411,7 +8409,9 @@
         1,
         1,
         1,
-        0
+        0,
+        6,
+        3
       ],
       "valid_votes": 904,
       "rejected_votes": 0,
@@ -8421,11 +8421,9 @@
     },
     {
       "polling_station_serial": 324,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, New Building, V Periyakuppam-607204",
+      "electors": 1152,
       "votes": [
-        607204,
-        1152,
         438,
         26,
         369,
@@ -8437,7 +8435,9 @@
         0,
         0,
         0,
-        0
+        0,
+        5,
+        3
       ],
       "valid_votes": 1016,
       "rejected_votes": 0,
@@ -8447,16 +8447,16 @@
     },
     {
       "polling_station_serial": 325,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission High School, North Building East Facing, Parikal-607204",
+      "electors": 667,
       "votes": [
-        607204,
-        667,
         248,
         7,
         235,
         1,
         104,
+        0,
+        0,
         0,
         0,
         0,
@@ -8473,11 +8473,9 @@
     },
     {
       "polling_station_serial": 326,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission High School, North Building South Face, Parikkal-607204",
+      "electors": 594,
       "votes": [
-        607204,
-        594,
         174,
         7,
         207,
@@ -8489,6 +8487,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 540,
@@ -8499,11 +8499,9 @@
     },
     {
       "polling_station_serial": 327,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission High School, Parikkal-607204",
+      "electors": 843,
       "votes": [
-        607204,
-        843,
         253,
         15,
         260,
@@ -8515,7 +8513,9 @@
         0,
         1,
         0,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 732,
       "rejected_votes": 0,
@@ -8525,11 +8525,9 @@
     },
     {
       "polling_station_serial": 328,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Semmananthal-607204",
+      "electors": 853,
       "votes": [
-        607204,
-        853,
         256,
         8,
         332,
@@ -8541,7 +8539,9 @@
         0,
         1,
         0,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 799,
       "rejected_votes": 0,
@@ -8551,11 +8551,9 @@
     },
     {
       "polling_station_serial": 329,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Semmananthal-607204",
+      "electors": 1003,
       "votes": [
-        607204,
-        1003,
         344,
         30,
         371,
@@ -8567,7 +8565,9 @@
         1,
         0,
         1,
-        0
+        0,
+        0,
+        2
       ],
       "valid_votes": 925,
       "rejected_votes": 0,
@@ -8577,11 +8577,9 @@
     },
     {
       "polling_station_serial": 330,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, South Wing, Thirunavulur-607204",
+      "electors": 1159,
       "votes": [
-        607204,
-        1159,
         300,
         24,
         401,
@@ -8593,6 +8591,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 974,
@@ -8603,16 +8603,16 @@
     },
     {
       "polling_station_serial": 331,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, South Wing, Thirunavulur-607204",
+      "electors": 591,
       "votes": [
-        607204,
-        591,
         146,
         13,
         184,
         0,
         159,
+        0,
+        0,
         0,
         0,
         0,
@@ -8629,11 +8629,9 @@
     },
     {
       "polling_station_serial": 332,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, South Wing, Thirunavulur-607204",
+      "electors": 983,
       "votes": [
-        607204,
-        983,
         221,
         18,
         369,
@@ -8645,7 +8643,9 @@
         0,
         0,
         1,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 876,
       "rejected_votes": 0,
@@ -8655,11 +8655,9 @@
     },
     {
       "polling_station_serial": 333,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, South Wing, Thirunavulur-607204",
+      "electors": 1106,
       "votes": [
-        607204,
-        1106,
         410,
         7,
         402,
@@ -8671,7 +8669,9 @@
         0,
         0,
         0,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 1011,
       "rejected_votes": 0,
@@ -8681,11 +8681,9 @@
     },
     {
       "polling_station_serial": 334,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, South Wing, Thirunavulur-607204",
+      "electors": 847,
       "votes": [
-        607204,
-        847,
         195,
         5,
         378,
@@ -8697,6 +8695,8 @@
         0,
         1,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 785,
@@ -8707,11 +8707,9 @@
     },
     {
       "polling_station_serial": 335,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, New Building South Wing, Sirulapattu-607204",
+      "electors": 852,
       "votes": [
-        607204,
-        852,
         245,
         19,
         358,
@@ -8723,7 +8721,9 @@
         1,
         1,
         0,
-        0
+        0,
+        3,
+        1
       ],
       "valid_votes": 738,
       "rejected_votes": 0,
@@ -8733,11 +8733,9 @@
     },
     {
       "polling_station_serial": 336,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Wing, Deviyananthal-607204",
+      "electors": 563,
       "votes": [
-        607204,
-        563,
         234,
         6,
         182,
@@ -8749,7 +8747,9 @@
         1,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 534,
       "rejected_votes": 0,
@@ -8759,11 +8759,9 @@
     },
     {
       "polling_station_serial": 337,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Wing, Deviyananthal-607204",
+      "electors": 873,
       "votes": [
-        607204,
-        873,
         218,
         22,
         289,
@@ -8775,7 +8773,9 @@
         1,
         0,
         0,
-        1
+        1,
+        4,
+        0
       ],
       "valid_votes": 793,
       "rejected_votes": 0,
@@ -8785,11 +8785,9 @@
     },
     {
       "polling_station_serial": 338,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, Periyapattu -607204",
+      "electors": 659,
       "votes": [
-        607204,
-        659,
         250,
         7,
         249,
@@ -8801,6 +8799,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 600,
@@ -8811,11 +8811,9 @@
     },
     {
       "polling_station_serial": 339,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Eswarakandanallur- 607204",
+      "electors": 598,
       "votes": [
-        607204,
-        598,
         169,
         16,
         265,
@@ -8827,6 +8825,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 553,
@@ -8837,11 +8837,9 @@
     },
     {
       "polling_station_serial": 340,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School,South wing, North Facing, Eswarakandanallur-607204",
+      "electors": 698,
       "votes": [
-        607204,
-        698,
         241,
         18,
         264,
@@ -8853,6 +8851,8 @@
         0,
         0,
         0,
+        1,
+        1,
         1
       ],
       "valid_votes": 655,
@@ -8863,11 +8863,9 @@
     },
     {
       "polling_station_serial": 341,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Sirupuliyur- 607204",
+      "electors": 429,
       "votes": [
-        607204,
-        429,
         137,
         2,
         181,
@@ -8879,6 +8877,8 @@
         0,
         0,
         0,
+        0,
+        2,
         0
       ],
       "valid_votes": 400,
@@ -8889,11 +8889,9 @@
     },
     {
       "polling_station_serial": 342,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Building East Facing, Somasipalayam-607204",
+      "electors": 1007,
       "votes": [
-        607204,
-        1007,
         385,
         11,
         305,
@@ -8905,6 +8903,8 @@
         1,
         1,
         3,
+        0,
+        2,
         0
       ],
       "valid_votes": 932,
@@ -8915,11 +8915,9 @@
     },
     {
       "polling_station_serial": 343,
-      "location": null,
-      "electors": null,
+      "location": "Gandhi Aided Middle School, Kizhakumaruthur-607204",
+      "electors": 625,
       "votes": [
-        607204,
-        625,
         237,
         6,
         220,
@@ -8929,6 +8927,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0,
         1,
         0
@@ -8941,11 +8941,9 @@
     },
     {
       "polling_station_serial": 344,
-      "location": null,
-      "electors": null,
+      "location": "Gandhi Aided Middle School,East Wing, North Facing, Kizhakumaruthur-607204",
+      "electors": 598,
       "votes": [
-        607204,
-        598,
         170,
         9,
         247,
@@ -8957,7 +8955,9 @@
         0,
         0,
         1,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 549,
       "rejected_votes": 0,
@@ -8967,11 +8967,9 @@
     },
     {
       "polling_station_serial": 345,
-      "location": null,
-      "electors": null,
+      "location": "Gandhi Aided Middle School, Kizhakumaruthur-607204",
+      "electors": 660,
       "votes": [
-        607204,
-        660,
         282,
         5,
         236,
@@ -8980,6 +8978,8 @@
         0,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0,
@@ -8993,11 +8993,9 @@
     },
     {
       "polling_station_serial": 346,
-      "location": null,
-      "electors": null,
+      "location": "Anganvadi centre,North facing,Kizhakumaruthur- 607204",
+      "electors": 619,
       "votes": [
-        607204,
-        619,
         257,
         8,
         215,
@@ -9009,7 +9007,9 @@
         1,
         0,
         0,
-        1
+        1,
+        3,
+        0
       ],
       "valid_votes": 563,
       "rejected_votes": 0,
@@ -9019,11 +9019,9 @@
     },
     {
       "polling_station_serial": 347,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Udaiyanandal- 607204",
+      "electors": 1038,
       "votes": [
-        607204,
-        1038,
         264,
         8,
         493,
@@ -9035,7 +9033,9 @@
         1,
         0,
         0,
-        1
+        1,
+        2,
+        0
       ],
       "valid_votes": 950,
       "rejected_votes": 0,
@@ -9045,11 +9045,9 @@
     },
     {
       "polling_station_serial": 348,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Manalur-607204",
+      "electors": 661,
       "votes": [
-        607204,
-        661,
         208,
         7,
         330,
@@ -9061,7 +9059,9 @@
         0,
         1,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 625,
       "rejected_votes": 0,
@@ -9071,11 +9071,9 @@
     },
     {
       "polling_station_serial": 349,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, South Facing West Wing, Kallamedu-607204",
+      "electors": 985,
       "votes": [
-        607204,
-        985,
         261,
         14,
         529,
@@ -9087,6 +9085,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 899,
@@ -9097,11 +9097,9 @@
     },
     {
       "polling_station_serial": 350,
-      "location": null,
-      "electors": null,
+      "location": "Animal Husbandry Bulding, Andikuzhi-607204",
+      "electors": 1041,
       "votes": [
-        607204,
-        1041,
         280,
         8,
         517,
@@ -9113,7 +9111,9 @@
         0,
         0,
         0,
-        3
+        3,
+        1,
+        0
       ],
       "valid_votes": 948,
       "rejected_votes": 0,
@@ -9123,16 +9123,16 @@
     },
     {
       "polling_station_serial": 351,
-      "location": null,
-      "electors": null,
+      "location": "Adidravidar Welfare Middle School, North Building First Room, Kalathur-607204",
+      "electors": 830,
       "votes": [
-        607204,
-        830,
         177,
         7,
         415,
         2,
         142,
+        0,
+        0,
         0,
         0,
         0,
@@ -9149,11 +9149,9 @@
     },
     {
       "polling_station_serial": 352,
-      "location": null,
-      "electors": null,
+      "location": "Adidravidar Welfare Middle School, North Building West Side, Kalathur-607204",
+      "electors": 596,
       "votes": [
-        607204,
-        596,
         200,
         16,
         244,
@@ -9165,7 +9163,9 @@
         0,
         0,
         0,
-        1
+        1,
+        0,
+        0
       ],
       "valid_votes": 550,
       "rejected_votes": 0,
@@ -9175,11 +9175,9 @@
     },
     {
       "polling_station_serial": 353,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Ariyanatham-606115",
+      "electors": 1068,
       "votes": [
-        606115,
-        1068,
         360,
         16,
         494,
@@ -9191,6 +9189,8 @@
         0,
         1,
         1,
+        1,
+        5,
         1
       ],
       "valid_votes": 975,
@@ -9201,11 +9201,9 @@
     },
     {
       "polling_station_serial": 354,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Ariyanatham-606115",
+      "electors": 596,
       "votes": [
-        606115,
-        596,
         177,
         10,
         206,
@@ -9217,7 +9215,9 @@
         1,
         0,
         0,
-        1
+        1,
+        4,
+        0
       ],
       "valid_votes": 531,
       "rejected_votes": 0,
@@ -9227,11 +9227,9 @@
     },
     {
       "polling_station_serial": 355,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, Sengurichi- 606115",
+      "electors": 970,
       "votes": [
-        606115,
-        970,
         306,
         16,
         288,
@@ -9243,7 +9241,9 @@
         0,
         0,
         1,
-        2
+        2,
+        3,
+        0
       ],
       "valid_votes": 818,
       "rejected_votes": 0,
@@ -9253,11 +9253,9 @@
     },
     {
       "polling_station_serial": 356,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, New Building North Facing, Sengurichi -606115",
+      "electors": 1190,
       "votes": [
-        606115,
-        1190,
         263,
         28,
         482,
@@ -9269,6 +9267,8 @@
         1,
         1,
         2,
+        1,
+        1,
         1
       ],
       "valid_votes": 1036,
@@ -9279,11 +9279,9 @@
     },
     {
       "polling_station_serial": 357,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Sengurichi-606115",
+      "electors": 921,
       "votes": [
-        606115,
-        921,
         329,
         10,
         270,
@@ -9295,7 +9293,9 @@
         0,
         0,
         2,
-        0
+        0,
+        0,
+        1
       ],
       "valid_votes": 791,
       "rejected_votes": 0,
@@ -9305,11 +9305,9 @@
     },
     {
       "polling_station_serial": 358,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Sengurichi-606115",
+      "electors": 1045,
       "votes": [
-        606115,
-        1045,
         415,
         30,
         249,
@@ -9321,7 +9319,9 @@
         0,
         0,
         0,
-        3
+        3,
+        1,
+        1
       ],
       "valid_votes": 895,
       "rejected_votes": 0,
@@ -9331,11 +9331,9 @@
     },
     {
       "polling_station_serial": 359,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, North Building, South Face, Nainakuppam -606115",
+      "electors": 1179,
       "votes": [
-        606115,
-        1179,
         419,
         24,
         317,
@@ -9347,6 +9345,8 @@
         2,
         0,
         3,
+        1,
+        6,
         1
       ],
       "valid_votes": 1058,
@@ -9357,11 +9357,9 @@
     },
     {
       "polling_station_serial": 360,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pu.Mampakkam- 606107",
+      "electors": 663,
       "votes": [
-        606107,
-        663,
         187,
         6,
         238,
@@ -9371,6 +9369,8 @@
         0,
         2,
         0,
+        0,
+        1,
         0,
         1,
         0
@@ -9383,11 +9383,9 @@
     },
     {
       "polling_station_serial": 361,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School,South Building,East Facing,Pu.Mampakkam-606107",
+      "electors": 532,
       "votes": [
-        606107,
-        532,
         165,
         8,
         168,
@@ -9399,6 +9397,8 @@
         0,
         1,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 451,
@@ -9409,11 +9409,9 @@
     },
     {
       "polling_station_serial": 362,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Pu.Mampakkam- 606107",
+      "electors": 1063,
       "votes": [
-        606107,
-        1063,
         244,
         25,
         331,
@@ -9425,6 +9423,8 @@
         1,
         0,
         1,
+        1,
+        7,
         1
       ],
       "valid_votes": 942,
@@ -9435,11 +9435,9 @@
     },
     {
       "polling_station_serial": 363,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, Pachaiveli-606107",
+      "electors": 629,
       "votes": [
-        606107,
-        629,
         229,
         16,
         184,
@@ -9451,7 +9449,9 @@
         0,
         0,
         1,
-        0
+        0,
+        2,
+        3
       ],
       "valid_votes": 535,
       "rejected_votes": 0,
@@ -9461,11 +9461,9 @@
     },
     {
       "polling_station_serial": 364,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Middle School, Elupaiyur-606107",
+      "electors": 637,
       "votes": [
-        606107,
-        637,
         174,
         7,
         254,
@@ -9477,6 +9475,8 @@
         0,
         0,
         0,
+        0,
+        3,
         0
       ],
       "valid_votes": 577,
@@ -9487,11 +9487,9 @@
     },
     {
       "polling_station_serial": 365,
-      "location": null,
-      "electors": null,
+      "location": "Adi Dravidar Welfare School, Additional Building, Room No.1, Mathiyanur-606107",
+      "electors": 609,
       "votes": [
-        1606107,
-        609,
         163,
         7,
         284,
@@ -9503,7 +9501,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        1
       ],
       "valid_votes": 548,
       "rejected_votes": 0,
@@ -9513,11 +9513,9 @@
     },
     {
       "polling_station_serial": 366,
-      "location": null,
-      "electors": null,
+      "location": "Adi Dravidar Welfare School, Additional Building, Room No.2, Mathiyanur-606107",
+      "electors": 957,
       "votes": [
-        2606107,
-        957,
         202,
         8,
         477,
@@ -9529,7 +9527,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        2
       ],
       "valid_votes": 875,
       "rejected_votes": 0,
@@ -9539,11 +9539,9 @@
     },
     {
       "polling_station_serial": 367,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, Ku.Kallakurichi- 606115",
+      "electors": 893,
       "votes": [
-        606115,
-        893,
         275,
         16,
         391,
@@ -9555,6 +9553,8 @@
         0,
         0,
         1,
+        0,
+        4,
         0
       ],
       "valid_votes": 842,
@@ -9565,11 +9565,9 @@
     },
     {
       "polling_station_serial": 368,
-      "location": null,
-      "electors": null,
+      "location": "Danish Mission Elementary School, Ku.Kallakurichi- 606115",
+      "electors": 934,
       "votes": [
-        606115,
-        934,
         425,
         12,
         334,
@@ -9581,7 +9579,9 @@
         0,
         0,
         0,
-        1
+        1,
+        1,
+        2
       ],
       "valid_votes": 869,
       "rejected_votes": 0,
@@ -9591,11 +9591,9 @@
     },
     {
       "polling_station_serial": 369,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Mattigai-607204",
+      "electors": 662,
       "votes": [
-        607204,
-        662,
         174,
         16,
         334,
@@ -9607,6 +9605,8 @@
         0,
         0,
         1,
+        0,
+        3,
         0
       ],
       "valid_votes": 623,
@@ -9617,11 +9617,9 @@
     },
     {
       "polling_station_serial": 370,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School,south bulding, East facing, Mattigai-607204",
+      "electors": 661,
       "votes": [
-        607204,
-        661,
         109,
         19,
         401,
@@ -9633,7 +9631,9 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        3
       ],
       "valid_votes": 624,
       "rejected_votes": 0,
@@ -9643,11 +9643,9 @@
     },
     {
       "polling_station_serial": 371,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, East Side, Senthanandu-607204",
+      "electors": 1061,
       "votes": [
-        607204,
-        1061,
         331,
         19,
         490,
@@ -9659,7 +9657,9 @@
         0,
         0,
         0,
-        2
+        2,
+        1,
+        0
       ],
       "valid_votes": 964,
       "rejected_votes": 0,
@@ -9669,11 +9669,9 @@
     },
     {
       "polling_station_serial": 372,
-      "location": null,
-      "electors": null,
+      "location": "Government Higher Secondary School, Senthanandu- 607204",
+      "electors": 911,
       "votes": [
-        607204,
-        911,
         273,
         10,
         491,
@@ -9685,7 +9683,9 @@
         0,
         0,
         1,
-        0
+        0,
+        4,
+        1
       ],
       "valid_votes": 867,
       "rejected_votes": 0,
@@ -9695,16 +9695,16 @@
     },
     {
       "polling_station_serial": 373,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Primary School, Olliampalayam- 607204",
+      "electors": 605,
       "votes": [
-        607204,
-        605,
         146,
         4,
         340,
         1,
         56,
+        0,
+        0,
         0,
         0,
         0,
@@ -9721,11 +9721,9 @@
     },
     {
       "polling_station_serial": 374,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Thoppaiyankulam- 607204",
+      "electors": 907,
       "votes": [
-        607204,
-        907,
         318,
         7,
         461,
@@ -9737,6 +9735,8 @@
         0,
         0,
         0,
+        0,
+        1,
         0
       ],
       "valid_votes": 848,
@@ -9747,11 +9747,9 @@
     },
     {
       "polling_station_serial": 375,
-      "location": null,
-      "electors": null,
+      "location": "Panchayat Union Elementary School, Odappankuppam- 607805",
+      "electors": 1013,
       "votes": [
-        607805,
-        1013,
         347,
         23,
         460,
@@ -9763,7 +9761,9 @@
         0,
         0,
         1,
-        0
+        0,
+        1,
+        1
       ],
       "valid_votes": 930,
       "rejected_votes": 0,

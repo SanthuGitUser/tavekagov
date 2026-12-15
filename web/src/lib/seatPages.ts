@@ -159,8 +159,8 @@ export function summariseBooths(form20: TnForm20ConstituencyData | null): BoothS
 
 /**
  * Whether a Form 20 summary agrees with the official count: its booth votes must come
- * to 85-110% of the candidates' total (postal votes are not in Form 20). About one in
- * six Form 20 files was not parsed reliably and fails this.
+ * to 85-110% of the candidates' total (postal votes are not in Form 20). A guard against
+ * a Form 20 file that is parsed wrongly.
  */
 export function boothsMatchResult(booths: BoothSummary | null, result: SeatResult | null): boolean {
   if (!booths || !result) return false;

@@ -2,7 +2,7 @@
   "ac_number": 117,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt13/AC117.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "ARUNKUMAR PRG",
     "KALAMANI JAGANATHAN",

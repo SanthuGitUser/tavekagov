@@ -2,7 +2,7 @@
   "ac_number": 196,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt24/AC196.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "UDHAYAKUMAR.R.B",
     "MANIMARAN.M",
@@ -14,9 +14,9 @@
     "AYYANAN.P",
     "GIRISHKUMAR.A",
     "SAKKARAVARTHY.P",
-    "NAGOOR.M",
-    "BHARATH.M",
     "MUTHURAJA.M",
+    "BHARATH.M",
+    "NAGOOR.M",
     "MURUGAN.S",
     "VENGATESWARAN.B"
   ],

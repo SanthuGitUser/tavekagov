@@ -2,7 +2,7 @@
   "ac_number": 122,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt13/AC122.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "SABARI KARTHIKEYAN K.V.K.S",
     "DAMODARAN S",

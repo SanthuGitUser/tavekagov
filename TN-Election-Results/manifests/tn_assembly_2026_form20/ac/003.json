@@ -2,7 +2,7 @@
   "ac_number": 3,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt1/AC003.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "G.HARI",
     "D.KRISHNAMURTHY",

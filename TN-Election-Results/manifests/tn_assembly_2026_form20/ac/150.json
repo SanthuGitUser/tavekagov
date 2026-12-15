@@ -2,34 +2,37 @@
   "ac_number": 150,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt31/AC150.pdf",
-  "layout": "detailed",
+  "layout": "sum-anchored",
   "candidates": [
-    "K IHTAVER",
-    "R.V NASEGAHZA",
-    "M NANAVAR",
-    "G NARDNEJAR AHTIVAK",
-    "M RAKNAS",
-    "A NALAVIRAHTUGAP",
-    "N RAKNASIVAR",
-    "G MAGNILIHTIAV",
-    "G NALABAYAJ",
-    "R RAMUKAHDNANA",
-    "J NATWEN CASI",
-    "K NANNAK",
-    "N NAHTANURUG",
-    "S RAKESARIHTNAHC",
-    "AEJIMERIRAVASHTONIV C S",
-    "R IHTAPALAJATAKNEV",
-    "D NAHTNEVAHZEV",
-    "ATON"
+    "KANNAN KA.SO.KA.",
+    "CHINNADURAI S.",
+    "REVATHI K.",
+    "AZHAGESAN V.R.",
+    "RAVANAN M.",
+    "KAVITHA RAJENDRAN G.",
+    "SANKAR M.",
+    "PAGUTHARIVALAN A.",
+    "RAVISANKAR N.",
+    "VAITHILINGAM G.",
+    "JAYABALAN G.",
+    "ANANDHAKUMAR R.",
+    "ISAC NEWTAN J.",
+    "KANNAN K.",
+    "GURUNATHAN N.",
+    "CHANTHIRASEKAR S.",
+    "VINOTHSAVARIREMIJEAS C.",
+    "VENKATAJALAPATHI R.",
+    "VEZHAVENTHAN D."
   ],
-  "booth_count": 322,
+  "booth_count": 320,
   "booths": [
     {
       "polling_station_serial": 1,
       "location": null,
       "electors": null,
       "votes": [
+        132,
+        0,
         9,
         0,
         4,
@@ -46,20 +49,21 @@
         0,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 596,
       "rejected_votes": 0,
-      "nota": 596,
-      "total": 0,
-      "tendered_votes": 1
+      "nota": 1,
+      "total": 596,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 2,
       "location": null,
       "electors": null,
       "votes": [
+        103,
+        0,
         4,
         0,
         0,
@@ -76,20 +80,21 @@
         0,
         0,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 469,
       "rejected_votes": 0,
-      "nota": 469,
-      "total": 0,
+      "nota": 1,
+      "total": 469,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 3,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        575,
+        2,
         22,
         0,
         4,
@@ -106,20 +111,21 @@
         8,
         2,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 1000,
       "rejected_votes": 0,
-      "nota": 1000,
-      "total": 0,
+      "nota": 4,
+      "total": 1000,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 4,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        173,
+        1,
         11,
         0,
         3,
@@ -136,13 +142,12 @@
         5,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 770,
       "rejected_votes": 0,
-      "nota": 770,
-      "total": 0,
+      "nota": 1,
+      "total": 770,
       "tendered_votes": 0
     },
     {
@@ -150,6 +155,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        337,
+        0,
         11,
         0,
         0,
@@ -166,20 +173,21 @@
         1,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 567,
       "rejected_votes": 0,
-      "nota": 567,
-      "total": 0,
+      "nota": 1,
+      "total": 567,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 6,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        301,
+        4,
         22,
         0,
         2,
@@ -196,20 +204,21 @@
         5,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 856,
       "rejected_votes": 0,
-      "nota": 856,
-      "total": 0,
+      "nota": 2,
+      "total": 856,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 7,
       "location": null,
-      "electors": 6,
+      "electors": null,
       "votes": [
+        387,
+        6,
         21,
         0,
         2,
@@ -226,20 +235,21 @@
         5,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 785,
       "rejected_votes": 0,
-      "nota": 785,
-      "total": 0,
+      "nota": 1,
+      "total": 785,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 8,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        88,
+        1,
         17,
         0,
         0,
@@ -256,20 +266,21 @@
         1,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 729,
       "rejected_votes": 0,
-      "nota": 729,
-      "total": 0,
+      "nota": 0,
+      "total": 729,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 9,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        207,
+        3,
         9,
         0,
         3,
@@ -286,13 +297,12 @@
         11,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 602,
       "rejected_votes": 0,
-      "nota": 602,
-      "total": 0,
+      "nota": 1,
+      "total": 602,
       "tendered_votes": 0
     },
     {
@@ -300,6 +310,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        106,
+        0,
         10,
         0,
         0,
@@ -316,20 +328,21 @@
         2,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 531,
       "rejected_votes": 0,
-      "nota": 531,
-      "total": 0,
+      "nota": 1,
+      "total": 531,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 11,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        91,
+        1,
         4,
         0,
         0,
@@ -346,20 +359,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 357,
       "rejected_votes": 0,
-      "nota": 357,
-      "total": 0,
+      "nota": 0,
+      "total": 357,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 12,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        274,
+        3,
         28,
         2,
         7,
@@ -376,20 +390,21 @@
         1,
         0,
         1,
-        1,
-        3
+        1
       ],
       "valid_votes": 923,
       "rejected_votes": 0,
-      "nota": 923,
-      "total": 0,
+      "nota": 3,
+      "total": 923,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 13,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        321,
+        1,
         12,
         0,
         2,
@@ -406,20 +421,21 @@
         3,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 875,
       "rejected_votes": 0,
-      "nota": 875,
-      "total": 0,
+      "nota": 0,
+      "total": 875,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 14,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        136,
+        1,
         22,
         2,
         1,
@@ -436,13 +452,12 @@
         2,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 563,
       "rejected_votes": 0,
-      "nota": 563,
-      "total": 0,
+      "nota": 0,
+      "total": 563,
       "tendered_votes": 0
     },
     {
@@ -467,19 +482,22 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "valid_votes": 0,
       "rejected_votes": 0,
       "nota": 0,
       "total": 0,
-      "tendered_votes": 2
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 16,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        291,
+        2,
         17,
         0,
         1,
@@ -496,20 +514,21 @@
         7,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 970,
       "rejected_votes": 0,
-      "nota": 970,
-      "total": 0,
+      "nota": 0,
+      "total": 970,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 17,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        212,
+        2,
         21,
         1,
         1,
@@ -526,20 +545,21 @@
         9,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 799,
       "rejected_votes": 0,
-      "nota": 799,
-      "total": 0,
+      "nota": 1,
+      "total": 799,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 18,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        282,
+        1,
         15,
         0,
         4,
@@ -556,13 +576,12 @@
         6,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 774,
       "rejected_votes": 0,
-      "nota": 774,
-      "total": 0,
+      "nota": 1,
+      "total": 774,
       "tendered_votes": 0
     },
     {
@@ -570,6 +589,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        65,
+        0,
         4,
         0,
         0,
@@ -586,20 +607,21 @@
         0,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 300,
       "rejected_votes": 0,
-      "nota": 300,
-      "total": 0,
+      "nota": 1,
+      "total": 300,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 20,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        142,
+        4,
         34,
         1,
         4,
@@ -616,20 +638,21 @@
         0,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 858,
       "rejected_votes": 0,
-      "nota": 858,
-      "total": 0,
+      "nota": 0,
+      "total": 858,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 21,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        137,
+        1,
         7,
         0,
         2,
@@ -646,20 +669,21 @@
         3,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 555,
       "rejected_votes": 0,
-      "nota": 555,
-      "total": 0,
+      "nota": 0,
+      "total": 555,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 22,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        148,
+        2,
         11,
         1,
         2,
@@ -676,20 +700,21 @@
         0,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 721,
       "rejected_votes": 0,
-      "nota": 721,
-      "total": 0,
+      "nota": 1,
+      "total": 721,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 23,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        108,
+        2,
         15,
         0,
         2,
@@ -706,20 +731,21 @@
         1,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 427,
       "rejected_votes": 0,
-      "nota": 427,
-      "total": 0,
+      "nota": 0,
+      "total": 427,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 24,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        338,
+        2,
         29,
         2,
         6,
@@ -736,20 +762,21 @@
         4,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 888,
       "rejected_votes": 0,
-      "nota": 888,
-      "total": 0,
+      "nota": 0,
+      "total": 888,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 25,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        313,
+        2,
         22,
         0,
         3,
@@ -766,20 +793,21 @@
         3,
         5,
         0,
-        0,
         0
       ],
       "valid_votes": 1011,
       "rejected_votes": 0,
-      "nota": 1011,
-      "total": 0,
+      "nota": 0,
+      "total": 1011,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 26,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        127,
+        1,
         25,
         0,
         2,
@@ -796,20 +824,21 @@
         1,
         2,
         0,
-        0,
-        5
+        0
       ],
       "valid_votes": 844,
       "rejected_votes": 0,
-      "nota": 844,
-      "total": 0,
+      "nota": 5,
+      "total": 844,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 27,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        229,
+        3,
         21,
         2,
         4,
@@ -826,13 +855,12 @@
         5,
         2,
         0,
-        1,
-        3
+        1
       ],
       "valid_votes": 760,
       "rejected_votes": 0,
-      "nota": 760,
-      "total": 0,
+      "nota": 3,
+      "total": 760,
       "tendered_votes": 0
     },
     {
@@ -840,6 +868,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        91,
+        0,
         7,
         0,
         3,
@@ -856,20 +886,21 @@
         4,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 435,
       "rejected_votes": 0,
-      "nota": 435,
-      "total": 0,
+      "nota": 1,
+      "total": 435,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 29,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        157,
+        1,
         15,
         0,
         0,
@@ -886,20 +917,21 @@
         1,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 795,
       "rejected_votes": 0,
-      "nota": 795,
-      "total": 0,
-      "tendered_votes": 3
+      "nota": 0,
+      "total": 795,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 30,
       "location": null,
-      "electors": 5,
+      "electors": null,
       "votes": [
+        202,
+        5,
         35,
         0,
         1,
@@ -916,13 +948,12 @@
         6,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 984,
       "rejected_votes": 0,
-      "nota": 984,
-      "total": 0,
+      "nota": 2,
+      "total": 984,
       "tendered_votes": 0
     },
     {
@@ -930,6 +961,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        91,
+        0,
         13,
         0,
         2,
@@ -946,13 +979,12 @@
         5,
         4,
         1,
-        0,
         0
       ],
       "valid_votes": 502,
       "rejected_votes": 0,
-      "nota": 502,
-      "total": 0,
+      "nota": 0,
+      "total": 502,
       "tendered_votes": 0
     },
     {
@@ -960,6 +992,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        198,
+        0,
         15,
         0,
         1,
@@ -976,20 +1010,21 @@
         1,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 542,
       "rejected_votes": 0,
-      "nota": 542,
-      "total": 0,
+      "nota": 0,
+      "total": 542,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 33,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        177,
+        1,
         29,
         1,
         1,
@@ -1006,20 +1041,21 @@
         3,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 791,
       "rejected_votes": 0,
-      "nota": 791,
-      "total": 0,
+      "nota": 0,
+      "total": 791,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 34,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        152,
+        1,
         20,
         0,
         4,
@@ -1036,20 +1072,21 @@
         1,
         2,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 641,
       "rejected_votes": 0,
-      "nota": 641,
-      "total": 0,
+      "nota": 3,
+      "total": 641,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 35,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        144,
+        1,
         25,
         2,
         1,
@@ -1066,20 +1103,21 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 782,
       "rejected_votes": 0,
-      "nota": 782,
-      "total": 0,
+      "nota": 1,
+      "total": 782,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 36,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        279,
+        4,
         24,
         3,
         3,
@@ -1096,20 +1134,21 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 954,
       "rejected_votes": 0,
-      "nota": 954,
-      "total": 0,
+      "nota": 1,
+      "total": 954,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 37,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        232,
+        4,
         28,
         0,
         5,
@@ -1126,13 +1165,12 @@
         7,
         4,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 971,
       "rejected_votes": 0,
-      "nota": 971,
-      "total": 0,
+      "nota": 1,
+      "total": 971,
       "tendered_votes": 0
     },
     {
@@ -1140,6 +1178,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        124,
+        0,
         22,
         0,
         6,
@@ -1156,20 +1196,21 @@
         5,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 645,
       "rejected_votes": 0,
-      "nota": 645,
-      "total": 0,
+      "nota": 1,
+      "total": 645,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 39,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        136,
+        1,
         33,
         0,
         2,
@@ -1186,20 +1227,21 @@
         1,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 588,
       "rejected_votes": 0,
-      "nota": 588,
-      "total": 0,
+      "nota": 0,
+      "total": 588,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 40,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        100,
+        1,
         13,
         0,
         3,
@@ -1216,20 +1258,21 @@
         3,
         0,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 384,
       "rejected_votes": 0,
-      "nota": 384,
-      "total": 0,
+      "nota": 2,
+      "total": 384,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 41,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        269,
+        1,
         44,
         1,
         3,
@@ -1246,20 +1289,21 @@
         3,
         4,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 786,
       "rejected_votes": 0,
-      "nota": 786,
-      "total": 0,
+      "nota": 2,
+      "total": 786,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 42,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        210,
+        1,
         22,
         0,
         0,
@@ -1276,20 +1320,21 @@
         0,
         0,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 603,
       "rejected_votes": 0,
-      "nota": 603,
-      "total": 0,
+      "nota": 2,
+      "total": 603,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 43,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        222,
+        1,
         37,
         3,
         1,
@@ -1306,20 +1351,21 @@
         6,
         3,
         1,
-        1,
-        2
+        1
       ],
       "valid_votes": 697,
       "rejected_votes": 0,
-      "nota": 697,
-      "total": 0,
-      "tendered_votes": 4
+      "nota": 2,
+      "total": 697,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 44,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        317,
+        1,
         50,
         2,
         1,
@@ -1336,13 +1382,12 @@
         3,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 882,
       "rejected_votes": 0,
-      "nota": 882,
-      "total": 0,
+      "nota": 1,
+      "total": 882,
       "tendered_votes": 0
     },
     {
@@ -1350,6 +1395,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        228,
+        0,
         24,
         1,
         0,
@@ -1366,13 +1413,12 @@
         5,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 545,
       "rejected_votes": 0,
-      "nota": 545,
-      "total": 0,
+      "nota": 1,
+      "total": 545,
       "tendered_votes": 0
     },
     {
@@ -1380,6 +1426,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        181,
+        0,
         16,
         0,
         1,
@@ -1396,20 +1444,21 @@
         1,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 418,
       "rejected_votes": 0,
-      "nota": 418,
-      "total": 0,
+      "nota": 0,
+      "total": 418,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 47,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        329,
+        3,
         47,
         1,
         2,
@@ -1426,20 +1475,21 @@
         4,
         2,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 898,
       "rejected_votes": 0,
-      "nota": 898,
-      "total": 0,
+      "nota": 3,
+      "total": 898,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 48,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        245,
+        1,
         13,
         0,
         1,
@@ -1456,13 +1506,12 @@
         0,
         4,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 585,
       "rejected_votes": 0,
-      "nota": 585,
-      "total": 0,
+      "nota": 2,
+      "total": 585,
       "tendered_votes": 0
     },
     {
@@ -1470,6 +1519,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        175,
+        0,
         12,
         0,
         5,
@@ -1486,20 +1537,21 @@
         4,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 441,
       "rejected_votes": 0,
-      "nota": 441,
-      "total": 0,
+      "nota": 1,
+      "total": 441,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 50,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        203,
+        1,
         24,
         0,
         0,
@@ -1516,13 +1568,12 @@
         2,
         3,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 481,
       "rejected_votes": 0,
-      "nota": 481,
-      "total": 0,
+      "nota": 0,
+      "total": 481,
       "tendered_votes": 0
     },
     {
@@ -1530,6 +1581,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        146,
+        0,
         22,
         0,
         1,
@@ -1546,20 +1599,21 @@
         0,
         0,
         0,
-        1,
         1
       ],
       "valid_votes": 532,
       "rejected_votes": 0,
-      "nota": 532,
-      "total": 0,
+      "nota": 1,
+      "total": 532,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 52,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        177,
+        1,
         21,
         0,
         8,
@@ -1576,20 +1630,21 @@
         3,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 754,
       "rejected_votes": 0,
-      "nota": 754,
-      "total": 0,
+      "nota": 0,
+      "total": 754,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 53,
       "location": null,
-      "electors": 6,
+      "electors": null,
       "votes": [
+        380,
+        6,
         41,
         0,
         2,
@@ -1606,13 +1661,12 @@
         6,
         5,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 848,
       "rejected_votes": 0,
-      "nota": 848,
-      "total": 0,
+      "nota": 1,
+      "total": 848,
       "tendered_votes": 0
     },
     {
@@ -1620,6 +1674,7 @@
       "location": null,
       "electors": null,
       "votes": [
+        0,
         0,
         0,
         0,
@@ -1648,8 +1703,10 @@
     {
       "polling_station_serial": 55,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        101,
+        2,
         11,
         0,
         0,
@@ -1666,20 +1723,21 @@
         0,
         1,
         0,
-        1,
         1
       ],
       "valid_votes": 832,
       "rejected_votes": 0,
-      "nota": 832,
-      "total": 0,
+      "nota": 1,
+      "total": 832,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 56,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        297,
+        2,
         22,
         0,
         4,
@@ -1696,13 +1754,12 @@
         5,
         8,
         0,
-        0,
         0
       ],
       "valid_votes": 1003,
       "rejected_votes": 0,
-      "nota": 1003,
-      "total": 0,
+      "nota": 0,
+      "total": 1003,
       "tendered_votes": 0
     },
     {
@@ -1710,6 +1767,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        72,
+        0,
         4,
         0,
         3,
@@ -1726,20 +1785,21 @@
         1,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 362,
       "rejected_votes": 0,
-      "nota": 362,
-      "total": 0,
-      "tendered_votes": 5
+      "nota": 0,
+      "total": 362,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 58,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        339,
+        2,
         34,
         0,
         2,
@@ -1756,20 +1816,21 @@
         11,
         2,
         1,
-        0,
         0
       ],
       "valid_votes": 949,
       "rejected_votes": 0,
-      "nota": 949,
-      "total": 0,
+      "nota": 0,
+      "total": 949,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 59,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        162,
+        1,
         16,
         0,
         1,
@@ -1786,20 +1847,21 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 810,
       "rejected_votes": 0,
-      "nota": 810,
-      "total": 0,
+      "nota": 1,
+      "total": 810,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 60,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        335,
+        2,
         19,
         0,
         5,
@@ -1816,20 +1878,21 @@
         10,
         3,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 738,
       "rejected_votes": 0,
-      "nota": 738,
-      "total": 0,
+      "nota": 1,
+      "total": 738,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 61,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        295,
+        3,
         43,
         0,
         1,
@@ -1846,13 +1909,12 @@
         3,
         6,
         0,
-        1,
         1
       ],
       "valid_votes": 796,
       "rejected_votes": 0,
-      "nota": 796,
-      "total": 0,
+      "nota": 1,
+      "total": 796,
       "tendered_votes": 0
     },
     {
@@ -1860,6 +1922,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        177,
+        0,
         10,
         0,
         1,
@@ -1876,20 +1940,21 @@
         2,
         4,
         0,
-        0,
         0
       ],
       "valid_votes": 498,
       "rejected_votes": 0,
-      "nota": 498,
-      "total": 0,
+      "nota": 0,
+      "total": 498,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 63,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        291,
+        1,
         42,
         1,
         9,
@@ -1906,20 +1971,21 @@
         4,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 786,
       "rejected_votes": 0,
-      "nota": 786,
-      "total": 0,
+      "nota": 2,
+      "total": 786,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 64,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        493,
+        3,
         22,
         1,
         5,
@@ -1936,20 +2002,21 @@
         15,
         16,
         1,
-        0,
-        2
+        0
       ],
       "valid_votes": 1021,
       "rejected_votes": 0,
-      "nota": 1021,
-      "total": 0,
+      "nota": 2,
+      "total": 1021,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 65,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        437,
+        2,
         19,
         0,
         2,
@@ -1966,20 +2033,21 @@
         5,
         6,
         0,
-        0,
         0
       ],
       "valid_votes": 836,
       "rejected_votes": 0,
-      "nota": 836,
-      "total": 0,
+      "nota": 0,
+      "total": 836,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 66,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        292,
+        3,
         26,
         0,
         4,
@@ -1996,20 +2064,21 @@
         8,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 739,
       "rejected_votes": 0,
-      "nota": 739,
-      "total": 0,
+      "nota": 2,
+      "total": 739,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 67,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        357,
+        3,
         14,
         0,
         2,
@@ -2026,20 +2095,21 @@
         6,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 726,
       "rejected_votes": 0,
-      "nota": 726,
-      "total": 0,
+      "nota": 1,
+      "total": 726,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 68,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        163,
+        1,
         14,
         0,
         3,
@@ -2056,13 +2126,12 @@
         1,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 558,
       "rejected_votes": 0,
-      "nota": 558,
-      "total": 0,
+      "nota": 0,
+      "total": 558,
       "tendered_votes": 0
     },
     {
@@ -2070,6 +2139,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        239,
+        0,
         29,
         0,
         3,
@@ -2086,13 +2157,12 @@
         0,
         3,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 703,
       "rejected_votes": 0,
-      "nota": 703,
-      "total": 0,
+      "nota": 2,
+      "total": 703,
       "tendered_votes": 0
     },
     {
@@ -2100,6 +2170,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        262,
+        0,
         43,
         3,
         1,
@@ -2116,13 +2188,12 @@
         2,
         3,
         0,
-        0,
-        5
+        0
       ],
       "valid_votes": 872,
       "rejected_votes": 0,
-      "nota": 872,
-      "total": 0,
+      "nota": 5,
+      "total": 872,
       "tendered_votes": 0
     },
     {
@@ -2130,6 +2201,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        247,
+        0,
         23,
         0,
         1,
@@ -2146,20 +2219,21 @@
         2,
         4,
         0,
-        0,
         0
       ],
       "valid_votes": 815,
       "rejected_votes": 0,
-      "nota": 815,
-      "total": 0,
-      "tendered_votes": 6
+      "nota": 0,
+      "total": 815,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 72,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        197,
+        3,
         10,
         0,
         2,
@@ -2176,20 +2250,21 @@
         0,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 477,
       "rejected_votes": 0,
-      "nota": 477,
-      "total": 0,
+      "nota": 0,
+      "total": 477,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 73,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        263,
+        2,
         28,
         0,
         4,
@@ -2206,20 +2281,21 @@
         1,
         1,
         1,
-        1,
-        3
+        1
       ],
       "valid_votes": 959,
       "rejected_votes": 0,
-      "nota": 959,
-      "total": 0,
+      "nota": 3,
+      "total": 959,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 74,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        306,
+        1,
         23,
         2,
         2,
@@ -2236,20 +2312,21 @@
         3,
         5,
         0,
-        0,
-        6
+        0
       ],
       "valid_votes": 885,
       "rejected_votes": 0,
-      "nota": 885,
-      "total": 0,
+      "nota": 6,
+      "total": 885,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 75,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        129,
+        1,
         1,
         1,
         3,
@@ -2266,20 +2343,21 @@
         1,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 368,
       "rejected_votes": 0,
-      "nota": 368,
-      "total": 0,
+      "nota": 1,
+      "total": 368,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 76,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        345,
+        1,
         32,
         0,
         2,
@@ -2296,13 +2374,12 @@
         3,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 863,
       "rejected_votes": 0,
-      "nota": 863,
-      "total": 0,
+      "nota": 1,
+      "total": 863,
       "tendered_votes": 0
     },
     {
@@ -2310,6 +2387,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        163,
+        0,
         9,
         0,
         0,
@@ -2326,13 +2405,12 @@
         0,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 502,
       "rejected_votes": 0,
-      "nota": 502,
-      "total": 0,
+      "nota": 0,
+      "total": 502,
       "tendered_votes": 0
     },
     {
@@ -2340,6 +2418,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        335,
+        0,
         16,
         0,
         6,
@@ -2356,20 +2436,21 @@
         5,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 650,
       "rejected_votes": 0,
-      "nota": 650,
-      "total": 0,
+      "nota": 1,
+      "total": 650,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 79,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        525,
+        1,
         22,
         1,
         4,
@@ -2386,20 +2467,21 @@
         11,
         2,
         0,
-        1,
         1
       ],
       "valid_votes": 973,
       "rejected_votes": 0,
-      "nota": 973,
-      "total": 0,
+      "nota": 1,
+      "total": 973,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 80,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        222,
+        4,
         41,
         1,
         3,
@@ -2416,20 +2498,21 @@
         5,
         2,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 681,
       "rejected_votes": 0,
-      "nota": 681,
-      "total": 0,
+      "nota": 3,
+      "total": 681,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 81,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        223,
+        2,
         24,
         0,
         0,
@@ -2446,20 +2529,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 564,
       "rejected_votes": 0,
-      "nota": 564,
-      "total": 0,
+      "nota": 0,
+      "total": 564,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 82,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        94,
+        2,
         19,
         0,
         3,
@@ -2476,20 +2560,21 @@
         2,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 591,
       "rejected_votes": 0,
-      "nota": 591,
-      "total": 0,
+      "nota": 0,
+      "total": 591,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 83,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        162,
+        1,
         15,
         2,
         0,
@@ -2506,20 +2591,21 @@
         1,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 673,
       "rejected_votes": 0,
-      "nota": 673,
-      "total": 0,
+      "nota": 0,
+      "total": 673,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 84,
       "location": null,
-      "electors": 15,
+      "electors": null,
       "votes": [
+        254,
+        15,
         3,
         0,
         3,
@@ -2536,13 +2622,12 @@
         1,
         6,
         1,
-        0,
         0
       ],
       "valid_votes": 778,
       "rejected_votes": 0,
-      "nota": 778,
-      "total": 0,
+      "nota": 0,
+      "total": 778,
       "tendered_votes": 0
     },
     {
@@ -2550,6 +2635,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        74,
+        0,
         20,
         0,
         0,
@@ -2566,20 +2653,21 @@
         0,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 279,
       "rejected_votes": 0,
-      "nota": 279,
-      "total": 0,
-      "tendered_votes": 7
+      "nota": 1,
+      "total": 279,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 86,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        407,
+        2,
         30,
         0,
         4,
@@ -2596,20 +2684,21 @@
         3,
         9,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 809,
       "rejected_votes": 0,
-      "nota": 809,
-      "total": 0,
+      "nota": 2,
+      "total": 809,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 87,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        105,
+        2,
         13,
         0,
         0,
@@ -2626,13 +2715,12 @@
         2,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 337,
       "rejected_votes": 0,
-      "nota": 337,
-      "total": 0,
+      "nota": 0,
+      "total": 337,
       "tendered_votes": 0
     },
     {
@@ -2640,6 +2728,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        166,
+        0,
         21,
         0,
         2,
@@ -2656,20 +2746,21 @@
         1,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 749,
       "rejected_votes": 0,
-      "nota": 749,
-      "total": 0,
+      "nota": 0,
+      "total": 749,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 89,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        160,
+        2,
         22,
         0,
         3,
@@ -2686,13 +2777,12 @@
         4,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 622,
       "rejected_votes": 0,
-      "nota": 622,
-      "total": 0,
+      "nota": 0,
+      "total": 622,
       "tendered_votes": 0
     },
     {
@@ -2700,6 +2790,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        25,
+        0,
         7,
         0,
         1,
@@ -2716,20 +2808,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 292,
       "rejected_votes": 0,
-      "nota": 292,
-      "total": 0,
+      "nota": 0,
+      "total": 292,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 91,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        144,
+        2,
         13,
         2,
         4,
@@ -2746,13 +2839,12 @@
         6,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 817,
       "rejected_votes": 0,
-      "nota": 817,
-      "total": 0,
+      "nota": 0,
+      "total": 817,
       "tendered_votes": 0
     },
     {
@@ -2760,6 +2852,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        261,
+        0,
         16,
         1,
         4,
@@ -2776,13 +2870,12 @@
         5,
         5,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 780,
       "rejected_votes": 0,
-      "nota": 780,
-      "total": 0,
+      "nota": 1,
+      "total": 780,
       "tendered_votes": 0
     },
     {
@@ -2790,6 +2883,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        181,
+        0,
         25,
         1,
         1,
@@ -2806,20 +2901,21 @@
         1,
         1,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 1011,
       "rejected_votes": 0,
-      "nota": 1011,
-      "total": 0,
+      "nota": 3,
+      "total": 1011,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 94,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        75,
+        1,
         12,
         0,
         3,
@@ -2836,20 +2932,21 @@
         0,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 497,
       "rejected_votes": 0,
-      "nota": 497,
-      "total": 0,
+      "nota": 0,
+      "total": 497,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 95,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        210,
+        2,
         8,
         0,
         3,
@@ -2866,13 +2963,12 @@
         2,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 535,
       "rejected_votes": 0,
-      "nota": 535,
-      "total": 0,
+      "nota": 0,
+      "total": 535,
       "tendered_votes": 0
     },
     {
@@ -2880,6 +2976,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        62,
+        0,
         19,
         0,
         1,
@@ -2896,20 +2994,21 @@
         1,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 700,
       "rejected_votes": 0,
-      "nota": 700,
-      "total": 0,
+      "nota": 2,
+      "total": 700,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 97,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        84,
+        1,
         11,
         0,
         1,
@@ -2926,20 +3025,21 @@
         0,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 375,
       "rejected_votes": 0,
-      "nota": 375,
-      "total": 0,
+      "nota": 0,
+      "total": 375,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 98,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        94,
+        1,
         14,
         1,
         2,
@@ -2956,13 +3056,12 @@
         5,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 771,
       "rejected_votes": 0,
-      "nota": 771,
-      "total": 0,
+      "nota": 0,
+      "total": 771,
       "tendered_votes": 0
     },
     {
@@ -2970,6 +3069,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        60,
+        0,
         4,
         1,
         0,
@@ -2986,20 +3087,21 @@
         3,
         0,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 377,
       "rejected_votes": 0,
-      "nota": 377,
-      "total": 0,
-      "tendered_votes": 8
+      "nota": 0,
+      "total": 377,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 100,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        150,
+        2,
         21,
         0,
         4,
@@ -3016,13 +3118,12 @@
         3,
         3,
         1,
-        1,
-        0
+        1
       ],
       "valid_votes": 541,
       "rejected_votes": 0,
-      "nota": 541,
-      "total": 0,
+      "nota": 0,
+      "total": 541,
       "tendered_votes": 0
     },
     {
@@ -3030,6 +3131,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        163,
+        0,
         10,
         1,
         2,
@@ -3046,20 +3149,21 @@
         2,
         1,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 584,
       "rejected_votes": 0,
-      "nota": 584,
-      "total": 0,
+      "nota": 2,
+      "total": 584,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 102,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        120,
+        2,
         12,
         0,
         3,
@@ -3076,20 +3180,21 @@
         2,
         2,
         2,
-        0,
-        1
+        0
       ],
       "valid_votes": 744,
       "rejected_votes": 0,
-      "nota": 744,
-      "total": 0,
+      "nota": 1,
+      "total": 744,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 103,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        87,
+        3,
         13,
         0,
         0,
@@ -3106,13 +3211,12 @@
         5,
         3,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 655,
       "rejected_votes": 0,
-      "nota": 655,
-      "total": 0,
+      "nota": 2,
+      "total": 655,
       "tendered_votes": 0
     },
     {
@@ -3120,6 +3224,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        78,
+        0,
         9,
         0,
         2,
@@ -3136,13 +3242,12 @@
         1,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 355,
       "rejected_votes": 0,
-      "nota": 355,
-      "total": 0,
+      "nota": 1,
+      "total": 355,
       "tendered_votes": 0
     },
     {
@@ -3150,6 +3255,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        47,
+        0,
         13,
         0,
         0,
@@ -3166,20 +3273,21 @@
         1,
         3,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 457,
       "rejected_votes": 0,
-      "nota": 457,
-      "total": 0,
+      "nota": 2,
+      "total": 457,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 106,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        99,
+        2,
         12,
         0,
         2,
@@ -3196,20 +3304,21 @@
         3,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 616,
       "rejected_votes": 0,
-      "nota": 616,
-      "total": 0,
+      "nota": 1,
+      "total": 616,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 107,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        315,
+        2,
         38,
         0,
         5,
@@ -3226,20 +3335,21 @@
         7,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 877,
       "rejected_votes": 0,
-      "nota": 877,
-      "total": 0,
+      "nota": 1,
+      "total": 877,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 108,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        338,
+        1,
         13,
         0,
         3,
@@ -3256,20 +3366,21 @@
         3,
         2,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 833,
       "rejected_votes": 0,
-      "nota": 833,
-      "total": 0,
+      "nota": 4,
+      "total": 833,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 109,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        220,
+        2,
         15,
         0,
         1,
@@ -3286,20 +3397,21 @@
         5,
         2,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 851,
       "rejected_votes": 0,
-      "nota": 851,
-      "total": 0,
+      "nota": 1,
+      "total": 851,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 110,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        119,
+        1,
         17,
         0,
         0,
@@ -3316,20 +3428,21 @@
         2,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 567,
       "rejected_votes": 0,
-      "nota": 567,
-      "total": 0,
+      "nota": 1,
+      "total": 567,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 111,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        175,
+        1,
         17,
         0,
         1,
@@ -3346,13 +3459,12 @@
         3,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 959,
       "rejected_votes": 0,
-      "nota": 959,
-      "total": 0,
+      "nota": 2,
+      "total": 959,
       "tendered_votes": 0
     },
     {
@@ -3360,6 +3472,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        178,
+        0,
         15,
         1,
         3,
@@ -3376,13 +3490,12 @@
         1,
         2,
         0,
-        1,
         1
       ],
       "valid_votes": 938,
       "rejected_votes": 0,
-      "nota": 938,
-      "total": 0,
+      "nota": 1,
+      "total": 938,
       "tendered_votes": 0
     },
     {
@@ -3390,6 +3503,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        111,
+        0,
         13,
         0,
         1,
@@ -3406,20 +3521,21 @@
         0,
         1,
         1,
-        1,
-        0
+        1
       ],
       "valid_votes": 899,
       "rejected_votes": 0,
-      "nota": 899,
-      "total": 0,
-      "tendered_votes": 9
+      "nota": 0,
+      "total": 899,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 114,
       "location": null,
       "electors": null,
       "votes": [
+        123,
+        0,
         23,
         0,
         3,
@@ -3436,13 +3552,12 @@
         1,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 798,
       "rejected_votes": 0,
-      "nota": 798,
-      "total": 0,
+      "nota": 0,
+      "total": 798,
       "tendered_votes": 0
     },
     {
@@ -3450,6 +3565,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        121,
+        0,
         17,
         0,
         3,
@@ -3466,13 +3583,12 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 904,
       "rejected_votes": 0,
-      "nota": 904,
-      "total": 0,
+      "nota": 1,
+      "total": 904,
       "tendered_votes": 0
     },
     {
@@ -3480,6 +3596,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        50,
+        0,
         11,
         0,
         2,
@@ -3496,20 +3614,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 482,
       "rejected_votes": 0,
-      "nota": 482,
-      "total": 0,
+      "nota": 0,
+      "total": 482,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 117,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        200,
+        1,
         23,
         0,
         7,
@@ -3526,20 +3645,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 562,
       "rejected_votes": 0,
-      "nota": 562,
-      "total": 0,
+      "nota": 0,
+      "total": 562,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 118,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        442,
+        2,
         16,
         0,
         6,
@@ -3556,20 +3676,21 @@
         4,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 1058,
       "rejected_votes": 0,
-      "nota": 1058,
-      "total": 0,
+      "nota": 0,
+      "total": 1058,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 119,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        131,
+        2,
         21,
         0,
         2,
@@ -3586,20 +3707,21 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 796,
       "rejected_votes": 0,
-      "nota": 796,
-      "total": 0,
+      "nota": 1,
+      "total": 796,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 120,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        145,
+        1,
         31,
         1,
         7,
@@ -3616,20 +3738,21 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 967,
       "rejected_votes": 0,
-      "nota": 967,
-      "total": 0,
+      "nota": 1,
+      "total": 967,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 121,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        211,
+        1,
         14,
         1,
         1,
@@ -3646,20 +3769,21 @@
         1,
         0,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 832,
       "rejected_votes": 0,
-      "nota": 832,
-      "total": 0,
+      "nota": 2,
+      "total": 832,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 122,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        130,
+        2,
         13,
         0,
         2,
@@ -3676,20 +3800,21 @@
         6,
         2,
         0,
-        1,
-        3
+        1
       ],
       "valid_votes": 856,
       "rejected_votes": 0,
-      "nota": 856,
-      "total": 0,
+      "nota": 3,
+      "total": 856,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 123,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        289,
+        1,
         12,
         0,
         1,
@@ -3706,20 +3831,21 @@
         1,
         1,
         1,
-        0,
-        3
+        0
       ],
       "valid_votes": 846,
       "rejected_votes": 0,
-      "nota": 846,
-      "total": 0,
+      "nota": 3,
+      "total": 846,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 124,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        459,
+        2,
         8,
         0,
         0,
@@ -3736,20 +3862,21 @@
         1,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 661,
       "rejected_votes": 0,
-      "nota": 661,
-      "total": 0,
+      "nota": 2,
+      "total": 661,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 125,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        343,
+        3,
         5,
         0,
         0,
@@ -3766,20 +3893,21 @@
         9,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 552,
       "rejected_votes": 0,
-      "nota": 552,
-      "total": 0,
+      "nota": 1,
+      "total": 552,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 126,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        204,
+        1,
         35,
         2,
         1,
@@ -3796,13 +3924,12 @@
         4,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 972,
       "rejected_votes": 0,
-      "nota": 972,
-      "total": 0,
+      "nota": 1,
+      "total": 972,
       "tendered_votes": 0
     },
     {
@@ -3810,6 +3937,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        308,
+        0,
         11,
         0,
         0,
@@ -3826,20 +3955,21 @@
         8,
         1,
         1,
-        0,
         0
       ],
       "valid_votes": 510,
       "rejected_votes": 0,
-      "nota": 510,
-      "total": 0,
-      "tendered_votes": 1
+      "nota": 0,
+      "total": 510,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 128,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        170,
+        1,
         24,
         0,
         0,
@@ -3856,13 +3986,12 @@
         3,
         2,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 875,
       "rejected_votes": 0,
-      "nota": 875,
-      "total": 0,
+      "nota": 4,
+      "total": 875,
       "tendered_votes": 0
     },
     {
@@ -3870,6 +3999,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        259,
+        0,
         4,
         0,
         1,
@@ -3886,13 +4017,12 @@
         0,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 430,
       "rejected_votes": 0,
-      "nota": 430,
-      "total": 0,
+      "nota": 0,
+      "total": 430,
       "tendered_votes": 0
     },
     {
@@ -3900,6 +4030,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        386,
+        0,
         79,
         1,
         2,
@@ -3916,20 +4048,21 @@
         5,
         5,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 760,
       "rejected_votes": 0,
-      "nota": 760,
-      "total": 0,
+      "nota": 0,
+      "total": 760,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 131,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        112,
+        2,
         19,
         1,
         4,
@@ -3946,20 +4079,21 @@
         2,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 793,
       "rejected_votes": 0,
-      "nota": 793,
-      "total": 0,
+      "nota": 2,
+      "total": 793,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 132,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        144,
+        3,
         17,
         0,
         5,
@@ -3976,20 +4110,21 @@
         4,
         0,
         1,
-        1,
-        4
+        1
       ],
       "valid_votes": 858,
       "rejected_votes": 0,
-      "nota": 858,
-      "total": 0,
+      "nota": 4,
+      "total": 858,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 133,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        27,
+        2,
         12,
         0,
         1,
@@ -4006,20 +4141,21 @@
         0,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 607,
       "rejected_votes": 0,
-      "nota": 607,
-      "total": 0,
+      "nota": 1,
+      "total": 607,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 134,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        85,
+        1,
         7,
         0,
         1,
@@ -4036,13 +4172,12 @@
         0,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 491,
       "rejected_votes": 0,
-      "nota": 491,
-      "total": 0,
+      "nota": 1,
+      "total": 491,
       "tendered_votes": 0
     },
     {
@@ -4050,6 +4185,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        212,
+        0,
         13,
         1,
         2,
@@ -4066,20 +4203,21 @@
         7,
         9,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 971,
       "rejected_votes": 0,
-      "nota": 971,
-      "total": 0,
+      "nota": 1,
+      "total": 971,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 136,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        295,
+        2,
         22,
         1,
         5,
@@ -4096,20 +4234,21 @@
         4,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 743,
       "rejected_votes": 0,
-      "nota": 743,
-      "total": 0,
+      "nota": 1,
+      "total": 743,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 137,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        317,
+        1,
         15,
         0,
         4,
@@ -4126,20 +4265,21 @@
         4,
         0,
         0,
-        1,
         1
       ],
       "valid_votes": 848,
       "rejected_votes": 0,
-      "nota": 848,
-      "total": 0,
+      "nota": 1,
+      "total": 848,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 138,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        448,
+        1,
         9,
         0,
         2,
@@ -4156,20 +4296,21 @@
         3,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 827,
       "rejected_votes": 0,
-      "nota": 827,
-      "total": 0,
+      "nota": 0,
+      "total": 827,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 139,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        221,
+        2,
         20,
         1,
         3,
@@ -4186,20 +4327,21 @@
         7,
         3,
         1,
-        0,
-        2
+        0
       ],
       "valid_votes": 674,
       "rejected_votes": 0,
-      "nota": 674,
-      "total": 0,
+      "nota": 2,
+      "total": 674,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 140,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        68,
+        1,
         7,
         0,
         1,
@@ -4216,20 +4358,21 @@
         1,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 431,
       "rejected_votes": 0,
-      "nota": 431,
-      "total": 0,
+      "nota": 1,
+      "total": 431,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 141,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        159,
+        3,
         20,
         0,
         1,
@@ -4246,20 +4389,21 @@
         4,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 646,
       "rejected_votes": 0,
-      "nota": 646,
-      "total": 0,
-      "tendered_votes": 11
+      "nota": 2,
+      "total": 646,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 142,
       "location": null,
       "electors": null,
       "votes": [
+        256,
+        0,
         37,
         1,
         2,
@@ -4276,20 +4420,21 @@
         2,
         0,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 816,
       "rejected_votes": 0,
-      "nota": 816,
-      "total": 0,
+      "nota": 4,
+      "total": 816,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 143,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        217,
+        1,
         13,
         0,
         3,
@@ -4306,20 +4451,21 @@
         2,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 565,
       "rejected_votes": 0,
-      "nota": 565,
-      "total": 0,
+      "nota": 0,
+      "total": 565,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 144,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        167,
+        1,
         28,
         1,
         0,
@@ -4336,13 +4482,12 @@
         1,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 669,
       "rejected_votes": 0,
-      "nota": 669,
-      "total": 0,
+      "nota": 2,
+      "total": 669,
       "tendered_votes": 0
     },
     {
@@ -4350,6 +4495,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        126,
+        0,
         17,
         0,
         2,
@@ -4366,20 +4513,21 @@
         3,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 681,
       "rejected_votes": 0,
-      "nota": 681,
-      "total": 0,
+      "nota": 1,
+      "total": 681,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 146,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        196,
+        1,
         29,
         0,
         1,
@@ -4396,20 +4544,21 @@
         2,
         2,
         1,
-        1,
-        2
+        1
       ],
       "valid_votes": 650,
       "rejected_votes": 0,
-      "nota": 650,
-      "total": 0,
+      "nota": 2,
+      "total": 650,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 147,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        177,
+        1,
         33,
         0,
         0,
@@ -4426,20 +4575,21 @@
         1,
         0,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 548,
       "rejected_votes": 0,
-      "nota": 548,
-      "total": 0,
+      "nota": 3,
+      "total": 548,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 148,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        209,
+        1,
         28,
         1,
         4,
@@ -4456,20 +4606,21 @@
         3,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 714,
       "rejected_votes": 0,
-      "nota": 714,
-      "total": 0,
+      "nota": 1,
+      "total": 714,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 149,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        369,
+        3,
         18,
         1,
         2,
@@ -4486,13 +4637,12 @@
         6,
         3,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 786,
       "rejected_votes": 0,
-      "nota": 786,
-      "total": 0,
+      "nota": 2,
+      "total": 786,
       "tendered_votes": 0
     },
     {
@@ -4500,6 +4650,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        68,
+        0,
         11,
         0,
         0,
@@ -4516,13 +4668,12 @@
         3,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 374,
       "rejected_votes": 0,
-      "nota": 374,
-      "total": 0,
+      "nota": 1,
+      "total": 374,
       "tendered_votes": 0
     },
     {
@@ -4530,6 +4681,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        312,
+        0,
         23,
         0,
         6,
@@ -4546,13 +4699,12 @@
         1,
         5,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 798,
       "rejected_votes": 0,
-      "nota": 798,
-      "total": 0,
+      "nota": 1,
+      "total": 798,
       "tendered_votes": 0
     },
     {
@@ -4560,6 +4712,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        157,
+        0,
         7,
         0,
         0,
@@ -4576,20 +4730,21 @@
         1,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 662,
       "rejected_votes": 0,
-      "nota": 662,
-      "total": 0,
+      "nota": 2,
+      "total": 662,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 153,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        102,
+        3,
         4,
         0,
         1,
@@ -4606,20 +4761,21 @@
         0,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 423,
       "rejected_votes": 0,
-      "nota": 423,
-      "total": 0,
+      "nota": 1,
+      "total": 423,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 154,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        407,
+        2,
         50,
         2,
         8,
@@ -4636,20 +4792,21 @@
         9,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 998,
       "rejected_votes": 0,
-      "nota": 998,
-      "total": 0,
+      "nota": 1,
+      "total": 998,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 155,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        103,
+        2,
         17,
         6,
         2,
@@ -4666,20 +4823,21 @@
         0,
         3,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 559,
       "rejected_votes": 0,
-      "nota": 559,
-      "total": 0,
-      "tendered_votes": 21
+      "nota": 2,
+      "total": 559,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 156,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        424,
+        1,
         36,
         1,
         7,
@@ -4696,20 +4854,21 @@
         9,
         4,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 905,
       "rejected_votes": 0,
-      "nota": 905,
-      "total": 0,
+      "nota": 2,
+      "total": 905,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 157,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        288,
+        3,
         32,
         0,
         2,
@@ -4726,20 +4885,21 @@
         2,
         2,
         0,
-        2,
         2
       ],
       "valid_votes": 997,
       "rejected_votes": 0,
-      "nota": 997,
-      "total": 0,
+      "nota": 2,
+      "total": 997,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 158,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        195,
+        1,
         18,
         1,
         5,
@@ -4756,20 +4916,21 @@
         4,
         2,
         0,
-        4,
-        0
+        4
       ],
       "valid_votes": 920,
       "rejected_votes": 0,
-      "nota": 920,
-      "total": 0,
+      "nota": 0,
+      "total": 920,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 159,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        216,
+        1,
         14,
         1,
         2,
@@ -4786,13 +4947,12 @@
         1,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 716,
       "rejected_votes": 0,
-      "nota": 716,
-      "total": 0,
+      "nota": 1,
+      "total": 716,
       "tendered_votes": 0
     },
     {
@@ -4800,6 +4960,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        61,
+        0,
         3,
         0,
         0,
@@ -4816,13 +4978,12 @@
         2,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 536,
       "rejected_votes": 0,
-      "nota": 536,
-      "total": 0,
+      "nota": 0,
+      "total": 536,
       "tendered_votes": 0
     },
     {
@@ -4830,6 +4991,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        125,
+        0,
         17,
         0,
         0,
@@ -4846,20 +5009,21 @@
         0,
         0,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 621,
       "rejected_votes": 0,
-      "nota": 621,
-      "total": 0,
+      "nota": 2,
+      "total": 621,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 162,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        240,
+        3,
         7,
         2,
         2,
@@ -4876,20 +5040,21 @@
         3,
         5,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 908,
       "rejected_votes": 0,
-      "nota": 908,
-      "total": 0,
+      "nota": 1,
+      "total": 908,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 163,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        87,
+        2,
         9,
         0,
         3,
@@ -4906,20 +5071,21 @@
         1,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 527,
       "rejected_votes": 0,
-      "nota": 527,
-      "total": 0,
+      "nota": 0,
+      "total": 527,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 164,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        392,
+        1,
         25,
         1,
         6,
@@ -4936,13 +5102,12 @@
         2,
         4,
         0,
-        1,
-        3
+        1
       ],
       "valid_votes": 1004,
       "rejected_votes": 0,
-      "nota": 1004,
-      "total": 0,
+      "nota": 3,
+      "total": 1004,
       "tendered_votes": 0
     },
     {
@@ -4950,6 +5115,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        228,
+        0,
         11,
         0,
         1,
@@ -4966,20 +5133,21 @@
         0,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 414,
       "rejected_votes": 0,
-      "nota": 414,
-      "total": 0,
+      "nota": 0,
+      "total": 414,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 166,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        146,
+        2,
         17,
         2,
         0,
@@ -4996,20 +5164,21 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 674,
       "rejected_votes": 0,
-      "nota": 674,
-      "total": 0,
+      "nota": 1,
+      "total": 674,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 167,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        284,
+        2,
         10,
         0,
         1,
@@ -5026,20 +5195,21 @@
         2,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 541,
       "rejected_votes": 0,
-      "nota": 541,
-      "total": 0,
+      "nota": 2,
+      "total": 541,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 168,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        210,
+        1,
         16,
         0,
         0,
@@ -5056,20 +5226,21 @@
         2,
         2,
         1,
-        0,
-        2
+        0
       ],
       "valid_votes": 648,
       "rejected_votes": 0,
-      "nota": 648,
-      "total": 0,
+      "nota": 2,
+      "total": 648,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 169,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        325,
+        1,
         6,
         0,
         3,
@@ -5086,20 +5257,21 @@
         1,
         2,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 599,
       "rejected_votes": 0,
-      "nota": 599,
-      "total": 0,
-      "tendered_votes": 31
+      "nota": 4,
+      "total": 599,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 170,
       "location": null,
       "electors": null,
       "votes": [
+        160,
+        0,
         19,
         0,
         0,
@@ -5116,20 +5288,21 @@
         0,
         3,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 326,
       "rejected_votes": 0,
-      "nota": 326,
-      "total": 0,
+      "nota": 2,
+      "total": 326,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 171,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        283,
+        2,
         14,
         2,
         1,
@@ -5146,13 +5319,12 @@
         3,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 768,
       "rejected_votes": 0,
-      "nota": 768,
-      "total": 0,
+      "nota": 0,
+      "total": 768,
       "tendered_votes": 0
     },
     {
@@ -5160,6 +5332,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        105,
+        0,
         5,
         0,
         0,
@@ -5176,20 +5350,21 @@
         1,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 235,
       "rejected_votes": 0,
-      "nota": 235,
-      "total": 0,
+      "nota": 1,
+      "total": 235,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 173,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        130,
+        1,
         35,
         2,
         4,
@@ -5206,20 +5381,21 @@
         6,
         2,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 1027,
       "rejected_votes": 0,
-      "nota": 1027,
-      "total": 0,
+      "nota": 4,
+      "total": 1027,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 174,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        90,
+        4,
         29,
         0,
         3,
@@ -5236,13 +5412,12 @@
         0,
         3,
         0,
-        2,
-        3
+        2
       ],
       "valid_votes": 824,
       "rejected_votes": 0,
-      "nota": 824,
-      "total": 0,
+      "nota": 3,
+      "total": 824,
       "tendered_votes": 0
     },
     {
@@ -5250,6 +5425,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        240,
+        0,
         22,
         1,
         5,
@@ -5266,13 +5443,12 @@
         1,
         0,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 689,
       "rejected_votes": 0,
-      "nota": 689,
-      "total": 0,
+      "nota": 2,
+      "total": 689,
       "tendered_votes": 0
     },
     {
@@ -5280,6 +5456,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        243,
+        0,
         31,
         1,
         2,
@@ -5296,13 +5474,12 @@
         1,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 675,
       "rejected_votes": 0,
-      "nota": 675,
-      "total": 0,
+      "nota": 1,
+      "total": 675,
       "tendered_votes": 0
     },
     {
@@ -5310,6 +5487,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        205,
+        0,
         32,
         0,
         0,
@@ -5326,13 +5505,12 @@
         0,
         0,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 577,
       "rejected_votes": 0,
-      "nota": 577,
-      "total": 0,
+      "nota": 4,
+      "total": 577,
       "tendered_votes": 0
     },
     {
@@ -5340,6 +5518,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        217,
+        0,
         20,
         1,
         0,
@@ -5356,13 +5536,12 @@
         2,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 508,
       "rejected_votes": 0,
-      "nota": 508,
-      "total": 0,
+      "nota": 1,
+      "total": 508,
       "tendered_votes": 0
     },
     {
@@ -5370,6 +5549,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        259,
+        0,
         32,
         0,
         2,
@@ -5386,20 +5567,21 @@
         1,
         0,
         0,
-        0,
-        5
+        0
       ],
       "valid_votes": 736,
       "rejected_votes": 0,
-      "nota": 736,
-      "total": 0,
+      "nota": 5,
+      "total": 736,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 180,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        209,
+        1,
         23,
         0,
         2,
@@ -5416,20 +5598,21 @@
         2,
         0,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 668,
       "rejected_votes": 0,
-      "nota": 668,
-      "total": 0,
+      "nota": 2,
+      "total": 668,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 181,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        373,
+        2,
         24,
         2,
         5,
@@ -5446,13 +5629,12 @@
         5,
         1,
         1,
-        1,
-        3
+        1
       ],
       "valid_votes": 869,
       "rejected_votes": 0,
-      "nota": 869,
-      "total": 0,
+      "nota": 3,
+      "total": 869,
       "tendered_votes": 0
     },
     {
@@ -5460,6 +5642,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        93,
+        0,
         16,
         0,
         2,
@@ -5476,13 +5660,12 @@
         0,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 607,
       "rejected_votes": 0,
-      "nota": 607,
-      "total": 0,
+      "nota": 2,
+      "total": 607,
       "tendered_votes": 0
     },
     {
@@ -5490,6 +5673,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        92,
+        0,
         13,
         0,
         4,
@@ -5506,20 +5691,21 @@
         2,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 510,
       "rejected_votes": 0,
-      "nota": 510,
-      "total": 0,
-      "tendered_votes": 41
+      "nota": 2,
+      "total": 510,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 184,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        175,
+        1,
         12,
         1,
         3,
@@ -5536,20 +5722,21 @@
         1,
         0,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 620,
       "rejected_votes": 0,
-      "nota": 620,
-      "total": 0,
+      "nota": 3,
+      "total": 620,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 185,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        111,
+        1,
         11,
         0,
         3,
@@ -5566,20 +5753,21 @@
         0,
         1,
         1,
-        1,
         1
       ],
       "valid_votes": 566,
       "rejected_votes": 0,
-      "nota": 566,
-      "total": 0,
+      "nota": 1,
+      "total": 566,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 186,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        258,
+        2,
         15,
         1,
         6,
@@ -5596,13 +5784,12 @@
         1,
         4,
         0,
-        2,
         2
       ],
       "valid_votes": 658,
       "rejected_votes": 0,
-      "nota": 658,
-      "total": 0,
+      "nota": 2,
+      "total": 658,
       "tendered_votes": 0
     },
     {
@@ -5610,6 +5797,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        84,
+        0,
         28,
         1,
         0,
@@ -5626,20 +5815,21 @@
         1,
         1,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 529,
       "rejected_votes": 0,
-      "nota": 529,
-      "total": 0,
+      "nota": 0,
+      "total": 529,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 188,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        108,
+        1,
         24,
         1,
         1,
@@ -5656,20 +5846,21 @@
         0,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 515,
       "rejected_votes": 0,
-      "nota": 515,
-      "total": 0,
+      "nota": 1,
+      "total": 515,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 189,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        531,
+        3,
         24,
         1,
         2,
@@ -5686,13 +5877,12 @@
         5,
         2,
         0,
-        2,
-        1
+        2
       ],
       "valid_votes": 962,
       "rejected_votes": 0,
-      "nota": 962,
-      "total": 0,
+      "nota": 1,
+      "total": 962,
       "tendered_votes": 0
     },
     {
@@ -5700,6 +5890,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        450,
+        0,
         25,
         0,
         1,
@@ -5716,20 +5908,21 @@
         5,
         6,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 758,
       "rejected_votes": 0,
-      "nota": 758,
-      "total": 0,
+      "nota": 2,
+      "total": 758,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 191,
       "location": null,
-      "electors": 6,
+      "electors": null,
       "votes": [
+        537,
+        6,
         15,
         1,
         5,
@@ -5746,13 +5939,12 @@
         8,
         10,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 930,
       "rejected_votes": 0,
-      "nota": 930,
-      "total": 0,
+      "nota": 2,
+      "total": 930,
       "tendered_votes": 0
     },
     {
@@ -5760,6 +5952,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        262,
+        0,
         50,
         1,
         2,
@@ -5776,20 +5970,21 @@
         0,
         4,
         0,
-        1,
         1
       ],
       "valid_votes": 847,
       "rejected_votes": 0,
-      "nota": 847,
-      "total": 0,
+      "nota": 1,
+      "total": 847,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 193,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        279,
+        1,
         26,
         0,
         3,
@@ -5806,13 +6001,12 @@
         2,
         6,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 696,
       "rejected_votes": 0,
-      "nota": 696,
-      "total": 0,
+      "nota": 2,
+      "total": 696,
       "tendered_votes": 0
     },
     {
@@ -5820,6 +6014,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        202,
+        0,
         17,
         0,
         1,
@@ -5836,20 +6032,21 @@
         4,
         6,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 569,
       "rejected_votes": 0,
-      "nota": 569,
-      "total": 0,
+      "nota": 2,
+      "total": 569,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 195,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        148,
+        3,
         22,
         0,
         3,
@@ -5866,20 +6063,21 @@
         3,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 953,
       "rejected_votes": 0,
-      "nota": 953,
-      "total": 0,
+      "nota": 0,
+      "total": 953,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 196,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        165,
+        1,
         28,
         0,
         2,
@@ -5896,20 +6094,21 @@
         5,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 915,
       "rejected_votes": 0,
-      "nota": 915,
-      "total": 0,
+      "nota": 0,
+      "total": 915,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 197,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        158,
+        2,
         17,
         1,
         2,
@@ -5926,20 +6125,21 @@
         0,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 898,
       "rejected_votes": 0,
-      "nota": 898,
-      "total": 0,
-      "tendered_votes": 51
+      "nota": 2,
+      "total": 898,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 198,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        92,
+        1,
         9,
         0,
         1,
@@ -5956,20 +6156,21 @@
         1,
         0,
         0,
-        1,
         1
       ],
       "valid_votes": 692,
       "rejected_votes": 0,
-      "nota": 692,
-      "total": 0,
+      "nota": 1,
+      "total": 692,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 199,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        214,
+        1,
         24,
         0,
         2,
@@ -5986,20 +6187,21 @@
         2,
         3,
         1,
-        1,
-        0
+        1
       ],
       "valid_votes": 688,
       "rejected_votes": 0,
-      "nota": 688,
-      "total": 0,
+      "nota": 0,
+      "total": 688,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 200,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        174,
+        1,
         34,
         2,
         1,
@@ -6016,20 +6218,21 @@
         1,
         3,
         1,
-        1,
-        2
+        1
       ],
       "valid_votes": 677,
       "rejected_votes": 0,
-      "nota": 677,
-      "total": 0,
+      "nota": 2,
+      "total": 677,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 201,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        146,
+        4,
         19,
         1,
         4,
@@ -6046,20 +6249,21 @@
         5,
         0,
         0,
-        1,
-        3
+        1
       ],
       "valid_votes": 630,
       "rejected_votes": 0,
-      "nota": 630,
-      "total": 0,
+      "nota": 3,
+      "total": 630,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 202,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        77,
+        1,
         3,
         0,
         2,
@@ -6076,13 +6280,12 @@
         1,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 370,
       "rejected_votes": 0,
-      "nota": 370,
-      "total": 0,
+      "nota": 0,
+      "total": 370,
       "tendered_votes": 0
     },
     {
@@ -6090,6 +6293,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        225,
+        0,
         12,
         0,
         1,
@@ -6106,20 +6311,21 @@
         1,
         0,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 615,
       "rejected_votes": 0,
-      "nota": 615,
-      "total": 0,
+      "nota": 2,
+      "total": 615,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 204,
       "location": null,
-      "electors": 7,
+      "electors": null,
       "votes": [
+        600,
+        7,
         16,
         0,
         5,
@@ -6136,13 +6342,12 @@
         5,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 957,
       "rejected_votes": 0,
-      "nota": 957,
-      "total": 0,
+      "nota": 0,
+      "total": 957,
       "tendered_votes": 0
     },
     {
@@ -6150,6 +6355,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        280,
+        0,
         9,
         0,
         3,
@@ -6166,20 +6373,21 @@
         1,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 516,
       "rejected_votes": 0,
-      "nota": 516,
-      "total": 0,
+      "nota": 1,
+      "total": 516,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 206,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        181,
+        1,
         19,
         2,
         2,
@@ -6196,20 +6404,21 @@
         1,
         7,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 597,
       "rejected_votes": 0,
-      "nota": 597,
-      "total": 0,
+      "nota": 2,
+      "total": 597,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 207,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        206,
+        3,
         28,
         0,
         3,
@@ -6226,13 +6435,12 @@
         10,
         1,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 747,
       "rejected_votes": 0,
-      "nota": 747,
-      "total": 0,
+      "nota": 1,
+      "total": 747,
       "tendered_votes": 0
     },
     {
@@ -6240,6 +6448,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        242,
+        0,
         11,
         0,
         0,
@@ -6256,20 +6466,21 @@
         1,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 636,
       "rejected_votes": 0,
-      "nota": 636,
-      "total": 0,
+      "nota": 2,
+      "total": 636,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 209,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        205,
+        2,
         23,
         0,
         0,
@@ -6286,20 +6497,21 @@
         4,
         0,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 586,
       "rejected_votes": 0,
-      "nota": 586,
-      "total": 0,
+      "nota": 1,
+      "total": 586,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 210,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        106,
+        2,
         20,
         1,
         2,
@@ -6316,20 +6528,21 @@
         4,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 501,
       "rejected_votes": 0,
-      "nota": 501,
-      "total": 0,
+      "nota": 1,
+      "total": 501,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 211,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        613,
+        1,
         30,
         0,
         3,
@@ -6346,20 +6559,21 @@
         8,
         5,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 1053,
       "rejected_votes": 0,
-      "nota": 1053,
-      "total": 0,
-      "tendered_votes": 61
+      "nota": 4,
+      "total": 1053,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 212,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        209,
+        1,
         59,
         1,
         3,
@@ -6376,20 +6590,21 @@
         6,
         1,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 593,
       "rejected_votes": 0,
-      "nota": 593,
-      "total": 0,
+      "nota": 4,
+      "total": 593,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 213,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        439,
+        1,
         15,
         0,
         0,
@@ -6406,20 +6621,21 @@
         1,
         6,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 805,
       "rejected_votes": 0,
-      "nota": 805,
-      "total": 0,
+      "nota": 1,
+      "total": 805,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 214,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        96,
+        1,
         18,
         0,
         2,
@@ -6436,20 +6652,21 @@
         0,
         2,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 1047,
       "rejected_votes": 0,
-      "nota": 1047,
-      "total": 0,
+      "nota": 3,
+      "total": 1047,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 215,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        330,
+        1,
         12,
         1,
         1,
@@ -6466,13 +6683,12 @@
         5,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 848,
       "rejected_votes": 0,
-      "nota": 848,
-      "total": 0,
+      "nota": 2,
+      "total": 848,
       "tendered_votes": 0
     },
     {
@@ -6480,6 +6696,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        61,
+        0,
         11,
         0,
         3,
@@ -6496,20 +6714,21 @@
         2,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 549,
       "rejected_votes": 0,
-      "nota": 549,
-      "total": 0,
+      "nota": 0,
+      "total": 549,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 217,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        322,
+        1,
         29,
         2,
         4,
@@ -6526,13 +6745,12 @@
         3,
         4,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 986,
       "rejected_votes": 0,
-      "nota": 986,
-      "total": 0,
+      "nota": 4,
+      "total": 986,
       "tendered_votes": 0
     },
     {
@@ -6540,6 +6758,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        99,
+        0,
         12,
         0,
         0,
@@ -6556,13 +6776,12 @@
         2,
         6,
         0,
-        0,
         0
       ],
       "valid_votes": 627,
       "rejected_votes": 0,
-      "nota": 627,
-      "total": 0,
+      "nota": 0,
+      "total": 627,
       "tendered_votes": 0
     },
     {
@@ -6570,6 +6789,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        104,
+        0,
         19,
         0,
         1,
@@ -6586,20 +6807,21 @@
         2,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 564,
       "rejected_votes": 0,
-      "nota": 564,
-      "total": 0,
+      "nota": 0,
+      "total": 564,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 220,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        60,
+        2,
         0,
         0,
         0,
@@ -6616,13 +6838,12 @@
         0,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 239,
       "rejected_votes": 0,
-      "nota": 239,
-      "total": 0,
+      "nota": 1,
+      "total": 239,
       "tendered_votes": 0
     },
     {
@@ -6630,6 +6851,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        284,
+        0,
         9,
         0,
         1,
@@ -6646,13 +6869,12 @@
         2,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 991,
       "rejected_votes": 0,
-      "nota": 991,
-      "total": 0,
+      "nota": 1,
+      "total": 991,
       "tendered_votes": 0
     },
     {
@@ -6660,6 +6882,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        70,
+        0,
         6,
         0,
         0,
@@ -6676,20 +6900,21 @@
         0,
         0,
         1,
-        0,
         0
       ],
       "valid_votes": 178,
       "rejected_votes": 0,
-      "nota": 178,
-      "total": 0,
+      "nota": 0,
+      "total": 178,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 223,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        166,
+        2,
         25,
         0,
         4,
@@ -6706,20 +6931,21 @@
         3,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 611,
       "rejected_votes": 0,
-      "nota": 611,
-      "total": 0,
+      "nota": 0,
+      "total": 611,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 224,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        150,
+        3,
         24,
         1,
         1,
@@ -6736,20 +6962,21 @@
         4,
         3,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 816,
       "rejected_votes": 0,
-      "nota": 816,
-      "total": 0,
+      "nota": 1,
+      "total": 816,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 225,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        330,
+        2,
         31,
         0,
         3,
@@ -6766,20 +6993,21 @@
         4,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 840,
       "rejected_votes": 0,
-      "nota": 840,
-      "total": 0,
-      "tendered_votes": 71
+      "nota": 1,
+      "total": 840,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 226,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        126,
+        1,
         32,
         3,
         0,
@@ -6796,20 +7024,21 @@
         4,
         1,
         2,
-        0,
-        1
+        0
       ],
       "valid_votes": 637,
       "rejected_votes": 0,
-      "nota": 637,
-      "total": 0,
+      "nota": 1,
+      "total": 637,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 227,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        247,
+        2,
         24,
         0,
         1,
@@ -6826,13 +7055,12 @@
         3,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 616,
       "rejected_votes": 0,
-      "nota": 616,
-      "total": 0,
+      "nota": 0,
+      "total": 616,
       "tendered_votes": 0
     },
     {
@@ -6840,6 +7068,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        61,
+        0,
         24,
         0,
         2,
@@ -6856,20 +7086,21 @@
         1,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 501,
       "rejected_votes": 0,
-      "nota": 501,
-      "total": 0,
+      "nota": 1,
+      "total": 501,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 229,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        321,
+        2,
         28,
         4,
         7,
@@ -6886,20 +7117,21 @@
         5,
         8,
         0,
-        9,
-        4
+        9
       ],
       "valid_votes": 880,
       "rejected_votes": 0,
-      "nota": 880,
-      "total": 0,
+      "nota": 4,
+      "total": 880,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 230,
       "location": null,
-      "electors": 5,
+      "electors": null,
       "votes": [
+        205,
+        5,
         18,
         0,
         2,
@@ -6916,20 +7148,21 @@
         5,
         0,
         0,
-        2,
-        3
+        2
       ],
       "valid_votes": 700,
       "rejected_votes": 0,
-      "nota": 700,
-      "total": 0,
+      "nota": 3,
+      "total": 700,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 231,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        387,
+        2,
         35,
         0,
         5,
@@ -6946,13 +7179,12 @@
         5,
         3,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 676,
       "rejected_votes": 0,
-      "nota": 676,
-      "total": 0,
+      "nota": 2,
+      "total": 676,
       "tendered_votes": 0
     },
     {
@@ -6960,6 +7192,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        255,
+        0,
         6,
         0,
         1,
@@ -6976,13 +7210,12 @@
         3,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 550,
       "rejected_votes": 0,
-      "nota": 550,
-      "total": 0,
+      "nota": 2,
+      "total": 550,
       "tendered_votes": 0
     },
     {
@@ -6990,6 +7223,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        187,
+        0,
         22,
         0,
         4,
@@ -7006,20 +7241,21 @@
         2,
         0,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 733,
       "rejected_votes": 0,
-      "nota": 733,
-      "total": 0,
+      "nota": 0,
+      "total": 733,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 234,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        169,
+        1,
         13,
         0,
         1,
@@ -7036,20 +7272,21 @@
         6,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 471,
       "rejected_votes": 0,
-      "nota": 471,
-      "total": 0,
+      "nota": 1,
+      "total": 471,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 235,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        233,
+        2,
         28,
         0,
         1,
@@ -7066,20 +7303,21 @@
         4,
         5,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 660,
       "rejected_votes": 0,
-      "nota": 660,
-      "total": 0,
+      "nota": 2,
+      "total": 660,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 236,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        282,
+        3,
         12,
         1,
         2,
@@ -7096,20 +7334,21 @@
         3,
         3,
         0,
-        1,
         1
       ],
       "valid_votes": 687,
       "rejected_votes": 0,
-      "nota": 687,
-      "total": 0,
+      "nota": 1,
+      "total": 687,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 237,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        416,
+        1,
         20,
         0,
         2,
@@ -7126,13 +7365,12 @@
         5,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 1032,
       "rejected_votes": 0,
-      "nota": 1032,
-      "total": 0,
+      "nota": 0,
+      "total": 1032,
       "tendered_votes": 0
     },
     {
@@ -7140,6 +7378,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        260,
+        0,
         11,
         0,
         0,
@@ -7156,13 +7396,12 @@
         3,
         6,
         1,
-        11,
-        3
+        11
       ],
       "valid_votes": 641,
       "rejected_votes": 0,
-      "nota": 641,
-      "total": 0,
+      "nota": 3,
+      "total": 641,
       "tendered_votes": 0
     },
     {
@@ -7170,6 +7409,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        204,
+        0,
         20,
         0,
         3,
@@ -7186,20 +7427,21 @@
         1,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 534,
       "rejected_votes": 0,
-      "nota": 534,
-      "total": 0,
-      "tendered_votes": 81
+      "nota": 1,
+      "total": 534,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 240,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        262,
+        1,
         27,
         0,
         2,
@@ -7216,20 +7458,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 539,
       "rejected_votes": 0,
-      "nota": 539,
-      "total": 0,
+      "nota": 0,
+      "total": 539,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 241,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        224,
+        3,
         18,
         1,
         4,
@@ -7246,13 +7489,12 @@
         4,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 749,
       "rejected_votes": 0,
-      "nota": 749,
-      "total": 0,
+      "nota": 0,
+      "total": 749,
       "tendered_votes": 0
     },
     {
@@ -7260,6 +7502,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        226,
+        0,
         13,
         2,
         5,
@@ -7276,20 +7520,21 @@
         6,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 1047,
       "rejected_votes": 0,
-      "nota": 1047,
-      "total": 0,
+      "nota": 1,
+      "total": 1047,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 243,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        527,
+        1,
         35,
         0,
         1,
@@ -7306,20 +7551,21 @@
         7,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 920,
       "rejected_votes": 0,
-      "nota": 920,
-      "total": 0,
+      "nota": 0,
+      "total": 920,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 244,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        291,
+        3,
         6,
         2,
         0,
@@ -7336,13 +7582,12 @@
         2,
         2,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 558,
       "rejected_votes": 0,
-      "nota": 558,
-      "total": 0,
+      "nota": 2,
+      "total": 558,
       "tendered_votes": 0
     },
     {
@@ -7350,6 +7595,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        193,
+        0,
         15,
         1,
         1,
@@ -7366,13 +7613,12 @@
         0,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 544,
       "rejected_votes": 0,
-      "nota": 544,
-      "total": 0,
+      "nota": 1,
+      "total": 544,
       "tendered_votes": 0
     },
     {
@@ -7380,6 +7626,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        268,
+        0,
         14,
         0,
         3,
@@ -7396,20 +7644,21 @@
         9,
         1,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 755,
       "rejected_votes": 0,
-      "nota": 755,
-      "total": 0,
+      "nota": 1,
+      "total": 755,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 247,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        253,
+        2,
         13,
         1,
         1,
@@ -7426,20 +7675,21 @@
         6,
         1,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 618,
       "rejected_votes": 0,
-      "nota": 618,
-      "total": 0,
+      "nota": 3,
+      "total": 618,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 248,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        248,
+        3,
         31,
         1,
         5,
@@ -7456,20 +7706,21 @@
         3,
         2,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 848,
       "rejected_votes": 0,
-      "nota": 848,
-      "total": 0,
+      "nota": 3,
+      "total": 848,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 249,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        269,
+        1,
         11,
         0,
         1,
@@ -7486,20 +7737,21 @@
         4,
         8,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 744,
       "rejected_votes": 0,
-      "nota": 744,
-      "total": 0,
+      "nota": 1,
+      "total": 744,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 250,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        248,
+        3,
         6,
         1,
         3,
@@ -7516,20 +7768,21 @@
         1,
         0,
         1,
-        0,
-        2
+        0
       ],
       "valid_votes": 649,
       "rejected_votes": 0,
-      "nota": 649,
-      "total": 0,
+      "nota": 2,
+      "total": 649,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 251,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        379,
+        1,
         15,
         0,
         2,
@@ -7546,20 +7799,21 @@
         4,
         3,
         0,
-        3,
         3
       ],
       "valid_votes": 737,
       "rejected_votes": 0,
-      "nota": 737,
-      "total": 0,
+      "nota": 3,
+      "total": 737,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 252,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        189,
+        1,
         14,
         0,
         3,
@@ -7576,13 +7830,12 @@
         0,
         0,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 570,
       "rejected_votes": 0,
-      "nota": 570,
-      "total": 0,
+      "nota": 2,
+      "total": 570,
       "tendered_votes": 0
     },
     {
@@ -7590,6 +7843,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        143,
+        0,
         26,
         2,
         0,
@@ -7606,20 +7861,21 @@
         1,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 867,
       "rejected_votes": 0,
-      "nota": 867,
-      "total": 0,
-      "tendered_votes": 91
+      "nota": 0,
+      "total": 867,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 254,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        374,
+        1,
         19,
         1,
         1,
@@ -7636,20 +7892,21 @@
         2,
         5,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 849,
       "rejected_votes": 0,
-      "nota": 849,
-      "total": 0,
+      "nota": 3,
+      "total": 849,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 255,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        170,
+        2,
         19,
         1,
         3,
@@ -7666,13 +7923,12 @@
         4,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 721,
       "rejected_votes": 0,
-      "nota": 721,
-      "total": 0,
+      "nota": 0,
+      "total": 721,
       "tendered_votes": 0
     },
     {
@@ -7680,6 +7936,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        202,
+        0,
         18,
         0,
         2,
@@ -7696,13 +7954,12 @@
         2,
         3,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 692,
       "rejected_votes": 0,
-      "nota": 692,
-      "total": 0,
+      "nota": 0,
+      "total": 692,
       "tendered_votes": 0
     },
     {
@@ -7710,6 +7967,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        234,
+        0,
         35,
         1,
         1,
@@ -7726,20 +7985,21 @@
         0,
         2,
         1,
-        0,
         0
       ],
       "valid_votes": 742,
       "rejected_votes": 0,
-      "nota": 742,
-      "total": 0,
+      "nota": 0,
+      "total": 742,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 258,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        148,
+        4,
         9,
         1,
         2,
@@ -7756,20 +8016,21 @@
         2,
         1,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 681,
       "rejected_votes": 0,
-      "nota": 681,
-      "total": 0,
+      "nota": 3,
+      "total": 681,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 259,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        84,
+        1,
         8,
         1,
         0,
@@ -7786,20 +8047,21 @@
         2,
         0,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 555,
       "rejected_votes": 0,
-      "nota": 555,
-      "total": 0,
+      "nota": 1,
+      "total": 555,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 260,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        289,
+        1,
         22,
         0,
         3,
@@ -7816,13 +8078,12 @@
         1,
         1,
         1,
-        1,
-        0
+        1
       ],
       "valid_votes": 994,
       "rejected_votes": 0,
-      "nota": 994,
-      "total": 0,
+      "nota": 0,
+      "total": 994,
       "tendered_votes": 0
     },
     {
@@ -7830,6 +8091,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        130,
+        0,
         11,
         0,
         1,
@@ -7846,20 +8109,21 @@
         3,
         0,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 780,
       "rejected_votes": 0,
-      "nota": 780,
-      "total": 0,
+      "nota": 1,
+      "total": 780,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 262,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        154,
+        1,
         9,
         0,
         0,
@@ -7876,20 +8140,21 @@
         1,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 524,
       "rejected_votes": 0,
-      "nota": 524,
-      "total": 0,
+      "nota": 0,
+      "total": 524,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 263,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        141,
+        2,
         16,
         2,
         3,
@@ -7906,20 +8171,21 @@
         3,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 857,
       "rejected_votes": 0,
-      "nota": 857,
-      "total": 0,
+      "nota": 0,
+      "total": 857,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 264,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        258,
+        1,
         10,
         2,
         4,
@@ -7936,20 +8202,21 @@
         8,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 426,
       "rejected_votes": 0,
-      "nota": 426,
-      "total": 0,
+      "nota": 1,
+      "total": 426,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 265,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        225,
+        2,
         21,
         1,
         4,
@@ -7966,13 +8233,12 @@
         10,
         1,
         1,
-        1,
         1
       ],
       "valid_votes": 854,
       "rejected_votes": 0,
-      "nota": 854,
-      "total": 0,
+      "nota": 1,
+      "total": 854,
       "tendered_votes": 0
     },
     {
@@ -7980,6 +8246,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        86,
+        0,
         10,
         0,
         4,
@@ -7996,20 +8264,21 @@
         4,
         1,
         0,
-        0,
-        5
+        0
       ],
       "valid_votes": 1003,
       "rejected_votes": 0,
-      "nota": 1003,
-      "total": 0,
+      "nota": 5,
+      "total": 1003,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 267,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        333,
+        4,
         5,
         0,
         1,
@@ -8026,20 +8295,21 @@
         2,
         8,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 562,
       "rejected_votes": 0,
-      "nota": 562,
-      "total": 0,
-      "tendered_votes": 2
+      "nota": 1,
+      "total": 562,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 268,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        74,
+        3,
         12,
         1,
         1,
@@ -8056,20 +8326,21 @@
         3,
         0,
         1,
-        2,
         2
       ],
       "valid_votes": 723,
       "rejected_votes": 0,
-      "nota": 723,
-      "total": 0,
+      "nota": 2,
+      "total": 723,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 269,
       "location": null,
-      "electors": 31,
+      "electors": null,
       "votes": [
+        206,
+        31,
         17,
         1,
         1,
@@ -8086,20 +8357,21 @@
         3,
         2,
         0,
-        0,
-        5
+        0
       ],
       "valid_votes": 734,
       "rejected_votes": 0,
-      "nota": 734,
-      "total": 0,
+      "nota": 5,
+      "total": 734,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 270,
       "location": null,
-      "electors": 8,
+      "electors": null,
       "votes": [
+        216,
+        8,
         36,
         0,
         0,
@@ -8116,20 +8388,21 @@
         8,
         0,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 1017,
       "rejected_votes": 0,
-      "nota": 1017,
-      "total": 0,
+      "nota": 4,
+      "total": 1017,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 271,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        198,
+        2,
         11,
         0,
         2,
@@ -8146,20 +8419,21 @@
         3,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 691,
       "rejected_votes": 0,
-      "nota": 691,
-      "total": 0,
+      "nota": 0,
+      "total": 691,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 272,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        311,
+        1,
         20,
         1,
         4,
@@ -8176,13 +8450,12 @@
         11,
         6,
         0,
-        1,
-        3
+        1
       ],
       "valid_votes": 906,
       "rejected_votes": 0,
-      "nota": 906,
-      "total": 0,
+      "nota": 3,
+      "total": 906,
       "tendered_votes": 0
     },
     {
@@ -8190,6 +8463,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        485,
+        0,
         24,
         0,
         0,
@@ -8206,20 +8481,21 @@
         8,
         4,
         1,
-        0,
-        1
+        0
       ],
       "valid_votes": 799,
       "rejected_votes": 0,
-      "nota": 799,
-      "total": 0,
+      "nota": 1,
+      "total": 799,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 274,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        173,
+        2,
         16,
         0,
         1,
@@ -8236,13 +8512,12 @@
         2,
         7,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 797,
       "rejected_votes": 0,
-      "nota": 797,
-      "total": 0,
+      "nota": 2,
+      "total": 797,
       "tendered_votes": 0
     },
     {
@@ -8250,6 +8525,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        162,
+        0,
         20,
         0,
         2,
@@ -8266,20 +8543,21 @@
         3,
         4,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 664,
       "rejected_votes": 0,
-      "nota": 664,
-      "total": 0,
+      "nota": 1,
+      "total": 664,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 276,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        315,
+        2,
         35,
         1,
         7,
@@ -8296,20 +8574,21 @@
         2,
         49,
         0,
-        3,
-        1
+        3
       ],
       "valid_votes": 814,
       "rejected_votes": 0,
-      "nota": 814,
-      "total": 0,
+      "nota": 1,
+      "total": 814,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 277,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        197,
+        1,
         18,
         0,
         4,
@@ -8326,13 +8605,12 @@
         3,
         5,
         0,
-        1,
-        4
+        1
       ],
       "valid_votes": 1015,
       "rejected_votes": 0,
-      "nota": 1015,
-      "total": 0,
+      "nota": 4,
+      "total": 1015,
       "tendered_votes": 0
     },
     {
@@ -8340,6 +8618,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        147,
+        0,
         7,
         0,
         5,
@@ -8356,20 +8636,21 @@
         4,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 705,
       "rejected_votes": 0,
-      "nota": 705,
-      "total": 0,
+      "nota": 2,
+      "total": 705,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 279,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        190,
+        2,
         19,
         0,
         0,
@@ -8386,20 +8667,21 @@
         2,
         10,
         1,
-        2,
-        3
+        2
       ],
       "valid_votes": 735,
       "rejected_votes": 0,
-      "nota": 735,
-      "total": 0,
+      "nota": 3,
+      "total": 735,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 280,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        334,
+        1,
         14,
         0,
         2,
@@ -8416,13 +8698,12 @@
         1,
         1,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 800,
       "rejected_votes": 0,
-      "nota": 800,
-      "total": 0,
+      "nota": 1,
+      "total": 800,
       "tendered_votes": 0
     },
     {
@@ -8430,6 +8711,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        268,
+        0,
         14,
         0,
         5,
@@ -8446,20 +8729,21 @@
         3,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 988,
       "rejected_votes": 0,
-      "nota": 988,
-      "total": 0,
-      "tendered_votes": 12
+      "nota": 0,
+      "total": 988,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 282,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        252,
+        1,
         13,
         0,
         0,
@@ -8476,20 +8760,21 @@
         2,
         2,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 844,
       "rejected_votes": 0,
-      "nota": 844,
-      "total": 0,
+      "nota": 2,
+      "total": 844,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 283,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        276,
+        2,
         26,
         0,
         4,
@@ -8506,20 +8791,21 @@
         4,
         3,
         0,
-        2,
-        1
+        2
       ],
       "valid_votes": 975,
       "rejected_votes": 0,
-      "nota": 975,
-      "total": 0,
+      "nota": 1,
+      "total": 975,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 284,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        356,
+        2,
         9,
         0,
         3,
@@ -8536,13 +8822,12 @@
         4,
         4,
         1,
-        0,
         0
       ],
       "valid_votes": 623,
       "rejected_votes": 0,
-      "nota": 623,
-      "total": 0,
+      "nota": 0,
+      "total": 623,
       "tendered_votes": 0
     },
     {
@@ -8550,6 +8835,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        89,
+        0,
         4,
         0,
         0,
@@ -8566,20 +8853,21 @@
         0,
         2,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 438,
       "rejected_votes": 0,
-      "nota": 438,
-      "total": 0,
+      "nota": 0,
+      "total": 438,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 286,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        164,
+        1,
         17,
         0,
         2,
@@ -8596,13 +8884,12 @@
         2,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 733,
       "rejected_votes": 0,
-      "nota": 733,
-      "total": 0,
+      "nota": 0,
+      "total": 733,
       "tendered_votes": 0
     },
     {
@@ -8610,6 +8897,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        238,
+        0,
         21,
         0,
         1,
@@ -8626,20 +8915,21 @@
         2,
         2,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 598,
       "rejected_votes": 0,
-      "nota": 598,
-      "total": 0,
+      "nota": 1,
+      "total": 598,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 288,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        261,
+        4,
         33,
         1,
         5,
@@ -8656,20 +8946,21 @@
         9,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 886,
       "rejected_votes": 0,
-      "nota": 886,
-      "total": 0,
+      "nota": 0,
+      "total": 886,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 289,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        247,
+        1,
         17,
         0,
         1,
@@ -8686,20 +8977,21 @@
         1,
         3,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 663,
       "rejected_votes": 0,
-      "nota": 663,
-      "total": 0,
+      "nota": 2,
+      "total": 663,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 290,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        270,
+        1,
         23,
         0,
         3,
@@ -8716,20 +9008,21 @@
         5,
         1,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 774,
       "rejected_votes": 0,
-      "nota": 774,
-      "total": 0,
+      "nota": 2,
+      "total": 774,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 291,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        204,
+        1,
         12,
         0,
         1,
@@ -8746,20 +9039,21 @@
         5,
         5,
         3,
-        1,
         1
       ],
       "valid_votes": 588,
       "rejected_votes": 0,
-      "nota": 588,
-      "total": 0,
+      "nota": 1,
+      "total": 588,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 292,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        199,
+        1,
         17,
         0,
         2,
@@ -8776,20 +9070,21 @@
         5,
         4,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 912,
       "rejected_votes": 0,
-      "nota": 912,
-      "total": 0,
+      "nota": 1,
+      "total": 912,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 293,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        209,
+        2,
         19,
         2,
         2,
@@ -8806,20 +9101,21 @@
         3,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 742,
       "rejected_votes": 0,
-      "nota": 742,
-      "total": 0,
+      "nota": 0,
+      "total": 742,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 294,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        189,
+        2,
         25,
         0,
         3,
@@ -8836,20 +9132,21 @@
         0,
         1,
         0,
-        0,
         0
       ],
       "valid_votes": 806,
       "rejected_votes": 0,
-      "nota": 806,
-      "total": 0,
+      "nota": 0,
+      "total": 806,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 295,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        393,
+        1,
         19,
         0,
         0,
@@ -8866,20 +9163,21 @@
         6,
         2,
         2,
-        2,
-        1
+        2
       ],
       "valid_votes": 808,
       "rejected_votes": 0,
-      "nota": 808,
-      "total": 0,
-      "tendered_votes": 22
+      "nota": 1,
+      "total": 808,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 296,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        273,
+        1,
         11,
         0,
         0,
@@ -8896,13 +9194,12 @@
         4,
         7,
         0,
-        1,
-        0
+        1
       ],
       "valid_votes": 861,
       "rejected_votes": 0,
-      "nota": 861,
-      "total": 0,
+      "nota": 0,
+      "total": 861,
       "tendered_votes": 0
     },
     {
@@ -8910,6 +9207,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        257,
+        0,
         14,
         0,
         0,
@@ -8926,13 +9225,12 @@
         6,
         6,
         0,
-        0,
         0
       ],
       "valid_votes": 630,
       "rejected_votes": 0,
-      "nota": 630,
-      "total": 0,
+      "nota": 0,
+      "total": 630,
       "tendered_votes": 0
     },
     {
@@ -8940,6 +9238,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        102,
+        0,
         9,
         0,
         1,
@@ -8956,20 +9256,21 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 538,
       "rejected_votes": 0,
-      "nota": 538,
-      "total": 0,
+      "nota": 0,
+      "total": 538,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 299,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        104,
+        1,
         10,
         0,
         2,
@@ -8986,20 +9287,21 @@
         1,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 604,
       "rejected_votes": 0,
-      "nota": 604,
-      "total": 0,
+      "nota": 0,
+      "total": 604,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 300,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        101,
+        1,
         7,
         0,
         1,
@@ -9016,20 +9318,21 @@
         2,
         5,
         1,
-        1,
         1
       ],
       "valid_votes": 469,
       "rejected_votes": 0,
-      "nota": 469,
-      "total": 0,
+      "nota": 1,
+      "total": 469,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 301,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        231,
+        4,
         21,
         0,
         1,
@@ -9046,20 +9349,21 @@
         5,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 924,
       "rejected_votes": 0,
-      "nota": 924,
-      "total": 0,
+      "nota": 0,
+      "total": 924,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 302,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        293,
+        1,
         22,
         4,
         7,
@@ -9076,20 +9380,21 @@
         6,
         18,
         0,
-        0,
-        3
+        0
       ],
       "valid_votes": 804,
       "rejected_votes": 0,
-      "nota": 804,
-      "total": 0,
+      "nota": 3,
+      "total": 804,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 303,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        116,
+        3,
         35,
         0,
         1,
@@ -9106,20 +9411,21 @@
         2,
         6,
         0,
-        1,
-        2
+        1
       ],
       "valid_votes": 634,
       "rejected_votes": 0,
-      "nota": 634,
-      "total": 0,
+      "nota": 2,
+      "total": 634,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 304,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        298,
+        2,
         24,
         3,
         3,
@@ -9136,13 +9442,12 @@
         10,
         15,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 1039,
       "rejected_votes": 0,
-      "nota": 1039,
-      "total": 0,
+      "nota": 1,
+      "total": 1039,
       "tendered_votes": 0
     },
     {
@@ -9150,6 +9455,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        263,
+        0,
         10,
         0,
         4,
@@ -9166,20 +9473,21 @@
         4,
         3,
         0,
-        0,
         0
       ],
       "valid_votes": 868,
       "rejected_votes": 0,
-      "nota": 868,
-      "total": 0,
+      "nota": 0,
+      "total": 868,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 306,
       "location": null,
-      "electors": 3,
+      "electors": null,
       "votes": [
+        225,
+        3,
         20,
         0,
         3,
@@ -9196,20 +9504,21 @@
         2,
         4,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 916,
       "rejected_votes": 0,
-      "nota": 916,
-      "total": 0,
+      "nota": 1,
+      "total": 916,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 307,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        257,
+        1,
         18,
         0,
         1,
@@ -9226,20 +9535,21 @@
         6,
         4,
         2,
-        2,
-        0
+        2
       ],
       "valid_votes": 564,
       "rejected_votes": 0,
-      "nota": 564,
-      "total": 0,
+      "nota": 0,
+      "total": 564,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 308,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        157,
+        1,
         23,
         0,
         6,
@@ -9256,20 +9566,21 @@
         4,
         42,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 576,
       "rejected_votes": 0,
-      "nota": 576,
-      "total": 0,
+      "nota": 2,
+      "total": 576,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 309,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        196,
+        1,
         17,
         2,
         3,
@@ -9286,20 +9597,21 @@
         8,
         3,
         1,
-        0,
         0
       ],
       "valid_votes": 979,
       "rejected_votes": 0,
-      "nota": 979,
-      "total": 0,
-      "tendered_votes": 32
+      "nota": 0,
+      "total": 979,
+      "tendered_votes": 0
     },
     {
       "polling_station_serial": 310,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        282,
+        2,
         29,
         0,
         2,
@@ -9316,20 +9628,21 @@
         9,
         4,
         1,
-        1,
         1
       ],
       "valid_votes": 1056,
       "rejected_votes": 0,
-      "nota": 1056,
-      "total": 0,
+      "nota": 1,
+      "total": 1056,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 311,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        317,
+        1,
         17,
         0,
         2,
@@ -9346,20 +9659,21 @@
         7,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 941,
       "rejected_votes": 0,
-      "nota": 941,
-      "total": 0,
+      "nota": 1,
+      "total": 941,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 312,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        208,
+        4,
         19,
         0,
         3,
@@ -9376,20 +9690,21 @@
         2,
         4,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 599,
       "rejected_votes": 0,
-      "nota": 599,
-      "total": 0,
+      "nota": 2,
+      "total": 599,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 313,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        219,
+        2,
         31,
         1,
         1,
@@ -9406,13 +9721,12 @@
         4,
         2,
         0,
-        0,
-        4
+        0
       ],
       "valid_votes": 769,
       "rejected_votes": 0,
-      "nota": 769,
-      "total": 0,
+      "nota": 4,
+      "total": 769,
       "tendered_votes": 0
     },
     {
@@ -9420,6 +9734,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        236,
+        0,
         27,
         0,
         2,
@@ -9436,20 +9752,21 @@
         1,
         0,
         1,
-        0,
         0
       ],
       "valid_votes": 771,
       "rejected_votes": 0,
-      "nota": 771,
-      "total": 0,
+      "nota": 0,
+      "total": 771,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 315,
       "location": null,
-      "electors": 4,
+      "electors": null,
       "votes": [
+        515,
+        4,
         22,
         3,
         4,
@@ -9466,13 +9783,12 @@
         3,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 975,
       "rejected_votes": 0,
-      "nota": 975,
-      "total": 0,
+      "nota": 1,
+      "total": 975,
       "tendered_votes": 0
     },
     {
@@ -9480,6 +9796,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        114,
+        0,
         4,
         0,
         0,
@@ -9496,20 +9814,21 @@
         4,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 354,
       "rejected_votes": 0,
-      "nota": 354,
-      "total": 0,
+      "nota": 0,
+      "total": 354,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 317,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        245,
+        2,
         23,
         0,
         2,
@@ -9526,13 +9845,12 @@
         3,
         2,
         0,
-        0,
         0
       ],
       "valid_votes": 548,
       "rejected_votes": 0,
-      "nota": 548,
-      "total": 0,
+      "nota": 0,
+      "total": 548,
       "tendered_votes": 0
     },
     {
@@ -9540,6 +9858,8 @@
       "location": null,
       "electors": null,
       "votes": [
+        217,
+        0,
         23,
         0,
         4,
@@ -9556,20 +9876,21 @@
         7,
         3,
         0,
-        0,
-        2
+        0
       ],
       "valid_votes": 773,
       "rejected_votes": 0,
-      "nota": 773,
-      "total": 0,
+      "nota": 2,
+      "total": 773,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 319,
       "location": null,
-      "electors": 2,
+      "electors": null,
       "votes": [
+        242,
+        2,
         15,
         0,
         2,
@@ -9586,20 +9907,21 @@
         0,
         3,
         0,
-        0,
-        1
+        0
       ],
       "valid_votes": 771,
       "rejected_votes": 0,
-      "nota": 771,
-      "total": 0,
+      "nota": 1,
+      "total": 771,
       "tendered_votes": 0
     },
     {
       "polling_station_serial": 320,
       "location": null,
-      "electors": 1,
+      "electors": null,
       "votes": [
+        212,
+        1,
         14,
         0,
         1,
@@ -9616,74 +9938,13 @@
         7,
         0,
         0,
-        0,
         0
       ],
       "valid_votes": 545,
       "rejected_votes": 0,
-      "nota": 545,
-      "total": 0,
+      "nota": 0,
+      "total": 545,
       "tendered_votes": 0
-    },
-    {
-      "polling_station_serial": 321,
-      "location": null,
-      "electors": null,
-      "votes": [
-        19,
-        0,
-        1,
-        109,
-        2,
-        0,
-        3,
-        325,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 612,
-      "rejected_votes": 0,
-      "nota": 612,
-      "total": 0,
-      "tendered_votes": 42
-    },
-    {
-      "polling_station_serial": 322,
-      "location": null,
-      "electors": null,
-      "votes": [
-        5,
-        0,
-        1,
-        42,
-        1,
-        0,
-        1,
-        224,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 357,
-      "rejected_votes": 0,
-      "nota": 357,
-      "total": 0,
-      "tendered_votes": 52
     }
   ]
 }

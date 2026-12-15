@@ -2,7 +2,7 @@
   "ac_number": 101,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt32/AC101.pdf",
-  "layout": "indexed",
+  "layout": "sum-anchored",
   "candidates": [
     "INDIRANI.T",
     "SATHYABAMA.P",

@@ -2,7 +2,7 @@
   "ac_number": 219,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt34/AC219.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "SANGAI. GANESAN",
     "M. KAVITHA",
@@ -10,7 +10,7 @@
     "S. MARIAPPAN",
     "N.SELVAM",
     "K. THANGAVEL",
-    "J. PANDI",
+    "S. MUTHUSELVAN",
     "PRABAKARAN",
     "C. RAVI",
     "C. RAMARAJAN",
@@ -21,7 +21,7 @@
     "K. SUBBURAJ",
     "K.SURESH",
     "V. PAULPANDIAN",
-    "S. MUTHUSELVAN",
+    "J. PANDI",
     "K. RAVIKUMAR",
     "M. RAJ"
   ],

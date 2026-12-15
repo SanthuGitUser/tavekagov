@@ -2,7 +2,7 @@
   "ac_number": 171,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt21/AC171.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "ASHOKKUMAR R",
     "ANBALAGAN G",
@@ -11,10 +11,10 @@
     "SUNDAR G",
     "VINOTH",
     "ARIVAZHAGAN K",
-    "KARTHI G",
+    "RAMAMOORTHI R",
     "SRINIVASAN V",
     "SENTHAMILSELVI S",
-    "RAMAMOORTHI R",
+    "KARTHI G",
     "VIJAYAKUMAR C",
     "STALIN MA KA"
   ],

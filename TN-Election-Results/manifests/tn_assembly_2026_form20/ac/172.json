@@ -2,7 +2,7 @@
   "ac_number": 172,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt21/AC172.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "ANIS FATHIMA",
     "DORAI. SHANMUGA PRABU",

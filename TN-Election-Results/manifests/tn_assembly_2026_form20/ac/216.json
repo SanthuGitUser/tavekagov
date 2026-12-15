@@ -2,7 +2,7 @@
   "ac_number": 216,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt28/AC216.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "OORVASI AMIRTHARAJ. S",
     "SHUNMUGASUNDARAM. S",
@@ -11,7 +11,7 @@
     "SUDALAIMANI. A",
     "SUBRAMANIAN. M",
     "BHARATH. M",
-    "MUNDASAMY. K",
+    "MUNDASAMY.  K",
     "MUTHURAMALINGAM. S",
     "RAJASUTHAN. N",
     "VIYANARASU. A",

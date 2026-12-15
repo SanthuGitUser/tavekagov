@@ -343,6 +343,233 @@ def _parse_grid_table(table: list[list[Any]]) -> tuple[str, list[str], list[dict
     return layout.kind, candidates, booths
 
 
+# --- Sum-anchored parsing -------------------------------------------------------------
+#
+# Form 20 PDFs come in many layouts: mirrored text, optional location/electors columns,
+# NOTA either among the candidate columns or in the tail, and tails of 4 to 7 columns.
+# Header matching alone misplaces columns on about one seat in six. Every booth row,
+# though, has one invariant: the candidate votes sum to the "total valid votes" cell.
+# The parser below finds the candidate columns from that invariant and uses the header
+# only to label the columns around them.
+
+_MIRROR_MARKERS = ("SETOV", "LATOT", "TNEDNEPEDNI", "ATON", "NOITATS", "ELBMESSA")
+
+
+@dataclass
+class _SumLayout:
+    start: int
+    end: int  # exclusive; the "total valid votes" cell is at this index
+    nota_col: int | None = None
+    rejected_col: int | None = None
+    total_col: int | None = None
+    tendered_col: int | None = None
+    names: list[str] | None = None
+    mirrored: bool = False
+
+
+def _num(value: Any) -> int | None:
+    text = _cell(value)
+    if text is None:
+        return None
+    text = text.replace(",", "")
+    return int(text) if text.isdigit() else None
+
+
+def _is_data_row(row: list[Any]) -> bool:
+    return len(row) > 3 and _num(row[0]) is not None and _num(row[1]) is not None
+
+
+def _serial_col(start: int) -> int:
+    """Layouts without a separate polling-station column start the votes at column 1."""
+    return 0 if start == 1 else 1
+
+
+def _find_sum_span(rows: list[list[Any]]) -> tuple[int, int, bool] | None:
+    """The (start, end, gap) column span whose cells sum to the cell at `end` in most rows.
+
+    With gap, the column just before `end` (NOTA in some layouts) is left out of the sum.
+    """
+    votes: dict[tuple[int, int, bool], int] = {}
+    for row in rows:
+        nums = [_num(c) for c in row]
+        for start in range(1, min(6, len(nums))):
+            running = 0
+            previous = 0
+            for end in range(start, len(nums)):
+                value = nums[end]
+                if value is None:
+                    break
+                if value > 0 and end - start >= 2:
+                    if value == running:
+                        votes[(start, end, False)] = votes.get((start, end, False), 0) + 1
+                    if end - start >= 3 and value == running - previous:
+                        votes[(start, end, True)] = votes.get((start, end, True), 0) + 1
+                running += value
+                previous = value
+    if not votes:
+        return None
+    (start, end, gap), hits = max(votes.items(), key=lambda kv: (kv[1], kv[0][1] - kv[0][0], not kv[0][2]))
+    if hits < max(1, len(rows) // 2):
+        return None
+    return start, end, gap
+
+
+def _column_headers(table: list[list[Any]], first_data: int) -> list[str]:
+    width = max(len(r) for r in table)
+    headers = [""] * width
+    for row in table[:first_data]:
+        for index, value in enumerate(row):
+            text = _cell(value)
+            if text:
+                headers[index] += " " + text
+    return headers
+
+
+def _is_mirrored(table: list[list[Any]], first_data: int) -> bool:
+    raw = " ".join(str(c or "") for row in table[:first_data] for c in row).upper()
+    return any(marker in raw for marker in _MIRROR_MARKERS)
+
+
+def _clean_name(text: str, mirrored: bool) -> str:
+    parts = [p.strip() for p in text.split("\n") if p.strip()]
+    if mirrored:
+        parts = [p[::-1] for p in reversed(parts)]
+    joined = ""
+    for part in parts:
+        glue = "" if not joined or len(part) == 1 or len(joined.split(" ")[-1]) == 1 else " "
+        joined += glue + part
+    return re.sub(r"\s+", " ", joined).strip()
+
+
+def _sum_layout(table: list[list[Any]], previous: _SumLayout | None) -> tuple[_SumLayout, int] | None:
+    first_data = next((i for i, r in enumerate(table) if _is_data_row(r) and not _is_index_number_row(r)), None)
+    if first_data is None:
+        return None
+    rows = [r for r in table[first_data:] if _is_data_row(r)]
+    span = _find_sum_span(rows)
+    if span is None:
+        return None
+    start, end, gap = span
+
+    headers = _column_headers(table, first_data)
+    labelled = any(h.strip() for h in headers[end:])
+    if not labelled and previous and (previous.start, previous.end) == (start, end):
+        return previous, first_data
+
+    layout = _SumLayout(start, end, mirrored=_is_mirrored(table, first_data))
+    if gap:
+        layout.nota_col = end - 1
+    for index, header in enumerate(headers):
+        if not header.strip() or index < start:
+            continue
+        folded = _fold(header)
+        if "NOTA" in folded or "NONEOFTHEABOVE" in folded or "NOITPOEV" in folded or "VEOPTION" in folded:
+            layout.nota_col = index if layout.nota_col is None else layout.nota_col
+        elif index <= end:
+            continue
+        elif "REJECT" in folded:
+            layout.rejected_col = index
+        elif "TENDER" in folded:
+            layout.tendered_col = index
+        elif "TOTAL" in folded and not any(k in folded for k in ("VALID", "ELECTOR", "PERCENT")):
+            layout.total_col = layout.total_col if layout.total_col is not None else index
+    if not labelled:
+        # Header-less continuation page: assume the usual rejected/total/tendered tail.
+        layout.rejected_col, layout.total_col, layout.tendered_col = end + 1, end + 2, end + 3
+        if previous and (previous.start, previous.end) == (start, end):
+            layout = previous
+
+    candidate_cols = [c for c in range(start, end) if c != layout.nota_col]
+    if layout.names is None:
+        name_rows = []
+        for row in table[:first_data]:
+            cells = [_cell(row[c]) if c < len(row) else None for c in candidate_cols]
+            filled = [c for c in cells if c and not c.strip("[]").isdigit()]
+            if len(filled) >= max(1, len(candidate_cols) // 2):
+                name_rows.append(row)
+        if name_rows:
+            row = name_rows[0]
+            layout.names = [
+                _clean_name(str(row[c] or ""), layout.mirrored) if c < len(row) else "" for c in candidate_cols
+            ]
+        elif previous and previous.names and len(previous.names) == len(candidate_cols):
+            layout.names, layout.mirrored = previous.names, previous.mirrored
+    return layout, first_data
+
+
+def _parse_sum_table(
+    table: list[list[Any]], previous: _SumLayout | None
+) -> tuple[_SumLayout, list[dict[str, Any]]] | None:
+    found = _sum_layout(table, previous)
+    if found is None:
+        return None
+    layout, first_data = found
+    candidate_cols = [c for c in range(layout.start, layout.end) if c != layout.nota_col]
+
+    def at(row: list[Any], col: int | None) -> int:
+        return (_num(row[col]) or 0) if col is not None and col < len(row) else 0
+
+    booths: list[dict[str, Any]] = []
+    for row in table[first_data:]:
+        if not _is_data_row(row) or _is_index_number_row(row):
+            continue
+        votes = [at(row, c) for c in candidate_cols]
+        valid = at(row, layout.end)
+        nota_in_span = layout.nota_col is not None and layout.start <= layout.nota_col < layout.end
+        if sum(votes) + (at(row, layout.nota_col) if nota_in_span else 0) != valid:
+            if not (nota_in_span and layout.nota_col == layout.end - 1 and sum(votes) == valid):
+                continue
+        location = None
+        electors = None
+        for col in range(_serial_col(layout.start) + 1, layout.start):
+            text = _cell(row[col])
+            if text and not text.isdigit():
+                location = text
+            elif text:
+                electors = int(text)
+        nota = at(row, layout.nota_col)
+        rejected = at(row, layout.rejected_col)
+        total = at(row, layout.total_col)
+        booths.append(
+            {
+                "polling_station_serial": _num(row[_serial_col(layout.start)]),
+                "location": location,
+                "electors": electors,
+                "votes": votes,
+                "valid_votes": valid,
+                "rejected_votes": rejected,
+                "nota": nota,
+                "total": total or valid + rejected,
+                "tendered_votes": at(row, layout.tendered_col),
+            }
+        )
+    return layout, booths
+
+
+def _parse_by_sums(document: Any) -> dict[str, Any] | None:
+    previous: _SumLayout | None = None
+    candidates: list[str] = []
+    mirrored = False
+    booths: list[dict[str, Any]] = []
+    for page in document.pages:
+        for table in page.extract_tables() or []:
+            if not table or len(table) < 2:
+                continue
+            parsed = _parse_sum_table(table, previous)
+            if parsed is None:
+                continue
+            layout, table_booths = parsed
+            if previous and layout.names is None:
+                layout.names = previous.names
+            previous = layout
+            if layout.names and len(layout.names) >= len(candidates):
+                candidates, mirrored = layout.names, layout.mirrored
+            booths.extend(table_booths)
+    if not booths:
+        return None
+    return {"layout": "sum-anchored", "candidates": candidates, "mirrored": mirrored, "booths": booths}
+
+
 def pdf_has_extractable_grid(pdf_bytes: bytes) -> bool:
     """True if the PDF has text or tables pdfplumber can read (false for pure scan pages)."""
     import pdfplumber
@@ -366,6 +593,9 @@ def parse_form20_pdf(pdf_bytes: bytes) -> dict[str, Any]:
     layout = "unknown"
 
     with pdfplumber.open(BytesIO(pdf_bytes)) as document:
+        anchored = _parse_by_sums(document)
+        if anchored is not None:
+            return _finish(anchored["layout"], anchored["candidates"], anchored["booths"], anchored["mirrored"])
         for page in document.pages:
             tables = page.extract_tables() or []
             for table in tables:
@@ -385,6 +615,10 @@ def parse_form20_pdf(pdf_bytes: bytes) -> dict[str, Any]:
                         booth["votes"] = booth["votes"][:candidate_count]
                     all_booths.append(booth)
 
+    return _finish(layout, candidates, all_booths, False)
+
+
+def _finish(layout: str, candidates: list[str], all_booths: list[dict[str, Any]], mirrored: bool) -> dict[str, Any]:
     seen: set[int] = set()
     unique_booths: list[dict[str, Any]] = []
     for booth in sorted(all_booths, key=lambda item: item["polling_station_serial"]):
@@ -399,4 +633,41 @@ def parse_form20_pdf(pdf_bytes: bytes) -> dict[str, Any]:
         "candidates": candidates,
         "booths": unique_booths,
         "booth_count": len(unique_booths),
+        "names_mirrored": mirrored,
     }
+
+
+def apply_official_names(parsed: dict[str, Any], official: list[dict[str, Any]]) -> bool:
+    """Replace Form 20 candidate names with the official result's, matched by vote totals.
+
+    Form 20 names are often mirrored or wrapped, and party names sometimes stand in for
+    them. The official final-round names are clean. Each Form 20 column is paired with
+    the official candidate of the same rank by votes; this is only done when the counts
+    agree and the top candidates' booth totals are within 85-101% of their official
+    totals (Form 20 leaves out postal votes). Returns whether names were replaced.
+    """
+    people = [
+        c
+        for c in official
+        if (c.get("name") or "").strip()
+        and (c.get("name") or "").strip().upper() != "NOTA"
+        and (c.get("party") or "").strip().lower() != "total"
+    ]
+    candidates = parsed.get("candidates") or []
+    if not people or len(people) != len(candidates):
+        return False
+    sums = [0] * len(candidates)
+    for booth in parsed.get("booths") or []:
+        for index, value in enumerate(booth["votes"][: len(sums)]):
+            sums[index] += value or 0
+    columns = sorted(range(len(sums)), key=lambda i: -sums[i])
+    ranked = sorted(people, key=lambda c: -(c.get("total") or 0))
+    for column, person in zip(columns[:3], ranked[:3]):
+        total = person.get("total") or 0
+        if total <= 0 or not 0.85 <= sums[column] / total <= 1.01:
+            return False
+    names = list(candidates)
+    for column, person in zip(columns, ranked):
+        names[column] = person["name"].strip()
+    parsed["candidates"] = names
+    return True

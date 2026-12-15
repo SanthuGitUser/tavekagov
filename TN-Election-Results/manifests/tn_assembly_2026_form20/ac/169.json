@@ -2,7 +2,7 @@
   "ac_number": 169,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt20/AC169.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "KAMARAJ. R",
     "THENMOZHI DILIPKUMAR",
@@ -14,7 +14,7 @@
     "SANKAR. R",
     "SHANMUGARAJA. D",
     "SURESH. V",
-    "BHARATHIMOHAN. K.S",
+    "BHARATHIMOHAN.  K.S",
     "MOHUMED RIYAS. K",
     "RAVICHANDRAN. R",
     "RAJASEKAR. R"

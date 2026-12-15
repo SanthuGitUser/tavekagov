@@ -2,7 +2,7 @@
   "ac_number": 227,
   "election_id": "tn-assembly-2026-form20",
   "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt29/AC227.pdf",
-  "layout": "simple",
+  "layout": "sum-anchored",
   "candidates": [
     "S. SELVAM",
     "RUBY.R.MANOHARAN",
@@ -17,7 +17,7 @@
     "DR.S.VELLAI DURAI",
     "M. ARUNA",
     "R.ANANTHI",
-    "N.KALABERUMAL",
+    "DEV.P.JEGADEESAN",
     "M. KUMAR",
     "T. SANKAR",
     "SHANMUGAM",
@@ -28,7 +28,7 @@
     "SUDAROLI S.MURUGAN YADHAV B.COM",
     "T. RAJKUMAR",
     "T. LINGADURAI",
-    "DEV.P.JEGADEESAN"
+    "N.KALABERUMAL"
   ],
   "booth_count": 345,
   "booths": [
