@@ -17,7 +17,6 @@ import { GovtSchemesSearchProvider } from "@/context/GovtSchemesSearchProvider";
 import { GovernmentOrdersSearchProvider } from "@/context/GovernmentOrdersSearchContext";
 import { GovernmentOrdersViewProvider } from "@/context/GovernmentOrdersViewContext";
 import { MagazineSearchProvider } from "@/context/MagazineSearchContext";
-import { NewsSearchProvider } from "@/context/NewsSearchProvider";
 import { PressReleaseSearchProvider } from "@/context/PressReleaseSearchContext";
 import { PressReleaseViewProvider } from "@/context/PressReleaseViewContext";
 import { TVKManifestoSearchProvider } from "@/context/TVKManifestoSearchContext";
@@ -48,9 +47,6 @@ const DistrictPage = lazy(() =>
 );
 const DataFreshnessPage = lazy(() =>
   import("@/pages/DataFreshnessPage").then((module) => ({ default: module.DataFreshnessPage })),
-);
-const NewsPage = lazy(() =>
-  import("@/pages/NewsPage").then((module) => ({ default: module.NewsPage })),
 );
 const PressReleasesPage = lazy(() =>
   import("@/pages/PressReleasesPage").then((module) => ({ default: module.PressReleasesPage })),
@@ -637,32 +633,6 @@ export default function App() {
             element={
               <LazyRoute>
                 <TVKManifestoPage />
-              </LazyRoute>
-            }
-          />
-        </Route>
-        <Route
-          path="/news"
-          element={
-            <NewsSearchProvider>
-              <AppLayout
-                fillViewport
-                title="Tamil Nadu News"
-                description={
-                  <>
-                    Tamil Nadu news via{" "}
-                    <SourceLink href="https://newsdata.io/">NewsData.io</SourceLink>.
-                  </>
-                }
-              />
-            </NewsSearchProvider>
-          }
-        >
-          <Route
-            index
-            element={
-              <LazyRoute>
-                <NewsPage />
               </LazyRoute>
             }
           />

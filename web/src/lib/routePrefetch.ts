@@ -10,7 +10,6 @@ type Loader = () => Promise<unknown>;
 const feeds = () => import("@/lib/publicationFeedsLoader");
 
 const PREFETCHERS: Record<string, Loader[]> = {
-  "/news": [() => import("@/pages/NewsPage")],
   "/data-freshness": [() => import("@/pages/DataFreshnessPage")],
   "/press-releases": [
     () => import("@/pages/PressReleasesPage"),

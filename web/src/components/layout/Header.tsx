@@ -15,9 +15,7 @@ import { useGovtSchemesSearch } from "@/context/GovtSchemesSearchContext";
 import { useGovernmentOrdersSearch } from "@/context/GovernmentOrdersSearchContext";
 import { useGovernmentOrdersView } from "@/context/GovernmentOrdersViewContext";
 import { useMagazineSearch } from "@/context/MagazineSearchContext";
-import { useNewsSearch } from "@/context/NewsSearchContext";
 import { MonthPicker } from "@/components/shared/MonthPicker";
-import { getAvailableNewsDates } from "@/lib/tamilNaduNewsFeed";
 import { useDvacPressReleaseSearch } from "@/context/DvacPressReleaseSearchContext";
 import { usePressReleaseSearch } from "@/context/PressReleaseSearchContext";
 import { usePressReleaseView } from "@/context/PressReleaseViewContext";
@@ -125,7 +123,6 @@ export function Header({ title, description }: HeaderProps) {
   const govPressReleaseView = useGovPressReleaseView();
   const governmentOrdersSearch = useGovernmentOrdersSearch();
   const magazineSearch = useMagazineSearch();
-  const newsSearch = useNewsSearch();
   const constituencySearch = useConstituencySearch();
   const districtSearch = useDistrictSearch();
   const governmentSearch = useGovernmentSearch();
@@ -142,7 +139,6 @@ export function Header({ title, description }: HeaderProps) {
     ?? governmentOrdersSearch
     ?? transfersPostingsSearch
     ?? magazineSearch
-    ?? newsSearch
     ?? districtSearch
     ?? constituencySearch
     ?? governmentSearch
@@ -165,9 +161,7 @@ export function Header({ title, description }: HeaderProps) {
           ? "Search schemes…"
           : magazineSearch
           ? "Search magazines…"
-          : newsSearch
-            ? "Search news…"
-            : governmentOrdersSearch
+          : governmentOrdersSearch
               ? "Search all government orders…"
               : transfersPostingsSearch
                 ? "Search transfers and postings…"
@@ -189,9 +183,7 @@ export function Header({ title, description }: HeaderProps) {
           ? "Search schemes"
           : magazineSearch
           ? "Search magazines"
-          : newsSearch
-            ? "Search news"
-            : governmentOrdersSearch
+          : governmentOrdersSearch
               ? "Search government orders"
               : transfersPostingsSearch
                 ? "Search transfers and postings"
@@ -311,37 +303,6 @@ export function Header({ title, description }: HeaderProps) {
               {transfersPostingsSearch.filteredCount} transfer
               {transfersPostingsSearch.filteredCount === 1 ? "" : "s"} shown ·{" "}
               {transfersPostingsSearch.totalCount} total
-            </p>
-          </div>
-        </div>
-      </HeaderShell>
-    );
-  }
-
-  if (newsSearch) {
-    return (
-      <HeaderShell>
-        <div className={headerInnerClassName}>
-          <HeaderTitleBlock title={title} description={description} />
-          <div className="flex w-full min-w-0 flex-wrap items-center gap-2 sm:w-auto sm:shrink-0">
-            <div className="relative min-w-0 flex-1">
-              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-              <Input
-                type="search"
-                placeholder="Search news…"
-                value={newsSearch.search}
-                onChange={(event) => newsSearch.setSearch(event.target.value)}
-                className="h-9 w-full pl-8"
-                aria-label="Search news"
-              />
-            </div>
-            <NewsDatePicker
-              value={newsSearch.filterDateRange}
-              onChange={newsSearch.setFilterDateRange}
-              availableDates={getAvailableNewsDates()}
-            />
-            <p className="shrink-0 whitespace-nowrap text-sm tabular-nums text-muted-foreground">
-              {newsSearch.filteredCount} stories shown · {newsSearch.totalCount} total
             </p>
           </div>
         </div>

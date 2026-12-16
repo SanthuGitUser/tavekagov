@@ -144,7 +144,6 @@ export const primaryNav: NavPrimaryItem[] = [
     to: "/dashboard",
     hidden: true,
   },
-  { id: "news", label: t("nav.news"), to: "/news", hidden: true },
   {
     id: "stats",
     label: t("nav.stats"),

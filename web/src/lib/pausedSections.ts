@@ -8,7 +8,6 @@
  */
 export const PAUSED_PATHS: readonly string[] = [
   "/dashboard",
-  "/news",
   // Government administration
   "/government",
   "/departments",
