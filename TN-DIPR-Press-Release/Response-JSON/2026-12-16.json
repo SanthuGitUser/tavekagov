@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16T23:00:10.045662+05:30",
+  "lastFetchedAt": "2026-12-16T23:00:10.045662+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-16"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23207,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1236_-_Disaster_Management_Dept_Press_Release_-_High_Level_Committee_Field_Inspection_on_affected_Agricultural_land_-_Date.16.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-16",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1236 - Disaster Management Dept Press Release - High Level Committee Field Inspection on affected Agricultural land - Date.16.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-16",
+        "language": "en"
+      },
+      {
+        "id": 23208,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1237_-_Hon_ble_CM_Press_Release_-_IT_Dept_-_Simple_Govt__30_Govt_New_Services_-_Date_-_16.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-16",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1237 - Hon'ble CM Press Release - IT Dept - Simple Govt  30 Govt New Services - Date - 16.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-16",
+        "language": "en"
+      },
+      {
+        "id": 23209,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No.1238_-_TNCSC_Press_Release_-_Date_-16.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-16",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No.1238 - TNCSC Press Release - Date -16.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-16",
+        "language": "en"
+      }
+    ]
+  }
+}
