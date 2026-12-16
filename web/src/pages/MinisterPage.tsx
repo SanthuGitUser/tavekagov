@@ -33,7 +33,7 @@ type Linked = {
   loading: boolean;
 };
 
-/** DIPR releases and tn.gov.in images matched to the minister, and DVAC cases in their departments. */
+/** Press releases and photo releases matched to the minister, and DVAC cases in their departments. */
 function useMinisterItems(minister: TnMinister | null): Linked {
   const [state, setState] = useState<Linked>({ dipr: [], images: [], dvac: [], loading: true });
   useEffect(() => {
@@ -108,13 +108,13 @@ export function MinisterPage() {
           <FreshnessLine source="ministers" />
           <dl className="flex flex-wrap gap-x-6 gap-y-1 pt-1 text-sm">
             <div>
-              <dt className="inline text-muted-foreground">DIPR releases </dt>
+              <dt className="inline text-muted-foreground">Press releases </dt>
               <dd className="inline font-semibold">
                 <Count n={items.dipr.length} loading={items.loading} />
               </dd>
             </div>
             <div>
-              <dt className="inline text-muted-foreground">tn.gov.in images </dt>
+              <dt className="inline text-muted-foreground">Photo releases </dt>
               <dd className="inline font-semibold">
                 <Count n={items.images.length} loading={items.loading} />
               </dd>
@@ -144,7 +144,7 @@ export function MinisterPage() {
           </SectionCard>
           <SectionCard
             icon={FileText}
-            title="DIPR press releases"
+            title="Press releases"
             note="Releases whose title names this minister or their portfolio, newest first."
           >
             {items.loading ? (
@@ -171,7 +171,7 @@ export function MinisterPage() {
           </SectionCard>
         </div>
         <div className="min-w-0 space-y-4">
-          <SectionCard icon={ImageIcon} title="tn.gov.in press release images" note="Latest image releases matched to this minister.">
+          <SectionCard icon={ImageIcon} title="Photo releases" note="Latest tn.gov.in photo releases matched to this minister.">
             {items.loading ? (
               <p className="text-sm text-muted-foreground">Loading…</p>
             ) : items.images.length === 0 ? (
@@ -192,6 +192,11 @@ export function MinisterPage() {
                   </li>
                 ))}
               </ul>
+            )}
+            {items.images.length > 8 && (
+              <Link to="/gov-press-releases?view=minister" className="mt-3 inline-block text-sm text-teal-700 hover:underline dark:text-teal-400">
+                All {inr.format(items.images.length)} in Photo releases →
+              </Link>
             )}
           </SectionCard>
           <SectionCard
