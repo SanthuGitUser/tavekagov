@@ -11,6 +11,7 @@ import {
   Landmark,
   LandPlot,
   MapPinned,
+  Newspaper,
   ShieldCheck,
   User,
   Users,
@@ -220,13 +221,14 @@ export const primaryNav: NavPrimaryItem[] = [
     label: "News",
     icon: FileText,
     tone: "blue",
-    to: "/press-releases",
+    to: "/releases",
     subsInPageOnly: true,
     items: [
       {
-        to: "/press-releases",
+        to: "/releases",
         label: "News",
         variants: [
+          { to: "/releases", label: "All", icon: Newspaper },
           {
             to: "/press-releases",
             label: "Press releases",

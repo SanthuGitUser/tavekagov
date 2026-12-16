@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 
 /** Pages offered before anything is typed. */
 const QUICK_LINKS: SearchDocument[] = [
+  { id: "go-all-releases", title: "All releases", subtitle: "Press and photo releases", href: "/releases", dataset: "Go to" },
   { id: "go-dipr", title: "Press releases", subtitle: "Calendar", href: "/press-releases", dataset: "Go to" },
   { id: "go-dipr-dept", title: "Press releases", subtitle: "By department", href: "/press-releases?view=department", dataset: "Go to" },
   { id: "go-dipr-min", title: "Press releases", subtitle: "By minister", href: "/press-releases?view=minister", dataset: "Go to" },

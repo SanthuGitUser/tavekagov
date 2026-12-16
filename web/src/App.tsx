@@ -65,6 +65,9 @@ const FinanceNotificationsPage = lazy(() =>
     default: module.FinanceNotificationsPage,
   })),
 );
+const AllReleasesPage = lazy(() =>
+  import("@/pages/AllReleasesPage").then((module) => ({ default: module.AllReleasesPage })),
+);
 const GovPressReleasesPage = lazy(() =>
   import("@/pages/GovPressReleasesPage").then((module) => ({ default: module.GovPressReleasesPage })),
 );
@@ -136,6 +139,34 @@ export default function App() {
           }
         >
           <Route index element={<DashboardPage />} />
+        </Route>
+        <Route
+          path="/releases"
+          element={
+            <AppLayout
+              fillViewport
+              title="All Releases"
+              description={
+                <>
+                  Press releases from{" "}
+                  <SourceLink href="https://dipr.tn.gov.in/press-release1.html">dipr.tn.gov.in</SourceLink>{" "}
+                  and photo releases from{" "}
+                  <SourceLink href="https://www.tn.gov.in/press_release.php">tn.gov.in</SourceLink>, day by day.
+                  <FreshnessLine source="dipr" showLabel className="mt-0.5" />
+                  <FreshnessLine source="gov-press-images" showLabel />
+                </>
+              }
+            />
+          }
+        >
+          <Route
+            index
+            element={
+              <LazyRoute>
+                <AllReleasesPage />
+              </LazyRoute>
+            }
+          />
         </Route>
         <Route
           path="/press-releases"

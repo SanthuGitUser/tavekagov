@@ -59,7 +59,7 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
   {
     id: "gov-press-images",
     job: "gov_press_release_images",
-    label: "Press release images",
+    label: "Photo releases",
     covers: "Government press release images",
     page: { to: "/gov-press-releases", label: "Photo releases" },
     source: { name: "tn.gov.in", href: "https://www.tn.gov.in/press_release.php" },
