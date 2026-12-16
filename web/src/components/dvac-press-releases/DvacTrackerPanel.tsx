@@ -1,3 +1,4 @@
+import { DvacDistrictMap } from "@/components/dvac-press-releases/DvacDistrictMap";
 import { Building2, Gavel, Handshake, MapPin } from "lucide-react";
 import { useMemo, type ReactNode } from "react";
 import { Link } from "react-router-dom";
@@ -148,7 +149,10 @@ export function DvacTrackerPanel({ releases }: { releases: DvacPressRelease[] })
 
       <div className="grid gap-4 lg:grid-cols-2">
         <SectionCard icon={MapPin} title="Trap cases by district" note="Cases · bribes. The district is read from the title.">
-          <RankBars rows={t.traps.byDistrict} link={districtPath} />
+          <DvacDistrictMap rows={t.traps.byDistrict} />
+          <div className="mt-4">
+            <RankBars rows={t.traps.byDistrict} link={districtPath} />
+          </div>
         </SectionCard>
         <SectionCard
           icon={Building2}
