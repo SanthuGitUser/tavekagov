@@ -248,13 +248,13 @@ export const primaryNav: NavPrimaryItem[] = [
             views: [
               {
                 to: "/dvac-press-releases",
-                label: "Vigilance (DVAC) Releases",
+                label: "Releases",
                 matchView: "all",
                 icon: FileText,
               },
               {
                 to: "/dvac-press-releases",
-                label: "Vigilance (DVAC) Tracker",
+                label: "Tracker",
                 matchView: "tracker",
                 icon: ChartLine,
               },
