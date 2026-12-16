@@ -80,7 +80,7 @@ const SOURCES: {
 }[] = [
   {
     key: "dipr",
-    title: "DIPR Releases",
+    title: "Press releases",
     description: "Press releases from the Department of Information and Public Relations.",
     to: "/press-releases",
     statLabel: "DIPR press releases",
@@ -89,7 +89,7 @@ const SOURCES: {
   },
   {
     key: "gov",
-    title: "tn.gov.in Images",
+    title: "Photo releases",
     description: "Photo press releases from tn.gov.in, tagged by minister and department.",
     to: "/gov-press-releases",
     statLabel: "tn.gov.in photo releases",

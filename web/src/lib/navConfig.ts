@@ -26,6 +26,8 @@ export type NavVariant = {
   to: string;
   label: string;
   icon?: LucideIcon;
+  /** Views of this page (e.g. Calendar | Department | Minister), shown as a second switch. */
+  views?: NavItem[];
 };
 
 export type NavItem = {
@@ -150,8 +152,26 @@ export const primaryNav: NavPrimaryItem[] = [
     to: "/stats",
   },
   {
-    id: "districts",
-    label: "Districts",
+    id: "people",
+    label: "People",
+    icon: Users,
+    tone: "amber",
+    to: "/ministers",
+    subsInPageOnly: true,
+    items: [
+      {
+        to: "/ministers",
+        label: "People",
+        variants: [
+          { to: "/ministers", label: "Ministers", icon: Landmark },
+          { to: "/mla", label: "MLAs", icon: Users },
+        ],
+      },
+    ],
+  },
+  {
+    id: "places",
+    label: "Places",
     icon: MapPinned,
     tone: "rose",
     to: "/districts",
@@ -159,46 +179,13 @@ export const primaryNav: NavPrimaryItem[] = [
     items: [
       {
         to: "/districts",
-        label: "Districts",
+        label: "Places",
         variants: [
-          { to: "/districts", label: "Profiles", icon: MapPinned },
+          { to: "/districts", label: "Districts", icon: MapPinned },
           { to: "/constituencies", label: "Constituencies", icon: LandPlot },
-          { to: "/mla", label: "MLAs", icon: Users },
         ],
       },
     ],
-  },
-  {
-    id: "dipr-releases",
-    label: "DIPR Releases",
-    icon: FileText,
-    tone: "blue",
-    to: "/press-releases",
-    subsInPageOnly: true,
-    items: browseViews("/press-releases"),
-  },
-  {
-    id: "gov-press-images",
-    label: "tn.gov.in Images",
-    icon: Image,
-    tone: "emerald",
-    to: "/gov-press-releases",
-    subsInPageOnly: true,
-    items: browseViews("/gov-press-releases"),
-  },
-  {
-    id: "dvac",
-    label: "DVAC",
-    icon: ShieldCheck,
-    tone: "amber",
-    to: "/dvac-press-releases",
-  },
-  {
-    id: "ministers",
-    label: "Ministers",
-    icon: Landmark,
-    tone: "teal",
-    to: "/ministers",
   },
   // Paused publications (web/src/lib/pausedSections.ts); kept so they are easy to bring back.
   {
@@ -227,6 +214,53 @@ export const primaryNav: NavPrimaryItem[] = [
     icon: Vote,
     tone: "violet",
     to: "/election-results",
+  },
+  {
+    id: "releases",
+    label: "News",
+    icon: FileText,
+    tone: "blue",
+    to: "/press-releases",
+    subsInPageOnly: true,
+    items: [
+      {
+        to: "/press-releases",
+        label: "News",
+        variants: [
+          {
+            to: "/press-releases",
+            label: "Press releases",
+            icon: FileText,
+            views: browseViews("/press-releases"),
+          },
+          {
+            to: "/gov-press-releases",
+            label: "Photo releases",
+            icon: Image,
+            views: browseViews("/gov-press-releases"),
+          },
+          {
+            to: "/dvac-press-releases",
+            label: "Vigilance (DVAC)",
+            icon: ShieldCheck,
+            views: [
+              {
+                to: "/dvac-press-releases",
+                label: "Vigilance (DVAC) Releases",
+                matchView: "all",
+                icon: FileText,
+              },
+              {
+                to: "/dvac-press-releases",
+                label: "Vigilance (DVAC) Tracker",
+                matchView: "tracker",
+                icon: ChartLine,
+              },
+            ],
+          },
+        ],
+      },
+    ],
   },
   {
     id: "tvk-manifesto",
@@ -336,46 +370,65 @@ export type SectionSwitchOption = {
  * MLAs), or the views of a section whose sub-tabs live in the page (Calendar | Department |
  * Minister). Null when the page has none.
  */
-export function findSectionSwitch(
-  pathname: string,
-  search: string,
-): {
+export type SectionSwitch = {
   label: string;
   options: SectionSwitchOption[];
   tone: NavTone | null;
-} | null {
+};
+
+/**
+ * Switches beside a page title: the pages that share its section tab (Ministers | MLAs), then
+ * that page's views (Calendar | Department | Minister). Empty when the page has none.
+ */
+export function findSectionSwitches(
+  pathname: string,
+  search: string,
+): SectionSwitch[] {
+  const switches: SectionSwitch[] = [];
   const found = findActiveVariants(pathname);
+  let views: NavItem[] = [];
+  let tone: NavTone | null = null;
+  let label = "Page";
   if (found) {
-    return {
-      label: "Switch view",
-      tone: found.tone,
+    tone = found.tone;
+    switches.push({
+      label: "Switch page",
+      tone,
       options: found.variants.map((v) => ({
-        ...v,
+        to: v.to,
+        label: v.label,
+        icon: v.icon,
         active: isActivePath(pathname, v.to),
       })),
-    };
+    });
+    const current = found.variants.find((v) => isActivePath(pathname, v.to));
+    views = current?.views ?? [];
+    label = current?.label ?? label;
+  } else {
+    const section = primaryNav.find(
+      (item) =>
+        item.subsInPageOnly &&
+        !item.hidden &&
+        item.to &&
+        isActivePath(pathname, item.to),
+    );
+    views = (section?.items ?? []).filter((sub) => sub.matchView !== undefined);
+    tone = section?.tone ?? null;
+    label = section?.label ?? label;
   }
-  const section = primaryNav.find(
-    (item) =>
-      item.subsInPageOnly &&
-      !item.hidden &&
-      item.to &&
-      isActivePath(pathname, item.to),
-  );
-  const views = (section?.items ?? []).filter(
-    (sub) => sub.matchView !== undefined,
-  );
-  if (!section || views.length < 2) return null;
-  return {
-    label: `${section.label} views`,
-    tone: section.tone ?? null,
-    options: views.map((sub) => ({
-      to: subNavLinkTo(sub),
-      label: sub.label,
-      icon: sub.icon,
-      active: isSubNavItemActive(pathname, search, sub),
-    })),
-  };
+  if (views.length >= 2) {
+    switches.push({
+      label: `${label} views`,
+      tone,
+      options: views.map((sub) => ({
+        to: subNavLinkTo(sub),
+        label: sub.label,
+        icon: sub.icon,
+        active: isSubNavItemActive(pathname, search, sub),
+      })),
+    });
+  }
+  return switches;
 }
 
 export function findActiveVariants(

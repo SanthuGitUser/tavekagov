@@ -117,7 +117,7 @@ export function DvacTrackerPanel({ releases }: { releases: DvacPressRelease[] })
   const kinds = (Object.keys(KIND_LABELS) as DvacKind[]).filter((k) => t.kinds[k] > 0);
 
   return (
-    <div className="min-h-0 flex-1 space-y-4 overflow-y-auto pb-6 pr-1">
+    <div className="relative min-h-0 flex-1 space-y-4 overflow-y-auto pb-6 pr-1">
       <p className="text-sm text-muted-foreground">
         Read from the titles of {inr.format(t.cases.length)} DVAC press releases, {formatDate(t.firstDate)} to {formatDate(t.lastDate)}:{" "}
         {kinds.map((k, i) => (

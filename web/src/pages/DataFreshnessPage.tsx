@@ -1,4 +1,5 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -168,18 +169,52 @@ export function DataFreshnessPage() {
         </CardContent>
       </Card>
 
-      <Card>
-        <CardHeader>
-          <CardTitle>Paused sections</CardTitle>
-        </CardHeader>
-        <CardContent className="space-y-3">
+      <PausedSections rows={paused} now={now} />
+    </div>
+  );
+}
+
+/** Hidden sections, collapsed until asked for. */
+function PausedSections({
+  rows,
+  now,
+}: {
+  rows: Parameters<typeof SourceTable>[0]["rows"];
+  now: Parameters<typeof SourceTable>[0]["now"];
+}) {
+  const [open, setOpen] = useState(false);
+  return (
+    <Card>
+      <CardHeader>
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+          aria-controls="paused-sections"
+          className="flex w-full items-center justify-between gap-3 text-left"
+        >
+          <CardTitle>
+            Paused sections{" "}
+            <span className="text-sm font-normal text-muted-foreground">({rows.length})</span>
+          </CardTitle>
+          <span className="inline-flex items-center gap-1 text-sm text-muted-foreground">
+            {open ? "Collapse" : "Expand"}
+            <ChevronDown
+              aria-hidden
+              className={cn("h-4 w-4 transition-transform", open && "rotate-180")}
+            />
+          </span>
+        </button>
+      </CardHeader>
+      {open ? (
+        <CardContent id="paused-sections" className="space-y-3">
           <p className="text-sm text-muted-foreground">
             These sections are hidden on the site for now and are not refreshed. They will be checked
             nightly again when they come back.
           </p>
-          <SourceTable rows={paused} now={now} label="Paused sources" />
+          <SourceTable rows={rows} now={now} label="Paused sources" />
         </CardContent>
-      </Card>
-    </div>
+      ) : null}
+    </Card>
   );
 }

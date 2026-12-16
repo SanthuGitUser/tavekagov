@@ -27,10 +27,8 @@ export function HeaderTitleBlock({
 }) {
   return (
     <div className="min-w-0">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <h1 className="text-xl font-bold tracking-tight">{title}</h1>
-        <VariantSwitch />
-      </div>
+      <VariantSwitch className="mb-2" />
+      <h1 className="text-xl font-bold tracking-tight">{title}</h1>
       {description ? (
         <p className="mt-0.5 max-w-3xl text-xs text-muted-foreground">{description}</p>
       ) : null}

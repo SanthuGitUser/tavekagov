@@ -176,7 +176,7 @@ export default function App() {
               <GovPressReleaseViewProvider>
                 <AppLayout
                   fillViewport
-                  title="Press Release Images"
+                  title="Photo Releases"
                   description={
                     <>
                       Tamil Nadu government press release images from{" "}
@@ -324,7 +324,6 @@ export default function App() {
           element={
             <GovernmentSearchProvider>
               <AppLayout
-                fillViewport
                 title="Ministers"
                 description={
                   <>

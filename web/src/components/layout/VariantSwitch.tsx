@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 
-import { findSectionSwitch, NAV_TONES } from "@/lib/navConfig";
+import { findSectionSwitches, NAV_TONES, type SectionSwitch } from "@/lib/navConfig";
 import { segmentedGroupClass, segmentedItemClass } from "@/lib/navStyles";
 import { prefetchRoute } from "@/lib/routePrefetch";
 import { cn } from "@/lib/utils";
@@ -9,10 +9,20 @@ import { cn } from "@/lib/utils";
  * Switch between pages that share one section tab (e.g. Profiles | Constituencies | MLAs).
  * Uses the section's colour and the menu's rounded pills, so it reads as part of that tab.
  */
-export function VariantSwitch() {
+export function VariantSwitch({ className }: { className?: string }) {
   const { pathname, search } = useLocation();
-  const found = findSectionSwitch(pathname, search);
-  if (!found) return null;
+  const switches = findSectionSwitches(pathname, search);
+  if (switches.length === 0) return null;
+  return (
+    <div className={cn("flex flex-wrap items-center gap-2", className)}>
+      {switches.map((found) => (
+        <SwitchGroup key={found.label} found={found} />
+      ))}
+    </div>
+  );
+}
+
+function SwitchGroup({ found }: { found: SectionSwitch }) {
   const tone = found.tone ? NAV_TONES[found.tone] : null;
 
   return (

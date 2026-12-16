@@ -165,7 +165,7 @@ export function MinisterPage() {
             )}
             {items.dipr.length > 12 && (
               <Link to="/press-releases?view=minister" className="mt-3 inline-block text-sm text-teal-700 hover:underline dark:text-teal-400">
-                All {inr.format(items.dipr.length)} in DIPR Releases →
+                All {inr.format(items.dipr.length)} in Press releases →
               </Link>
             )}
           </SectionCard>
