@@ -88,6 +88,8 @@ tavekagov/
 | Document | What it covers |
 |----------|----------------|
 | [web/README.md](web/README.md) | Site development: pages, build steps, tests, deploy |
+| [docs/METHODOLOGY.md](docs/METHODOLOGY.md) | How the data is collected and how derived figures (DVAC tracker, links, margins) are worked out |
+| [docs/DATA_LICENSE.md](docs/DATA_LICENSE.md) | Licences for the code, TavekaGov's data and the source material; how to credit |
 | [docs/DATA.md](docs/DATA.md) | JSON formats, feed modules, build-time data |
 | [docs/SYNC_SCRIPTS.md](docs/SYNC_SCRIPTS.md) | Every sync script and its options |
 | [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) | CI, deploy, the nightly VM sync and failure alerts |
@@ -142,4 +144,4 @@ Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code
 
 ## License
 
-[MIT License](LICENSE) — Copyright (c) 2026 SanthuGitUser. The data comes from public government sources; see [docs/DISCLAIMER.md](docs/DISCLAIMER.md) on reuse.
+Code: [MIT License](LICENSE) — Copyright (c) 2026 SanthuGitUser. TavekaGov's own data work: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source material stays under its publishers' terms. See [docs/DATA_LICENSE.md](docs/DATA_LICENSE.md).

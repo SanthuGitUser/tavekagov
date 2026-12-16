@@ -28,6 +28,9 @@ Official information remains on the source portals linked in the [About page](ht
 
 ## Figures read from titles
 
+How each figure is worked out is in [METHODOLOGY.md](METHODOLOGY.md); reuse terms are in [DATA_LICENSE.md](DATA_LICENSE.md).
+
+
 Some figures are worked out by this project, not published by the government:
 
 - **DVAC tracker:** the kind of case, bribe amount, district and department are read from each press release title. A trap case is an **arrest, not a conviction**; only judgements are convictions. A department is judged from the accused official's post and is never a case against a minister.
