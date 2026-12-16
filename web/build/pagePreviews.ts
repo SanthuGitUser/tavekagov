@@ -13,6 +13,12 @@ import { fileURLToPath } from "node:url";
 
 import type { Plugin } from "vite";
 
+import { dvacDistrictIn, dvacKind, makeDistrictMatchers, rupees } from "../src/lib/dvacParse.ts";
+import { partyCodeFromEciName } from "../src/lib/partyCodes.ts";
+import { readPublicationFeeds } from "./dailyJsonBundlePlugin.ts";
+import { findMentions } from "./districtMentions.ts";
+import { fetchPhoto, mapLimit, renderCard, type Card } from "./previewImages.ts";
+
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const SITE_ORIGIN = process.env.SITE_ORIGIN ?? "https://santhugituser.github.io";
 const SITE_NAME = "TavekaGov";
@@ -25,6 +31,11 @@ export type PagePreview = {
   description: string;
   /** Absolute URL of a preview image; the site image when absent. */
   image?: string;
+  /** A preview image to draw for this page, saved at `imageFile` (under the site). */
+  card?: Card;
+  imageFile?: string;
+  /** Photo to fetch and put on the card (minister pages). */
+  photoUrl?: string;
 };
 
 type Constituency = {
@@ -74,6 +85,44 @@ function readJson<T>(relative: string): T {
   return JSON.parse(readFileSync(path.join(REPO_ROOT, relative), "utf-8")) as T;
 }
 
+type ResultCandidate = { name: string; party: string; total: number };
+type SeatResult = { ac_number: number; rounds: { round: number; candidates: ResultCandidate[] }[] };
+
+const inr = new Intl.NumberFormat("en-IN");
+
+/** Winner, party and margin of each seat; a bye-election replaces the general result. */
+export function seatWinners(): Map<number, { winner: string; party: string; margin: string; election: string }> {
+  const general = readJson<{ results: SeatResult[] }>("TN-Election-Results/manifests/tn_assembly_2026_final_round.json");
+  const bye = readJson<{ election_label?: string; results: SeatResult[] }>(
+    "TN-Election-Results/manifests/tn_assembly_2026_bye_final_round.json",
+  );
+  const out = new Map<number, { winner: string; party: string; margin: string; election: string }>();
+  const add = (results: SeatResult[], election: string) => {
+    for (const r of results) {
+      const last = r.rounds.reduce((a, b) => (b.round > a.round ? b : a), r.rounds[0]);
+      if (!last) continue;
+      const total = last.candidates.find((c) => c.party === "Total")?.total ?? 0;
+      const ranked = last.candidates
+        .filter((c) => c.party !== "Total" && c.party !== "None of the Above")
+        .sort((a, b) => b.total - a.total);
+      const [first, second] = ranked;
+      if (!first) continue;
+      const lead = first.total - (second?.total ?? 0);
+      const pct = total ? ` (${((lead / total) * 100).toFixed(1)}%)` : "";
+      out.set(r.ac_number, {
+        winner: titleCase(first.name.replace(/\s+/g, " ").trim()),
+        party: partyCodeFromEciName(first.party),
+        margin: `won by ${inr.format(lead)} votes${pct}`,
+        election: election,
+      });
+    }
+  };
+  add(general.results, "2026");
+  const byeMonth = /([A-Z][a-z]+ \d{4})/.exec(bye.election_label ?? "")?.[1];
+  add(bye.results, byeMonth ? `${byeMonth} bye-election` : "Bye-election");
+  return out;
+}
+
 const STATIC_PAGES: PagePreview[] = [
   {
     path: "",
@@ -104,6 +153,24 @@ export function buildPagePreviews(): PagePreview[] {
 
   const pages: PagePreview[] = STATIC_PAGES.filter((p) => !p.path.includes("?"));
 
+  const winners = seatWinners();
+  const feeds = readPublicationFeeds(() => {});
+  const matchers = makeDistrictMatchers(districts.map((d) => d.name));
+  const traps = new Map<string, { cases: number; bribes: number }>();
+  for (const item of feeds.dvac.all) {
+    if (dvacKind(item.title) !== "trap") continue;
+    const district = dvacDistrictIn(item.title, matchers);
+    if (!district) continue;
+    const t = traps.get(district) ?? { cases: 0, bribes: 0 };
+    t.cases += 1;
+    t.bribes += rupees(/bribe[^R]{0,40}(Rs\.?\s*[\d,]+)/i.exec(item.title)?.[1] ?? "") ?? 0;
+    traps.set(district, t);
+  }
+  const mentions = findMentions(
+    districts.map((d) => d.name),
+    { dipr: feeds.dipr.all, gov: feeds.gov.all, dvac: feeds.dvac.all },
+  );
+
   for (const d of districts) {
     const count = seats.filter((s) => s.district === d.name).length;
     const facts = [
@@ -114,6 +181,18 @@ export function buildPagePreviews(): PagePreview[] {
       path: `/districts/${slug(d.name)}`,
       title: `${d.name} district, Tamil Nadu`,
       description: `${d.name} district${facts.length ? `: ${facts.join(", ")}` : ""}. Its MLAs, election results, economy and the latest press releases and DVAC cases that name it.`,
+      imageFile: `og/district/${slug(d.name)}.png`,
+      card: {
+        kind: "district",
+        kicker: "Tamil Nadu district",
+        title: d.name,
+        stats: [
+          d.population ? { label: "population", value: clean(d.population) } : null,
+          { label: "assembly constituencies", value: String(count) },
+          { label: "DVAC trap cases in 2026", value: String(traps.get(d.name)?.cases ?? 0) },
+          { label: "releases name the district", value: inr.format(mentions[d.name]?.total ?? 0) },
+        ].filter((x): x is { label: string; value: string } => x !== null),
+      },
     });
   }
 
@@ -121,17 +200,29 @@ export function buildPagePreviews(): PagePreview[] {
     const seatName = titleCase(s.name);
     const mla = memberName(s);
     const reserved = s.reserved_category ? ` (${s.reserved_category})` : "";
+    const result = winners.get(s.ac_number);
+    const imageFile = result ? `og/seat/${s.ac_number}.png` : undefined;
+    const card: Card | undefined = result
+      ? {
+          kind: "seat",
+          kicker: `AC ${s.ac_number}${s.district ? ` · ${s.district} district` : ""}`,
+          title: `${seatName}${reserved}`,
+          ...result,
+        }
+      : undefined;
     pages.push({
       path: `/constituencies/${s.ac_number}-${slug(s.name)}`,
       title: `${seatName}${reserved} constituency${s.district ? `, ${s.district}` : ""}: MLA and 2026 results`,
-      description: `${seatName} (AC ${s.ac_number}${s.district ? `, ${s.district} district` : ""}): MLA ${mla}${s.party ? ` (${s.party})` : ""}, 2026 round-by-round and booth-level results.`,
-      image: s.photo_url ?? undefined,
+      description: `${seatName} (AC ${s.ac_number}${s.district ? `, ${s.district} district` : ""}): MLA ${mla}${s.party ? ` (${s.party})` : ""}${result ? `, ${result.margin}` : ""}. 2026 round-by-round and booth-level results.`,
+      card,
+      imageFile,
     });
     pages.push({
       path: `/mla/${s.ac_number}-${slug(mla)}`,
       title: `${mla}, MLA for ${seatName}`,
       description: `${mla}${s.party ? ` (${s.party})` : ""}, MLA for ${seatName}${s.district ? ` in ${s.district} district` : ""}${s.is_minister ? ", a minister" : ""}: declared assets, liabilities, criminal cases and education.`,
-      image: s.photo_url ?? undefined,
+      card,
+      imageFile,
     });
   }
 
@@ -143,7 +234,15 @@ export function buildPagePreviews(): PagePreview[] {
       path: `/ministers/${m.id}-${slug(name)}`,
       title: `${name}, ${designation}`,
       description: `${name}, ${designation}, Tamil Nadu.${portfolios.length ? ` Portfolios: ${portfolios.slice(0, 4).join(", ")}${portfolios.length > 4 ? " and more" : ""}.` : ""} Their press releases, photo releases and the DVAC cases in their departments.`,
-      image: m.photo_url ?? undefined,
+      imageFile: `og/minister/${m.id}.png`,
+      photoUrl: m.photo_url ?? undefined,
+      card: {
+        kind: "minister",
+        kicker: /chief minister/i.test(designation) ? "Chief Minister of Tamil Nadu" : "Tamil Nadu minister",
+        title: name,
+        subtitle: designation,
+        portfolios,
+      },
     });
   }
 
@@ -162,7 +261,7 @@ const escapeHtml = (s: string) =>
 /** The built index.html with this page's title, description, canonical URL and preview tags. */
 export function renderPage(shell: string, page: PagePreview, siteUrl: string): string {
   const url = pageUrl(page, siteUrl);
-  const image = page.image ?? `${siteUrl}${DEFAULT_IMAGE}`;
+  const image = page.image ?? `${siteUrl}${page.imageFile ?? DEFAULT_IMAGE}`;
   const title = page.path ? `${page.title} | ${SITE_NAME}` : page.title;
   const t = escapeHtml(title);
   const d = escapeHtml(page.description);
@@ -176,7 +275,9 @@ export function renderPage(shell: string, page: PagePreview, siteUrl: string): s
     `<meta property="og:description" content="${d}" />`,
     `<meta property="og:url" content="${escapeHtml(url)}" />`,
     `<meta property="og:image" content="${escapeHtml(image)}" />`,
-    `<meta name="twitter:card" content="${page.image ? "summary" : "summary_large_image"}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
     `<meta name="twitter:title" content="${t}" />`,
     `<meta name="twitter:description" content="${d}" />`,
     `<meta name="twitter:image" content="${escapeHtml(image)}" />`,
@@ -201,6 +302,26 @@ export function renderSitemap(pages: PagePreview[], siteUrl: string, lastmod: st
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
 
+/** Draws each page's card once (an MLA shares its seat's image) into outDir. */
+export async function writePreviewImages(pages: PagePreview[], outDir: string): Promise<void> {
+  const started = Date.now();
+  const cards = new Map<string, PagePreview>();
+  for (const p of pages) if (p.card && p.imageFile && !cards.has(p.imageFile)) cards.set(p.imageFile, p);
+  const photos = await mapLimit([...cards.values()], 4, (p) => fetchPhoto(p.photoUrl));
+  let i = 0;
+  let missingPhotos = 0;
+  for (const [file, p] of cards) {
+    const photo = photos[i++];
+    if (p.photoUrl && !photo) missingPhotos += 1;
+    const card = p.card!.kind === "minister" ? { ...p.card!, photo } : p.card!;
+    const target = path.join(outDir, file);
+    mkdirSync(path.dirname(target), { recursive: true });
+    writeFileSync(target, renderCard(card));
+  }
+  const note = missingPhotos ? `, ${missingPhotos} photo(s) could not be fetched` : "";
+  console.log(`page-previews: ${cards.size} preview images in ${((Date.now() - started) / 1000).toFixed(1)}s${note}`);
+}
+
 export function pagePreviewsPlugin(): Plugin {
   let base = "/";
   let outDir = "dist";
@@ -211,10 +332,11 @@ export function pagePreviewsPlugin(): Plugin {
       base = config.base.endsWith("/") ? config.base : `${config.base}/`;
       outDir = path.resolve(config.root, config.build.outDir);
     },
-    closeBundle() {
+    async closeBundle() {
       const siteUrl = `${SITE_ORIGIN}${base}`;
       const shell = readFileSync(path.join(outDir, "index.html"), "utf-8");
       const pages = buildPagePreviews();
+      await writePreviewImages(pages, outDir);
       for (const page of pages) {
         const dir = path.join(outDir, page.path);
         mkdirSync(dir, { recursive: true });

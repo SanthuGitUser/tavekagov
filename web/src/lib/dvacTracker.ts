@@ -4,11 +4,18 @@
  * Trap cases are not linked to later judgements: judgements this year are for
  * traps from years before the data starts, and often don't name the official.
  */
-import { districtMatcher } from "@/lib/districtMatcher";
+import {
+  dvacDistrictIn,
+  dvacKind,
+  makeDistrictMatchers,
+  rupees,
+  type DistrictMatchers,
+  type DvacKind,
+} from "@/lib/dvacParse";
 import { dvacPortfolioWords } from "@/lib/ministerPages";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
 
-export type DvacKind = "trap" | "judgement" | "search" | "report" | "other";
+export { dvacKind, rupees, type DvacKind };
 
 export type DvacCase = {
   title: string;
@@ -34,38 +41,12 @@ export const KIND_LABELS: Record<DvacKind, string> = {
   other: "Other",
 };
 
-/** "Rs.1,00,000/-" -> 100000 */
-export function rupees(text: string): number | null {
-  const m = /Rs\.?\s*([\d,]+)/i.exec(text);
-  if (!m) return null;
-  const n = Number(m[1].replace(/,/g, ""));
-  return Number.isFinite(n) && n > 0 ? n : null;
-}
-
-export function dvacKind(title: string): DvacKind {
-  if (/judgement|sentence[sd]?\b|convict/i.test(title)) return "judgement";
-  if (/trapped|\btrap\b/i.test(title)) return "trap";
-  if (/performance|report of dvac/i.test(title)) return "report";
-  if (/surprise check|search(es)? (were )?conducted|disproportionate|raid/i.test(title)) return "search";
-  return "other";
-}
-
-const districtMatchers = () =>
-  tamilNaduDistrictsFeed.districts.map((d) => ({ name: d.name, re: districtMatcher(d.name) }));
-let matchers: ReturnType<typeof districtMatchers> | null = null;
+let matchers: DistrictMatchers | null = null;
 
 /** The district a case is in: the one named before "District", else the only one named. */
 export function dvacDistrict(title: string): string | null {
-  matchers ??= districtMatchers();
-  const named = /([A-Z][A-Za-z.]+(?:\s[A-Z][a-z]+)?)\s+District/.exec(title)?.[1];
-  if (named) {
-    const hit = matchers.find((m) => m.re.test(named));
-    if (hit) return hit.name;
-  }
-  let hits = matchers.filter((m) => m.re.test(title));
-  // "Special Court, Chennai sentences ... Salem City": Chennai is the court, not the case.
-  if (hits.length > 1) hits = hits.filter((m) => m.name !== "Chennai");
-  return hits.length === 1 ? hits[0].name : null;
+  matchers ??= makeDistrictMatchers(tamilNaduDistrictsFeed.districts.map((d) => d.name));
+  return dvacDistrictIn(title, matchers);
 }
 
 export function parseDvacRelease(release: { title: string; release_date: string; pdf_url: string }): DvacCase {
