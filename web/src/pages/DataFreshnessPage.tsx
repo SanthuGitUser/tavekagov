@@ -113,7 +113,7 @@ function SourceTable({ rows, now, label }: { rows: Freshness[]; now: Date; label
             <th scope="col" className="pb-2 pr-4 font-medium">Source</th>
             <th scope="col" className="pb-2 pr-4 font-medium">Publisher updates</th>
             <th scope="col" className="pb-2 pr-4 font-medium">We check</th>
-            <th scope="col" className="pb-2 pr-4 font-medium">Data as of</th>
+            <th scope="col" className="pb-2 pr-4 font-medium">Checked up to</th>
             <th scope="col" className="pb-2 pr-4 font-medium">Last checked</th>
             <th scope="col" className="pb-2 pr-4 font-medium">Next check</th>
             <th scope="col" className="pb-2 font-medium">Status</th>

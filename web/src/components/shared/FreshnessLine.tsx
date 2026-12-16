@@ -21,7 +21,7 @@ const DOT: Record<FreshnessStatus, string> = {
 
 function summary(f: Freshness, now: Date): string {
   const parts: string[] = [];
-  if (f.dataAsOf) parts.push(`Data as of ${f.dataAsOf}`);
+  if (f.dataAsOf) parts.push(`Source checked up to ${f.dataAsOf}`);
   if (f.status === "fixed") {
     parts.push(parts.length ? "not updated" : "Fixed dataset, not updated");
     return parts.join(" · ");
@@ -45,6 +45,22 @@ function summary(f: Freshness, now: Date): string {
   if (f.nextCheck && f.source.check !== "manual")
     parts.push(`next ${formatNextCheck(f.nextCheck, now)}`);
   return parts.join(" · ");
+}
+
+/** The short form shown on pages; the full summary is in the tooltip. */
+function short(f: Freshness, now: Date): string {
+  switch (f.status) {
+    case "fixed":
+      return "Fixed dataset";
+    case "paused":
+      return "Paused";
+    case "delayed":
+      return "Update delayed";
+    case "stale":
+      return "Last check found a problem";
+    default:
+      return f.lastChecked ? `Updated ${formatAgo(f.lastChecked, now)}` : summary(f, now);
+  }
 }
 
 /**
@@ -71,14 +87,16 @@ export function FreshnessLine({
       <Link
         to={`/data-freshness#${entry.id}`}
         className="inline-flex items-center gap-1.5 hover:text-foreground hover:underline"
-        title={
-          f.lastChecked
-            ? `Last checked ${formatDateTimeIst(f.lastChecked)} IST. See all sources.`
-            : "See all sources"
-        }
+        title={[
+          summary(f, now),
+          f.lastChecked ? `Last checked ${formatDateTimeIst(f.lastChecked)} IST.` : "",
+          "Click to see all sources.",
+        ]
+          .filter(Boolean)
+          .join("\n")}
       >
         <span aria-hidden className={cn("inline-block size-1.5 rounded-full", DOT[f.status])} />
-        {showLabel ? `${entry.label}: ${summary(f, now)}` : summary(f, now)}
+        {showLabel ? `${entry.label}: ${short(f, now)}` : short(f, now)}
       </Link>
     </span>
   );
