@@ -1,4 +1,5 @@
 import { format, parseISO } from "date-fns";
+import { ShareButtons, shareUrl } from "@/components/shared/ShareButtons";
 import { useEffect, useMemo } from "react";
 
 import { PdfLink, releaseCardClassName } from "@/components/shared/PdfLink";
@@ -21,6 +22,13 @@ function parseIsoDate(value: string): Date {
   return parseISO(value.includes("T") ? value : `${value}T00:00:00`);
 }
 
+/** "Trapped and arrested, …" plus the PDF, short enough for a post. */
+function dvacShareText(release: DvacPressRelease): string {
+  const summary = release.title.replace(/^V&AC\s*-\s*(Press Release-\d+\s*-\s*)?/i, "").trim();
+  const short = summary.length > 200 ? `${summary.slice(0, 199).trimEnd()}…` : summary;
+  return `DVAC, ${release.release_date.slice(0, 10)}: ${short}\nPDF: ${release.pdf_url}`;
+}
+
 function ReleaseCard({ release }: { release: DvacPressRelease }) {
   return (
     <article className={releaseCardClassName}>
@@ -28,6 +36,7 @@ function ReleaseCard({ release }: { release: DvacPressRelease }) {
         {/* The date is the group heading above, so the card shows just the title. */}
         <h3 className="text-sm font-medium leading-snug text-foreground">{release.title}</h3>
       </div>
+      <ShareButtons compact text={dvacShareText(release)} url={shareUrl("/dvac-press-releases")} />
       <PdfLink href={release.pdf_url} title={release.title} />
     </article>
   );

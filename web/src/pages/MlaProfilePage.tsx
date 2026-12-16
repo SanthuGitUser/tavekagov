@@ -1,4 +1,5 @@
 import { ArrowLeft, ArrowRight, Trophy, UserRound, Users } from "lucide-react";
+import { ShareButtons, shareUrl } from "@/components/shared/ShareButtons";
 import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
@@ -62,6 +63,8 @@ function ResultSummary({
   );
 }
 
+const titleCase = (s: string) => s.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
+
 export function MlaProfilePage() {
   const { seat: param } = useParams();
   const seat = findSeatByParam(param);
@@ -83,7 +86,7 @@ export function MlaProfilePage() {
       </nav>
 
       <Card>
-        <CardContent className="flex flex-col gap-4 p-4 sm:flex-row">
+        <CardContent className="flex flex-col gap-4 p-4 sm:flex-row sm:items-start">
           {seat.photo_url && !photoFailed ? (
             <img
               src={seat.photo_url}
@@ -125,6 +128,11 @@ export function MlaProfilePage() {
             </div>
             <FreshnessLine source="mla" className="mt-1" />
           </div>
+          <ShareButtons
+            className="sm:ml-auto"
+            text={`${memberName(seat)}, MLA for ${titleCase(seat.name)}: declared assets, criminal cases and education`}
+            url={shareUrl(mlaPath(seat))}
+          />
         </CardContent>
       </Card>
 

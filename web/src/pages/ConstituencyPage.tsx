@@ -1,4 +1,5 @@
 import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, Landmark, MapPinned, UserRound } from "lucide-react";
+import { ShareButtons, shareUrl } from "@/components/shared/ShareButtons";
 import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
@@ -95,6 +96,8 @@ function neighbours(seat: TnConstituency) {
   return { previous: list[(i - 1 + list.length) % list.length], next: list[(i + 1) % list.length] };
 }
 
+const titleCase = (s: string) => s.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
+
 export function ConstituencyPage() {
   const { seat: param } = useParams();
   const seat = findSeatByParam(param);
@@ -144,6 +147,10 @@ export function ConstituencyPage() {
             </div>
             <FreshnessLine source="constituencies" className="mt-1" />
           </div>
+          <ShareButtons
+            text={`${titleCase(seat.name)} constituency${seat.district ? `, ${seat.district}` : ""}: MLA, 2026 results and booth-level data`}
+            url={shareUrl(seatPath(seat))}
+          />
         </CardContent>
       </Card>
 
