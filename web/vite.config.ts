@@ -11,6 +11,7 @@ import { districtMentionsPlugin } from "./build/districtMentions.ts";
 import { tnStatsPlugin } from "./build/tnStatsPlugin.ts";
 import { searchIndexPlugin } from "./build/searchIndexPlugin.ts";
 import { electionRoundsPlugin } from "./build/electionRoundsPlugin.ts";
+import { pagePreviewsPlugin } from "./build/pagePreviews.ts";
 
 function geojsonPlugin(): Plugin {
   return {
@@ -76,6 +77,7 @@ export default defineConfig(({ mode }) => {
       tnStatsPlugin(),
       searchIndexPlugin(),
       electionRoundsPlugin(),
+      pagePreviewsPlugin(),
       VitePWA({
         registerType: "autoUpdate",
         includeAssets: ["favicon.svg"],
@@ -95,6 +97,8 @@ export default defineConfig(({ mode }) => {
           globIgnores: [
             // Per-constituency Form 20 chunks (001-*.js ... 234-*.js).
             "**/assets/[0-9][0-9][0-9]-*.js",
+            // Per-page HTML written for link previews (build/pagePreviews.ts); the app shell covers them.
+            "**/*/index.html",
           ],
           // Relative to the service worker scope, so it works under /tavekagov/.
           navigateFallback: "index.html",
