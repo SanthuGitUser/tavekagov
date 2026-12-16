@@ -1,71 +1,87 @@
-# TavekaGov Web Dashboard
+# TavekaGov site
 
-Static dashboard for Tamil Nadu government open data. Most datasets are bundled as JSON from the repo at build time; News and the TVK Manifesto load JSON on demand when their pages open. Served from GitHub Pages.
+The static site for TavekaGov, built with Vite and served from GitHub Pages. It reads the JSON that the sync scripts commit to this repository; there is no database or API server.
 
 See also the root [README](../README.md) and [docs/DATA.md](../docs/DATA.md).
 
 ## Stack
 
-- Vite + React + TypeScript
-- Tailwind CSS v4
-- shadcn-style UI components
-- TanStack Table
-- React Router
+- Vite 8, React 19, TypeScript, React Router
+- Tailwind CSS v4 with shadcn-style components
+- TanStack Table, d3 (maps and charts), MiniSearch (site search)
+- vite-plugin-pwa (offline app shell)
+- Vitest and oxlint
+- Build only: `@resvg/resvg-js` and `@expo-google-fonts/inter` draw the link-preview images
 
 ## Pages
 
-Primary navigation:
+The menu ([`src/lib/navConfig.ts`](src/lib/navConfig.ts)) has five sections. Pages that share a section are switched with buttons above the page title ([`VariantSwitch`](src/components/layout/VariantSwitch.tsx)); a second row switches a page's views where it has them.
 
-- **Dashboard** — KPI cards with optional date range
-- **News** — Tamil Nadu headlines (one day at a time)
-- **Govt Publications** — Press releases, press release images, government orders, IAS transfers and postings, government schemes, magazines
-- **Govt Administration** — Ministers, departments, constituencies, districts
-- **TVK Manifesto** — Election manifesto by category (Aram, Inbam, Porul) with search
-- **About** — Project overview and data sources
+| Section | Route | Notes |
+|---------|-------|-------|
+| TN in Numbers | `/stats` | State and district statistics |
+| People | `/ministers`, `/ministers/:minister` | Minister cards (click the portfolio count to list portfolios); a page per minister with their releases and DVAC cases in their departments |
+| | `/mla`, `/mla/:seat` | MLA table with filters; a page per MLA |
+| Places | `/districts`, `/districts/:slug` | Map with weather (Open-Meteo), tiles, a page per district |
+| | `/constituencies`, `/constituencies/:seat` | A page per seat with results and a booth grid |
+| Election Results | `/election-results` | Round-by-round results, margins, Form 20 |
+| News | `/releases` | Press and photo releases in one feed (Both / Press / Photo filter) |
+| | `/press-releases`, `/gov-press-releases` | Calendar, Department and Minister views (`?view=`) |
+| | `/dvac-press-releases` | Releases, and the Tracker (`?view=tracker`): trap cases, bribes, judgements, map by district |
 
-Also: **Home** (landing). Legacy `/government` redirects to `/ministers`. Unknown URLs show a 404 page.
+Also `/` (home), `/search`, `/data-freshness` and `/about`. `/government` redirects to `/ministers`; unknown URLs show a 404 page.
 
-Heavy pages are code-split with React `lazy()` and show a loading spinner while their chunk loads.
+**Paused sections** (Dashboard, Departments, TVK manifesto, Finance, Government Orders, IAS transfers, Schemes, Magazine) are listed in [`src/lib/pausedSections.ts`](src/lib/pausedSections.ts). They're hidden from the menu and search, and their URLs redirect home. Remove a path there to bring a section back.
+
+Pages are code-split with `lazy()`; hovering a menu link preloads its code and data ([`src/lib/routePrefetch.ts`](src/lib/routePrefetch.ts)).
 
 ## Local development
 
 ```powershell
 cd web
-copy .env.example .env.local
 npm install
 npm run dev
 ```
 
-`VITE_BASE_PATH` is optional. Use `/tavekagov/` when previewing the GitHub Pages project-site layout.
+Set `VITE_BASE_PATH=/tavekagov/` in `web/.env.local` (see `.env.example`) to preview the GitHub Pages layout.
 
-## Build
+| Command | What it does |
+|---------|--------------|
+| `npm run dev` | Dev server |
+| `npm run build` | Type-check and production build into `dist/` |
+| `npm run preview` | Serve `dist/` |
+| `npm run test` | Vitest (`npm run test:watch` to keep it running) |
+| `npm run lint` | oxlint |
+| `npm run size` | Checks bundle sizes against the budget in [`scripts/check-size.mjs`](scripts/check-size.mjs); CI fails over budget |
+| `npm run analyze` | Build plus a bundle treemap at `dist/stats.html` |
 
-```powershell
-npm run build
-npm run preview
-```
+On Windows, run the tests from `D:\...` with a capital drive letter: Vitest fails with a "reading config" error when the path starts with a lowercase `d:`.
 
-For GitHub project pages (repo name `tavekagov`):
+## What the build adds
 
-```powershell
-$env:VITE_BASE_PATH="/tavekagov/"
-npm run build
-```
+Vite plugins in [`build/`](build/) prepare data at build time:
 
-## GitHub Pages deploy
+| Plugin | Output |
+|--------|--------|
+| `dailyJsonBundlePlugin.ts` | Daily feeds bundled into chunks; home page summary (`virtual:home-summary`) |
+| `searchIndexPlugin.ts` | Site search index (`virtual:search-index`) |
+| `districtMentions.ts` | Releases and DVAC cases naming each district (`virtual:district-mentions`) |
+| `electionRoundsPlugin.ts` | One small round-wise chunk per seat (`virtual:election-rounds`) |
+| `tnStatsPlugin.ts` (with `districtElections.ts`) | TN in Numbers data and per-district election summaries (`virtual:tn-stats`, `virtual:tn-stats-headline`, `virtual:tn-district-income`, `virtual:tn-district-elections`) |
+| `pagePreviews.ts` + `previewImages.ts` | Link previews, see below |
 
-`.github/workflows/deploy-web.yml` builds and deploys `web/dist` on push to `main`.
+### Link previews and sitemap
 
-The workflow sets `VITE_BASE_PATH=/tavekagov/` for project pages. Use `/` for a user site at `username.github.io`.
+The site is a single-page app, so without help every URL would share one title and preview. After the build, `pagePreviews.ts` writes an `index.html` for each district, constituency, MLA and minister page and the main sections (554 pages). Each has its own title, description, canonical URL and Open Graph / Twitter tags. It also writes `sitemap.xml`.
 
-No database or API secrets are required for the web build.
+`previewImages.ts` draws a 1200×630 PNG for each constituency (winner, party, margin; also used for its MLA), district (population, seats, trap cases, releases naming it) and minister (photo, portfolios): 307 images, about 18 MB, about a minute of build time. Minister photos are downloaded from tn.gov.in during the build, four at a time; a photo that can't be fetched is left off its card and the build carries on. Other pages use [`public/og-image.png`](public/og-image.png).
 
-## Districts page
+URLs end in `/` because GitHub Pages serves each folder's `index.html` there. Absolute URLs use `SITE_ORIGIN` (default `https://santhugituser.github.io`) plus the base path. These pages are left out of the offline cache. [`src/lib/pagePreviews.test.ts`](src/lib/pagePreviews.test.ts) checks that every page the app links to has a preview page.
 
-The Districts view combines:
+Share buttons ([`src/components/shared/ShareButtons.tsx`](src/components/shared/ShareButtons.tsx)) on constituency, MLA and DVAC pages share these URLs, so WhatsApp and X show the page's own card.
 
-- **Map** — 2D SVG map from `TN-Map/tamil-nadu-districts.geojson` with zoom/pan, district labels, constituency counts on hover, and live weather badges (Open-Meteo)
-- **Tiles** — District cards with tn.gov.in photos, weather summary, population, area, and constituency count
-- **Search** — Filters both the map highlight and tile grid
+## Deploy
 
-District tile images load from tn.gov.in using manifest names, with filename overrides in `src/lib/districtImageUtils.ts` when the remote file name differs (for example `The Nilgiris` → `TheNilgiris.png`).
+[`.github/workflows/deploy-web.yml`](../.github/workflows/deploy-web.yml) builds with `VITE_BASE_PATH=/tavekagov/` and deploys `dist/` on every push to `main`. Use `/` for a user site at `username.github.io`. No secrets are needed.
+
+GitHub Pages has no server-side routing: `public/404.html` saves the requested path and reloads the app, which restores it. Pages that have a preview `index.html` load directly.

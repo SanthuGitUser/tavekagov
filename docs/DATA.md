@@ -9,8 +9,8 @@ Official sources  →  Python *_sync.py  →  JSON in repo  →  web/src/lib/*Fe
 ```
 
 1. **Sync scripts** fetch or scrape public TN government sites (and NewsData.io for news).
-2. **JSON files** are committed to git (manually or by GitHub Actions).
-3. **Feed modules** in `web/src/lib/` use `import.meta.glob` (eager) or dynamic `import()` (on demand) to load JSON at build or runtime.
+2. **JSON files** are committed to git, every night by the sync VM (`tavekagov-sync-bot`, see [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md)) or by hand.
+3. **Feed modules** in `web/src/lib/` use `import.meta.glob` (eager) or dynamic `import()` (on demand) to load JSON at build or runtime. Vite plugins in `web/build/` also prepare data at build time (see [below](#data-prepared-at-build-time)).
 4. **GitHub Pages** serves the static `web/dist` output.
 
 After JSON changes locally, restart `npm run dev` or run `npm run build` to see updates in the dashboard.
@@ -21,10 +21,10 @@ Some feeds defer loading until their page is opened, reducing the initial bundle
 
 | Feed | Module | Pattern |
 |------|--------|---------|
-| News | `tamilNaduNewsFeed.ts` | Lazy `import.meta.glob` + per-day JSON chunks |
+| News (paused; only the hidden dashboard uses it) | `tamilNaduNewsFeed.ts` | Lazy `import.meta.glob` + per-day JSON chunks |
 | TVK Manifesto | `tvkManifestoFeed.ts` | Dynamic `import()` of manifest JSON |
 | DIPR / Gov PR / DVAC / G.O.s / IAS / Magazine | `tamilNadu*Feed.ts` | Lazy `import.meta.glob` + `ensure*FeedLoaded()` |
-| Election results / Form 20 | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` | Dynamic import per manifest / AC |
+| Election results / Form 20 | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` | Final-round file for most pages; one round-wise chunk per seat (`virtual:election-rounds`) and Form 20 per AC, fetched on demand |
 
 Directory manifests (departments, ministers, districts, schemes, constituencies) use static JSON imports.
 
@@ -38,6 +38,7 @@ One file per calendar day. Used by scrapers that fetch date-range data.
 |--------|-----------|-----------|
 | `TN-DIPR-Press-Release/` | `response.data` (DIPR API shape) | DIPR `id` |
 | `TN-GOV-Press-Release/` | `releases` | `image_url` |
+| `TN-DVAC-Press-Release/` | `releases` | `pdf_url` |
 | `TN-IAS_Transfers-Postings/` | `postings` | `pdf_url` |
 | `TN-TVA-Magazine/` | `magazines` | `id` |
 | `TN-News/` | `response.results` | `article_id` |
@@ -135,7 +136,28 @@ Path: `TN-GOV-Press-Release/Response-JSON/YYYY-MM-DD.json`
 }
 ```
 
-Daily files may also include `ministers[]` and `departments[]` reference snapshots. Frontend: `tamilNaduGovPressReleaseFeed.ts`.
+Daily files may also include `ministers[]` and `departments[]` reference snapshots. `district_id` exists but is empty in every release so far, so district pages match photo releases by title. Frontend: `tamilNaduGovPressReleaseFeed.ts`; shown as **Photo releases**.
+
+### DVAC press releases
+
+Path: `TN-DVAC-Press-Release/Response-JSON/YYYY-MM-DD.json`
+
+```json
+{
+  "date": "2026-12-11",
+  "count": 1,
+  "releases": [
+    {
+      "pdf_url": "https://www.dvac.tn.gov.in/pdf/Press_Release/2026/....pdf",
+      "release_date": "2026-12-11",
+      "title": "V&AC - Press Release-147 - Trapped and arrested, ... for demand and acceptance of bribe Rs.20,000/- ...",
+      "file_name": "....pdf"
+    }
+  ]
+}
+```
+
+The DVAC tracker reads everything from `title`: the kind of release (trap, judgement, search, report), the bribe, the district and the department (`web/src/lib/dvacParse.ts`, `dvacTracker.ts`). Frontend: `tamilNaduDvacPressReleaseFeed.ts`.
 
 ### Government orders (G.O.s)
 
@@ -206,7 +228,7 @@ Frontend: `tamilNaduMagazineFeed.ts` (reads manifest and daily JSON).
 
 Path: `TN-News/Response-JSON/YYYY-MM-DD.json` (one file per **publication day** in IST)
 
-Wraps the NewsData.io API response. Saved files omit the API key from `request.params`.
+Wraps the NewsData.io API response. Saved files omit the API key from `request.params`. The News page that showed these was removed in Dec 2026; the feed is paused and only the hidden dashboard reads it.
 
 Frontend: `tamilNaduNewsFeed.ts` (lazy per-day loading).
 
@@ -250,23 +272,34 @@ Default project start date for backfills: **10 May 2026** (`10-05-2026`), config
 
 | UI page | Feed module |
 |---------|-------------|
-| Dashboard, Press Releases | `tamilNaduPressReleaseFeed.ts` |
-| Press Releases Images | `tamilNaduGovPressReleaseFeed.ts` |
-| Government Orders | `tamilNaduGovernmentOrdersFeed.ts` |
-| Transfers & Postings | `tamilNaduTransfersPostingsFeed.ts` |
-| Departments | `tamilNaduDepartmentsFeed.ts` |
-| Ministers | `tamilNaduMinistersFeed.ts` |
-| Districts | `tamilNaduDistrictsFeed.ts` |
-| Magazine | `tamilNaduMagazineFeed.ts` |
-| News | `tamilNaduNewsFeed.ts` (lazy) |
-| Constituencies | `tamilNaduAssemblyConstituenciesFeed.ts` |
-| Government Schemes | `tamilNaduGovtSchemesFeed.ts` |
-| TVK Manifesto | `tvkManifestoFeed.ts` (lazy) |
-| DVAC press releases | `tamilNaduDvacPressReleaseFeed.ts` (lazy) |
-| Finance notifications | `tamilNaduFinanceNotificationsFeed.ts` |
-| MLA (MyNeta) | `tamilNaduMlaFeed.ts` |
-| Election results | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` (lazy) |
-| Site search | `siteSearchDocuments.ts`, `/search` page |
+| News → All releases | `tamilNaduPressReleaseFeed.ts` + `tamilNaduGovPressReleaseFeed.ts` |
+| News → Press releases | `tamilNaduPressReleaseFeed.ts` |
+| News → Photo releases | `tamilNaduGovPressReleaseFeed.ts` |
+| News → Vigilance (DVAC), Releases and Tracker | `tamilNaduDvacPressReleaseFeed.ts` (lazy), `dvacTracker.ts` |
+| People → Ministers, minister pages | `tamilNaduMinistersFeed.ts`, `ministerPages.ts` |
+| People → MLAs, MLA pages | `tamilNaduMlaFeed.ts`, `seatPages.ts` |
+| Places → Districts, district pages | `tamilNaduDistrictsFeed.ts`, `districtPages.ts`, `virtual:district-mentions` |
+| Places → Constituencies, constituency pages | `tamilNaduAssemblyConstituenciesFeed.ts`, `seatPages.ts` |
+| Election Results | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` (lazy) |
+| TN in Numbers | `virtual:tn-stats`, `virtual:tn-district-income` |
+| Site search | `virtual:search-index`, `siteSearchDocuments.ts`, `/search` page |
+| Data freshness | `dataFreshness.ts` (reads `Sync-Config/last-sync.json`) |
+| Paused: Government Orders, Transfers, Departments, Magazine, Schemes, Finance, TVK manifesto, Dashboard | `tamilNaduGovernmentOrdersFeed.ts`, `tamilNaduTransfersPostingsFeed.ts`, `tamilNaduDepartmentsFeed.ts`, `tamilNaduMagazineFeed.ts`, `tamilNaduGovtSchemesFeed.ts`, `tamilNaduFinanceNotificationsFeed.ts`, `tvkManifestoFeed.ts`, `tamilNaduNewsFeed.ts` |
+
+## Data prepared at build time
+
+Vite plugins in `web/build/` read the JSON when the site is built, so pages don't have to load whole feeds:
+
+| Plugin | Gives |
+|--------|-------|
+| `dailyJsonBundlePlugin.ts` | Daily feeds in chunks, and `virtual:home-summary` (latest items for the home page) |
+| `searchIndexPlugin.ts` | `virtual:search-index` |
+| `districtMentions.ts` | `virtual:district-mentions`: the latest 12 releases or DVAC cases whose title names each district, and the total |
+| `electionRoundsPlugin.ts` | `virtual:election-rounds`: one round-wise chunk per seat |
+| `tnStatsPlugin.ts` (with `districtElections.ts`) | `virtual:tn-stats`, `virtual:tn-stats-headline`, `virtual:tn-district-income`, `virtual:tn-district-elections` |
+| `pagePreviews.ts`, `previewImages.ts` | After the build: an `index.html` with its own title and preview tags for every district, constituency, MLA and minister page, 307 preview images in `og/`, and `sitemap.xml` |
+
+Details are in [web/README.md](../web/README.md#what-the-build-adds).
 
 JSON Schema drafts: [docs/schemas/manifest-base.schema.json](schemas/manifest-base.schema.json). Python validation helper: `Sync-Config/json_validate.py`.
 

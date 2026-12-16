@@ -1,4 +1,4 @@
-﻿# Sync scripts reference
+# Sync scripts reference
 
 Each data module lives under `TN-*/` with its own `requirements.txt` and sync script. All scripts read shared settings from [Sync-Config](../Sync-Config/) (`config.py`, optional `.env`).
 
@@ -18,7 +18,8 @@ python tn_dept_sync.py
 
 | Script | Folder | Output |
 |--------|--------|--------|
-| `scripts/sync-all.ps1` | `scripts/` | Runs all sync jobs (recommended) |\n| `scripts/setup-scheduled-sync.ps1` | `scripts/` | Registers a Windows Task Scheduler task for nightly sync (`-Push` optional) |
+| `scripts/sync-all.ps1` | `scripts/` | Runs all sync jobs (recommended) |
+| `scripts/setup-scheduled-sync.ps1` | `scripts/` | Registers a Windows Task Scheduler task for nightly sync (`-Push` optional) |
 | `scripts/sync-election.ps1` | `scripts/` | Election Form 20 / round-wise import (`TN-Election-Results/`) |
 | `scripts/configure-fork.ps1` | `scripts/` | Set `VITE_BASE_PATH` for forks |
 | `Sync-Config/sync_health.py` | `Sync-Config/` | Refresh `last-sync.json` health metadata (`--fail-on-stale` exits 2 when a feed is stale or empty) |
@@ -80,7 +81,11 @@ Sync runs **nightly at 23:00 IST on an Oracle Cloud VM** (cron, with `-SkipInsta
 4. Refreshes `Sync-Config/last-sync.json` health and lists stale or empty feeds
 5. Leaves the changes for you to review, commit and push (or use `-Stage` / `-Commit` / `-Push`)
 
-The news step is skipped with a warning when `NEWSDATA_API_KEY` is not set in `Sync-Config/.env`.
+### Paused sections
+
+Sections hidden on the site (`web/src/lib/pausedSections.ts`) aren't refreshed by default: Finance notifications, Government Orders, IAS transfers, Magazines, Schemes, Departments and News. Run `.\scripts\sync-all.ps1 -IncludePaused` to sync them too, for example before bringing a section back.
+
+With `-IncludePaused`, the news step is skipped with a warning when `NEWSDATA_API_KEY` is not set in `Sync-Config/.env`.
 Check connectivity first with `python Sync-Config/check_reachable.py`.
 
 ## CLI flags
@@ -161,7 +166,7 @@ Writes rolling `manifests/magazine.json` and merges into daily JSON.
 
 ### Manifest syncs (departments, ministers, districts)
 
-No date arguments â€” full refresh each run:
+No date arguments — full refresh each run:
 
 ```powershell
 python tn_dept_sync.py
@@ -196,8 +201,10 @@ python fetch_tamil_nadu_news.py --max-pages 2
 |--------|---------|
 | `TN-DIPR-Press-Release/dipr_press_release_download.py` | Download PDFs locally (Windows helper) |
 | `TN-GOV-Press-Release/tn_gov_press_release_parse_titles.py` | Title parsing audit CLI |
-| `TN-*/migrate_manifests_to_daily_json.py` | One-off manifest â†’ daily JSON migration (where present) |
-| `scripts/export_csv.py` | Export committed JSON data to CSV for open-data consumption |
+| `TN-*/migrate_manifests_to_daily_json.py` | One-off manifest → daily JSON migration (where present) |
+| `scripts/export_csv.py` | Export committed JSON data to CSV in `exports/` (`--feed dipr` for one feed) |
+| `scripts/generate_rss.py` | Rebuild the RSS feeds in `web/public/rss/` (run by every sync) |
+| `scripts/trigger-deploy.ps1` | Start the deploy workflow by hand (needs the GitHub CLI) |
 
 ## Environment variables
 
@@ -214,7 +221,7 @@ Checkpoint file: `Sync-Config/last-sync.json` (see `last-sync.json.example`).
 
 ## Related docs
 
-- [DATA.md](DATA.md) â€” JSON file formats
-- [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md) â€” deploy workflow
-- [CONTRIBUTING.md](../CONTRIBUTING.md) â€” how to submit changes
+- [DATA.md](DATA.md) — JSON file formats
+- [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md) — deploy workflow
+- [CONTRIBUTING.md](../CONTRIBUTING.md) — how to submit changes
 

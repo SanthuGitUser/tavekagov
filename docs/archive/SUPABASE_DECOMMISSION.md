@@ -1,6 +1,6 @@
 # Supabase decommission checklist (archived)
 
-> **Note:** This document is archived internal maintenance notes from the Supabase → JSON migration. New contributors do not need Supabase. See [DATA.md](DATA.md) for the current architecture.
+> **Note:** This document is archived internal maintenance notes from the Supabase → JSON migration. New contributors do not need Supabase. See [DATA.md](../DATA.md) for the current architecture.
 
 The TavekaGov web app no longer uses Supabase. All data is served from JSON files bundled at build time.
 

@@ -6,9 +6,10 @@ This repository uses GitHub Actions to **test**, **sync data**, **build**, and *
 
 | Workflow | Purpose | Secret |
 |----------|---------|--------|
-| [ci-web.yml](../.github/workflows/ci-web.yml) | `npm run lint`, `npm run test`, `npm run build` | — |
+| [ci-web.yml](../.github/workflows/ci-web.yml) | Lint, build, size budget, tests, Lighthouse | — |
 | [ci-sync.yml](../.github/workflows/ci-sync.yml) | Compile every scraper, parse-check PowerShell, Python tests + committed-data checks | — |
 | [deploy-web.yml](../.github/workflows/deploy-web.yml) | Build `web/dist` and deploy GitHub Pages | — |
+| [sync-alert.yml](../.github/workflows/sync-alert.yml) | Every morning at 07:00 IST: open an issue if the nightly sync failed or a feed is stale | `GITHUB_TOKEN` (issues) |
 
 ## Deploy workflow
 
@@ -39,6 +40,9 @@ Pushes from an external terminal with SSH or a personal access token usually aut
 
 - Node.js 22
 - `VITE_BASE_PATH=/tavekagov/` (project site URL)
+- `SITE_ORIGIN` (optional, default `https://santhugituser.github.io`): used for absolute URLs in the preview pages and `sitemap.xml`
+
+The build also writes a preview `index.html` for every district, constituency, MLA and minister page, draws 307 preview images and writes `sitemap.xml` (see [web/README.md](../web/README.md#what-the-build-adds)). That adds about a minute. Minister photos are downloaded from tn.gov.in during the build; the build log line `page-previews: … N photo(s) could not be fetched` tells you if any were left off their cards.
 
 ## Data sync (nightly on an Oracle Cloud VM)
 
@@ -107,7 +111,7 @@ If the push does not start a deploy, run `pwsh scripts/trigger-deploy.ps1` (see 
 
 ## CI (web)
 
-[ci-web.yml](../.github/workflows/ci-web.yml) runs on pushes and PRs that touch `web/` or the data folders it bundles (`TN-*/`, `Sync-Config/*.json`). It runs oxlint, Vitest, and production build with `VITE_BASE_PATH=/tavekagov/`.
+[ci-web.yml](../.github/workflows/ci-web.yml) runs on pushes and PRs that touch `web/` or the data folders it bundles (`TN-*/`, `Sync-Config/*.json`). It runs oxlint, the production build with `VITE_BASE_PATH=/tavekagov/`, the bundle size budget (`npm run size`), Vitest, and a Lighthouse audit.
 
 ## Fork setup
 
@@ -143,6 +147,7 @@ Ensure **Settings → Actions → General** allows workflow runs on the default 
 | CI Web | `read` | — |
 | CI Sync | `read` | — |
 | Deploy | `read` | `pages: write`, `id-token: write` |
+| Sync alert | `read` | `issues: write` |
 
 ## Related docs
 

@@ -36,13 +36,19 @@ export function AboutPage() {
                   into JSON files in this repository using Python sync scripts.
                 </p>
                 <p>
-                  Large publication datasets (press releases, G.O.s, transfers, magazine daily JSON) load
-                  on demand via Vite code splitting. Use <strong>Search</strong> for cross-dataset lookup.
-                  Data is refreshed every night at 11 pm IST. See{" "}
+                  Data is refreshed every night at 11 pm IST, and the site has no server or database: pages
+                  load their data when they open. Use <strong>Search</strong> (Ctrl+K) to look across every
+                  dataset. See{" "}
                   <Link to="/data-freshness" className="text-primary hover:underline">
                     Data freshness
                   </Link>{" "}
                   for when each source was last checked and when it is checked next.
+                </p>
+                <p>
+                  TavekaGov is independent and not affiliated with the Government of Tamil Nadu. Some figures,
+                  such as the DVAC tracker's bribe amounts and districts, are read from release titles by this
+                  project; a trap case is an arrest, not a conviction. Check important details on the official
+                  source.
                 </p>
               </CardContent>
             </Card>
@@ -52,15 +58,12 @@ export function AboutPage() {
                 <CardTitle>Navigation</CardTitle>
               </CardHeader>
               <CardContent className="space-y-2 text-sm text-muted-foreground">
-                <p>Dashboard — KPI overview with optional date range</p>
-                <p>News — Tamil Nadu headlines (loads one day at a time)</p>
-                <p>Govt Publications — Press releases, press release images, G.O.s, IAS transfers, government schemes, magazines</p>
-                <p>Govt Administration — Ministers, departments, constituencies, districts</p>
-                <p>Search — Full-text search across indexed datasets</p>
-                <p>DVAC / Finance — Vigilance press releases and Finance Department notifications</p>
-                <p>MLA — MyNeta winner summaries (manifest JSON)</p>
-                <p>TVK Manifesto — Tamilaga Vetri Kazhagam election manifesto by category and section</p>
-                <p>About — Project overview and data sources</p>
+                <p>TN in Numbers — The state's economy, finances, prices, jobs, schools, health and energy</p>
+                <p>People — Ministers and MLAs, each with their own page</p>
+                <p>Places — Districts (map and profiles) and constituencies, each with their own page</p>
+                <p>Election Results — 2026 Assembly and bye-election results, round by round and booth by booth</p>
+                <p>News — All releases together, press releases, photo releases, and Vigilance (DVAC) releases with a tracker</p>
+                <p>Search, Data freshness and About — the icons on the right of the menu</p>
               </CardContent>
             </Card>
 
@@ -70,20 +73,15 @@ export function AboutPage() {
               </CardHeader>
               <CardContent className="grid gap-2 text-sm text-muted-foreground sm:grid-cols-2">
                 <p>Press releases — DIPR press release API (daily JSON)</p>
-                <p>Press release images — tn.gov.in press release archives (daily JSON)</p>
-                <p>Government orders — tn.gov.in department G.O. listings (per-department JSON)</p>
-                <p>Transfers and postings — tnsectdemo.tn.gov.in IAS G.O.s (daily JSON)</p>
-                <p>Government schemes — Schemes in India (manifest JSON)</p>
-                <p>Magazine — Tamil Digital Library (JSON manifest)</p>
+                <p>Photo releases — tn.gov.in press release images (daily JSON)</p>
+                <p>Vigilance — dvac.tn.gov.in press releases (daily JSON)</p>
                 <p>Ministers — tn.gov.in minister list; portfolios enriched from Wikipedia</p>
-                <p>Departments — tn.gov.in department directory; Wikipedia cross-reference manifest</p>
-                <p>Constituencies — 17th Tamil Nadu Legislative Assembly (manifest JSON)</p>
-                <p>Districts — tn.gov.in district profiles; map boundaries in `TN-Map/`</p>
-                <p>News — NewsData.io API (daily JSON, loaded on demand in the browser)</p>
-                <p>Election Results — TN Assembly 2026 ECI round-wise counts and Form 20 (`scripts/sync-election.ps1`)</p>
-                <p>DVAC — dvac.tn.gov.in press releases (daily JSON)</p>
-                <p>Finance notifications — financedept.tn.gov.in manifest</p>
-                <p>MLA — myneta.info Tamil Nadu 2026 winners manifest</p>
+                <p>MLAs — 17th Tamil Nadu Legislative Assembly roster and myneta.info 2026 declarations</p>
+                <p>Districts — tn.gov.in district profiles; map boundaries from india-maps-data</p>
+                <p>Constituencies — assembly.tn.gov.in members list</p>
+                <p>Election Results — ECI 2026 round-wise counts and Form 20 booth returns</p>
+                <p>TN in Numbers — MoSPI, the Reserve Bank of India and the state Department of Economics and Statistics</p>
+                <p>Weather on the district map — Open-Meteo</p>
               </CardContent>
             </Card>
           </div>

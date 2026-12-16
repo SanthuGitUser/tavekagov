@@ -25,12 +25,13 @@ The following are **expected behavior** for this project and are not treated as 
 ## Secrets and credentials
 
 - Never commit `Sync-Config/.env`, `web/.env.local`, or API keys.
-- Use GitHub Actions **repository secrets** for `NEWSDATA_API_KEY` only.
+- No secrets are needed to build or deploy the site. The only optional key, `NEWSDATA_API_KEY` (paused news feed), lives in `Sync-Config/.env` on the machine that runs the sync.
+- The nightly sync VM pushes with a **deploy key** that can write to this repository only (Settings → Deploy keys). Remove it there if the VM is lost or compromised.
 - Rotate any key that was accidentally committed, even if removed in a later commit.
 
 ## Dependencies
 
-- Python: each `TN-*/requirements.txt` and `Sync-Config/requirements.txt`
+- Python: `requirements-sync.txt` (pinned, used by CI and the sync VM), plus each `TN-*/requirements.txt` and `Sync-Config/requirements.txt`
 - Node: `web/package-lock.json`
 
 Report dependency vulnerabilities through GitHub Issues or Security Advisories with the affected package name and version.

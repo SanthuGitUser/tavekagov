@@ -1,242 +1,145 @@
 # TavekaGov
 
-Open-data platform for Tamil Nadu government publications and directories. Python sync scripts scrape official sources into JSON files in this repository, and a static React dashboard presents them for browsing and search.
+Open data for Tamil Nadu: government press releases, DVAC vigilance cases, ministers, MLAs, districts, constituencies, state statistics and booth-level 2026 election results, in one searchable site. Python scripts collect the data from official sources into JSON files in this repository every night, and a static React site presents it.
 
-**Live dashboard:** [santhugituser.github.io/tavekagov](https://santhugituser.github.io/tavekagov/)
+**Live site:** [santhugituser.github.io/tavekagov](https://santhugituser.github.io/tavekagov/)
 
-> **Disclaimer:** This is an independent project, not affiliated with the Government of Tamil Nadu. See [docs/DISCLAIMER.md](docs/DISCLAIMER.md).
+> **Disclaimer:** This is an independent project, not affiliated with the Government of Tamil Nadu. Always check important information on the official source. See [docs/DISCLAIMER.md](docs/DISCLAIMER.md).
 
-## Quick start (dashboard only)
+## Quick start (site only)
 
 ```powershell
 git clone https://github.com/santhugituser/tavekagov.git
 cd tavekagov/web
-copy .env.example .env.local
 npm install
 npm run dev
 ```
 
-Open the URL shown in the terminal (usually `http://localhost:5173`). JSON data is already in the repo — no Python setup required to browse locally.
+Open the URL shown in the terminal (usually `http://localhost:5173`). The data is already in the repository, so you don't need Python to browse locally.
 
-## What it includes
+## What's on the site
 
-| Area | Source | Storage | UI tab |
-|------|--------|---------|--------|
-| DIPR press releases | [dipr.tn.gov.in](https://dipr.tn.gov.in/press-release1.html) | `TN-DIPR-Press-Release/Response-JSON/` | Press Releases |
-| Government press release images | [tn.gov.in](https://www.tn.gov.in/press_release.php) | `TN-GOV-Press-Release/Response-JSON/` | Press Releases Images |
-| DVAC press releases | [dvac.tn.gov.in](https://www.dvac.tn.gov.in/Press_Release.html) | `TN-DVAC-Press-Release/Response-JSON/` | DVAC |
-| Finance notifications | [financedept.tn.gov.in](https://financedept.tn.gov.in/en/) | `TN-Finance-Notifications/manifests/notifications.json` | Finance |
-| Government orders (G.O.s) | [tn.gov.in](https://www.tn.gov.in/godept_list.php) | `TN-Government-Orders/Response-JSON/` | Government Orders |
-| IAS transfers & postings | [tn.gov.in](https://tnsectdemo.tn.gov.in/ias/transferandpostings.php) | `TN-IAS_Transfers-Postings/Response-JSON/` | Transfers and Postings |
-| Departments (directory) | [tn.gov.in](https://www.tn.gov.in/department_list.php) | `TN-GOV_Departments/manifests/tn_departments.json` | Departments |
-| Council of ministers | [tn.gov.in](https://www.tn.gov.in/minister_list.php) | `TN-GOV_Council-Of-Ministers/manifests/tn_ministers.json` | Ministers |
-| Districts | [tn.gov.in](https://www.tn.gov.in/district_list.php) | `TN-GOV_Districts/manifests/tn_districts.json` | Districts |
-| District / AC map boundaries | [india-maps-data](https://github.com/udit-001/india-maps-data) | `TN-Map/` | Districts / Constituencies |
-| Tamil Arasu magazine | [Tamil Digital Library](https://tamildigitallibrary.in/) | `TN-TVA-Magazine/manifests/magazine.json` (+ optional `Response-JSON/`) | Magazine |
-| Tamil Nadu news | [NewsData.io](https://newsdata.io/) | `TN-News/Response-JSON/` | News |
-| Government schemes | [Schemes in India](https://schemesinindia.in/schemes/tamil-nadu) | `TN-Govt-Schemes/manifests/tn_govt_schemes.json` | Government Schemes |
-| Assembly constituencies | [assembly.tn.gov.in](https://assembly.tn.gov.in/17thassembly_members.php) | `TN-Constituencies/manifests/tn_constituencies.json` | Constituencies |
-| MLA candidate summaries | [myneta.info](https://myneta.info/tamilnadu2026/) | `TN-Constituencies/manifests/tn_mla_myneta.json` | MLA |
-| Assembly 2026 election results | ECI Form 20 / round-wise (import) | `TN-Election-Results/manifests/` | Election Results |
-| TVK election manifesto | PDF extraction (manual) | `TN-TVK-Manifesto/manifests/tvk_manifesto.json` | TVK Manifesto |
+The top menu has five sections. Pages under one section are switched with the buttons above the page title.
 
-Daily scrapers write one JSON file per date under each folder's `Response-JSON/`. Government orders use one JSON file per department. Directory syncs (departments, ministers, districts) and the magazine manifest are single snapshot files refreshed when `scripts/sync-all.ps1` is run locally.
+| Menu | Pages | Source |
+|------|-------|--------|
+| **TN in Numbers** | State economy, finances, prices, jobs, schools, health, energy; district income | [MoSPI](https://api.mospi.gov.in/), [RBI](https://www.rbi.org.in/), [DES Tamil Nadu](https://des.tn.gov.in/) |
+| **People** | Ministers (with their own pages), MLAs (assets, cases, education; one page each) | [tn.gov.in](https://www.tn.gov.in/minister_list.php), [Wikipedia](https://en.wikipedia.org/) (portfolios), [myneta.info](https://myneta.info/tamilnadu2026/), [assembly.tn.gov.in](https://assembly.tn.gov.in/) |
+| **Places** | Districts (map, profiles, one page each), Constituencies (one page each, with booth-level results) | [tn.gov.in](https://www.tn.gov.in/district_list.php), [assembly.tn.gov.in](https://assembly.tn.gov.in/17thassembly_members.php), [india-maps-data](https://github.com/udit-001/india-maps-data) |
+| **Election Results** | 2026 Assembly and October 2026 bye-election: round-by-round counts, margins, Form 20 booth results | ECI round-wise results and Form 20 returns |
+| **News** | All releases (one combined feed), Press releases, Photo releases, Vigilance (DVAC): Releases and Tracker | [dipr.tn.gov.in](https://dipr.tn.gov.in/press-release1.html), [tn.gov.in](https://www.tn.gov.in/press_release.php), [dvac.tn.gov.in](https://www.dvac.tn.gov.in/Press_Release.html) |
 
-### `TN-GOV_Departments` vs `TN-Government-Orders`
+Also: site-wide **Search** (Ctrl+K), **Data freshness** (when each source was last checked) and **About**.
 
-These names look similar but serve different purposes:
+Pages link to each other: a minister's page lists their press releases, photo releases and the DVAC cases in their departments; a district's page lists the releases and cases that name it; a constituency's page links to its MLA and district. Constituency, MLA and DVAC pages have WhatsApp, X and copy-link share buttons.
 
-| Folder | What it stores | tn.gov.in page |
-|--------|----------------|----------------|
-| `TN-GOV_Departments` | **Department directory** — names, IDs, minister assignments | [department_list.php](https://www.tn.gov.in/department_list.php) |
-| `TN-Government-Orders` | **Government Orders (G.O.s)** — order number, subject, PDF link by department | [godept_list.php](https://www.tn.gov.in/godept_list.php) |
+**Paused sections.** Finance notifications, Government Orders, IAS transfers, government schemes, the Tamil Arasu magazine, Departments, the Dashboard and the TVK manifesto are hidden while their sources have no current data. Their code and data stay in the repository; links to them go to the home page. The list is in [`web/src/lib/pausedSections.ts`](web/src/lib/pausedSections.ts), and `sync-all.ps1` skips them unless run with `-IncludePaused`.
 
-**GO** here means **Government Order**, not "go to departments."
-
-## Architecture
+## How it works
 
 ```
-Official TN gov sites          Python sync scripts          JSON in this repo
-        │                              │                              │
-        └──────── scrape / parse ──────┴────── write JSON ──────────────┘
-                                                    │
-                                                    ▼
-                                         React dashboard (GitHub Pages)
-                                         Bundles JSON at build time
+Official sources ──▶ Python sync scripts ──▶ JSON in this repo ──▶ Vite build ──▶ GitHub Pages
+   (nightly, 23:00 IST, Oracle Cloud VM)        (git history)      (static site)
 ```
 
-No database is used at runtime. The web app reads JSON via Vite `import.meta.glob` and ships it in the static build. See [docs/DATA.md](docs/DATA.md) for file formats.
+- **No database or server.** The site is static. Feeds are bundled or split into chunks at build time and loaded when a page needs them.
+- **Nightly sync.** An Oracle Cloud VM in India runs `scripts/sync-all.ps1` at 23:00 IST, commits the new data as `tavekagov-sync-bot` and pushes it, which starts the deploy. (Tamil Nadu government portals block GitHub's own runners.) A GitHub workflow checks every morning that the sync ran and opens an issue if it didn't. See [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md).
+- **Build-time extras** (in [`web/build/`](web/build/)): a search index, the home page summary, district mentions, per-seat election chunks, and for link previews an HTML page per district, constituency, MLA and minister with its own title and a 1200×630 preview image, plus `sitemap.xml`.
+- **Open data outputs:** RSS feeds in [`web/public/rss/`](web/public/rss/) (rebuilt every sync) and CSV exports in [`exports/`](exports/) (`python scripts/export_csv.py`).
+
+See [docs/DATA.md](docs/DATA.md) for file formats and how each page loads its data.
 
 ## Repository layout
 
 ```
 tavekagov/
-├── web/                          # Vite + React dashboard (see web/README.md)
-├── Sync-Config/                  # Shared sync settings (.env) and JSON helpers
-├── docs/                         # Project documentation (see below)
-├── TN-DIPR-Press-Release/        # DIPR press release sync + PDF downloader
-├── TN-GOV-Press-Release/         # tn.gov.in press release image sync
-├── TN-Government-Orders/         # Government orders (G.O.s) sync
-├── TN-GOV_Departments/           # Department directory sync (not G.O.s)
-├── TN-IAS_Transfers-Postings/    # IAS transfers & postings sync
-├── TN-GOV_Council-Of-Ministers/  # Ministers sync
-├── TN-GOV_Districts/             # District directory sync
-├── TN-TVA-Magazine/              # Tamil Arasu magazine sync
-├── TN-News/                      # Daily news fetch (NewsData.io)
-├── TN-Constituencies/            # 17th assembly constituency sync
-├── TN-Govt-Schemes/              # Tamil Nadu government schemes sync
-├── TN-TVK-Manifesto/             # TVK manifesto JSON (manual PDF extract)
-├── scripts/                      # Utility scripts (e.g. GitHub Pages setup)
-└── .github/workflows/            # CI: deploy web
+├── web/                          # Vite + React site (see web/README.md)
+│   └── build/                    # Vite plugins run at build time
+├── Sync-Config/                  # Shared sync settings, checkpoints, health, alerts, tests
+├── scripts/                      # sync-all.ps1, election import, RSS, CSV export, deploy helpers
+├── docs/                         # Project documentation
+├── exports/                      # CSV exports of the data
+├── TN-DIPR-Press-Release/        # DIPR press releases (daily JSON)
+├── TN-GOV-Press-Release/         # tn.gov.in photo releases (daily JSON)
+├── TN-DVAC-Press-Release/        # DVAC vigilance press releases (daily JSON)
+├── TN-GOV_Council-Of-Ministers/  # Council of ministers (+ Wikipedia portfolios)
+├── TN-GOV_Districts/             # District directory
+├── TN-Constituencies/            # Assembly constituencies and MLA (MyNeta) data
+├── TN-Election-Results/          # 2026 round-wise results and Form 20 returns
+├── TN-Map/                       # District and constituency boundaries (GeoJSON)
+├── TN-MoSPI-Stats/               # MoSPI state statistics
+├── TN-RBI-State-Finances/        # RBI state finances
+├── TN-District-Income/           # DES district income and inflation
+├── TN-GOV_Departments/           # Department directory (paused)
+├── TN-Government-Orders/         # Government Orders, G.O.s (paused)
+├── TN-IAS_Transfers-Postings/    # IAS transfers and postings (paused)
+├── TN-Finance-Notifications/     # Finance Department notifications (paused)
+├── TN-Govt-Schemes/              # Government schemes (paused)
+├── TN-TVA-Magazine/              # Tamil Arasu magazine (paused)
+├── TN-News/                      # NewsData.io headlines (paused; used by the hidden dashboard)
+├── TN-TVK-Manifesto/             # TVK manifesto, manual PDF extract (paused)
+└── .github/workflows/            # CI, deploy and sync alerts
 ```
+
+`TN-GOV_Departments` is the **department directory**; `TN-Government-Orders` holds **Government Orders** (G.O.s), the official orders each department issues.
 
 ## Documentation
 
-| Document | Description |
-|----------|-------------|
-| [docs/DATA.md](docs/DATA.md) | JSON architecture, schemas, feed modules |
-| [docs/DATA_RETENTION.md](docs/DATA_RETENTION.md) | Data retention and archival guidance |
-| [docs/SYNC_SCRIPTS.md](docs/SYNC_SCRIPTS.md) | All Python sync scripts and CLI flags |
-| [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) | CI and deploy workflows, fork setup |
-| [docs/PROJECT_REVIEW.md](docs/PROJECT_REVIEW.md) | SWOT and gap analysis, change log, open items |
-| [docs/DISCLAIMER.md](docs/DISCLAIMER.md) | Non-affiliation, data accuracy, usage |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
-| [SECURITY.md](SECURITY.md) | Reporting vulnerabilities |
-| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards |
-| [web/README.md](web/README.md) | Frontend development and deploy |
+| Document | What it covers |
+|----------|----------------|
+| [web/README.md](web/README.md) | Site development: pages, build steps, tests, deploy |
+| [docs/DATA.md](docs/DATA.md) | JSON formats, feed modules, build-time data |
+| [docs/SYNC_SCRIPTS.md](docs/SYNC_SCRIPTS.md) | Every sync script and its options |
+| [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) | CI, deploy, the nightly VM sync and failure alerts |
+| [docs/DATA_RETENTION.md](docs/DATA_RETENTION.md) | How old daily files are archived |
+| [docs/PROJECT_REVIEW.md](docs/PROJECT_REVIEW.md) | Reviews, change log and open items |
+| [docs/DISCLAIMER.md](docs/DISCLAIMER.md) | Non-affiliation, accuracy, reuse |
+| [docs/GIT_IDENTITY.md](docs/GIT_IDENTITY.md) | Git author settings for this repo |
 | [Sync-Config/README.md](Sync-Config/README.md) | Shared Python configuration |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributing, security reports, community standards |
+
+Each `TN-*` folder with its own sync steps has a README too.
 
 ## Prerequisites
 
-- **Node.js 22+** — web dashboard
-- **Python 3.12+** — sync scripts (optional for local data refresh)
-- **NewsData.io API key** *(optional)* — for the Tamil Nadu news feed
+- **Node.js 22+** for the site
+- **Python 3.12+** for the sync scripts (only to refresh data yourself)
+- **PowerShell 7** (`pwsh`) to run `scripts/sync-all.ps1`
 
-## Setup
+## Refreshing data yourself
 
-### 1. Shared sync settings
-
-Copy the example env file and adjust source URLs or start dates if needed:
+The VM does this every night, so you only need it for a fork or to test a scraper.
 
 ```powershell
-copy "Sync-Config\.env.example" "Sync-Config\.env"
+copy "Sync-Config\.env.example" "Sync-Config\.env"   # optional: source URLs, start dates
+python Sync-Config/check_reachable.py                 # can this machine reach the portals?
+.\scripts\sync-all.ps1 -DryRun                        # show what would be fetched
+.\scripts\sync-all.ps1                                # fetch everything new up to today
 ```
 
-For news fetch only, add `NEWSDATA_API_KEY` to `Sync-Config/.env`.
+`sync-all.ps1` pulls the latest commit first, runs every scraper from its last checkpoint, archives old daily files and leaves the changes for you to review, commit and push. Pull before committing: the VM commits to `main` every night. Every script and option is in [docs/SYNC_SCRIPTS.md](docs/SYNC_SCRIPTS.md).
 
-### 2. Sync data
+## Deploying
 
-Each data module has its own folder with a `requirements.txt` and a `*_sync.py` script. See [docs/SYNC_SCRIPTS.md](docs/SYNC_SCRIPTS.md) for the full reference.
+Every push to `main` runs [`.github/workflows/deploy-web.yml`](.github/workflows/deploy-web.yml), which builds `web/` with `VITE_BASE_PATH=/tavekagov/` and publishes it to GitHub Pages. The build takes a few minutes, about one of them drawing the preview images.
 
-Recommended: run all sync jobs in one command:
+### Fork and deploy your own
 
-```powershell
-.\scripts\sync-all.ps1 -DryRun
-.\scripts\sync-all.ps1
-```
+1. Fork the repository and enable **Settings → Pages → Source: GitHub Actions**.
+2. If your repository isn't called `tavekagov`, run `pwsh scripts/configure-fork.ps1 -RepoName your-repo-name` (it updates `VITE_BASE_PATH`). Use `/` for a user site at `username.github.io`.
+3. Set `SITE_ORIGIN` in the deploy workflow if your site isn't on `santhugituser.github.io`; the preview pages and sitemap use it for absolute URLs.
+4. Push to `main`.
 
-Data syncs **nightly at 23:00 IST on an Oracle Cloud Always Free VM in India**, which commits and pushes the new data and starts the deploy (the TN government portals block GitHub's own runners). See [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md#data-sync-nightly-on-an-oracle-cloud-vm). To sync manually, `sync-all.ps1` pulls the latest commit, fetches everything new up to today, archives old daily files, and leaves the changes for you to review and commit:
-
-```powershell
-git status
-git add -A
-git commit -m "chore: sync data through <date>"
-git push      # deploys the dashboard
-```
-
-```powershell
-cd "TN-GOV_Departments"
-python -m pip install -r requirements.txt
-python tn_dept_sync.py
-```
-
-| Script | Folder | Output |
-|--------|--------|--------|
-| `tn_dept_sync.py` | `TN-GOV_Departments/` | `manifests/tn_departments.json` |
-| `tn_ministers_sync.py` | `TN-GOV_Council-Of-Ministers/` | `manifests/tn_ministers.json` |
-| `tn_districts_sync.py` | `TN-GOV_Districts/` | `manifests/tn_districts.json` |
-| `tn_government_orders_sync.py` | `TN-Government-Orders/` | `Response-JSON/<department>.json` |
-| `tn_press_release_sync.py` | `TN-DIPR-Press-Release/` | `Response-JSON/YYYY-MM-DD.json` |
-| `tn_gov_press_release_sync.py` | `TN-GOV-Press-Release/` | `Response-JSON/YYYY-MM-DD.json` |
-| `tn_transfers_postings_sync.py` | `TN-IAS_Transfers-Postings/` | `Response-JSON/YYYY-MM-DD.json` |
-| `tn_magazine_sync.py` | `TN-TVA-Magazine/` | `manifests/magazine.json` (+ daily JSON) |
-| `fetch_tamil_nadu_news.py` | `TN-News/Code/` | `TN-News/Response-JSON/YYYY-MM-DD.json` |
-| `tn_constituencies_sync.py` | `TN-Constituencies/` | `manifests/tn_constituencies.json` |
-| `tn_govt_schemes_sync.py` | `TN-Govt-Schemes/` | `manifests/tn_govt_schemes.json` |
-| `tn_ministers_wikipedia_portfolios_sync.py` | `TN-GOV_Council-Of-Ministers/` | `manifests/tn_ministers_wikipedia_portfolios.json` |
-| `tn_ministers_merge_wiki_portfolios.py` | `TN-GOV_Council-Of-Ministers/` | merges portfolios into `manifests/tn_ministers.json` |
-| `tn_wiki_departments_ministers_sync.py` | `TN-GOV_Departments/` | `manifests/tn_wiki_departments_ministers.json` |
-
-### 3. Run the web dashboard locally
-
-```powershell
-cd web
-copy .env.example .env.local
-npm install
-npm run dev
-```
-
-Optional: set `VITE_BASE_PATH=/tavekagov/` in `web/.env.local` when previewing the GitHub Pages layout.
-
-See [web/README.md](web/README.md) for build, preview, and GitHub Pages details.
-
-### 4. Fetch Tamil Nadu news *(optional)*
-
-```powershell
-cd "TN-News\Code"
-python -m pip install -r requirements.txt
-python fetch_tamil_nadu_news.py
-```
-
-Requires `NEWSDATA_API_KEY` in `Sync-Config/.env`.
-
-### 5. Deploy updates to GitHub Pages
-
-Pushing changes to `main` triggers `.github/workflows/deploy-web.yml`, which builds `web/dist` and deploys the dashboard to GitHub Pages. This includes JSON updates under the `TN-*` folders used by the web app.
-
-## Fork and deploy your own
-
-1. **Fork** this repository on GitHub.
-2. **Enable GitHub Pages** — Settings → Pages → Source: **GitHub Actions**.
-3. **Add** `NEWSDATA_API_KEY` to your local `Sync-Config/.env` if you want the news feed.
-4. **Update base path** if your repo name differs from `tavekagov`:
-   - `.github/workflows/deploy-web.yml` → `VITE_BASE_PATH`
-   - For a user site at `username.github.io`, use `/` instead of `/tavekagov/`.
-5. Push to `main` — Actions will deploy the dashboard.
-
-See [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) for permissions, deploy triggers, and manual workflow runs.
-
-## Web dashboard
-
-Built with Vite, React 19, TypeScript, Tailwind CSS v4, and TanStack Table. Pages include:
-
-- **Home** — Welcome links to Dashboard and Districts
-- **Dashboard** — KPI stat cards with optional date range
-- **News** — Curated Tamil Nadu news headlines (one day loaded at a time)
-- **Govt Publications** — Press releases, press release images, government orders, IAS transfers and postings, government schemes, magazines
-- **Govt Administration** — Ministers, departments, constituencies, districts (interactive map with weather)
-- **TVK Manifesto** — Tamilaga Vetri Kazhagam election manifesto grouped by Aram, Inbam, and Porul
-- **Search** — Full-text search across bundled datasets (`/search`)
-- **About** — Project overview and data sources
-
-Legacy `/government` URLs redirect to `/ministers`. Unknown routes show a 404 page.
-
-## Deployment
-
-Push to `main` triggers `.github/workflows/deploy-web.yml`, which builds `web/dist` and deploys to GitHub Pages at `/tavekagov/`.
-
-No database configuration is required.
+For nightly data on a fork you need a machine in India that can reach the portals; see [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md#data-sync-nightly-on-an-oracle-cloud-vm).
 
 ## Security
 
-- Do not commit API keys. Keep `NEWSDATA_API_KEY` in your local `Sync-Config/.env`.
-- `.env` and `.env.local` are gitignored.
-- See [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
+No secrets are needed to build or deploy the site. Keep any local keys in `Sync-Config/.env` (gitignored). To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before opening a PR.
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before opening a pull request. For wrong or missing data, open a [data issue](https://github.com/santhugituser/tavekagov/issues/new?template=data_issue.md) with the official source link.
 
 ## License
 
-[MIT License](LICENSE) — Copyright (c) 2026 SanthuGitUser
+[MIT License](LICENSE) — Copyright (c) 2026 SanthuGitUser. The data comes from public government sources; see [docs/DISCLAIMER.md](docs/DISCLAIMER.md) on reuse.

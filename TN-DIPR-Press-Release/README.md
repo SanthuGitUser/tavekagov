@@ -82,7 +82,7 @@ This repository can be updated by running the sync scripts locally and committin
 
 ### Dashboard
 
-Consumed by `web/src/lib/tamilNaduPressReleaseFeed.ts` → **Press Releases** page and dashboard KPIs.
+Consumed by `web/src/lib/tamilNaduPressReleaseFeed.ts`: **News → Press releases** and **News → All**, minister pages, district pages, search and the RSS feed.
 
 ---
 

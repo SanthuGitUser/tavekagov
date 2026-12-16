@@ -26,13 +26,17 @@ Official information remains on the source portals linked in the [About page](ht
 - You are responsible for complying with applicable **copyright, attribution, and government publication policies** when downloading or reusing content.
 - Tamil Arasu magazine PDFs are hosted by the [Tamil Virtual Academy Digital Library](https://tamildigitallibrary.in/).
 
-## News feed
+## Figures read from titles
 
-The **News** section uses [NewsData.io](https://newsdata.io/), a third-party news aggregator. It is:
+Some figures are worked out by this project, not published by the government:
 
-- Not official government communication
-- Subject to NewsData.io terms of service and API limits
-- Filtered by project-defined search queries (Tamil Nadu–related keywords)
+- **DVAC tracker:** the kind of case, bribe amount, district and department are read from each press release title. A trap case is an **arrest, not a conviction**; only judgements are convictions. A department is judged from the accused official's post and is never a case against a minister.
+- **Links between pages:** releases are matched to ministers and districts by name, so a few may be missed or matched wrongly.
+- **Preview images** show the winner and margin from the official round-wise results; check the ECI source for anything formal.
+
+## News feed (paused)
+
+The NewsData.io news feed (`TN-News/`) is no longer shown on the site. If it is turned back on, it is third-party content, not official government communication, and subject to NewsData.io's terms.
 
 ## No warranty
 
@@ -44,7 +48,7 @@ Sync scripts access public endpoints respectfully (delays between requests, dail
 
 - Do not overload source servers
 - Respect robots.txt and site terms where applicable
-- Use your own API keys for NewsData.io
+- Use your own API keys for NewsData.io (only needed with `-IncludePaused`)
 
 ## Contact
 

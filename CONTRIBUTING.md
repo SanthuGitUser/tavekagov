@@ -20,12 +20,11 @@ Thank you for your interest in contributing. This project combines Python data s
 
 ```powershell
 cd web
-copy .env.example .env.local
 npm install
 npm run dev
 ```
 
-See [web/README.md](web/README.md) for build and preview commands.
+See [web/README.md](web/README.md) for build, test and preview commands.
 
 ### Sync scripts
 
@@ -36,7 +35,7 @@ python -m pip install -r requirements.txt
 python tn_dept_sync.py
 ```
 
-For news fetch, add `NEWSDATA_API_KEY` to `Sync-Config/.env`.
+Check the portals answer from your machine first: `python Sync-Config/check_reachable.py`. They block many non-Indian and cloud IPs.
 
 ## What to contribute
 
@@ -52,8 +51,8 @@ For news fetch, add `NEWSDATA_API_KEY` to `Sync-Config/.env`.
 2. **Keep scope focused** — one logical change per PR when possible.
 3. **Do not commit secrets** — never include `.env`, `.env.local`, or API keys.
 4. **Test locally:**
-   - `npm run build` in `web/` for frontend changes
-   - Run affected sync script for Python changes
+   - In `web/`: `npm run lint`, `npm run test` and `npm run build` for frontend changes (CI also runs `npm run size`)
+   - For Python changes: run the affected sync script and `python -m pytest -q` in `Sync-Config/`
 5. **JSON data commits** — if your PR includes scraped JSON, mention the date range and source in the PR description.
 6. **Commit messages** — use clear prefixes:
    - `feat:` new feature
@@ -63,7 +62,7 @@ For news fetch, add `NEWSDATA_API_KEY` to `Sync-Config/.env`.
 
 ## JSON and git
 
-Daily JSON files under `TN-*/Response-JSON/` are **expected** in this repository. GitHub Actions also commits them automatically. When reviewing PRs:
+Daily JSON files under `TN-*/Response-JSON/` are **expected** in this repository. The nightly sync VM commits them as `tavekagov-sync-bot`, so pull before you start. When reviewing PRs:
 
 - Prefer smaller, date-scoped JSON updates over huge unrelated backfills
 - Ensure API keys in news JSON are redacted (`<redacted>`)
@@ -86,7 +85,7 @@ For security concerns, see [SECURITY.md](SECURITY.md).
 
 ## Automated workflows
 
-If you fork the repo, see [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) for secrets and Pages setup.
+If you fork the repo, see [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) for Pages setup and the nightly sync.
 
 ## Questions
 
