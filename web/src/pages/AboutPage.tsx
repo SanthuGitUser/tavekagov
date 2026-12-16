@@ -50,6 +50,27 @@ export function AboutPage() {
                   project; a trap case is an arrest, not a conviction. Check important details on the official
                   source.
                 </p>
+                <p>
+                  The site has no accounts, cookies or analytics. See the{" "}
+                  <a
+                    href="https://github.com/santhugituser/tavekagov/blob/main/docs/PRIVACY.md"
+                    className="text-primary hover:underline"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    privacy page
+                  </a>{" "}
+                  and the{" "}
+                  <a
+                    href="https://github.com/santhugituser/tavekagov/blob/main/docs/METHODOLOGY.md"
+                    className="text-primary hover:underline"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    methodology
+                  </a>{" "}
+                  for how figures are worked out.
+                </p>
               </CardContent>
             </Card>
 

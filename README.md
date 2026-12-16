@@ -90,6 +90,8 @@ tavekagov/
 | [web/README.md](web/README.md) | Site development: pages, build steps, tests, deploy |
 | [docs/METHODOLOGY.md](docs/METHODOLOGY.md) | How the data is collected and how derived figures (DVAC tracker, links, margins) are worked out |
 | [docs/DATA_LICENSE.md](docs/DATA_LICENSE.md) | Licences for the code, TavekaGov's data and the source material; how to credit |
+| [docs/PRIVACY.md](docs/PRIVACY.md) | What the site stores in your browser and which services your browser contacts |
+| [docs/RUNBOOK.md](docs/RUNBOOK.md) | What to do when the sync, a scraper, the VM or a deploy fails; routine jobs |
 | [docs/DATA.md](docs/DATA.md) | JSON formats, feed modules, build-time data |
 | [docs/SYNC_SCRIPTS.md](docs/SYNC_SCRIPTS.md) | Every sync script and its options |
 | [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md) | CI, deploy, the nightly VM sync and failure alerts |
