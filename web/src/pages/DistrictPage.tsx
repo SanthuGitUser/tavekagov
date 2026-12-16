@@ -42,19 +42,19 @@ type MentionSource = "dipr" | "gov" | "dvac";
 
 const SOURCE: Record<MentionSource, { label: string; icon: LucideIcon; to: string; className: string }> = {
   dipr: {
-    label: "DIPR",
+    label: "Press",
     icon: FileText,
     to: "/press-releases",
     className: "bg-blue-500/10 text-blue-700 dark:text-blue-300",
   },
   gov: {
-    label: "tn.gov.in",
+    label: "Photo",
     icon: ImageIcon,
     to: "/gov-press-releases",
     className: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300",
   },
   dvac: {
-    label: "DVAC",
+    label: "Vigilance",
     icon: ShieldCheck,
     to: "/dvac-press-releases",
     className: "bg-amber-500/15 text-amber-800 dark:text-amber-300",
