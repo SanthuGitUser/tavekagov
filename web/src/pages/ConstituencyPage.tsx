@@ -10,6 +10,7 @@ import {
   SeatResultCard,
   SectionCard,
 } from "@/components/seats/SeatCards";
+import { SeatSwingCard } from "@/components/seats/HistoryCards";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { Card, CardContent } from "@/components/ui/card";
 import { useSeatElection } from "@/hooks/useSeatElection";
@@ -176,6 +177,7 @@ export function ConstituencyPage() {
             loading={election.loading}
             error={election.error}
           />
+          <SeatSwingCard ac={seat.ac_number} now={election.may} />
         </div>
         <div className="min-w-0 space-y-4">
           <BoothCard

@@ -38,6 +38,7 @@ python tn_dept_sync.py
 | `tn_dept_sync.py` | [TN-GOV_Departments](../TN-GOV_Departments/) | `manifests/tn_departments.json` |
 | `tn_ministers_sync.py` | [TN-GOV_Council-Of-Ministers](../TN-GOV_Council-Of-Ministers/) | `manifests/tn_ministers.json` |
 | `tn_districts_sync.py` | [TN-GOV_Districts](../TN-GOV_Districts/) | `manifests/tn_districts.json` |
+| `import_2021_results_once.py` | [TN-Election-Results](../TN-Election-Results/) | `manifests/tn_assembly_2021_summary.json` (one-off: 2021 winners, runners-up, turnout from Wikipedia) |
 | `tn_constituencies_sync.py` | [TN-Constituencies](../TN-Constituencies/) | `manifests/tn_constituencies.json` |
 | `tn_govt_schemes_sync.py` | [TN-Govt-Schemes](../TN-Govt-Schemes/) | `manifests/tn_govt_schemes.json` |
 | `fetch_tamil_nadu_news.py` | [TN-News/Code](../TN-News/Code/) | `TN-News/Response-JSON/YYYY-MM-DD.json` |

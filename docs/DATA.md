@@ -252,6 +252,8 @@ Path: `TN-Constituencies/manifests/tn_constituencies.json`
 
 Frontend: `tamilNaduAssemblyConstituenciesFeed.ts`.
 
+2021 comparison: `TN-Election-Results/manifests/tn_assembly_2021_summary.json` (by `ac_number`), read by `seatHistory.ts`.
+
 ## Date formats
 
 | Context | Format | Example |

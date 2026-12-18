@@ -83,6 +83,7 @@ Everything in the tracker is read from these titles ([`web/src/lib/dvacParse.ts`
 | **Margin %** and **vote share** | Divided by the total votes in ECI's "Total" row, which includes NOTA. |
 | **Bye-elections** | For seats with a bye-election (AC 35 and AC 101, October 2026), the bye-election result is shown as the current one, next to the May result. |
 | **Booth results (Form 20)** | Read from the CEO Tamil Nadu Form 20 PDFs. The parser uses the vote totals to line up each row's columns, and every text-based PDF was checked against the official count. Seats 151–159 were published as scanned images and were read with OCR; booths whose numbers didn't add up were left out, so those seats may miss a few booths. |
+| **2021 to 2026** | 2021 winners, runners-up and turnout come from Wikipedia's results table, because the ECI's 2021 result pages are offline. Margins are recalculated from the votes: six seats' printed margins didn't match, and Dindigul's winning vote was corrected from the seat's own article. Change is in percentage points of vote share, between the two general elections (not bye-elections). Parties are by the symbol contested on, so allies on the DMK symbol count as DMK. Only the top two of 2021 are known. |
 | **Source note** | Round-wise counts come from the ECI results site as archived by the Internet Archive (each seat's record keeps its archive link). |
 
 ## 7. People and places

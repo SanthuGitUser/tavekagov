@@ -1,0 +1,4222 @@
+{
+  "election_id": "tn-assembly-2021",
+  "election_label": "Assembly election April 2021",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Tamil_Nadu_Legislative_Assembly_election",
+  "licence": "CC BY-SA 4.0",
+  "fetchedAt": "2026-12-18T16:44:49.743099+05:30",
+  "count": 234,
+  "results": [
+    {
+      "ac_number": 1,
+      "name": "Gummidipoondi",
+      "turnout": 78.84,
+      "winner": {
+        "name": "T. J. Govindrajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 126452,
+        "share": 56.94
+      },
+      "runner_up": {
+        "name": "Prakash M",
+        "party": "Pattali Makkal Katchi",
+        "votes": 75514,
+        "share": 34.0
+      },
+      "margin": 50938
+    },
+    {
+      "ac_number": 2,
+      "name": "Ponneri",
+      "turnout": 78.68,
+      "winner": {
+        "name": "Durai Chandrasekar",
+        "party": "Indian National Congress",
+        "votes": 94528,
+        "share": 44.94
+      },
+      "runner_up": {
+        "name": "P. Balaraman",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84839,
+        "share": 40.33
+      },
+      "margin": 9689
+    },
+    {
+      "ac_number": 3,
+      "name": "Tiruttani",
+      "turnout": 79.85,
+      "winner": {
+        "name": "S. Chandran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 120314,
+        "share": 51.72
+      },
+      "runner_up": {
+        "name": "G. Hari",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 91061,
+        "share": 39.15
+      },
+      "margin": 29253
+    },
+    {
+      "ac_number": 4,
+      "name": "Thiruvallur",
+      "turnout": 77.91,
+      "winner": {
+        "name": "V. G. Raajendran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 107709,
+        "share": 50.27
+      },
+      "runner_up": {
+        "name": "B. V. Ramanaa",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85008,
+        "share": 39.68
+      },
+      "margin": 22701
+    },
+    {
+      "ac_number": 5,
+      "name": "Poonamallee",
+      "turnout": 73.62,
+      "winner": {
+        "name": "A. Krishnaswamy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 149578,
+        "share": 56.72
+      },
+      "runner_up": {
+        "name": "S. X. Rajamannar",
+        "party": "Pattali Makkal Katchi",
+        "votes": 55468,
+        "share": 21.03
+      },
+      "margin": 94110
+    },
+    {
+      "ac_number": 6,
+      "name": "Avadi",
+      "turnout": 67.96,
+      "winner": {
+        "name": "S. M. Nasar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 150287,
+        "share": 49.94
+      },
+      "runner_up": {
+        "name": "K. Pandiarajan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 95012,
+        "share": 31.57
+      },
+      "margin": 55275
+    },
+    {
+      "ac_number": 7,
+      "name": "Maduravoyal",
+      "turnout": 60.56,
+      "winner": {
+        "name": "K. Ganapathy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 121298,
+        "share": 44.29
+      },
+      "runner_up": {
+        "name": "P. Benjamin",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 89577,
+        "share": 32.71
+      },
+      "margin": 31721
+    },
+    {
+      "ac_number": 8,
+      "name": "Ambattur",
+      "turnout": 62.52,
+      "winner": {
+        "name": "Joseph Samuel",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 114554,
+        "share": 47.67
+      },
+      "runner_up": {
+        "name": "V. Alexander",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 72408,
+        "share": 30.13
+      },
+      "margin": 42146
+    },
+    {
+      "ac_number": 9,
+      "name": "Madavaram",
+      "turnout": 66.6,
+      "winner": {
+        "name": "S. Sudharsanam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 151485,
+        "share": 50.04
+      },
+      "runner_up": {
+        "name": "V. Moorthy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 94414,
+        "share": 31.19
+      },
+      "margin": 57071
+    },
+    {
+      "ac_number": 10,
+      "name": "Thiruvottiyur",
+      "turnout": 65.36,
+      "winner": {
+        "name": "K. P. Shankar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 88185,
+        "share": 44.34
+      },
+      "runner_up": {
+        "name": "K. Kuppan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 50524,
+        "share": 25.4
+      },
+      "margin": 37661
+    },
+    {
+      "ac_number": 11,
+      "name": "Dr. Radhakrishnan Nagar",
+      "turnout": 71.12,
+      "winner": {
+        "name": "J. John Ebenezer",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95763,
+        "share": 51.2
+      },
+      "runner_up": {
+        "name": "R. S. Raajesh",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 53284,
+        "share": 28.49
+      },
+      "margin": 42479
+    },
+    {
+      "ac_number": 12,
+      "name": "Perambur",
+      "turnout": 63.43,
+      "winner": {
+        "name": "R. D. Sekar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 105267,
+        "share": 52.53
+      },
+      "runner_up": {
+        "name": "N. R. Dhanapalan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 50291,
+        "share": 25.1
+      },
+      "margin": 54976
+    },
+    {
+      "ac_number": 13,
+      "name": "Kolathur",
+      "turnout": 61.66,
+      "winner": {
+        "name": "M. K. Stalin",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 105522,
+        "share": 60.86
+      },
+      "runner_up": {
+        "name": "Aadhi Rajaram",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 35138,
+        "share": 20.27
+      },
+      "margin": 70384
+    },
+    {
+      "ac_number": 14,
+      "name": "Villivakkam",
+      "turnout": 56.43,
+      "winner": {
+        "name": "A. Vetriazhagan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 76127,
+        "share": 52.83
+      },
+      "runner_up": {
+        "name": "J. C. D. Prabhakar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 38890,
+        "share": 26.99
+      },
+      "margin": 37237
+    },
+    {
+      "ac_number": 15,
+      "name": "Thiru-Vi-Ka-Nagar",
+      "turnout": 60.93,
+      "winner": {
+        "name": "P. Sivakumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 81727,
+        "share": 61.13
+      },
+      "runner_up": {
+        "name": "P. L. Kalyani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 26714,
+        "share": 19.98
+      },
+      "margin": 55013
+    },
+    {
+      "ac_number": 16,
+      "name": "Egmore",
+      "turnout": 61.75,
+      "winner": {
+        "name": "I. Paranthamen",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 68832,
+        "share": 57.71
+      },
+      "runner_up": {
+        "name": "B. John Pandian",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 30064,
+        "share": 25.21
+      },
+      "margin": 38768
+    },
+    {
+      "ac_number": 17,
+      "name": "Royapuram",
+      "turnout": 62.91,
+      "winner": {
+        "name": "Idream R. Murthy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 64424,
+        "share": 53.16
+      },
+      "runner_up": {
+        "name": "D. Jayakumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 36645,
+        "share": 30.24
+      },
+      "margin": 27779
+    },
+    {
+      "ac_number": 18,
+      "name": "Harbour",
+      "turnout": 57.83,
+      "winner": {
+        "name": "P. K. Sekar Babu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 59317,
+        "share": 58.35
+      },
+      "runner_up": {
+        "name": "Vinoj P. Selvam",
+        "party": "Bharatiya Janata Party",
+        "votes": 32043,
+        "share": 31.52
+      },
+      "margin": 27274
+    },
+    {
+      "ac_number": 19,
+      "name": "Chepauk-Thiruvallikeni",
+      "turnout": 58.7,
+      "winner": {
+        "name": "Udhayanidhi Stalin",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93285,
+        "share": 67.89
+      },
+      "runner_up": {
+        "name": "A. V. A. Kassali",
+        "party": "Pattali Makkal Katchi",
+        "votes": 23930,
+        "share": 17.42
+      },
+      "margin": 69355
+    },
+    {
+      "ac_number": 20,
+      "name": "Thousand Lights",
+      "turnout": 56.62,
+      "winner": {
+        "name": "Ezhilan Naganathan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 49080,
+        "share": 53.88
+      },
+      "runner_up": {
+        "name": "Khushbu",
+        "party": "Bharatiya Janata Party",
+        "votes": 25079,
+        "share": 27.53
+      },
+      "margin": 24001
+    },
+    {
+      "ac_number": 21,
+      "name": "Anna Nagar",
+      "turnout": 57.71,
+      "winner": {
+        "name": "M. K. Mohan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 80054,
+        "share": 48.49
+      },
+      "runner_up": {
+        "name": "S. Gokula Indira",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 52609,
+        "share": 31.87
+      },
+      "margin": 27445
+    },
+    {
+      "ac_number": 22,
+      "name": "Virugampakkam",
+      "turnout": 57.97,
+      "winner": {
+        "name": "A. M. V. Prabhakara Raja",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 74351,
+        "share": 43.97
+      },
+      "runner_up": {
+        "name": "Virugai V. N. Ravi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 55984,
+        "share": 33.11
+      },
+      "margin": 18367
+    },
+    {
+      "ac_number": 23,
+      "name": "Saidapet",
+      "turnout": 57.46,
+      "winner": {
+        "name": "Ma.Subramanian",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 80194,
+        "share": 50.02
+      },
+      "runner_up": {
+        "name": "S. Duraisamy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 50786,
+        "share": 31.68
+      },
+      "margin": 29408
+    },
+    {
+      "ac_number": 24,
+      "name": "Thiyagaraya Nagar",
+      "turnout": 56.36,
+      "winner": {
+        "name": "J. Karunanithi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 56035,
+        "share": 40.57
+      },
+      "runner_up": {
+        "name": "B. Sathyanarayanan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 55898,
+        "share": 40.47
+      },
+      "margin": 137
+    },
+    {
+      "ac_number": 25,
+      "name": "Mylapore",
+      "turnout": 56.71,
+      "winner": {
+        "name": "Dha. Velu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 68392,
+        "share": 44.58
+      },
+      "runner_up": {
+        "name": "R. Nataraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 55759,
+        "share": 36.34
+      },
+      "margin": 12633
+    },
+    {
+      "ac_number": 26,
+      "name": "Velachery",
+      "turnout": 56.17,
+      "winner": {
+        "name": "Aassan Maulaana",
+        "party": "Indian National Congress",
+        "votes": 68493,
+        "share": 38.76
+      },
+      "runner_up": {
+        "name": "M. K. Ashok",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 64141,
+        "share": 36.3
+      },
+      "margin": 4352
+    },
+    {
+      "ac_number": 27,
+      "name": "Shozhinganallur",
+      "turnout": 55.57,
+      "winner": {
+        "name": "S. Aravind Ramesh",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 171558,
+        "share": 44.18
+      },
+      "runner_up": {
+        "name": "K. P. Kandan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 136153,
+        "share": 35.06
+      },
+      "margin": 35405
+    },
+    {
+      "ac_number": 28,
+      "name": "Alandur",
+      "turnout": 61.1,
+      "winner": {
+        "name": "T. M. Anbarasan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 116785,
+        "share": 49.12
+      },
+      "runner_up": {
+        "name": "B. Valarmathi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 76214,
+        "share": 32.06
+      },
+      "margin": 40571
+    },
+    {
+      "ac_number": 29,
+      "name": "Sriperumbudur",
+      "turnout": 74.68,
+      "winner": {
+        "name": "K. Selvaperunthagai",
+        "party": "Indian National Congress",
+        "votes": 115353,
+        "share": 43.65
+      },
+      "runner_up": {
+        "name": "K. Palani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 104474,
+        "share": 39.53
+      },
+      "margin": 10879
+    },
+    {
+      "ac_number": 30,
+      "name": "Pallavaram",
+      "turnout": 61.02,
+      "winner": {
+        "name": "I. Karunanithi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 126427,
+        "share": 47.49
+      },
+      "runner_up": {
+        "name": "S. Rajendran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88646,
+        "share": 33.3
+      },
+      "margin": 37781
+    },
+    {
+      "ac_number": 31,
+      "name": "Tambaram",
+      "turnout": 59.9,
+      "winner": {
+        "name": "S. R. Raja",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 116840,
+        "share": 46.93
+      },
+      "runner_up": {
+        "name": "T. K. M. Chinnayya",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 80016,
+        "share": 32.14
+      },
+      "margin": 36824
+    },
+    {
+      "ac_number": 32,
+      "name": "Chengalpattu",
+      "turnout": 63.97,
+      "winner": {
+        "name": "M. Varalakshmi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 130573,
+        "share": 47.64
+      },
+      "runner_up": {
+        "name": "M. Gajendran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 103908,
+        "share": 37.91
+      },
+      "margin": 26665
+    },
+    {
+      "ac_number": 33,
+      "name": "Thiruporur",
+      "turnout": 76.96,
+      "winner": {
+        "name": "S. S. Balaji",
+        "party": "Viduthalai Chiruthaigal Katchi",
+        "votes": 93954,
+        "share": 41.44
+      },
+      "runner_up": {
+        "name": "Thirukachur Arumugam",
+        "party": "Pattali Makkal Katchi",
+        "votes": 92007,
+        "share": 40.58
+      },
+      "margin": 1947
+    },
+    {
+      "ac_number": 34,
+      "name": "Cheyyur",
+      "turnout": 78.75,
+      "winner": {
+        "name": "M. Babu",
+        "party": "Viduthalai Chiruthaigal Katchi",
+        "votes": 82750,
+        "share": 46.2
+      },
+      "runner_up": {
+        "name": "S. Kanitha Sampath",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 78708,
+        "share": 43.94
+      },
+      "margin": 4042
+    },
+    {
+      "ac_number": 35,
+      "name": "Maduranthakam",
+      "turnout": 81.97,
+      "winner": {
+        "name": "Maragatham Kumaravel",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 86646,
+        "share": 46.62
+      },
+      "runner_up": {
+        "name": "Mallai C. E. Sathya",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 83076,
+        "share": 44.7
+      },
+      "margin": 3570
+    },
+    {
+      "ac_number": 36,
+      "name": "Uthiramerur",
+      "turnout": 80.83,
+      "winner": {
+        "name": "K. Sundar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93427,
+        "share": 44.38
+      },
+      "runner_up": {
+        "name": "V.Somasundaram",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 91805,
+        "share": 43.61
+      },
+      "margin": 1622
+    },
+    {
+      "ac_number": 37,
+      "name": "Kancheepuram",
+      "turnout": 74.2,
+      "winner": {
+        "name": "C. V. M. P. Ezhilarasan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103235,
+        "share": 44.77
+      },
+      "runner_up": {
+        "name": "P. Mageshkumar",
+        "party": "Pattali Makkal Katchi",
+        "votes": 91236,
+        "share": 39.71
+      },
+      "margin": 11999
+    },
+    {
+      "ac_number": 38,
+      "name": "Arakkonam",
+      "turnout": 75.41,
+      "winner": {
+        "name": "S. Ravi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85399,
+        "share": 49.82
+      },
+      "runner_up": {
+        "name": "J. Gowthama Sannah",
+        "party": "Viduthalai Chiruthaigal Katchi",
+        "votes": 58230,
+        "share": 33.97
+      },
+      "margin": 27169
+    },
+    {
+      "ac_number": 39,
+      "name": "Sholingur",
+      "turnout": 80.6,
+      "winner": {
+        "name": "A. N. Munirathinam",
+        "party": "Indian National Congress",
+        "votes": 110228,
+        "share": 49.18
+      },
+      "runner_up": {
+        "name": "A. M. Krishnan",
+        "party": "Pattali Makkal Katchi",
+        "votes": 83530,
+        "share": 37.27
+      },
+      "margin": 26698
+    },
+    {
+      "ac_number": 40,
+      "name": "Katpadi",
+      "turnout": 74.43,
+      "winner": {
+        "name": "Durai Murugan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 85140,
+        "share": 45.71
+      },
+      "runner_up": {
+        "name": "V. Ramu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84394,
+        "share": 45.31
+      },
+      "margin": 746
+    },
+    {
+      "ac_number": 41,
+      "name": "Ranipet",
+      "turnout": 77.63,
+      "winner": {
+        "name": "R. Gandhi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103291,
+        "share": 49.79
+      },
+      "runner_up": {
+        "name": "S. M. Sukumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 86793,
+        "share": 41.84
+      },
+      "margin": 16498
+    },
+    {
+      "ac_number": 42,
+      "name": "Arcot",
+      "turnout": 79.93,
+      "winner": {
+        "name": "J. L. Eswarappan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103885,
+        "share": 49.52
+      },
+      "runner_up": {
+        "name": "K. L. Elavazhagan",
+        "party": "Pattali Makkal Katchi",
+        "votes": 83927,
+        "share": 40.01
+      },
+      "margin": 19958
+    },
+    {
+      "ac_number": 43,
+      "name": "Vellore",
+      "turnout": 70.96,
+      "winner": {
+        "name": "P. Karthikeyan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 84299,
+        "share": 46.86
+      },
+      "runner_up": {
+        "name": "S. R. K. Appu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 75118,
+        "share": 41.76
+      },
+      "margin": 9181
+    },
+    {
+      "ac_number": 44,
+      "name": "Anaikattu",
+      "turnout": 77.05,
+      "winner": {
+        "name": "A. P. Nandakumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95159,
+        "share": 48.11
+      },
+      "runner_up": {
+        "name": "D. Velazhagan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88799,
+        "share": 44.89
+      },
+      "margin": 6360
+    },
+    {
+      "ac_number": 45,
+      "name": "Kilvaithinankuppam",
+      "turnout": 76.63,
+      "winner": {
+        "name": "M. Jaganmoorthy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84579,
+        "share": 48.57
+      },
+      "runner_up": {
+        "name": "K. Seetharaman",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 73997,
+        "share": 42.5
+      },
+      "margin": 10582
+    },
+    {
+      "ac_number": 46,
+      "name": "Gudiyattam",
+      "turnout": 72.94,
+      "winner": {
+        "name": "V. Amulu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 100412,
+        "share": 47.45
+      },
+      "runner_up": {
+        "name": "G. Paridha",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 93511,
+        "share": 44.19
+      },
+      "margin": 6901
+    },
+    {
+      "ac_number": 47,
+      "name": "Vaniyambadi",
+      "turnout": 75.93,
+      "winner": {
+        "name": "G Sendhil Kumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88018,
+        "share": 46.33
+      },
+      "runner_up": {
+        "name": "N. Mohammad Nayeem",
+        "party": "Indian Union Muslim League",
+        "votes": 83114,
+        "share": 43.74
+      },
+      "margin": 4904
+    },
+    {
+      "ac_number": 48,
+      "name": "Ambur",
+      "turnout": 74.59,
+      "winner": {
+        "name": "A. C. Vilwanathan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 90476,
+        "share": 50.86
+      },
+      "runner_up": {
+        "name": "K. Nazar Mohammed",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 70244,
+        "share": 39.49
+      },
+      "margin": 20232
+    },
+    {
+      "ac_number": 49,
+      "name": "Jolarpet",
+      "turnout": 81.52,
+      "winner": {
+        "name": "K. Devaraji",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 89490,
+        "share": 45.57
+      },
+      "runner_up": {
+        "name": "K. C. Veeramani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88399,
+        "share": 45.02
+      },
+      "margin": 1091
+    },
+    {
+      "ac_number": 50,
+      "name": "Tirupattur",
+      "turnout": 77.72,
+      "winner": {
+        "name": "A. Nallathambi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 96522,
+        "share": 51.91
+      },
+      "runner_up": {
+        "name": "T. K. Raja",
+        "party": "Pattali Makkal Katchi",
+        "votes": 68282,
+        "share": 36.72
+      },
+      "margin": 28240
+    },
+    {
+      "ac_number": 51,
+      "name": "Uthangarai",
+      "turnout": 78.99,
+      "winner": {
+        "name": "T. M. Tamilselvam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 99675,
+        "share": 52.96
+      },
+      "runner_up": {
+        "name": "J. S. Arumugam",
+        "party": "Indian National Congress",
+        "votes": 71288,
+        "share": 37.87
+      },
+      "margin": 28387
+    },
+    {
+      "ac_number": 52,
+      "name": "Bargur",
+      "turnout": 79.64,
+      "winner": {
+        "name": "D. Mathiazhagan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 97256,
+        "share": 49.17
+      },
+      "runner_up": {
+        "name": "A. Krishnan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84642,
+        "share": 42.8
+      },
+      "margin": 12614
+    },
+    {
+      "ac_number": 53,
+      "name": "Krishnagiri",
+      "turnout": 78.92,
+      "winner": {
+        "name": "K. Ashok Kumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 96050,
+        "share": 45.38
+      },
+      "runner_up": {
+        "name": "T. Senguttuvan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95256,
+        "share": 45.01
+      },
+      "margin": 794
+    },
+    {
+      "ac_number": 54,
+      "name": "Veppanahalli",
+      "turnout": 81.38,
+      "winner": {
+        "name": "K. P. Munusamy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 94104,
+        "share": 45.87
+      },
+      "runner_up": {
+        "name": "P. Murugan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 91050,
+        "share": 44.38
+      },
+      "margin": 3054
+    },
+    {
+      "ac_number": 55,
+      "name": "Hosur",
+      "turnout": 70.53,
+      "winner": {
+        "name": "Y. Prakaash",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 118231,
+        "share": 47.65
+      },
+      "runner_up": {
+        "name": "S. Jyothi Balakrishna Reddy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 105864,
+        "share": 42.67
+      },
+      "margin": 12367
+    },
+    {
+      "ac_number": 56,
+      "name": "Thalli",
+      "turnout": 77.23,
+      "winner": {
+        "name": "T. Ramachandran",
+        "party": "Communist Party of India",
+        "votes": 120641,
+        "share": 62.18
+      },
+      "runner_up": {
+        "name": "Dr. C. Nagesh Kumar",
+        "party": "Bharatiya Janata Party",
+        "votes": 64415,
+        "share": 33.2
+      },
+      "margin": 56226
+    },
+    {
+      "ac_number": 57,
+      "name": "Palacode",
+      "turnout": 87.03,
+      "winner": {
+        "name": "K. P. Anbalagan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 110070,
+        "share": 53.28
+      },
+      "runner_up": {
+        "name": "P. K. Murugan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 81970,
+        "share": 39.68
+      },
+      "margin": 28100
+    },
+    {
+      "ac_number": 58,
+      "name": "Pennagaram",
+      "turnout": 85.22,
+      "winner": {
+        "name": "G. K. Mani",
+        "party": "Pattali Makkal Katchi",
+        "votes": 106123,
+        "share": 50.46
+      },
+      "runner_up": {
+        "name": "P. N. P. Inbasekaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 84937,
+        "share": 40.39
+      },
+      "margin": 21186
+    },
+    {
+      "ac_number": 59,
+      "name": "Dharmapuri",
+      "turnout": 80.56,
+      "winner": {
+        "name": "S. P. Venkateshwaran",
+        "party": "Pattali Makkal Katchi",
+        "votes": 105630,
+        "share": 48.6
+      },
+      "runner_up": {
+        "name": "Thadangam P. Subramani",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 78770,
+        "share": 36.24
+      },
+      "margin": 26860
+    },
+    {
+      "ac_number": 60,
+      "name": "Pappireddippatti",
+      "turnout": 83.24,
+      "winner": {
+        "name": "A. Govindasamy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 114507,
+        "share": 51.81
+      },
+      "runner_up": {
+        "name": "M. Prabhu Rajasekar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 77564,
+        "share": 35.1
+      },
+      "margin": 36943
+    },
+    {
+      "ac_number": 61,
+      "name": "Harur",
+      "turnout": 79.39,
+      "winner": {
+        "name": "V. Sampathkumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 99061,
+        "share": 49.89
+      },
+      "runner_up": {
+        "name": "A. Kumar",
+        "party": "Communist Party of India (Marxist)",
+        "votes": 68699,
+        "share": 34.6
+      },
+      "margin": 30362
+    },
+    {
+      "ac_number": 62,
+      "name": "Chengam",
+      "turnout": 81.31,
+      "winner": {
+        "name": "M. P. Giri",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 108081,
+        "share": 48.26
+      },
+      "runner_up": {
+        "name": "M. S. Nainakannu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 96511,
+        "share": 43.09
+      },
+      "margin": 11570
+    },
+    {
+      "ac_number": 63,
+      "name": "Tiruvannamalai",
+      "turnout": 72.87,
+      "winner": {
+        "name": "E. V. Velu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 137876,
+        "share": 66.02
+      },
+      "runner_up": {
+        "name": "S. Thanigaivel",
+        "party": "Bharatiya Janata Party",
+        "votes": 43203,
+        "share": 20.69
+      },
+      "margin": 94673
+    },
+    {
+      "ac_number": 64,
+      "name": "Kilpennathur",
+      "turnout": 80.41,
+      "winner": {
+        "name": "K. Pitchandi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 104675,
+        "share": 51.34
+      },
+      "runner_up": {
+        "name": "K. Selvakumar",
+        "party": "Pattali Makkal Katchi",
+        "votes": 77888,
+        "share": 38.2
+      },
+      "margin": 26787
+    },
+    {
+      "ac_number": 65,
+      "name": "Kalasapakkam",
+      "turnout": 80.62,
+      "winner": {
+        "name": "P. S. T. Saravanan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 94134,
+        "share": 47.92
+      },
+      "runner_up": {
+        "name": "V. Panneerselvam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84912,
+        "share": 43.23
+      },
+      "margin": 9222
+    },
+    {
+      "ac_number": 66,
+      "name": "Polur",
+      "turnout": 82.39,
+      "winner": {
+        "name": "S. S. Krishnamoorthy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 97732,
+        "share": 48.38
+      },
+      "runner_up": {
+        "name": "K. V. Sekaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 88007,
+        "share": 43.57
+      },
+      "margin": 9725
+    },
+    {
+      "ac_number": 67,
+      "name": "Arani",
+      "turnout": 79.73,
+      "winner": {
+        "name": "Sevvoor S. Ramachandran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 102961,
+        "share": 46.5
+      },
+      "runner_up": {
+        "name": "S. S. Anbazhagan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 99833,
+        "share": 45.09
+      },
+      "margin": 3128
+    },
+    {
+      "ac_number": 68,
+      "name": "Cheyyar",
+      "turnout": 82.52,
+      "winner": {
+        "name": "O. Jothi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 102460,
+        "share": 47.78
+      },
+      "runner_up": {
+        "name": "K. Mohan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 90189,
+        "share": 42.05
+      },
+      "margin": 12271
+    },
+    {
+      "ac_number": 69,
+      "name": "Vandavasi",
+      "turnout": 77.28,
+      "winner": {
+        "name": "S. Ambethkumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 102064,
+        "share": 54.88
+      },
+      "runner_up": {
+        "name": "S. Murali Shankar",
+        "party": "Pattali Makkal Katchi",
+        "votes": 66111,
+        "share": 35.55
+      },
+      "margin": 35953
+    },
+    {
+      "ac_number": 70,
+      "name": "Gingee",
+      "turnout": 79.3,
+      "winner": {
+        "name": "K. S. Masthan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 109625,
+        "share": 52.99
+      },
+      "runner_up": {
+        "name": "M. P. S. Rajendran",
+        "party": "Pattali Makkal Katchi",
+        "votes": 73822,
+        "share": 35.68
+      },
+      "margin": 35803
+    },
+    {
+      "ac_number": 71,
+      "name": "Mailam",
+      "turnout": 78.33,
+      "winner": {
+        "name": "C. Sivakumar",
+        "party": "Pattali Makkal Katchi",
+        "votes": 81044,
+        "share": 45.79
+      },
+      "runner_up": {
+        "name": "Dr. R. Masilamani",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 78814,
+        "share": 44.53
+      },
+      "margin": 2230
+    },
+    {
+      "ac_number": 72,
+      "name": "Tindivanam",
+      "turnout": 79.17,
+      "winner": {
+        "name": "P. Arjunan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 87152,
+        "share": 47.74
+      },
+      "runner_up": {
+        "name": "P. Seethapathy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 77399,
+        "share": 42.4
+      },
+      "margin": 9753
+    },
+    {
+      "ac_number": 73,
+      "name": "Vanur",
+      "turnout": 80.41,
+      "winner": {
+        "name": "M. Chakrapani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 92219,
+        "share": 50.61
+      },
+      "runner_up": {
+        "name": "Vanni Arasu",
+        "party": "Viduthalai Chiruthaigal Katchi",
+        "votes": 70492,
+        "share": 38.69
+      },
+      "margin": 21727
+    },
+    {
+      "ac_number": 74,
+      "name": "Villupuram",
+      "turnout": 78.14,
+      "winner": {
+        "name": "R. Lakshmanan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 102271,
+        "share": 49.92
+      },
+      "runner_up": {
+        "name": "C. V. Shanmugam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 87403,
+        "share": 42.66
+      },
+      "margin": 14868
+    },
+    {
+      "ac_number": 75,
+      "name": "Vikravandi",
+      "turnout": 82.45,
+      "winner": {
+        "name": "N. Pugazhenthi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93730,
+        "share": 48.81
+      },
+      "runner_up": {
+        "name": "R. Muthamilselvan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84157,
+        "share": 43.47
+      },
+      "margin": 9573
+    },
+    {
+      "ac_number": 76,
+      "name": "Tirukkoyilur",
+      "turnout": 77.03,
+      "winner": {
+        "name": "K. Ponmudy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 110980,
+        "share": 56.56
+      },
+      "runner_up": {
+        "name": "V. A. T. Kalivaradhan",
+        "party": "Bharatiya Janata Party",
+        "votes": 51300,
+        "share": 26.14
+      },
+      "margin": 59680
+    },
+    {
+      "ac_number": 77,
+      "name": "Ulundurpettai",
+      "turnout": 83.44,
+      "winner": {
+        "name": "A. J. Manikannan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 115451,
+        "share": 47.15
+      },
+      "runner_up": {
+        "name": "R. Kumaraguru",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 110195,
+        "share": 45.0
+      },
+      "margin": 5256
+    },
+    {
+      "ac_number": 78,
+      "name": "Rishivandiyam",
+      "turnout": 80.17,
+      "winner": {
+        "name": "K. Karthikeyan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 113912,
+        "share": 52.96
+      },
+      "runner_up": {
+        "name": "A. Santhosh",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 72184,
+        "share": 33.56
+      },
+      "margin": 41728
+    },
+    {
+      "ac_number": 79,
+      "name": "Sankarapuram",
+      "turnout": 80.35,
+      "winner": {
+        "name": "T. Udhayasuriyan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 121186,
+        "share": 56.16
+      },
+      "runner_up": {
+        "name": "Dr. G. Raja",
+        "party": "Pattali Makkal Katchi",
+        "votes": 75223,
+        "share": 34.86
+      },
+      "margin": 45963
+    },
+    {
+      "ac_number": 80,
+      "name": "Kallakurichi",
+      "turnout": 78.8,
+      "winner": {
+        "name": "M. Senthilkumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 110643,
+        "share": 48.99
+      },
+      "runner_up": {
+        "name": "K. I. Manirathinam",
+        "party": "Indian National Congress",
+        "votes": 84752,
+        "share": 37.52
+      },
+      "margin": 25891
+    },
+    {
+      "ac_number": 81,
+      "name": "Gangavalli",
+      "turnout": 78.03,
+      "winner": {
+        "name": "A. Nallathambi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 89568,
+        "share": 48.02
+      },
+      "runner_up": {
+        "name": "J. Rekha Priyadarshini",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 82207,
+        "share": 44.08
+      },
+      "margin": 7361
+    },
+    {
+      "ac_number": 82,
+      "name": "Attur",
+      "turnout": 78.42,
+      "winner": {
+        "name": "A. P. Jayasankaran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 95308,
+        "share": 47.72
+      },
+      "runner_up": {
+        "name": "K. Chinnadurai",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 87051,
+        "share": 43.58
+      },
+      "margin": 8257
+    },
+    {
+      "ac_number": 83,
+      "name": "Yercaud",
+      "turnout": 84.12,
+      "winner": {
+        "name": "G. Chitra",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 121561,
+        "share": 50.88
+      },
+      "runner_up": {
+        "name": "C. Tamilselvan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95606,
+        "share": 40.02
+      },
+      "margin": 25955
+    },
+    {
+      "ac_number": 84,
+      "name": "Omalur",
+      "turnout": 84.08,
+      "winner": {
+        "name": "R. Mani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 142488,
+        "share": 57.22
+      },
+      "runner_up": {
+        "name": "Rangarajan Kumaramangalam",
+        "party": "Indian National Congress",
+        "votes": 87194,
+        "share": 35.01
+      },
+      "margin": 55294
+    },
+    {
+      "ac_number": 85,
+      "name": "Mettur",
+      "turnout": 76.15,
+      "winner": {
+        "name": "S. Sadhasivam",
+        "party": "Pattali Makkal Katchi",
+        "votes": 97055,
+        "share": 44.43
+      },
+      "runner_up": {
+        "name": "S. Srinivasa Perumal",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 96399,
+        "share": 44.13
+      },
+      "margin": 656
+    },
+    {
+      "ac_number": 86,
+      "name": "Edappadi",
+      "turnout": 86.68,
+      "winner": {
+        "name": "Edappadi K. Palaniswami",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 163154,
+        "share": 65.97
+      },
+      "runner_up": {
+        "name": "Sampath Kumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 69352,
+        "share": 28.04
+      },
+      "margin": 93802
+    },
+    {
+      "ac_number": 87,
+      "name": "Sankari",
+      "turnout": 84.67,
+      "winner": {
+        "name": "S. Sundararajan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 115472,
+        "share": 49.72
+      },
+      "runner_up": {
+        "name": "K. M. Rajesh",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95427,
+        "share": 41.09
+      },
+      "margin": 20045
+    },
+    {
+      "ac_number": 88,
+      "name": "Salem (West)",
+      "turnout": 72.28,
+      "winner": {
+        "name": "Arul Ramadas",
+        "party": "Pattali Makkal Katchi",
+        "votes": 105483,
+        "share": 48.69
+      },
+      "runner_up": {
+        "name": "A. Rajendran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 83984,
+        "share": 38.77
+      },
+      "margin": 21499
+    },
+    {
+      "ac_number": 89,
+      "name": "Salem (North)",
+      "turnout": 73.32,
+      "winner": {
+        "name": "R. Rajendran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93432,
+        "share": 46.17
+      },
+      "runner_up": {
+        "name": "G. Venkatachalam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85844,
+        "share": 42.42
+      },
+      "margin": 7588
+    },
+    {
+      "ac_number": 90,
+      "name": "Salem (South)",
+      "turnout": 76.08,
+      "winner": {
+        "name": "E. Balasubramanian",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 97506,
+        "share": 48.76
+      },
+      "runner_up": {
+        "name": "A. S. Saravanan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 74897,
+        "share": 37.45
+      },
+      "margin": 22609
+    },
+    {
+      "ac_number": 91,
+      "name": "Veerapandi",
+      "turnout": 86.02,
+      "winner": {
+        "name": "M. Rajamuthu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 111682,
+        "share": 49.92
+      },
+      "runner_up": {
+        "name": "Dr. A. K. Tharun",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 91787,
+        "share": 41.03
+      },
+      "margin": 19895
+    },
+    {
+      "ac_number": 92,
+      "name": "Rasipuram",
+      "turnout": 83.23,
+      "winner": {
+        "name": "M. Mathiventhan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 90727,
+        "share": 46.08
+      },
+      "runner_up": {
+        "name": "V. Saroja",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88775,
+        "share": 45.09
+      },
+      "margin": 1952
+    },
+    {
+      "ac_number": 93,
+      "name": "Senthamangalam",
+      "turnout": 81.8,
+      "winner": {
+        "name": "K. Ponnusamy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 90681,
+        "share": 45.51
+      },
+      "runner_up": {
+        "name": "S. Chandran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 80188,
+        "share": 40.25
+      },
+      "margin": 10493
+    },
+    {
+      "ac_number": 94,
+      "name": "Namakkal",
+      "turnout": 80.18,
+      "winner": {
+        "name": "P. Ramalingam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 106494,
+        "share": 51.51
+      },
+      "runner_up": {
+        "name": "K. P. P. Baskar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 78633,
+        "share": 38.03
+      },
+      "margin": 27861
+    },
+    {
+      "ac_number": 95,
+      "name": "Paramathi-Velur",
+      "turnout": 82.87,
+      "winner": {
+        "name": "S. Sekar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 86034,
+        "share": 46.83
+      },
+      "runner_up": {
+        "name": "K. S. Moorthy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 78372,
+        "share": 42.66
+      },
+      "margin": 7662
+    },
+    {
+      "ac_number": 96,
+      "name": "Tiruchengode",
+      "turnout": 79.9,
+      "winner": {
+        "name": "E. R. Eswaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 81688,
+        "share": 44.23
+      },
+      "runner_up": {
+        "name": "Pon. Saraswathi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 78826,
+        "share": 42.69
+      },
+      "margin": 2862
+    },
+    {
+      "ac_number": 97,
+      "name": "Kumarapalayam",
+      "turnout": 79.35,
+      "winner": {
+        "name": "P. Thangamani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 100800,
+        "share": 49.92
+      },
+      "runner_up": {
+        "name": "M. Venkatachalam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 69154,
+        "share": 34.25
+      },
+      "margin": 31646
+    },
+    {
+      "ac_number": 98,
+      "name": "Erode (East)",
+      "turnout": 66.56,
+      "winner": {
+        "name": "Thirumagan Evera",
+        "party": "Indian National Congress",
+        "votes": 67300,
+        "share": 44.27
+      },
+      "runner_up": {
+        "name": "M. Yuvaraja",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 58396,
+        "share": 38.41
+      },
+      "margin": 8904
+    },
+    {
+      "ac_number": 99,
+      "name": "Erode (West)",
+      "turnout": 70.14,
+      "winner": {
+        "name": "S. Muthusamy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 100757,
+        "share": 49.01
+      },
+      "runner_up": {
+        "name": "K. V. Ramalingam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 78668,
+        "share": 38.27
+      },
+      "margin": 22089
+    },
+    {
+      "ac_number": 100,
+      "name": "Modakkurichi",
+      "turnout": 76.11,
+      "winner": {
+        "name": "Dr. C.K. Saraswathi",
+        "party": "Bharatiya Janata Party",
+        "votes": 78125,
+        "share": 42.96
+      },
+      "runner_up": {
+        "name": "Subbulakshmi Jagadeesan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 77844,
+        "share": 42.81
+      },
+      "margin": 281
+    },
+    {
+      "ac_number": 101,
+      "name": "Dharapuram",
+      "turnout": 75.02,
+      "winner": {
+        "name": "N. Kayalvizhi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 89986,
+        "share": 46.39
+      },
+      "runner_up": {
+        "name": "L. Murugan",
+        "party": "Bharatiya Janata Party",
+        "votes": 88593,
+        "share": 45.67
+      },
+      "margin": 1393
+    },
+    {
+      "ac_number": 102,
+      "name": "Kangayam",
+      "turnout": 77.69,
+      "winner": {
+        "name": "M. P. Saminathan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 94197,
+        "share": 47.14
+      },
+      "runner_up": {
+        "name": "A. S. Ramalingam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 86866,
+        "share": 43.47
+      },
+      "margin": 7331
+    },
+    {
+      "ac_number": 103,
+      "name": "Perundurai",
+      "turnout": 83.31,
+      "winner": {
+        "name": "S. Jayakumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85125,
+        "share": 44.84
+      },
+      "runner_up": {
+        "name": "K. K. C. Balu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 70618,
+        "share": 37.2
+      },
+      "margin": 14507
+    },
+    {
+      "ac_number": 104,
+      "name": "Bhavani",
+      "turnout": 84.36,
+      "winner": {
+        "name": "K. C. Karuppannan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 100915,
+        "share": 50.11
+      },
+      "runner_up": {
+        "name": "K. P. Durairaj",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 78392,
+        "share": 38.93
+      },
+      "margin": 22523
+    },
+    {
+      "ac_number": 105,
+      "name": "Anthiyur",
+      "turnout": 80.32,
+      "winner": {
+        "name": "A. G. Venkatachalam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 79096,
+        "share": 44.84
+      },
+      "runner_up": {
+        "name": "K. S. Shanmugavel",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 77821,
+        "share": 44.12
+      },
+      "margin": 1275
+    },
+    {
+      "ac_number": 106,
+      "name": "Gobichettipalayam",
+      "turnout": 83.58,
+      "winner": {
+        "name": "K. A. Sengottaiyan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 108608,
+        "share": 50.68
+      },
+      "runner_up": {
+        "name": "G. V. Manimaaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 80045,
+        "share": 37.36
+      },
+      "margin": 28563
+    },
+    {
+      "ac_number": 107,
+      "name": "Bhavanisagar",
+      "turnout": 77.08,
+      "winner": {
+        "name": "A. Bannari",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 99181,
+        "share": 49.45
+      },
+      "runner_up": {
+        "name": "P. L. Sundaram",
+        "party": "Communist Party of India",
+        "votes": 83173,
+        "share": 41.47
+      },
+      "margin": 16008
+    },
+    {
+      "ac_number": 108,
+      "name": "Udhagamandalam",
+      "turnout": 68.48,
+      "winner": {
+        "name": "R. Ganesh",
+        "party": "Indian National Congress",
+        "votes": 65530,
+        "share": 46.44
+      },
+      "runner_up": {
+        "name": "M. Bhojarajan",
+        "party": "Bharatiya Janata Party",
+        "votes": 60182,
+        "share": 42.65
+      },
+      "margin": 5348
+    },
+    {
+      "ac_number": 109,
+      "name": "Gudalur",
+      "turnout": 73.08,
+      "winner": {
+        "name": "Pon. Jayaseelan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 64496,
+        "share": 46.65
+      },
+      "runner_up": {
+        "name": "S. Kasilingam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 62551,
+        "share": 45.24
+      },
+      "margin": 1945
+    },
+    {
+      "ac_number": 110,
+      "name": "Coonoor",
+      "turnout": 70.74,
+      "winner": {
+        "name": "K. Ramachandran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 61820,
+        "share": 45.49
+      },
+      "runner_up": {
+        "name": "Kappachi D. Vinoth",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 57715,
+        "share": 42.47
+      },
+      "margin": 4105
+    },
+    {
+      "ac_number": 111,
+      "name": "Mettupalayam",
+      "turnout": 75.8,
+      "winner": {
+        "name": "A. K. Selvaraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 105231,
+        "share": 46.75
+      },
+      "runner_up": {
+        "name": "T. R. Shanmuga Sundaram",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 102775,
+        "share": 45.66
+      },
+      "margin": 2456
+    },
+    {
+      "ac_number": 112,
+      "name": "Avanashi",
+      "turnout": 75.79,
+      "winner": {
+        "name": "P. Dhanapal",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 117284,
+        "share": 55.16
+      },
+      "runner_up": {
+        "name": "R. Athiyamaan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 66382,
+        "share": 31.22
+      },
+      "margin": 50902
+    },
+    {
+      "ac_number": 113,
+      "name": "Tiruppur (North)",
+      "turnout": 62.8,
+      "winner": {
+        "name": "K. N. Vijayakumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 113384,
+        "share": 47.62
+      },
+      "runner_up": {
+        "name": "Subramanian M.",
+        "party": "Communist Party of India",
+        "votes": 73282,
+        "share": 30.78
+      },
+      "margin": 40102
+    },
+    {
+      "ac_number": 114,
+      "name": "Tiruppur (South)",
+      "turnout": 62.79,
+      "winner": {
+        "name": "K. Selvaraj",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 75535,
+        "share": 43.31
+      },
+      "runner_up": {
+        "name": "Gunasekaran S",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 70826,
+        "share": 40.61
+      },
+      "margin": 4709
+    },
+    {
+      "ac_number": 115,
+      "name": "Palladam",
+      "turnout": 67.09,
+      "winner": {
+        "name": "M. S. M. Anandan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 126903,
+        "share": 48.53
+      },
+      "runner_up": {
+        "name": "K. Muthurathinam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 94212,
+        "share": 36.03
+      },
+      "margin": 32691
+    },
+    {
+      "ac_number": 116,
+      "name": "Sulur",
+      "turnout": 76.18,
+      "winner": {
+        "name": "V. P. Kandasamy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 118968,
+        "share": 49.23
+      },
+      "runner_up": {
+        "name": "M. Kalichamy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 87036,
+        "share": 36.02
+      },
+      "margin": 31932
+    },
+    {
+      "ac_number": 117,
+      "name": "Kavundampalayam",
+      "turnout": 66.6,
+      "winner": {
+        "name": "G. Arunkumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 135669,
+        "share": 43.78
+      },
+      "runner_up": {
+        "name": "R Krishnan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 125893,
+        "share": 40.62
+      },
+      "margin": 9776
+    },
+    {
+      "ac_number": 118,
+      "name": "Coimbatore (North)",
+      "turnout": 59.87,
+      "winner": {
+        "name": "Amman K. Arjunan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 81454,
+        "share": 40.16
+      },
+      "runner_up": {
+        "name": "V M Shamuga Sundaram",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 77453,
+        "share": 38.19
+      },
+      "margin": 4001
+    },
+    {
+      "ac_number": 119,
+      "name": "Thondamuthur",
+      "turnout": 70.54,
+      "winner": {
+        "name": "S. P. Velumani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 124225,
+        "share": 53.89
+      },
+      "runner_up": {
+        "name": "Karthikeya Sivasenapathy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 82595,
+        "share": 35.83
+      },
+      "margin": 41630
+    },
+    {
+      "ac_number": 120,
+      "name": "Coimbatore (South)",
+      "turnout": 61.22,
+      "winner": {
+        "name": "Vanathi Srinivasan",
+        "party": "Bharatiya Janata Party",
+        "votes": 53209,
+        "share": 34.38
+      },
+      "runner_up": {
+        "name": "Kamal Haasan",
+        "party": "Makkal Needhi Maiam",
+        "votes": 51481,
+        "share": 33.26
+      },
+      "margin": 1728
+    },
+    {
+      "ac_number": 121,
+      "name": "Singanallur",
+      "turnout": 62.11,
+      "winner": {
+        "name": "K. R. Jayaram",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 81244,
+        "share": 40.22
+      },
+      "runner_up": {
+        "name": "Karthik N",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 70390,
+        "share": 34.84
+      },
+      "margin": 10854
+    },
+    {
+      "ac_number": 122,
+      "name": "Kinathukadavu",
+      "turnout": 71.1,
+      "winner": {
+        "name": "S. Damodaran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 101537,
+        "share": 43.68
+      },
+      "runner_up": {
+        "name": "Kuruchi Prabhakaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 100442,
+        "share": 43.21
+      },
+      "margin": 1095
+    },
+    {
+      "ac_number": 123,
+      "name": "Pollachi",
+      "turnout": 78.08,
+      "winner": {
+        "name": "Pollachi V. Jayaraman",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 80567,
+        "share": 45.44
+      },
+      "runner_up": {
+        "name": "K. Varadharajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 78842,
+        "share": 44.47
+      },
+      "margin": 1725
+    },
+    {
+      "ac_number": 124,
+      "name": "Valparai",
+      "turnout": 70.63,
+      "winner": {
+        "name": "T. K. Amulkandasami",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 71672,
+        "share": 49.37
+      },
+      "runner_up": {
+        "name": "Arumugam M.",
+        "party": "Communist Party of India",
+        "votes": 59449,
+        "share": 40.95
+      },
+      "margin": 12223
+    },
+    {
+      "ac_number": 125,
+      "name": "Udumalaipettai",
+      "turnout": 72.05,
+      "winner": {
+        "name": "Udumalai K. Radhakrishnan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 96893,
+        "share": 49.85
+      },
+      "runner_up": {
+        "name": "K. Thennarsu",
+        "party": "Indian National Congress",
+        "votes": 74998,
+        "share": 38.59
+      },
+      "margin": 21895
+    },
+    {
+      "ac_number": 126,
+      "name": "Madathukulam",
+      "turnout": 73.2,
+      "winner": {
+        "name": "C. Mahendran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 84313,
+        "share": 46.35
+      },
+      "runner_up": {
+        "name": "Jayaramakrishnan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 77875,
+        "share": 42.81
+      },
+      "margin": 6438
+    },
+    {
+      "ac_number": 127,
+      "name": "Palani",
+      "turnout": 74.07,
+      "winner": {
+        "name": "I. P. Senthil Kumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 108566,
+        "share": 52.86
+      },
+      "runner_up": {
+        "name": "K. Ravi Manoharan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 78510,
+        "share": 38.23
+      },
+      "margin": 30056
+    },
+    {
+      "ac_number": 128,
+      "name": "Oddanchatram",
+      "turnout": 83.63,
+      "winner": {
+        "name": "R. Sakkarapani",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 109970,
+        "share": 54.51
+      },
+      "runner_up": {
+        "name": "N. P. Nataraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 81228,
+        "share": 40.26
+      },
+      "margin": 28742
+    },
+    {
+      "ac_number": 129,
+      "name": "Athoor",
+      "turnout": 78.76,
+      "winner": {
+        "name": "I. Periyasamy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 165809,
+        "share": 72.11
+      },
+      "runner_up": {
+        "name": "M Thilagabama",
+        "party": "Pattali Makkal Katchi",
+        "votes": 30238,
+        "share": 13.15
+      },
+      "margin": 135571
+    },
+    {
+      "ac_number": 130,
+      "name": "Nilakottai",
+      "turnout": 75.57,
+      "winner": {
+        "name": "S. Thenmozhi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 91461,
+        "share": 49.49
+      },
+      "runner_up": {
+        "name": "S. K. Murugavel Rajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 63843,
+        "share": 34.55
+      },
+      "margin": 27618
+    },
+    {
+      "ac_number": 131,
+      "name": "Natham",
+      "turnout": 79.44,
+      "winner": {
+        "name": "Natham R. Viswanathan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 107762,
+        "share": 47.84
+      },
+      "runner_up": {
+        "name": "M. A. Andi Ambalam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95830,
+        "share": 42.54
+      },
+      "margin": 11932
+    },
+    {
+      "ac_number": 132,
+      "name": "Dindigul",
+      "turnout": 70.49,
+      "winner": {
+        "name": "Dindigul C. Sreenivaasan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 90595,
+        "share": 46.86
+      },
+      "runner_up": {
+        "name": "N. Pandi",
+        "party": "Communist Party of India (Marxist)",
+        "votes": 72848,
+        "share": 37.68
+      },
+      "margin": 17747
+    },
+    {
+      "ac_number": 133,
+      "name": "Vedasandur",
+      "turnout": 80.85,
+      "winner": {
+        "name": "S. Gandhirajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 106481,
+        "share": 49.97
+      },
+      "runner_up": {
+        "name": "V. P. B. Paramasivam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88928,
+        "share": 41.73
+      },
+      "margin": 17553
+    },
+    {
+      "ac_number": 134,
+      "name": "Aravakurichi",
+      "turnout": 82.78,
+      "winner": {
+        "name": "R. Elango",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93369,
+        "share": 52.72
+      },
+      "runner_up": {
+        "name": "K. Annamalai",
+        "party": "Bharatiya Janata Party",
+        "votes": 68553,
+        "share": 38.71
+      },
+      "margin": 24816
+    },
+    {
+      "ac_number": 135,
+      "name": "Karur",
+      "turnout": 84.49,
+      "winner": {
+        "name": "V. Senthilbalaji",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 101757,
+        "share": 49.08
+      },
+      "runner_up": {
+        "name": "M. R. Vijayabhaskar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 89309,
+        "share": 43.08
+      },
+      "margin": 12448
+    },
+    {
+      "ac_number": 136,
+      "name": "Krishnarayapuram",
+      "turnout": 84.91,
+      "winner": {
+        "name": "K. Sivagama Sundari",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 96540,
+        "share": 53.37
+      },
+      "runner_up": {
+        "name": "N. Muthukumar (A) Thanesh",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 64915,
+        "share": 35.88
+      },
+      "margin": 31625
+    },
+    {
+      "ac_number": 137,
+      "name": "Kulithalai",
+      "turnout": 86.88,
+      "winner": {
+        "name": "R. Manickam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 100829,
+        "share": 51.06
+      },
+      "runner_up": {
+        "name": "N. R. Chandrasekar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 77289,
+        "share": 39.14
+      },
+      "margin": 23540
+    },
+    {
+      "ac_number": 138,
+      "name": "Manapaarai",
+      "turnout": 76.54,
+      "winner": {
+        "name": "P. Abdul Samad",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 98077,
+        "share": 44.23
+      },
+      "runner_up": {
+        "name": "Chandraseker. R",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85834,
+        "share": 38.71
+      },
+      "margin": 12243
+    },
+    {
+      "ac_number": 139,
+      "name": "Srirangam",
+      "turnout": 77.07,
+      "winner": {
+        "name": "M. Palaniyandi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 113904,
+        "share": 47.41
+      },
+      "runner_up": {
+        "name": "K. P. Krishnan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 93989,
+        "share": 39.12
+      },
+      "margin": 19915
+    },
+    {
+      "ac_number": 140,
+      "name": "Tiruchirappalli (West)",
+      "turnout": 68.02,
+      "winner": {
+        "name": "K. N. Nehru",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 118133,
+        "share": 64.52
+      },
+      "runner_up": {
+        "name": "V. Padmanathan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 33024,
+        "share": 18.04
+      },
+      "margin": 85109
+    },
+    {
+      "ac_number": 141,
+      "name": "Tiruchirappalli (East)",
+      "turnout": 67.77,
+      "winner": {
+        "name": "Inigo S. Irudayaraj",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 94302,
+        "share": 54.56
+      },
+      "runner_up": {
+        "name": "Vellamandi N. Natarajan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 40505,
+        "share": 23.43
+      },
+      "margin": 53797
+    },
+    {
+      "ac_number": 142,
+      "name": "Thiruverumbur",
+      "turnout": 67.19,
+      "winner": {
+        "name": "Anbil Mahesh",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 105424,
+        "share": 53.51
+      },
+      "runner_up": {
+        "name": "P. Kumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 55727,
+        "share": 28.29
+      },
+      "margin": 49697
+    },
+    {
+      "ac_number": 143,
+      "name": "Lalgudi",
+      "turnout": 80.11,
+      "winner": {
+        "name": "A. Soundara Pandian",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 84914,
+        "share": 48.59
+      },
+      "runner_up": {
+        "name": "D. R. Dharmarajè",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 67965,
+        "share": 38.89
+      },
+      "margin": 16949
+    },
+    {
+      "ac_number": 144,
+      "name": "Manachanallur",
+      "turnout": 80.56,
+      "winner": {
+        "name": "S. Kathiravan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 116334,
+        "share": 59.14
+      },
+      "runner_up": {
+        "name": "M. Paranjothi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 56716,
+        "share": 28.83
+      },
+      "margin": 59618
+    },
+    {
+      "ac_number": 145,
+      "name": "Musiri",
+      "turnout": 77.24,
+      "winner": {
+        "name": "N. Thiyagarajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 90624,
+        "share": 50.43
+      },
+      "runner_up": {
+        "name": "M. Selvarasu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 63788,
+        "share": 35.5
+      },
+      "margin": 26836
+    },
+    {
+      "ac_number": 146,
+      "name": "Thuraiyur",
+      "turnout": 77.77,
+      "winner": {
+        "name": "S. Stalinkumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 87786,
+        "share": 49.91
+      },
+      "runner_up": {
+        "name": "T. Indira Gandhi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 65715,
+        "share": 37.36
+      },
+      "margin": 22071
+    },
+    {
+      "ac_number": 147,
+      "name": "Perambalur",
+      "turnout": 79.28,
+      "winner": {
+        "name": "M. Prabhakaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 122090,
+        "share": 50.87
+      },
+      "runner_up": {
+        "name": "R. Thamizhselvan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 90325,
+        "share": 37.94
+      },
+      "margin": 31765
+    },
+    {
+      "ac_number": 148,
+      "name": "Kunnam",
+      "turnout": 80.39,
+      "winner": {
+        "name": "S. S. Sivasankar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103922,
+        "share": 47.26
+      },
+      "runner_up": {
+        "name": "R. T. Ramachandran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 97593,
+        "share": 44.38
+      },
+      "margin": 6329
+    },
+    {
+      "ac_number": 149,
+      "name": "Ariyalur",
+      "turnout": 85.0,
+      "winner": {
+        "name": "K. Chinnappa",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103975,
+        "share": 46.16
+      },
+      "runner_up": {
+        "name": "Thamarai S. Rajendran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 100741,
+        "share": 44.73
+      },
+      "margin": 3234
+    },
+    {
+      "ac_number": 150,
+      "name": "Jayankondam",
+      "turnout": 81.12,
+      "winner": {
+        "name": "Ka. So. Ka. Kannan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 99529,
+        "share": 46.0
+      },
+      "runner_up": {
+        "name": "K. Balu",
+        "party": "Pattali Makkal Katchi",
+        "votes": 94077,
+        "share": 43.48
+      },
+      "margin": 5452
+    },
+    {
+      "ac_number": 151,
+      "name": "Tittakudi",
+      "turnout": 76.65,
+      "winner": {
+        "name": "C. V. Ganesan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 83726,
+        "share": 49.78
+      },
+      "runner_up": {
+        "name": "D. Periyasamy",
+        "party": "Bharatiya Janata Party",
+        "votes": 62163,
+        "share": 36.96
+      },
+      "margin": 21563
+    },
+    {
+      "ac_number": 152,
+      "name": "Vriddhachalam",
+      "turnout": 77.79,
+      "winner": {
+        "name": "R. Radhakrishnan",
+        "party": "Indian National Congress",
+        "votes": 77064,
+        "share": 39.17
+      },
+      "runner_up": {
+        "name": "J. Karthikeyan",
+        "party": "Pattali Makkal Katchi",
+        "votes": 76202,
+        "share": 38.73
+      },
+      "margin": 862
+    },
+    {
+      "ac_number": 153,
+      "name": "Neyveli",
+      "turnout": 75.06,
+      "winner": {
+        "name": "Saba Rajendran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 75177,
+        "share": 45.8
+      },
+      "runner_up": {
+        "name": "K. Jagan",
+        "party": "Pattali Makkal Katchi",
+        "votes": 74200,
+        "share": 45.21
+      },
+      "margin": 977
+    },
+    {
+      "ac_number": 154,
+      "name": "Panruti",
+      "turnout": 80.26,
+      "winner": {
+        "name": "T. Velmurugan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93801,
+        "share": 47.6
+      },
+      "runner_up": {
+        "name": "R. Rajendran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 89104,
+        "share": 45.22
+      },
+      "margin": 4697
+    },
+    {
+      "ac_number": 155,
+      "name": "Cuddalore",
+      "turnout": 76.0,
+      "winner": {
+        "name": "G. Iyappan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 84563,
+        "share": 46.46
+      },
+      "runner_up": {
+        "name": "M. C. Sampath",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 79412,
+        "share": 43.63
+      },
+      "margin": 5151
+    },
+    {
+      "ac_number": 156,
+      "name": "Kurinjipadi",
+      "turnout": 81.71,
+      "winner": {
+        "name": "M. R. K. Panneerselvam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 101456,
+        "share": 51.04
+      },
+      "runner_up": {
+        "name": "Selvi Ramajayam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 83929,
+        "share": 42.22
+      },
+      "margin": 17527
+    },
+    {
+      "ac_number": 157,
+      "name": "Bhuvanagiri",
+      "turnout": 79.3,
+      "winner": {
+        "name": "A. Arunmozhithevan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 96453,
+        "share": 48.92
+      },
+      "runner_up": {
+        "name": "Durai K. Saravanan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 88194,
+        "share": 44.73
+      },
+      "margin": 8259
+    },
+    {
+      "ac_number": 158,
+      "name": "Chidambaram",
+      "turnout": 73.02,
+      "winner": {
+        "name": "K. A. Pandian",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 91961,
+        "share": 50.16
+      },
+      "runner_up": {
+        "name": "A. S. Abdul Rahman Rabbani",
+        "party": "Indian Union Muslim League",
+        "votes": 75024,
+        "share": 40.92
+      },
+      "margin": 16937
+    },
+    {
+      "ac_number": 159,
+      "name": "Kattumannarkoil",
+      "turnout": 76.61,
+      "winner": {
+        "name": "Sinthanai Selvan",
+        "party": "Viduthalai Chiruthaigal Katchi",
+        "votes": 86056,
+        "share": 49.02
+      },
+      "runner_up": {
+        "name": "N. Murugumaran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 74608,
+        "share": 43.0
+      },
+      "margin": 11448
+    },
+    {
+      "ac_number": 160,
+      "name": "Sirkazhi",
+      "turnout": 75.74,
+      "winner": {
+        "name": "M. Panneerselvam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 94057,
+        "share": 49.16
+      },
+      "runner_up": {
+        "name": "P. V. Bharathi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 81909,
+        "share": 42.81
+      },
+      "margin": 12148
+    },
+    {
+      "ac_number": 161,
+      "name": "Mayiladuthurai",
+      "turnout": 70.97,
+      "winner": {
+        "name": "S. Rajakumar",
+        "party": "Indian National Congress",
+        "votes": 73642,
+        "share": 42.17
+      },
+      "runner_up": {
+        "name": "Sithamalli A. Palanisami",
+        "party": "Pattali Makkal Katchi",
+        "votes": 70900,
+        "share": 40.6
+      },
+      "margin": 2742
+    },
+    {
+      "ac_number": 162,
+      "name": "Poompuhar",
+      "turnout": 75.33,
+      "winner": {
+        "name": "Nivedha M. Murugan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 96102,
+        "share": 46.24
+      },
+      "runner_up": {
+        "name": "S. Pavunraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 92803,
+        "share": 44.65
+      },
+      "margin": 3299
+    },
+    {
+      "ac_number": 163,
+      "name": "Nagapattinam",
+      "turnout": 72.52,
+      "winner": {
+        "name": "Aloor Shanavas",
+        "party": "Viduthalai Chiruthaigal Katchi",
+        "votes": 66281,
+        "share": 46.17
+      },
+      "runner_up": {
+        "name": "Thanga Kathiravan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 59043,
+        "share": 41.13
+      },
+      "margin": 7238
+    },
+    {
+      "ac_number": 164,
+      "name": "Kilvelur",
+      "turnout": 79.99,
+      "winner": {
+        "name": "P. Mahalingam",
+        "party": "Communist Party of India (Marxist)",
+        "votes": 67988,
+        "share": 47.55
+      },
+      "runner_up": {
+        "name": "Vadivel Ravanan",
+        "party": "Pattali Makkal Katchi",
+        "votes": 51003,
+        "share": 35.67
+      },
+      "margin": 16985
+    },
+    {
+      "ac_number": 165,
+      "name": "Vedaranyam",
+      "turnout": 81.99,
+      "winner": {
+        "name": "O. S. Manian",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 78719,
+        "share": 49.8
+      },
+      "runner_up": {
+        "name": "S. K. Vetharathinam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 66390,
+        "share": 42.0
+      },
+      "margin": 12329
+    },
+    {
+      "ac_number": 166,
+      "name": "Thiruthuraipoondi",
+      "turnout": 77.43,
+      "winner": {
+        "name": "K. Marimuthu",
+        "party": "Communist Party of India",
+        "votes": 97092,
+        "share": 52.23
+      },
+      "runner_up": {
+        "name": "C. Suresh Kumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 67024,
+        "share": 36.06
+      },
+      "margin": 30068
+    },
+    {
+      "ac_number": 167,
+      "name": "Mannargudi",
+      "turnout": 74.31,
+      "winner": {
+        "name": "Dr. T. R. B. Rajaa",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 87172,
+        "share": 45.11
+      },
+      "runner_up": {
+        "name": "Siva. Rajamanickam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 49779,
+        "share": 25.76
+      },
+      "margin": 37393
+    },
+    {
+      "ac_number": 168,
+      "name": "Thiruvarur",
+      "turnout": 73.68,
+      "winner": {
+        "name": "K. Poondi Kalaivanan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 108906,
+        "share": 52.29
+      },
+      "runner_up": {
+        "name": "A. N. R. Panneerselvam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 57732,
+        "share": 27.72
+      },
+      "margin": 51174
+    },
+    {
+      "ac_number": 169,
+      "name": "Nannilam",
+      "turnout": 81.51,
+      "winner": {
+        "name": "R. Kamaraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 103637,
+        "share": 46.7
+      },
+      "runner_up": {
+        "name": "S. Jothiraman",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 99213,
+        "share": 44.7
+      },
+      "margin": 4424
+    },
+    {
+      "ac_number": 170,
+      "name": "Thiruvidaimarudur",
+      "turnout": 76.47,
+      "winner": {
+        "name": "Govi. Chezhiyan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 95763,
+        "share": 48.26
+      },
+      "runner_up": {
+        "name": "Union S. Veeramani",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85083,
+        "share": 42.87
+      },
+      "margin": 10680
+    },
+    {
+      "ac_number": 171,
+      "name": "Kumbakonam",
+      "turnout": 72.34,
+      "winner": {
+        "name": "G. Anbalagan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 96057,
+        "share": 48.62
+      },
+      "runner_up": {
+        "name": "M. Srithar Vandayar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 74674,
+        "share": 37.8
+      },
+      "margin": 21383
+    },
+    {
+      "ac_number": 172,
+      "name": "Papanasam",
+      "turnout": 75.49,
+      "winner": {
+        "name": "Dr. M. H. Jawahirullah",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 86567,
+        "share": 43.95
+      },
+      "runner_up": {
+        "name": "K. Gopinathan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 70294,
+        "share": 35.69
+      },
+      "margin": 16273
+    },
+    {
+      "ac_number": 173,
+      "name": "Thiruvaiyaru",
+      "turnout": 78.72,
+      "winner": {
+        "name": "Durai Chandrasekaran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103210,
+        "share": 48.82
+      },
+      "runner_up": {
+        "name": "Poondi S. Venkatesan",
+        "party": "Bharatiya Janata Party",
+        "votes": 49560,
+        "share": 23.44
+      },
+      "margin": 53650
+    },
+    {
+      "ac_number": 174,
+      "name": "Thanjavur",
+      "turnout": 66.98,
+      "winner": {
+        "name": "T. K. G. Neelamegam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103772,
+        "share": 53.25
+      },
+      "runner_up": {
+        "name": "V. Arivudainambi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 56623,
+        "share": 29.06
+      },
+      "margin": 47149
+    },
+    {
+      "ac_number": 175,
+      "name": "Orathanadu",
+      "turnout": 78.7,
+      "winner": {
+        "name": "R. Vaithilingam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 90063,
+        "share": 46.95
+      },
+      "runner_up": {
+        "name": "M. Ramachandran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 61228,
+        "share": 31.92
+      },
+      "margin": 28835
+    },
+    {
+      "ac_number": 176,
+      "name": "Pattukkottai",
+      "turnout": 72.07,
+      "winner": {
+        "name": "K. Annadurai",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 79065,
+        "share": 44.62
+      },
+      "runner_up": {
+        "name": "N. R. Rengarajan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 53796,
+        "share": 30.36
+      },
+      "margin": 25269
+    },
+    {
+      "ac_number": 177,
+      "name": "Peravurani",
+      "turnout": 77.6,
+      "winner": {
+        "name": "Peravurani N. Ashokkumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 89130,
+        "share": 52.17
+      },
+      "runner_up": {
+        "name": "S. V. Thirugnana Sambandam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 65627,
+        "share": 38.41
+      },
+      "margin": 23503
+    },
+    {
+      "ac_number": 178,
+      "name": "Gandharvakottai",
+      "turnout": 78.18,
+      "winner": {
+        "name": "M. Chinnadurai",
+        "party": "Communist Party of India (Marxist)",
+        "votes": 69710,
+        "share": 44.23
+      },
+      "runner_up": {
+        "name": "S. Jayabharati",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 56989,
+        "share": 36.16
+      },
+      "margin": 12721
+    },
+    {
+      "ac_number": 179,
+      "name": "Viralimalai",
+      "turnout": 85.89,
+      "winner": {
+        "name": "C. Vijayabaskar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 102179,
+        "share": 52.83
+      },
+      "runner_up": {
+        "name": "M. Palaniappan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 78581,
+        "share": 40.63
+      },
+      "margin": 23598
+    },
+    {
+      "ac_number": 180,
+      "name": "Pudukkottai",
+      "turnout": 73.72,
+      "winner": {
+        "name": "Dr. V. Muthuraja",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 85802,
+        "share": 47.7
+      },
+      "runner_up": {
+        "name": "V. R. Karthik Thondaiman",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 72801,
+        "share": 40.47
+      },
+      "margin": 13001
+    },
+    {
+      "ac_number": 181,
+      "name": "Thirumayam",
+      "turnout": 76.37,
+      "winner": {
+        "name": "S. Regupathy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 71349,
+        "share": 41.0
+      },
+      "runner_up": {
+        "name": "P. K. Vairamuthu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 69967,
+        "share": 40.2
+      },
+      "margin": 1382
+    },
+    {
+      "ac_number": 182,
+      "name": "Alangudi",
+      "turnout": 79.06,
+      "winner": {
+        "name": "Meyyanathan Siva V",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 87935,
+        "share": 51.17
+      },
+      "runner_up": {
+        "name": "Dharma. Thangavel",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 62088,
+        "share": 36.13
+      },
+      "margin": 25847
+    },
+    {
+      "ac_number": 183,
+      "name": "Aranthangi",
+      "turnout": 70.9,
+      "winner": {
+        "name": "T. Ramachandran",
+        "party": "Indian National Congress",
+        "votes": 81835,
+        "share": 48.7
+      },
+      "runner_up": {
+        "name": "M. Rajanayagam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 50942,
+        "share": 30.31
+      },
+      "margin": 30893
+    },
+    {
+      "ac_number": 184,
+      "name": "Karaikudi",
+      "turnout": 66.96,
+      "winner": {
+        "name": "S. Mangudi",
+        "party": "Indian National Congress",
+        "votes": 75954,
+        "share": 35.75
+      },
+      "runner_up": {
+        "name": "H. Raja",
+        "party": "Bharatiya Janata Party",
+        "votes": 54365,
+        "share": 25.59
+      },
+      "margin": 21589
+    },
+    {
+      "ac_number": 185,
+      "name": "Tiruppattur",
+      "turnout": 72.24,
+      "winner": {
+        "name": "K. R. Periyakaruppan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 103682,
+        "share": 49.19
+      },
+      "runner_up": {
+        "name": "Marudhu Alaguraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 66308,
+        "share": 31.46
+      },
+      "margin": 37374
+    },
+    {
+      "ac_number": 186,
+      "name": "Sivaganga",
+      "turnout": 67.09,
+      "winner": {
+        "name": "P. R. Senthilnathan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 82153,
+        "share": 40.66
+      },
+      "runner_up": {
+        "name": "S. Gunasekaran",
+        "party": "Communist Party of India",
+        "votes": 70900,
+        "share": 35.09
+      },
+      "margin": 11253
+    },
+    {
+      "ac_number": 187,
+      "name": "Manamadurai",
+      "turnout": 72.88,
+      "winner": {
+        "name": "A. Tamilarasi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 89364,
+        "share": 44.01
+      },
+      "runner_up": {
+        "name": "S. Nagarajan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 75273,
+        "share": 37.07
+      },
+      "margin": 14091
+    },
+    {
+      "ac_number": 188,
+      "name": "Melur",
+      "turnout": 74.61,
+      "winner": {
+        "name": "P. Selvam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 83344,
+        "share": 45.6
+      },
+      "runner_up": {
+        "name": "T. Ravichandran",
+        "party": "Indian National Congress",
+        "votes": 48182,
+        "share": 26.36
+      },
+      "margin": 35162
+    },
+    {
+      "ac_number": 189,
+      "name": "Madurai East",
+      "turnout": 72.26,
+      "winner": {
+        "name": "P. Moorthy",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 122729,
+        "share": 51.59
+      },
+      "runner_up": {
+        "name": "Gopalakrishnan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 73125,
+        "share": 30.74
+      },
+      "margin": 49604
+    },
+    {
+      "ac_number": 190,
+      "name": "Sholavandan",
+      "turnout": 80.17,
+      "winner": {
+        "name": "A. Venkatesan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 84240,
+        "share": 48.04
+      },
+      "runner_up": {
+        "name": "Manickam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 67195,
+        "share": 38.32
+      },
+      "margin": 17045
+    },
+    {
+      "ac_number": 191,
+      "name": "Madurai North",
+      "turnout": 64.27,
+      "winner": {
+        "name": "G. Thalapathi",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 73010,
+        "share": 46.64
+      },
+      "runner_up": {
+        "name": "P. Saravanan",
+        "party": "Bharatiya Janata Party",
+        "votes": 50094,
+        "share": 32.0
+      },
+      "margin": 22916
+    },
+    {
+      "ac_number": 192,
+      "name": "Madurai South",
+      "turnout": 62.24,
+      "winner": {
+        "name": "M. Boominathan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 62812,
+        "share": 42.49
+      },
+      "runner_up": {
+        "name": "S.S.Saravanan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 56297,
+        "share": 38.08
+      },
+      "margin": 6515
+    },
+    {
+      "ac_number": 193,
+      "name": "Madurai Central",
+      "turnout": 61.77,
+      "winner": {
+        "name": "Palanivel Thiagarajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 73205,
+        "share": 48.99
+      },
+      "runner_up": {
+        "name": "Jothi Muthuramalingam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 39029,
+        "share": 26.12
+      },
+      "margin": 34176
+    },
+    {
+      "ac_number": 194,
+      "name": "Madurai West",
+      "turnout": 65.67,
+      "winner": {
+        "name": "Sellur K. Raju",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 83883,
+        "share": 41.59
+      },
+      "runner_up": {
+        "name": "C. Chinnammal",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 74762,
+        "share": 37.07
+      },
+      "margin": 9121
+    },
+    {
+      "ac_number": 195,
+      "name": "Thiruparankundram",
+      "turnout": 73.36,
+      "winner": {
+        "name": "V. V. Rajan Chellappa",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 103683,
+        "share": 43.96
+      },
+      "runner_up": {
+        "name": "S. K. Ponnuthai",
+        "party": "Communist Party of India (Marxist)",
+        "votes": 74194,
+        "share": 31.46
+      },
+      "margin": 29489
+    },
+    {
+      "ac_number": 196,
+      "name": "Tirumangalam",
+      "turnout": 78.86,
+      "winner": {
+        "name": "R. B. Udhaya Kumar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 100338,
+        "share": 45.51
+      },
+      "runner_up": {
+        "name": "M. Maniraman",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 86251,
+        "share": 39.12
+      },
+      "margin": 14087
+    },
+    {
+      "ac_number": 197,
+      "name": "Usilampatti",
+      "turnout": 74.19,
+      "winner": {
+        "name": "P. Ayyappan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 71255,
+        "share": 33.53
+      },
+      "runner_up": {
+        "name": "P. V. Kathiravan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 63778,
+        "share": 30.01
+      },
+      "margin": 7477
+    },
+    {
+      "ac_number": 198,
+      "name": "Andipatti",
+      "turnout": 75.28,
+      "winner": {
+        "name": "A. Maharajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93541,
+        "share": 44.64
+      },
+      "runner_up": {
+        "name": "A. Logirajan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85003,
+        "share": 40.57
+      },
+      "margin": 8538
+    },
+    {
+      "ac_number": 199,
+      "name": "Periyakulam",
+      "turnout": 70.69,
+      "winner": {
+        "name": "K. S. Saravana Kumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 92251,
+        "share": 45.71
+      },
+      "runner_up": {
+        "name": "M. Murugan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 70930,
+        "share": 35.15
+      },
+      "margin": 21321
+    },
+    {
+      "ac_number": 200,
+      "name": "Bodinayakanur",
+      "turnout": 77.04,
+      "winner": {
+        "name": "O. Panneerselvam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 100050,
+        "share": 46.58
+      },
+      "runner_up": {
+        "name": "Thanga Tamil Selvan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 89029,
+        "share": 41.45
+      },
+      "margin": 11021
+    },
+    {
+      "ac_number": 201,
+      "name": "Cumbum",
+      "turnout": 70.17,
+      "winner": {
+        "name": "N. Eramakrishnan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 104800,
+        "share": 51.81
+      },
+      "runner_up": {
+        "name": "S. P. M. Syed Khan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 62387,
+        "share": 30.84
+      },
+      "margin": 42413
+    },
+    {
+      "ac_number": 202,
+      "name": "Rajapalayam",
+      "turnout": 74.63,
+      "winner": {
+        "name": "S. Thangappandian",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 74158,
+        "share": 41.5
+      },
+      "runner_up": {
+        "name": "K. T. Rajenthra Bhalaji",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 70260,
+        "share": 39.32
+      },
+      "margin": 3898
+    },
+    {
+      "ac_number": 203,
+      "name": "Srivilliputhur",
+      "turnout": 73.83,
+      "winner": {
+        "name": "E. M. Manraj",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 70475,
+        "share": 38.09
+      },
+      "runner_up": {
+        "name": "P. S. W. Madhava Rao",
+        "party": "Indian National Congress",
+        "votes": 57737,
+        "share": 31.2
+      },
+      "margin": 12738
+    },
+    {
+      "ac_number": 204,
+      "name": "Sattur",
+      "turnout": 75.69,
+      "winner": {
+        "name": "A. R. R. Raghuraman",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 74174,
+        "share": 38.68
+      },
+      "runner_up": {
+        "name": "R. K. Ravichandran",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 62995,
+        "share": 32.85
+      },
+      "margin": 11179
+    },
+    {
+      "ac_number": 205,
+      "name": "Sivakasi",
+      "turnout": 70.88,
+      "winner": {
+        "name": "A. M. S. G. Ashokan",
+        "party": "Indian National Congress",
+        "votes": 78947,
+        "share": 42.66
+      },
+      "runner_up": {
+        "name": "Lakshmi Ganesan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 61628,
+        "share": 33.3
+      },
+      "margin": 17319
+    },
+    {
+      "ac_number": 206,
+      "name": "Virudhunagar",
+      "turnout": 72.16,
+      "winner": {
+        "name": "A. R. R. Seenivasan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 73297,
+        "share": 45.32
+      },
+      "runner_up": {
+        "name": "G. Pandurangan",
+        "party": "Bharatiya Janata Party",
+        "votes": 51598,
+        "share": 32.13
+      },
+      "margin": 21699
+    },
+    {
+      "ac_number": 207,
+      "name": "Aruppukkottai",
+      "turnout": 76.49,
+      "winner": {
+        "name": "Sattur Ramachandran",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 91040,
+        "share": 53.18
+      },
+      "runner_up": {
+        "name": "Vaigaichelvan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 52006,
+        "share": 30.38
+      },
+      "margin": 39034
+    },
+    {
+      "ac_number": 208,
+      "name": "Tiruchuli",
+      "turnout": 78.65,
+      "winner": {
+        "name": "Thangam Thennarasu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 102225,
+        "share": 59.15
+      },
+      "runner_up": {
+        "name": "S. Rajasekar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 41233,
+        "share": 23.86
+      },
+      "margin": 60992
+    },
+    {
+      "ac_number": 209,
+      "name": "Paramakudi",
+      "turnout": 71.11,
+      "winner": {
+        "name": "S. Murugesan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 84864,
+        "share": 46.59
+      },
+      "runner_up": {
+        "name": "N. Sadhan Prabhakar",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 71579,
+        "share": 39.3
+      },
+      "margin": 13285
+    },
+    {
+      "ac_number": 210,
+      "name": "Tiruvadanai",
+      "turnout": 69.3,
+      "winner": {
+        "name": "R. M. Karumanikam",
+        "party": "Indian National Congress",
+        "votes": 79364,
+        "share": 39.33
+      },
+      "runner_up": {
+        "name": "K. C. Animuthu",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 65512,
+        "share": 32.46
+      },
+      "margin": 13852
+    },
+    {
+      "ac_number": 211,
+      "name": "Ramanathapuram",
+      "turnout": 69.41,
+      "winner": {
+        "name": "K. Muthuramalingam",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 111082,
+        "share": 51.88
+      },
+      "runner_up": {
+        "name": "D. Kuppuram",
+        "party": "Bharatiya Janata Party",
+        "votes": 60603,
+        "share": 28.31
+      },
+      "margin": 50479
+    },
+    {
+      "ac_number": 212,
+      "name": "Mudhukulathur",
+      "turnout": 71.13,
+      "winner": {
+        "name": "R. S. Raja Kannappan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 101901,
+        "share": 46.06
+      },
+      "runner_up": {
+        "name": "Keerthika Muniyasamy",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 81180,
+        "share": 36.7
+      },
+      "margin": 20721
+    },
+    {
+      "ac_number": 213,
+      "name": "Vilathikulam",
+      "turnout": 77.06,
+      "winner": {
+        "name": "G. V. Markandayan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 90348,
+        "share": 54.05
+      },
+      "runner_up": {
+        "name": "P. Chinnappan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 51799,
+        "share": 30.99
+      },
+      "margin": 38549
+    },
+    {
+      "ac_number": 214,
+      "name": "Thoothukkudi",
+      "turnout": 65.99,
+      "winner": {
+        "name": "P. Geetha Jeevan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 92314,
+        "share": 49.0
+      },
+      "runner_up": {
+        "name": "S. D. R. Vijayaseelan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 42004,
+        "share": 22.29
+      },
+      "margin": 50310
+    },
+    {
+      "ac_number": 215,
+      "name": "Tiruchendur",
+      "turnout": 71.2,
+      "winner": {
+        "name": "Anitha R. Radhakrishnan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 88274,
+        "share": 50.58
+      },
+      "runner_up": {
+        "name": "M. Radhakrishnan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 63011,
+        "share": 36.1
+      },
+      "margin": 25263
+    },
+    {
+      "ac_number": 216,
+      "name": "Srivaikuntam",
+      "turnout": 73.16,
+      "winner": {
+        "name": "Oorvasi S. Amirtharaj",
+        "party": "Indian National Congress",
+        "votes": 76843,
+        "share": 46.75
+      },
+      "runner_up": {
+        "name": "S. P. Shanmuganathan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 59471,
+        "share": 36.18
+      },
+      "margin": 17372
+    },
+    {
+      "ac_number": 217,
+      "name": "Ottapidaram",
+      "turnout": 70.68,
+      "winner": {
+        "name": "M. C. Shunmugaiah",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 73110,
+        "share": 41.11
+      },
+      "runner_up": {
+        "name": "P. Mohan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 64600,
+        "share": 36.32
+      },
+      "margin": 8510
+    },
+    {
+      "ac_number": 218,
+      "name": "Kovilpatti",
+      "turnout": 67.86,
+      "winner": {
+        "name": "Kadambur C. Raju",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 68556,
+        "share": 37.89
+      },
+      "runner_up": {
+        "name": "T. T. V. Dhinakaran",
+        "party": "Amma Makkal Munnetra Kazhagam",
+        "votes": 56153,
+        "share": 31.04
+      },
+      "margin": 12403
+    },
+    {
+      "ac_number": 219,
+      "name": "Sankarankovil",
+      "turnout": 72.11,
+      "winner": {
+        "name": "E. Raja",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 71347,
+        "share": 38.92
+      },
+      "runner_up": {
+        "name": "V. M. Rajalakshmi",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 66050,
+        "share": 36.03
+      },
+      "margin": 5297
+    },
+    {
+      "ac_number": 220,
+      "name": "Vasudevanallur",
+      "turnout": 72.75,
+      "winner": {
+        "name": "Dr. T. Sadhan Tirumalaikumar",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 68730,
+        "share": 39.08
+      },
+      "runner_up": {
+        "name": "A. Manoharan",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 66363,
+        "share": 37.7
+      },
+      "margin": 2367
+    },
+    {
+      "ac_number": 221,
+      "name": "Kadayanallur",
+      "turnout": 70.71,
+      "winner": {
+        "name": "C. Krishnamurali",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88474,
+        "share": 43.08
+      },
+      "runner_up": {
+        "name": "K. A. M. Muhammed Abubacker",
+        "party": "Indian Union Muslim League",
+        "votes": 64125,
+        "share": 31.22
+      },
+      "margin": 24349
+    },
+    {
+      "ac_number": 222,
+      "name": "Tenkasi",
+      "turnout": 73.19,
+      "winner": {
+        "name": "S. Palani Nadar",
+        "party": "Indian National Congress",
+        "votes": 89315,
+        "share": 41.71
+      },
+      "runner_up": {
+        "name": "S. Selvamohandas Pandian",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 88945,
+        "share": 41.54
+      },
+      "margin": 370
+    },
+    {
+      "ac_number": 223,
+      "name": "Alangulam",
+      "turnout": 78.05,
+      "winner": {
+        "name": "P. H. Manoj Pandian",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 74153,
+        "share": 36.44
+      },
+      "runner_up": {
+        "name": "Dr. Poongothai Aladi Aruna",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 70614,
+        "share": 34.7
+      },
+      "margin": 3539
+    },
+    {
+      "ac_number": 224,
+      "name": "Tirunelveli",
+      "turnout": 67.57,
+      "winner": {
+        "name": "Nainar Nagendran",
+        "party": "Bharatiya Janata Party",
+        "votes": 92282,
+        "share": 46.7
+      },
+      "runner_up": {
+        "name": "A. L. S. Lakshmanan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 69175,
+        "share": 35.01
+      },
+      "margin": 23107
+    },
+    {
+      "ac_number": 225,
+      "name": "Ambasamudram",
+      "turnout": 72.52,
+      "winner": {
+        "name": "E. Subaya",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 85211,
+        "share": 47.96
+      },
+      "runner_up": {
+        "name": "R. Avudaiappan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 68296,
+        "share": 38.44
+      },
+      "margin": 16915
+    },
+    {
+      "ac_number": 226,
+      "name": "Palayamkottai",
+      "turnout": 58.89,
+      "winner": {
+        "name": "M. Abdul Wahab",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 89117,
+        "share": 55.32
+      },
+      "runner_up": {
+        "name": "G. Gerald",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 36976,
+        "share": 22.95
+      },
+      "margin": 52141
+    },
+    {
+      "ac_number": 227,
+      "name": "Nanguneri",
+      "turnout": 69.29,
+      "winner": {
+        "name": "Ruby R. Manoharan",
+        "party": "Indian National Congress",
+        "votes": 75902,
+        "share": 39.43
+      },
+      "runner_up": {
+        "name": "Ganesa Raja",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 59416,
+        "share": 30.86
+      },
+      "margin": 16486
+    },
+    {
+      "ac_number": 228,
+      "name": "Radhapuram",
+      "turnout": 69.18,
+      "winner": {
+        "name": "M. Appavu",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 82331,
+        "share": 43.95
+      },
+      "runner_up": {
+        "name": "I.S. Inbudurai",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 76406,
+        "share": 40.79
+      },
+      "margin": 5925
+    },
+    {
+      "ac_number": 229,
+      "name": "Kanniyakumari",
+      "turnout": 76.66,
+      "winner": {
+        "name": "N. Thalavai Sundaram",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 109745,
+        "share": 48.8
+      },
+      "runner_up": {
+        "name": "S. Austin",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 93532,
+        "share": 41.59
+      },
+      "margin": 16213
+    },
+    {
+      "ac_number": 230,
+      "name": "Nagercoil",
+      "turnout": 68.0,
+      "winner": {
+        "name": "|M. R. Gandhi",
+        "party": "Bharatiya Janata Party",
+        "votes": 88804,
+        "share": 48.21
+      },
+      "runner_up": {
+        "name": "N. Suresh Rajan",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 77135,
+        "share": 41.88
+      },
+      "margin": 11669
+    },
+    {
+      "ac_number": 231,
+      "name": "Colachel",
+      "turnout": 67.95,
+      "winner": {
+        "name": "J. G. Prince",
+        "party": "Indian National Congress",
+        "votes": 90681,
+        "share": 49.56
+      },
+      "runner_up": {
+        "name": "P. Ramesh",
+        "party": "Bharatiya Janata Party",
+        "votes": 65849,
+        "share": 35.99
+      },
+      "margin": 24832
+    },
+    {
+      "ac_number": 232,
+      "name": "Padmanabhapuram",
+      "turnout": 70.65,
+      "winner": {
+        "name": "Mano Thangaraj",
+        "party": "Dravida Munnetra Kazhagam",
+        "votes": 87744,
+        "share": 51.57
+      },
+      "runner_up": {
+        "name": "D. John Thangam",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 60859,
+        "share": 35.77
+      },
+      "margin": 26885
+    },
+    {
+      "ac_number": 233,
+      "name": "Vilavancode",
+      "turnout": 67.12,
+      "winner": {
+        "name": "S. Vijayadharani",
+        "party": "Indian National Congress",
+        "votes": 87473,
+        "share": 52.12
+      },
+      "runner_up": {
+        "name": "R. Jayaseelan",
+        "party": "Bharatiya Janata Party",
+        "votes": 58804,
+        "share": 35.04
+      },
+      "margin": 28669
+    },
+    {
+      "ac_number": 234,
+      "name": "Killiyoor",
+      "turnout": 66.54,
+      "winner": {
+        "name": "S. Rajeshkumar",
+        "party": "Indian National Congress",
+        "votes": 101541,
+        "share": 59.76
+      },
+      "runner_up": {
+        "name": "K. V. Jude Dev",
+        "party": "All India Anna Dravida Munnetra Kazhagam",
+        "votes": 46141,
+        "share": 27.15
+      },
+      "margin": 55400
+    }
+  ]
+}
