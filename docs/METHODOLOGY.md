@@ -97,6 +97,8 @@ Everything in the tracker is read from these titles ([`web/src/lib/dvacParse.ts`
 
 The figures are the publishers' own: MoSPI (state accounts, prices, jobs, health, energy), the RBI (state finances) and the state Department of Economics and Statistics (district income and inflation). The site picks series and converts units for display (for example ₹ crore to ₹ lakh crore). Growth rates are the publisher's own series, not calculated here. Each chart names its source, year and base year. Budget estimates (BE) and revised estimates (RE) are labelled as such and are not actual spending.
 
+**Budget tab.** Department figures are the demands in the Tamil Nadu Appropriation (No. 3) Act, 2026, typed in from the scanned Act and checked to the rupee against its printed totals. They are gross, so they add up to slightly more than the total in the Citizen's Guide. Repayment of debt is left out of the list. Scheme amounts come from the Citizen's Guide; some are total costs, multi-year costs or loan targets rather than this year's spending, and are noted where the Guide says so. All are plans, not money spent.
+
 ## 9. Preview images and share text
 
 The images shown when a link is shared are drawn at build time from the same data: a seat's winner, party and margin; a district's population, seats, trap cases and releases naming it; a minister's photo and portfolios. They are as current as the last build. Party colours are the site's own and imply no endorsement.

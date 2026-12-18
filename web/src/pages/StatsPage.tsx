@@ -20,6 +20,7 @@ import {
   Sun,
   TrendingUp,
   UserRound,
+  Wallet,
   type LucideIcon,
 } from "lucide-react";
 import {
@@ -36,6 +37,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import stats from "virtual:tn-stats";
 
 import { BarList, LineChart } from "@/components/stats/charts";
+import { BudgetSection } from "@/components/stats/BudgetSection";
 import { DistrictMap } from "@/components/stats/DistrictMap";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { downloadCsv } from "@/lib/downloadCsv";
@@ -274,6 +276,7 @@ const TABS = [
   { id: "economy", label: "Economy", icon: IndianRupee },
   { id: "districts", label: "Districts", icon: MapPin },
   { id: "finance", label: "Finances", icon: Landmark },
+  { id: "budget", label: "Budget", icon: Wallet },
   { id: "prices", label: "Prices", icon: ShoppingCart },
   { id: "jobs", label: "Jobs", icon: BriefcaseBusiness },
   { id: "industries", label: "Industries", icon: Factory },
@@ -299,6 +302,7 @@ const SECTION_FRESHNESS: Partial<Record<TabId, string[]>> = {
   energy: ["mospi"],
   districts: ["district-income", "district-inflation"],
   finance: ["rbi"],
+  budget: ["budget"],
 };
 
 function Section({
@@ -1130,18 +1134,31 @@ export default function StatsPage() {
   useEffect(() => {
     // A new tab starts at the top of the page, not where the last one was scrolled to.
     tabBarRef.current?.closest(".overflow-y-auto")?.scrollTo({ top: 0 });
+    // On phones the tabs scroll sideways: bring the open one into view.
+    const nav = tabBarRef.current?.querySelector("nav");
+    const tab = nav?.querySelector<HTMLElement>('[aria-current="page"]');
+    if (nav && tab) {
+      const offset = tab.getBoundingClientRect().left - nav.getBoundingClientRect().left;
+      nav.scrollLeft += offset - (nav.clientWidth - tab.offsetWidth) / 2;
+    }
   }, [active]);
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-6 px-4 py-6 sm:px-6">
-      <header className="space-y-2">
+    <div
+      className={cn(
+        "mx-auto w-full max-w-[112rem] space-y-6 px-4 pb-6 sm:px-6",
+        active === "overview" && "pt-6",
+      )}
+    >
+      {/* Topics open straight at the tabs; the title stays for screen readers. */}
+      <header className={active === "overview" ? "space-y-2" : "sr-only"}>
         <h1 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
           Tamil Nadu in numbers
         </h1>
         <p className="max-w-3xl text-sm text-muted-foreground">
           Official statistics on the state's economy, finances, people and
-          environment, from MoSPI, the RBI and the state's Department of
-          Economics and Statistics.
+          environment, from MoSPI, the RBI and the state's Finance and
+          Economics and Statistics departments.
         </p>
       </header>
 
@@ -1151,7 +1168,7 @@ export default function StatsPage() {
       >
         <nav
           aria-label="Topics"
-          className="flex gap-0.5 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex gap-0.5 overflow-x-auto py-2 md:flex-wrap [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {TABS.filter((t) => hasData(t.id)).map(
             ({ id, label, icon: Icon }) => {
@@ -1181,7 +1198,7 @@ export default function StatsPage() {
         {active === "overview" && (
           <section
             aria-label="Headline figures"
-            className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-4"
+            className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6"
           >
             {tiles.map((t) => (
               <StatTile key={t.label} {...t} />
@@ -1420,6 +1437,15 @@ export default function StatsPage() {
             </ChartCard>
           </Section>
         )}
+
+        <Section
+          icon={Wallet}
+          id="budget"
+          title="State budget"
+          source="Finance Department, Government of Tamil Nadu"
+        >
+          <BudgetSection />
+        </Section>
 
         <Section
           icon={ShoppingCart}

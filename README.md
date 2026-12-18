@@ -69,6 +69,7 @@ tavekagov/
 ├── TN-Map/                       # District and constituency boundaries (GeoJSON)
 ├── TN-MoSPI-Stats/               # MoSPI state statistics
 ├── TN-RBI-State-Finances/        # RBI state finances
+├── TN-Budget/                    # State budget by department and scheme
 ├── TN-District-Income/           # DES district income and inflation
 ├── TN-GOV_Departments/           # Department directory (paused)
 ├── TN-Government-Orders/         # Government Orders, G.O.s (paused)

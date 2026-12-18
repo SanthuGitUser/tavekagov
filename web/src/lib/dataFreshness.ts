@@ -151,6 +151,15 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
       "RBI blocks automated downloads, so the files are saved by hand. The nightly sync checks whether a newer edition is listed.",
   },
   {
+    id: "budget",
+    label: "State budget",
+    covers: "2026-27 Revised Budget by department and scheme",
+    page: { to: "/stats?tab=budget", label: "Tamil Nadu in numbers: Budget" },
+    source: { name: "Finance Department", href: "https://financedept.tn.gov.in/en/" },
+    publishes: "Yearly",
+    check: "fixed",
+  },
+  {
     id: "election-results",
     label: "Election results",
     covers: "2026 Assembly election: round-wise counts and Form 20",

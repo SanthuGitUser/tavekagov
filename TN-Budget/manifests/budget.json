@@ -1,0 +1,1185 @@
+{
+  "year": "2026-27",
+  "stage": "Revised Budget",
+  "presented": "2026-08-05",
+  "sources": {
+    "guide": {
+      "name": "Citizen's Guide, Revised Budget 2026-27",
+      "url": "https://financedept.tn.gov.in/en/my-documents/2020/07/CITIZEN-BUDGET-2026-27-ENGLISH.pdf"
+    },
+    "act": {
+      "name": "Tamil Nadu Appropriation (No. 3) Act, 2026 (G.O. 188, Finance)",
+      "url": "https://financedept.tn.gov.in/en/my-documents/2020/07/G.O.188_Main-Appropriation-Act.pdf"
+    }
+  },
+  "total_spending": 472585,
+  "revenue_sources": [
+    {
+      "label": "State's own taxes",
+      "value": 226740
+    },
+    {
+      "label": "Share in central taxes",
+      "value": 62531
+    },
+    {
+      "label": "Grants from the Union government",
+      "value": 32921
+    },
+    {
+      "label": "State's own non-tax revenue",
+      "value": 27835
+    }
+  ],
+  "revenue_spending": [
+    {
+      "label": "Subsidies and grants",
+      "value": 174494
+    },
+    {
+      "label": "Salaries",
+      "value": 91032
+    },
+    {
+      "label": "Interest payments",
+      "value": 78682
+    },
+    {
+      "label": "Pensions and retirement benefits",
+      "value": 41846
+    },
+    {
+      "label": "Operation and maintenance",
+      "value": 19748
+    }
+  ],
+  "glance": {
+    "columns": [
+      "2024-25 actual",
+      "2025-26 revised",
+      "2026-27 interim",
+      "2026-27 revised budget"
+    ],
+    "rows": [
+      {
+        "label": "Revenue receipts",
+        "values": [
+          282829,
+          309698,
+          344575,
+          350027
+        ]
+      },
+      {
+        "label": "Revenue expenditure",
+        "values": [
+          328669,
+          378917,
+          393272,
+          405802
+        ]
+      },
+      {
+        "label": "Revenue deficit",
+        "values": [
+          45840,
+          69219,
+          48696,
+          55775
+        ]
+      },
+      {
+        "label": "Capital expenditure",
+        "values": [
+          47108,
+          51443,
+          59562,
+          56985
+        ]
+      },
+      {
+        "label": "Net loans and advances",
+        "values": [
+          8439,
+          3360,
+          13708,
+          9075
+        ]
+      },
+      {
+        "label": "Fiscal deficit",
+        "values": [
+          101344,
+          124007,
+          121949,
+          121819
+        ]
+      }
+    ]
+  },
+  "unit": "₹ crore",
+  "demands_total": 474739.06,
+  "debt_repayment": 51970.58,
+  "count": 56,
+  "demands": [
+    {
+      "demand": null,
+      "name": "Debt Charges",
+      "department": null,
+      "total": 76782.16,
+      "revenue": 76782.16,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 50,
+      "name": "Pension and Other Retirement Benefits",
+      "department": null,
+      "total": 47239.75,
+      "revenue": 47239.75,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 43,
+      "name": "School Education",
+      "department": null,
+      "total": 44527.37,
+      "revenue": 42980.88,
+      "capital": 1545.29,
+      "loan": 1.2
+    },
+    {
+      "demand": 42,
+      "name": "Rural Development and Panchayat Raj",
+      "department": null,
+      "total": 39609.42,
+      "revenue": 33970.33,
+      "capital": 5638.09,
+      "loan": 1.0
+    },
+    {
+      "demand": 34,
+      "name": "Municipal Administration and Water Supply",
+      "department": null,
+      "total": 29862.88,
+      "revenue": 17246.89,
+      "capital": 11331.2,
+      "loan": 1284.79
+    },
+    {
+      "demand": 19,
+      "name": "Health and Family Welfare",
+      "department": null,
+      "total": 23357.48,
+      "revenue": 22438.06,
+      "capital": 918.42,
+      "loan": 1.0
+    },
+    {
+      "demand": 21,
+      "name": "Highways and Minor Ports",
+      "department": null,
+      "total": 21523.53,
+      "revenue": 2280.97,
+      "capital": 19242.06,
+      "loan": 0.5
+    },
+    {
+      "demand": 53,
+      "name": "Special Programme Implementation",
+      "department": null,
+      "total": 17150.55,
+      "revenue": 17140.55,
+      "capital": 10.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 14,
+      "name": "Energy",
+      "department": null,
+      "total": 15828.47,
+      "revenue": 15110.72,
+      "capital": 92.8,
+      "loan": 624.95
+    },
+    {
+      "demand": 5,
+      "name": "Agriculture and Farmer's Welfare",
+      "department": null,
+      "total": 14984.61,
+      "revenue": 14780.86,
+      "capital": 201.75,
+      "loan": 2.0
+    },
+    {
+      "demand": 13,
+      "name": "Food and Consumer Protection",
+      "department": "Co-operation, Food and Consumer Protection",
+      "total": 14829.8,
+      "revenue": 14529.8,
+      "capital": 300.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 22,
+      "name": "Police",
+      "department": "Home, Prohibition and Excise",
+      "total": 14552.03,
+      "revenue": 13961.95,
+      "capital": 566.58,
+      "loan": 23.5
+    },
+    {
+      "demand": 48,
+      "name": "Transport",
+      "department": null,
+      "total": 13561.46,
+      "revenue": 8673.57,
+      "capital": 3946.36,
+      "loan": 941.53
+    },
+    {
+      "demand": 45,
+      "name": "Social Welfare and Women Empowerment",
+      "department": null,
+      "total": 9818.53,
+      "revenue": 9794.13,
+      "capital": 23.4,
+      "loan": 1.0
+    },
+    {
+      "demand": 40,
+      "name": "Water Resources",
+      "department": null,
+      "total": 9264.03,
+      "revenue": 5006.76,
+      "capital": 4256.27,
+      "loan": 1.0
+    },
+    {
+      "demand": 26,
+      "name": "Housing and Urban Development",
+      "department": null,
+      "total": 8852.11,
+      "revenue": 3363.11,
+      "capital": 0.0,
+      "loan": 5489.0
+    },
+    {
+      "demand": 41,
+      "name": "Revenue and Disaster Management",
+      "department": null,
+      "total": 8819.09,
+      "revenue": 8817.28,
+      "capital": 0.03,
+      "loan": 1.79
+    },
+    {
+      "demand": 20,
+      "name": "Higher Education",
+      "department": null,
+      "total": 8393.16,
+      "revenue": 7734.11,
+      "capital": 658.55,
+      "loan": 0.5
+    },
+    {
+      "demand": 12,
+      "name": "Co-operation",
+      "department": "Co-operation, Food and Consumer Protection",
+      "total": 8028.69,
+      "revenue": 8026.69,
+      "capital": 0.0,
+      "loan": 2.0
+    },
+    {
+      "demand": 16,
+      "name": "Finance",
+      "department": null,
+      "total": 5426.21,
+      "revenue": 5184.27,
+      "capital": 15.37,
+      "loan": 226.57
+    },
+    {
+      "demand": 27,
+      "name": "Industries, Investment Promotion and Commerce",
+      "department": null,
+      "total": 4413.65,
+      "revenue": 2237.29,
+      "capital": 1515.84,
+      "loan": 660.52
+    },
+    {
+      "demand": 4,
+      "name": "Social Justice",
+      "department": null,
+      "total": 3937.59,
+      "revenue": 3036.26,
+      "capital": 900.34,
+      "loan": 1.0
+    },
+    {
+      "demand": 51,
+      "name": "Relief on Account of Natural Calamities",
+      "department": null,
+      "total": 2713.14,
+      "revenue": 2713.14,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 3,
+      "name": "Administration of Justice",
+      "department": null,
+      "total": 2486.49,
+      "revenue": 2486.49,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 44,
+      "name": "Micro, Small and Medium Enterprises",
+      "department": null,
+      "total": 2142.36,
+      "revenue": 2141.86,
+      "capital": 0.0,
+      "loan": 0.5
+    },
+    {
+      "demand": 32,
+      "name": "Labour Welfare and Skill Development",
+      "department": null,
+      "total": 2022.51,
+      "revenue": 1800.99,
+      "capital": 219.33,
+      "loan": 2.2
+    },
+    {
+      "demand": 6,
+      "name": "Animal Husbandry",
+      "department": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",
+      "total": 1994.02,
+      "revenue": 1806.31,
+      "capital": 186.7,
+      "loan": 1.0
+    },
+    {
+      "demand": 39,
+      "name": "Buildings",
+      "department": "Public Works",
+      "total": 1916.52,
+      "revenue": 521.64,
+      "capital": 1394.08,
+      "loan": 0.8
+    },
+    {
+      "demand": 38,
+      "name": "Public Department",
+      "department": null,
+      "total": 1892.28,
+      "revenue": 1748.88,
+      "capital": 133.15,
+      "loan": 10.25
+    },
+    {
+      "demand": 9,
+      "name": "Backward Classes, Most Backward Classes and Minorities Welfare",
+      "department": null,
+      "total": 1699.77,
+      "revenue": 1418.04,
+      "capital": 280.79,
+      "loan": 0.94
+    },
+    {
+      "demand": 17,
+      "name": "Handlooms and Textiles",
+      "department": "Handlooms, Handicrafts, Textiles and Khadi",
+      "total": 1677.71,
+      "revenue": 1667.21,
+      "capital": 10.0,
+      "loan": 0.5
+    },
+    {
+      "demand": 54,
+      "name": "Forests",
+      "department": "Environment, Climate Change and Forests",
+      "total": 1582.42,
+      "revenue": 781.99,
+      "capital": 800.43,
+      "loan": 0.0
+    },
+    {
+      "demand": 7,
+      "name": "Fisheries and Fishermen Welfare",
+      "department": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",
+      "total": 1536.0,
+      "revenue": 799.86,
+      "capital": 736.14,
+      "loan": 0.0
+    },
+    {
+      "demand": 52,
+      "name": "Welfare of Differently Abled Persons",
+      "department": null,
+      "total": 1485.18,
+      "revenue": 1481.83,
+      "capital": 3.34,
+      "loan": 0.0
+    },
+    {
+      "demand": 8,
+      "name": "Dairy Development",
+      "department": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",
+      "total": 1350.31,
+      "revenue": 250.31,
+      "capital": 600.0,
+      "loan": 500.0
+    },
+    {
+      "demand": 49,
+      "name": "Youth Welfare and Sports Development",
+      "department": null,
+      "total": 1051.46,
+      "revenue": 697.36,
+      "capital": 353.59,
+      "loan": 0.5
+    },
+    {
+      "demand": 24,
+      "name": "Prisons and Correctional Services",
+      "department": "Home, Prohibition and Excise",
+      "total": 870.94,
+      "revenue": 570.93,
+      "capital": 300.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 25,
+      "name": "Motor Vehicles Acts - Administration",
+      "department": "Home, Prohibition and Excise",
+      "total": 848.34,
+      "revenue": 848.33,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 29,
+      "name": "Tourism, Art and Culture",
+      "department": "Tourism, Culture and Special Initiatives",
+      "total": 775.05,
+      "revenue": 375.43,
+      "capital": 397.61,
+      "loan": 2.0
+    },
+    {
+      "demand": 47,
+      "name": "Hindu Religious and Charitable Endowments",
+      "department": "Commercial Taxes, Registration and Religious Endowments",
+      "total": 708.39,
+      "revenue": 683.33,
+      "capital": 25.06,
+      "loan": 0.0
+    },
+    {
+      "demand": 23,
+      "name": "Fire and Rescue Services",
+      "department": "Home, Prohibition and Excise",
+      "total": 674.57,
+      "revenue": 587.55,
+      "capital": 87.01,
+      "loan": 0.0
+    },
+    {
+      "demand": 10,
+      "name": "Commercial Taxes",
+      "department": "Commercial Taxes, Registration and Religious Endowments",
+      "total": 651.4,
+      "revenue": 650.4,
+      "capital": 0.0,
+      "loan": 1.0
+    },
+    {
+      "demand": 11,
+      "name": "Stamps and Registration",
+      "department": "Commercial Taxes, Registration and Religious Endowments",
+      "total": 474.67,
+      "revenue": 474.67,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 36,
+      "name": "Planning and Development",
+      "department": null,
+      "total": 465.94,
+      "revenue": 365.69,
+      "capital": 99.25,
+      "loan": 1.0
+    },
+    {
+      "demand": 55,
+      "name": "Natural Resources",
+      "department": null,
+      "total": 437.6,
+      "revenue": 434.1,
+      "capital": 3.0,
+      "loan": 0.5
+    },
+    {
+      "demand": 35,
+      "name": "Human Resources Management",
+      "department": null,
+      "total": 424.22,
+      "revenue": 368.16,
+      "capital": 53.06,
+      "loan": 3.0
+    },
+    {
+      "demand": 31,
+      "name": "Information Technology and Digital Services",
+      "department": null,
+      "total": 397.96,
+      "revenue": 288.4,
+      "capital": 109.07,
+      "loan": 0.5
+    },
+    {
+      "demand": 37,
+      "name": "Prohibition and Excise",
+      "department": "Home, Prohibition and Excise",
+      "total": 344.13,
+      "revenue": 343.98,
+      "capital": 0.14,
+      "loan": 0.0
+    },
+    {
+      "demand": 28,
+      "name": "Information and Publicity",
+      "department": "Tamil Development and Information",
+      "total": 292.77,
+      "revenue": 292.77,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 18,
+      "name": "Khadi, Village Industries and Handicrafts",
+      "department": "Handlooms, Handicrafts, Textiles and Khadi",
+      "total": 251.3,
+      "revenue": 251.3,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 30,
+      "name": "Stationery and Printing",
+      "department": "Tamil Development and Information",
+      "total": 183.83,
+      "revenue": 183.83,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 15,
+      "name": "Environment and Climate Change",
+      "department": "Environment, Climate Change and Forests",
+      "total": 179.45,
+      "revenue": 102.44,
+      "capital": 72.0,
+      "loan": 5.0
+    },
+    {
+      "demand": 46,
+      "name": "Tamil Development",
+      "department": "Tamil Development and Information",
+      "total": 139.06,
+      "revenue": 138.06,
+      "capital": 0.0,
+      "loan": 1.0
+    },
+    {
+      "demand": 33,
+      "name": "Law",
+      "department": null,
+      "total": 124.8,
+      "revenue": 122.8,
+      "capital": 0.0,
+      "loan": 2.0
+    },
+    {
+      "demand": 2,
+      "name": "Governor and Council of Ministers",
+      "department": null,
+      "total": 98.85,
+      "revenue": 98.85,
+      "capital": 0.0,
+      "loan": 0.0
+    },
+    {
+      "demand": 1,
+      "name": "State Legislature",
+      "department": null,
+      "total": 83.05,
+      "revenue": 82.05,
+      "capital": 0.0,
+      "loan": 1.0
+    }
+  ],
+  "schemes": [
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Perunthalaivar Kamarajar Breakfast Scheme",
+      "crore": 710,
+      "note": "Extended to Classes VI-VIII; amount includes Classes I-V"
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Puratchi Thalaivar MGR Nutritious Meal Scheme",
+      "crore": 2848,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Welfare schemes for school children",
+      "crore": 1605,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Pre-Matric Scholarship",
+      "crore": 210,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Post-Matric Scholarship",
+      "crore": 1085,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Fees for students admitted under the 7.5% preferential allotment",
+      "crore": 594,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Annal Ambedkar Overseas Higher Education Assistance Scheme",
+      "crore": 131,
+      "note": "Estimated cost"
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Laptops for college students",
+      "crore": 2000,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Education",
+      "name": "Grants to universities",
+      "crore": 1807,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Women and children",
+      "name": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme",
+      "crore": 1092,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Women and children",
+      "name": "Integrated Child Development Services Scheme",
+      "crore": 3700,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Women and children",
+      "name": "Magalir Urimai Thittam",
+      "crore": 14414,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Welfare",
+      "name": "Social security pensions",
+      "crore": 5475,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Welfare",
+      "name": "Free distribution of dhotis and sarees",
+      "crore": 613,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Welfare",
+      "name": "Subsidies and grants for the Public Distribution System",
+      "crore": 14019,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Transport and roads",
+      "name": "Assistance to transport undertakings",
+      "crore": 10108,
+      "note": "Free and concessional bus passes, diesel subsidy, viability gap funding, share capital and loans"
+    },
+    {
+      "kind": "ongoing",
+      "category": "Welfare",
+      "name": "Welfare of differently abled",
+      "crore": 609,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Farming and fisheries",
+      "name": "Welfare of fisherfolk",
+      "crore": 568,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Welfare",
+      "name": "Iyothee Thass Pandithar Habitation Development Scheme",
+      "crore": 300,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Women and children",
+      "name": "Free milch cows to women",
+      "crore": 57,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Health",
+      "name": "National Health Mission",
+      "crore": 3231,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Health",
+      "name": "Chief Minister's Comprehensive Health Insurance Scheme",
+      "crore": 1647,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Health",
+      "name": "Supply of medicine through TNMSC",
+      "crore": 572,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Water and environment",
+      "name": "Comprehensive Water Resources Development Programme",
+      "crore": 2070,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Water and environment",
+      "name": "Desalination plant at Perur (400 MLD)",
+      "crore": 1500,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Transport and roads",
+      "name": "Chennai Metro Rail Project, Phase II",
+      "crore": 3731,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Farming and fisheries",
+      "name": "Micro irrigation schemes",
+      "crore": 1124,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Transport and roads",
+      "name": "Comprehensive Road Infrastructure Development Programme",
+      "crore": 9300,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Transport and roads",
+      "name": "Chennai Peripheral Ring Road Project",
+      "crore": 3540,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Energy",
+      "name": "Assistance to power utilities",
+      "crore": 22626,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Industry and jobs",
+      "name": "Investment promotion incentive for industries",
+      "crore": 2500,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Industry and jobs",
+      "name": "Assistance to MSME",
+      "crore": 2021,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Water and environment",
+      "name": "TN-SHORE mangrove afforestation",
+      "crore": 40,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Welfare",
+      "name": "Aandror Membattu Thittam",
+      "crore": 250,
+      "note": null
+    },
+    {
+      "kind": "ongoing",
+      "category": "Culture and tourism",
+      "name": "HR & CE temple renovation amenities",
+      "crore": 418,
+      "note": "Total cost"
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "Revision of school education curriculum",
+      "crore": 25,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "Perunthalaivar Kamarajar Schools of Excellence",
+      "crore": 125,
+      "note": "Residential schools for Classes IX to XII"
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "Palli Niraivu Thittam",
+      "crore": 300,
+      "note": "Modernising 3,734 government schools; total estimated cost ₹2,132 crore"
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "Redesign of public libraries",
+      "crore": 10,
+      "note": "38 district central libraries"
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "Super Clean Super Campus Scheme",
+      "crore": 139,
+      "note": "Cleaning and security in 10,000 government schools"
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "Anti-drug awareness and prevention in schools",
+      "crore": 7,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Education",
+      "name": "TN-SUDAR student hostels",
+      "crore": 3200,
+      "note": "200 hostels with 1 lakh beds under a public-private partnership"
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "Vetri Skill Training Scheme",
+      "crore": 150,
+      "note": "12 lakh college students and 1 lakh unemployed youth"
+    },
+    {
+      "kind": "new",
+      "category": "Sports",
+      "name": "Tamil Nadu Rural Sports Competition",
+      "crore": 42,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Sports",
+      "name": "Olympic Centres of Excellence",
+      "crore": 50,
+      "note": "10 centres"
+    },
+    {
+      "kind": "new",
+      "category": "Welfare",
+      "name": "Financial assistance for modern AI-based assistive devices",
+      "crore": null,
+      "note": "Up to 50% of the cost, at most ₹30,000"
+    },
+    {
+      "kind": "new",
+      "category": "Women and children",
+      "name": "Annan Seer to brides",
+      "crore": 812,
+      "note": "8-gram gold coin and silk saree"
+    },
+    {
+      "kind": "new",
+      "category": "Women and children",
+      "name": "Thai Maaman Thanga Mothiram Thittam (gold ring)",
+      "crore": 560,
+      "note": "1-gram gold ring for babies born in government hospitals"
+    },
+    {
+      "kind": "new",
+      "category": "Women and children",
+      "name": "Singappenngal Valimaippaduthum Thittam",
+      "crore": 38000,
+      "note": "Annual credit plan: loans to be given out, not budget spending"
+    },
+    {
+      "kind": "new",
+      "category": "Women and children",
+      "name": "Vetri Magalir Goat Rearing Scheme",
+      "crore": 110,
+      "note": "Five goats or sheep each for 30,000 women and others in need"
+    },
+    {
+      "kind": "new",
+      "category": "Health",
+      "name": "Thai Care Maternity Centres",
+      "crore": 23,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Health",
+      "name": "Mobile Geriatric Treatment Centres",
+      "crore": 33,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Farming and fisheries",
+      "name": "Crop loan waiver",
+      "crore": 5932,
+      "note": "14.43 lakh farmers"
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "SIPCOT new industrial parks (backward districts)",
+      "crore": 3200,
+      "note": "Over 5 years"
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "Guidance 3.0 and Single Window Portal 3.0",
+      "crore": null,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "Green Steel Production Initiative",
+      "crore": 60,
+      "note": "Total project cost ₹300 crore over 5 years"
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "Tamil Nadu Palmyra Development Corporation",
+      "crore": 16,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Energy",
+      "name": "Free electricity raised to 200 units (bi-monthly)",
+      "crore": 1545,
+      "note": "For homes using up to 500 units in two months"
+    },
+    {
+      "kind": "new",
+      "category": "Transport and roads",
+      "name": "Electric buses",
+      "crore": 500,
+      "note": "1,000 AC electric buses for Chennai MTC; for depot fixtures"
+    },
+    {
+      "kind": "new",
+      "category": "Housing and development",
+      "name": "Urban poor housing (multi-storied tenements)",
+      "crore": 1253,
+      "note": "Completing 24,131 tenements and starting 14,194"
+    },
+    {
+      "kind": "new",
+      "category": "Housing and development",
+      "name": "Chief Minister Integrated Urban Development Mission",
+      "crore": 2117,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Housing and development",
+      "name": "Metropolitan Youth and Family Housing Scheme (MY HOME)",
+      "crore": 3500,
+      "note": "Viability gap funding; total investment ₹15,000 crore through a public-private partnership"
+    },
+    {
+      "kind": "new",
+      "category": "Transport and roads",
+      "name": "Road repair under performance-based contracts, and Namma Salai app",
+      "crore": 250,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "Tamil Nadu Eco-Tourism Mission",
+      "crore": 25,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Water and environment",
+      "name": "River pollution abatement: Cauvery, Vaigai, Tamiraparani",
+      "crore": 25,
+      "note": "Feasibility study and project report"
+    },
+    {
+      "kind": "new",
+      "category": "Housing and development",
+      "name": "Vetri Veedu Thittam",
+      "crore": 3500,
+      "note": "Estimated cost; 70,000 houses in the first year"
+    },
+    {
+      "kind": "new",
+      "category": "Housing and development",
+      "name": "TN-VETRI rural infrastructure",
+      "crore": 6000,
+      "note": "Per annum"
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "VB-G RAM-G Scheme",
+      "crore": 12642,
+      "note": "Rural employment; the state's share is ₹5,057 crore"
+    },
+    {
+      "kind": "new",
+      "category": "Industry and jobs",
+      "name": "Vetri 150 Initiative",
+      "crore": 100,
+      "note": "25 more days of work after 125 days under VB-G RAM-G"
+    },
+    {
+      "kind": "new",
+      "category": "Police and safety",
+      "name": "Singappen Special Task Force",
+      "crore": 354,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Police and safety",
+      "name": "Special Task Force against narcotics and gangs (STING)",
+      "crore": null,
+      "note": "65 units"
+    },
+    {
+      "kind": "new",
+      "category": "Police and safety",
+      "name": "Rehabilitation Fund (drug de-addiction)",
+      "crore": 70,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Farming and fisheries",
+      "name": "Kaalnadaigal Kaappom livestock insurance",
+      "crore": 31,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "Tamil heritage sites along East Coast Road",
+      "crore": 5,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "Senior Citizens' Pilgrimage Scheme",
+      "crore": 20,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "Pilgrim rest houses",
+      "crore": 60,
+      "note": "Thirukadaiyur, Nagore and Velankanni"
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "River tourism",
+      "crore": 53,
+      "note": "Cauvery, Vaigai and Thamirabarani"
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "Food and Arts Festival",
+      "crore": 20,
+      "note": null
+    },
+    {
+      "kind": "new",
+      "category": "Culture and tourism",
+      "name": "Folk Artists Livelihood Protection Scheme",
+      "crore": 23,
+      "note": "200 troupes"
+    }
+  ]
+}
