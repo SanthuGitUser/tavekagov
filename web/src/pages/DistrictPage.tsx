@@ -293,7 +293,7 @@ export function DistrictPage() {
   const around = neighbouringDistricts(name);
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-4 pb-6">
+    <div className="mx-auto w-full max-w-[112rem] space-y-4 pb-6">
       <nav className="flex flex-wrap items-center justify-between gap-2 text-sm" aria-label="Districts">
         <Link
           to="/districts"

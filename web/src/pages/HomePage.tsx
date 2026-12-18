@@ -415,7 +415,7 @@ function ElectionBanner() {
 
 export function HomePage() {
   return (
-    <div className="mx-auto flex w-full max-w-7xl flex-col gap-5 pb-6">
+    <div className="mx-auto flex w-full max-w-[112rem] flex-col gap-5 pb-6">
       <Hero />
       <WhatsNew />
       <NumbersStrip />

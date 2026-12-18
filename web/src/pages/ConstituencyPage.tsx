@@ -112,7 +112,7 @@ export function ConstituencyPage() {
     election.bye && election.may && election.bye.winner.code !== election.may.winner.code;
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-4 pb-6">
+    <div className="mx-auto w-full max-w-[112rem] space-y-4 pb-6">
       <nav className="flex flex-wrap items-center justify-between gap-2 text-sm" aria-label="Constituencies">
         <Link to="/constituencies" className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground">
           <ArrowLeft className="size-4" aria-hidden /> All constituencies

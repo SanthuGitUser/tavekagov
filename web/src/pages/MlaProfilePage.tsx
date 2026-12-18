@@ -78,7 +78,7 @@ export function MlaProfilePage() {
   const colleagues = seatsInDistrict(seat).filter((s) => s.ac_number !== seat.ac_number);
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-4 pb-6">
+    <div className="mx-auto w-full max-w-[112rem] space-y-4 pb-6">
       <nav aria-label="MLAs">
         <Link to="/mla" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
           <ArrowLeft className="size-4" aria-hidden /> All MLAs
