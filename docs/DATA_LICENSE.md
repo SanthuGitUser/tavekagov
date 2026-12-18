@@ -12,11 +12,20 @@ This page explains the terms as the project understands them. It is not legal ad
 
 ## Reusing TavekaGov's data
 
-You may copy, share and adapt TavekaGov's own data work for any purpose, including commercially, under CC BY 4.0, as long as you:
+You may copy, share and adapt TavekaGov's own data work under CC BY 4.0, including commercially, **except for the material listed under [What CC BY doesn't cover](#what-cc-by-doesnt-cover)**, as long as you:
 
 1. **credit TavekaGov** and link to the site or repository;
 2. **say if you changed** the data;
 3. **keep the source credits** for the underlying material (below).
+
+### What CC BY doesn't cover
+
+Some sources set terms that TavekaGov can't loosen. Data that comes from them keeps those terms, even in TavekaGov's files:
+
+- **Booth-level results (Form 20)** from the Chief Electoral Officer, Tamil Nadu, and anything worked out from them: credit the source, and **no commercial use**.
+- **Weather** from Open-Meteo's free service: **no commercial use** of the service.
+- **District borders** from OpenStreetMap: ODbL, with credit and share-alike.
+- **Text adapted from Wikipedia** (minister portfolios, vacancies, district lists, 2021 results): CC BY-SA, with credit and share-alike.
 
 Suggested credit:
 
@@ -31,25 +40,25 @@ To cite TavekaGov in research, give the site URL, the date you accessed it and, 
 | Source | Material | Notes |
 |---|---|---|
 | Directorate of Information and Public Relations, [dipr.tn.gov.in](https://dipr.tn.gov.in/) | Press release titles, dates, PDF links | PDFs are linked, not copied |
-| Government of Tamil Nadu, [tn.gov.in](https://www.tn.gov.in/) | Photo releases, ministers, districts, departments, G.O.s | Images are linked from tn.gov.in; minister photos are also embedded in the preview images |
+| Government of Tamil Nadu, [tn.gov.in](https://www.tn.gov.in/) | Photo releases, ministers, districts, departments, G.O.s | Images are linked from tn.gov.in, not copied |
 | Directorate of Vigilance and Anti-Corruption, [dvac.tn.gov.in](https://www.dvac.tn.gov.in/) | Press release titles, PDF links | |
-| Election Commission of India, [results.eci.gov.in](https://results.eci.gov.in/), via the [Internet Archive](https://web.archive.org/) | 2026 round-wise counts | |
-| Chief Electoral Officer, Tamil Nadu | Form 20 booth-level returns | |
+| Election Commission of India, [results.eci.gov.in](https://results.eci.gov.in/), via the [Internet Archive](https://web.archive.org/) | 2026 round-wise counts; MLA names and parties | |
+| Chief Electoral Officer, Tamil Nadu, [elections.tn.gov.in](https://www.elections.tn.gov.in/) | Form 20 booth-level returns | Free to use with credit; **no commercial use** |
+| Finance Department, Tamil Nadu, [financedept.tn.gov.in](https://financedept.tn.gov.in/en/) | State budget figures (Citizen's Guide, demand books, Appropriation Act) | Credit the department and the document |
 | [MoSPI](https://www.mospi.gov.in/) eSankhyiki API, [RBI](https://www.rbi.org.in/), Department of Economics and Statistics, Tamil Nadu | Statistics | Credit the publisher and the publication or table |
-| [Wikipedia](https://en.wikipedia.org/) | Minister portfolios; 2021 Assembly results | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit Wikipedia, and share adaptations of these fields under the same licence |
-| [Open-Meteo](https://open-meteo.com/) | Weather on the district map (fetched live, not stored) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Tamil Digital Library, [NewsData.io](https://newsdata.io/), TVK manifesto | Paused sections | Their own terms |
+| [Wikipedia](https://en.wikipedia.org/) | Minister portfolios; 2021 Assembly results; vacant seats; which district each seat is in | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit Wikipedia, and share adaptations of these fields under the same licence |
+| [Open-Meteo](https://open-meteo.com/) | Weather on the district map (fetched live, not stored) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the free service is for non-commercial use |
+| Tamil Digital Library, TVK manifesto | Paused sections | Their own terms |
 
 **Government publications.** These are public information, and Indian copyright law allows several uses of government material without permission (for example, section 52 of the Copyright Act, 1957). That doesn't make every item free to reuse: the [Government Open Data License – India](https://www.data.gov.in/Godl) covers data published on data.gov.in, not automatically every state portal, and photographs may belong to their photographers. When in doubt, link to the official item rather than copying it, and credit the department that published it.
 
-**Photos of people** (ministers, MLAs) are reproduced from official sites to identify office holders. Don't use them to suggest that a person endorses anything.
+**Photos of people** (ministers) are shown from official sites to identify office holders. Don't use them to suggest that a person endorses anything.
 
 ## Map boundaries
 
 | Map | Source | Licence |
 |---|---|---|
-| District boundaries | [udit-001/india-maps-data](https://github.com/udit-001/india-maps-data) | See the upstream repository |
-| Mayiladuthurai and updated Nagapattinam | [MapIt](https://global.mapit.mysociety.org/) / [OpenStreetMap](https://www.openstreetmap.org/copyright) | [ODbL](https://opendatacommons.org/licenses/odbl/): credit "© OpenStreetMap contributors" |
+| District boundaries | [OpenStreetMap](https://www.openstreetmap.org/copyright) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/): credit "© OpenStreetMap contributors". `TN-Map/tamil-nadu-districts.geojson` is itself under the ODbL, not CC BY |
 | Assembly constituency boundaries | [DataMeet Community Maps](https://projects.datameet.org/maps/assembly-constituencies/) | [CC BY 2.5 India](https://creativecommons.org/licenses/by/2.5/in/) |
 
 Boundaries are for display only. They aren't official survey boundaries and may not match the Survey of India's maps of India's external borders.

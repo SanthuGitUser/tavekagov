@@ -11,11 +11,6 @@ import { getGovernmentOrders, tamilNaduGovernmentOrdersFeed } from "@/lib/tamilN
 import { getMagazines, tamilNaduMagazineFeed } from "@/lib/tamilNaduMagazineFeed";
 import { getChiefMinister, tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import {
-  getAvailableNewsDates,
-  getLatestNewsDate,
-  loadNewsArticlesForDateRange,
-} from "@/lib/tamilNaduNewsFeed";
-import {
   getMonthlyPressReleaseCountsForRange,
   getRecentPressReleasesForRange,
   tamilNaduPressReleaseFeed,
@@ -43,23 +38,6 @@ export function inDashboardDateRange(
 ): boolean {
   if (!range) return true;
   return date >= range.from && date <= range.to;
-}
-
-export function resolveDashboardNewsRange(
-  range: { from: string; to: string } | null,
-): { from: string; to: string } {
-  const latest = getLatestNewsDate();
-  const earliest = getAvailableNewsDates().at(-1) ?? latest;
-  if (!range) return { from: earliest, to: latest };
-  return range;
-}
-
-export async function fetchNewsArticleCountForRange(
-  range: { from: string; to: string } | null,
-): Promise<number> {
-  const resolved = resolveDashboardNewsRange(range);
-  const articles = await loadNewsArticlesForDateRange(resolved.from, resolved.to);
-  return articles.length;
 }
 
 export async function fetchTvkManifestoSectionCount(): Promise<number> {

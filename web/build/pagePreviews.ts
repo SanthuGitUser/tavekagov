@@ -17,7 +17,7 @@ import { dvacDistrictIn, dvacKind, makeDistrictMatchers, rupees } from "../src/l
 import { partyCodeFromEciName } from "../src/lib/partyCodes.ts";
 import { readPublicationFeeds } from "./dailyJsonBundlePlugin.ts";
 import { findMentions } from "./districtMentions.ts";
-import { fetchPhoto, mapLimit, renderCard, type Card } from "./previewImages.ts";
+import { renderCard, type Card } from "./previewImages.ts";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const SITE_ORIGIN = process.env.SITE_ORIGIN ?? "https://santhugituser.github.io";
@@ -34,8 +34,6 @@ export type PagePreview = {
   /** A preview image to draw for this page, saved at `imageFile` (under the site). */
   card?: Card;
   imageFile?: string;
-  /** Photo to fetch and put on the card (minister pages). */
-  photoUrl?: string;
 };
 
 type Constituency = {
@@ -55,7 +53,6 @@ type Minister = {
   designation: string;
   portfolios?: string[];
   portfolio?: string;
-  photo_url: string | null;
 };
 
 /** Same rule as districtSlug in src/lib/districtPages.ts. */
@@ -230,7 +227,6 @@ export function buildPagePreviews(): PagePreview[] {
       title: `${name}, ${designation}`,
       description: `${name}, ${designation}, Tamil Nadu.${portfolios.length ? ` Portfolios: ${portfolios.slice(0, 4).join(", ")}${portfolios.length > 4 ? " and more" : ""}.` : ""} Their press releases, photo releases and the DVAC cases in their departments.`,
       imageFile: `og/minister/${m.id}.png`,
-      photoUrl: m.photo_url ?? undefined,
       card: {
         kind: "minister",
         kicker: /chief minister/i.test(designation) ? "Chief Minister of Tamil Nadu" : "Tamil Nadu minister",
@@ -302,19 +298,12 @@ export async function writePreviewImages(pages: PagePreview[], outDir: string): 
   const started = Date.now();
   const cards = new Map<string, PagePreview>();
   for (const p of pages) if (p.card && p.imageFile && !cards.has(p.imageFile)) cards.set(p.imageFile, p);
-  const photos = await mapLimit([...cards.values()], 4, (p) => fetchPhoto(p.photoUrl));
-  let i = 0;
-  let missingPhotos = 0;
   for (const [file, p] of cards) {
-    const photo = photos[i++];
-    if (p.photoUrl && !photo) missingPhotos += 1;
-    const card = p.card!.kind === "minister" ? { ...p.card!, photo } : p.card!;
     const target = path.join(outDir, file);
     mkdirSync(path.dirname(target), { recursive: true });
-    writeFileSync(target, renderCard(card));
+    writeFileSync(target, renderCard(p.card!));
   }
-  const note = missingPhotos ? `, ${missingPhotos} photo(s) could not be fetched` : "";
-  console.log(`page-previews: ${cards.size} preview images in ${((Date.now() - started) / 1000).toFixed(1)}s${note}`);
+  console.log(`page-previews: ${cards.size} preview images in ${((Date.now() - started) / 1000).toFixed(1)}s`);
 }
 
 export function pagePreviewsPlugin(): Plugin {

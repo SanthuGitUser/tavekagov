@@ -25,6 +25,6 @@ This folder is **not** a database. It holds:
 copy ".env.example" ".env"
 ```
 
-Edit `.env` to adjust TN portal source URLs, start dates, `DATA_RETENTION_MONTHS`, or `NEWSDATA_API_KEY` (only for the paused news feed).
+Edit `.env` to adjust TN portal source URLs, start dates, or `DATA_RETENTION_MONTHS`.
 
 Sync scripts add `Sync-Config` to `sys.path` and import `config` (and sometimes `daily_json`).

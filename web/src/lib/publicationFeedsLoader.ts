@@ -4,7 +4,6 @@ import { resetTamilNaduGovernmentOrdersFeedCache } from "@/lib/tamilNaduGovernme
 import { resetTamilNaduMagazineFeedCache } from "@/lib/tamilNaduMagazineFeed";
 import { resetTamilNaduPressReleaseFeedCache } from "@/lib/tamilNaduPressReleaseFeed";
 import { resetTamilNaduTransfersPostingsFeedCache } from "@/lib/tamilNaduTransfersPostingsFeed";
-import { refreshTamilNaduNewsFeedIndex } from "@/lib/tamilNaduNewsFeed";
 import {
   ensureTamilNaduDvacPressReleaseFeedLoaded,
 } from "@/lib/tamilNaduDvacPressReleaseFeed";
@@ -36,7 +35,6 @@ export function resetAllPublicationFeedCaches(): void {
   resetTamilNaduTransfersPostingsFeedCache();
   resetTamilNaduMagazineFeedCache();
   resetTamilNaduDvacPressReleaseFeedCache();
-  refreshTamilNaduNewsFeedIndex();
 }
 
 async function applyDataVersionIfNeeded(): Promise<void> {

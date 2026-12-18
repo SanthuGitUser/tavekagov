@@ -8,7 +8,7 @@ TavekaGov uses a **JSON-first** pipeline: Python sync scripts write JSON into th
 Official sources  →  Python *_sync.py  →  JSON in repo  →  web/src/lib/*Feed.ts  →  static build
 ```
 
-1. **Sync scripts** fetch or scrape public TN government sites (and NewsData.io for news).
+1. **Sync scripts** fetch or scrape public TN government sites.
 2. **JSON files** are committed to git, every night by the sync VM (`tavekagov-sync-bot`, see [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md)) or by hand.
 3. **Feed modules** in `web/src/lib/` use `import.meta.glob` (eager) or dynamic `import()` (on demand) to load JSON at build or runtime. Vite plugins in `web/build/` also prepare data at build time (see [below](#data-prepared-at-build-time)).
 4. **GitHub Pages** serves the static `web/dist` output.
@@ -21,7 +21,6 @@ Some feeds defer loading until their page is opened, reducing the initial bundle
 
 | Feed | Module | Pattern |
 |------|--------|---------|
-| News (paused; only the hidden dashboard uses it) | `tamilNaduNewsFeed.ts` | Lazy `import.meta.glob` + per-day JSON chunks |
 | TVK Manifesto | `tvkManifestoFeed.ts` | Dynamic `import()` of manifest JSON |
 | DIPR / Gov PR / DVAC / G.O.s / IAS / Magazine | `tamilNadu*Feed.ts` | Lazy `import.meta.glob` + `ensure*FeedLoaded()` |
 | Election results / Form 20 | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` | Final-round file for most pages; one round-wise chunk per seat (`virtual:election-rounds`) and Form 20 per AC, fetched on demand |
@@ -41,7 +40,6 @@ One file per calendar day. Used by scrapers that fetch date-range data.
 | `TN-DVAC-Press-Release/` | `releases` | `pdf_url` |
 | `TN-IAS_Transfers-Postings/` | `postings` | `pdf_url` |
 | `TN-TVA-Magazine/` | `magazines` | `id` |
-| `TN-News/` | `response.results` | `article_id` |
 
 Common metadata fields (where applicable):
 
@@ -223,14 +221,6 @@ Frontend: `tamilNaduTransfersPostingsFeed.ts`.
 
 Frontend: `tamilNaduMagazineFeed.ts` (reads manifest and daily JSON).
 
-### Tamil Nadu news
-
-Path: `TN-News/Response-JSON/YYYY-MM-DD.json` (one file per **publication day** in IST)
-
-Wraps the NewsData.io API response. Saved files omit the API key from `request.params`. The News page that showed these was removed in Dec 2026; the feed is paused and only the hidden dashboard reads it.
-
-Frontend: `tamilNaduNewsFeed.ts` (lazy per-day loading).
-
 ### TVK election manifesto
 
 Path: `TN-TVK-Manifesto/manifests/tvk_manifesto.json`
@@ -260,7 +250,7 @@ Default project start date for backfills: **10 May 2026** (`10-05-2026`), config
 
 ## Shared helpers
 
-- `Sync-Config/config.py` — source URLs, start dates, `NEWSDATA_API_KEY`
+- `Sync-Config/config.py` — source URLs, start dates
 - `Sync-Config/daily_json.py` — `save_daily_json()`, merge-by-key for daily files
 
 ## Web feed modules
@@ -279,7 +269,7 @@ Default project start date for backfills: **10 May 2026** (`10-05-2026`), config
 | TN in Numbers | `virtual:tn-stats`, `virtual:tn-district-income` |
 | Site search | `virtual:search-index`, `siteSearchDocuments.ts`, `/search` page |
 | Data freshness | `dataFreshness.ts` (reads `Sync-Config/last-sync.json`) |
-| Paused: Government Orders, Transfers, Departments, Magazine, Finance, TVK manifesto, Dashboard | `tamilNaduGovernmentOrdersFeed.ts`, `tamilNaduTransfersPostingsFeed.ts`, `tamilNaduDepartmentsFeed.ts`, `tamilNaduMagazineFeed.ts`, `tamilNaduFinanceNotificationsFeed.ts`, `tvkManifestoFeed.ts`, `tamilNaduNewsFeed.ts` |
+| Paused: Government Orders, Transfers, Departments, Magazine, Finance, TVK manifesto, Dashboard | `tamilNaduGovernmentOrdersFeed.ts`, `tamilNaduTransfersPostingsFeed.ts`, `tamilNaduDepartmentsFeed.ts`, `tamilNaduMagazineFeed.ts`, `tamilNaduFinanceNotificationsFeed.ts`, `tvkManifestoFeed.ts` |
 
 ## Data prepared at build time
 

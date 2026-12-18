@@ -1,3 +1,4 @@
+import { MapCredit } from "@/components/shared/MapCredit";
 import { select } from "d3-selection";
 import { zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
 import type { FeatureCollection } from "geojson";
@@ -625,6 +626,7 @@ export function TamilNaduDistrictMap2D({
           </g>
         </svg>
       </div>
+      <MapCredit className="mt-1 shrink-0" />
     </div>
   );
 }

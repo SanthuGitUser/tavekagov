@@ -172,15 +172,6 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
   },
   // Paused sections: hidden on the site and not refreshed.
   {
-    id: "news",
-    job: "news",
-    label: "News",
-    covers: "Tamil Nadu news headlines",
-    source: { name: "NewsData.io", href: "https://newsdata.io/" },
-    publishes: "Continuously",
-    check: "paused",
-  },
-  {
     id: "government-orders",
     job: "government_orders",
     label: "Government orders",

@@ -3,10 +3,7 @@ import districtsGeo from "../../../TN-Map/tamil-nadu-districts.geojson";
 
 export type DistrictGeoProperties = {
   district: string;
-  st_code?: string;
-  dt_code?: string;
-  year?: string;
-  st_nm?: string;
+  osm_relation?: number;
 };
 
 export type DistrictGeoGeometry = {

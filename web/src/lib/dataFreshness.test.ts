@@ -85,8 +85,8 @@ describe("getFreshness", () => {
   });
 
   it("does not schedule paused or fixed sources", () => {
-    expect(getFreshness(source("news"), now, {}).nextCheck).toBeNull();
-    expect(getFreshness(source("news"), now, {}).status).toBe("paused");
+    expect(getFreshness(source("magazine"), now, {}).nextCheck).toBeNull();
+    expect(getFreshness(source("magazine"), now, {}).status).toBe("paused");
     expect(getFreshness(source("election-results"), now, {}).status).toBe("fixed");
   });
 

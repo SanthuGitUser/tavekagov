@@ -25,7 +25,7 @@ The top menu has five sections. Pages under one section are switched with the bu
 |------|-------|--------|
 | **TN in Numbers** | State economy, finances, prices, jobs, schools, health, energy; district income | [MoSPI](https://api.mospi.gov.in/), [RBI](https://www.rbi.org.in/), [DES Tamil Nadu](https://des.tn.gov.in/) |
 | **People** | Ministers (with their own pages), MLAs (election results; one page each) | [tn.gov.in](https://www.tn.gov.in/minister_list.php), [Wikipedia](https://en.wikipedia.org/) (portfolios), [ECI results](https://results.eci.gov.in/) |
-| **Places** | Districts (map, profiles, one page each), Constituencies (one page each, with booth-level results) | [tn.gov.in](https://www.tn.gov.in/district_list.php), [ECI results](https://results.eci.gov.in/), [india-maps-data](https://github.com/udit-001/india-maps-data) |
+| **Places** | Districts (map, profiles, one page each), Constituencies (one page each, with booth-level results) | [tn.gov.in](https://www.tn.gov.in/district_list.php), [ECI results](https://results.eci.gov.in/), [OpenStreetMap](https://www.openstreetmap.org/copyright) (district borders) |
 | **Election Results** | 2026 Assembly and October 2026 bye-election: round-by-round counts, margins, Form 20 booth results | ECI round-wise results and Form 20 returns |
 | **News** | All releases (one combined feed), Press releases, Photo releases, Vigilance (DVAC): Releases and Tracker | [dipr.tn.gov.in](https://dipr.tn.gov.in/press-release1.html), [tn.gov.in](https://www.tn.gov.in/press_release.php), [dvac.tn.gov.in](https://www.dvac.tn.gov.in/Press_Release.html) |
 
@@ -76,7 +76,6 @@ tavekagov/
 ├── TN-IAS_Transfers-Postings/    # IAS transfers and postings (paused)
 ├── TN-Finance-Notifications/     # Finance Department notifications (paused)
 ├── TN-TVA-Magazine/              # Tamil Arasu magazine (paused)
-├── TN-News/                      # NewsData.io headlines (paused; used by the hidden dashboard)
 ├── TN-TVK-Manifesto/             # TVK manifesto, manual PDF extract (paused)
 └── .github/workflows/            # CI, deploy and sync alerts
 ```

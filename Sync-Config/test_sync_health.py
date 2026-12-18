@@ -49,6 +49,6 @@ def test_irregular_feed_threshold_is_longer_than_default() -> None:
     assert sync_health._IRREGULAR_FEED_STALE_DAYS > 2
 
 
-def test_unhealthy_jobs_ignores_paused_news() -> None:
-    jobs = {sync_health.JOB_NEWS: {"health_status": "stale"}, "b": {"health_status": "stale"}}
+def test_unhealthy_jobs_ignores_paused_feeds() -> None:
+    jobs = {sync_health.JOB_TVA_MAGAZINE: {"health_status": "stale"}, "b": {"health_status": "stale"}}
     assert unhealthy_jobs(jobs) == {"b": "stale"}

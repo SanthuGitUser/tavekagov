@@ -33,7 +33,7 @@ export type Card =
       election: string;
     }
   | { kind: "district"; kicker: string; title: string; stats: Stat[] }
-  | { kind: "minister"; kicker: string; title: string; subtitle: string; portfolios: string[]; photo?: string };
+  | { kind: "minister"; kicker: string; title: string; subtitle: string; portfolios: string[] };
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -120,7 +120,7 @@ function districtSvg(c: Extract<Card, { kind: "district" }>): string {
 }
 
 function ministerSvg(c: Extract<Card, { kind: "minister" }>): string {
-  const left = c.photo ? 400 : 80;
+  const left = 80;
   const width = IMAGE_WIDTH - left - 80;
   const title = wrap(c.title, width, 64, 2, true);
   const subtitleY = 190 + title.length * 72;
@@ -140,13 +140,7 @@ function ministerSvg(c: Extract<Card, { kind: "minister" }>): string {
     (more > 0
       ? `<text x="${left + 28}" y="${listY + items.length * 40}" font-size="26" fill="#94a3b8">and ${more} more portfolio${more === 1 ? "" : "s"}</text>`
       : "");
-  const photo = c.photo
-    ? `<clipPath id="ph"><rect x="80" y="90" width="270" height="360" rx="24"/></clipPath>
-       <rect x="80" y="90" width="270" height="360" rx="24" fill="#16393d"/>
-       <image href="${c.photo}" x="80" y="90" width="270" height="360" preserveAspectRatio="xMidYMin slice" clip-path="url(#ph)"/>`
-    : "";
   return `
-    ${photo}
     <text x="${left}" y="110" font-size="26" font-weight="600" letter-spacing="3" fill="#5eead4">${esc(c.kicker.toUpperCase())}</text>
     ${textLines(title, left, 190, 64, 72, 'font-weight="800" fill="#ffffff"')}
     ${textLines(subtitle, left, subtitleY, 30, 38, 'fill="#cbd5e1"')}
@@ -164,35 +158,4 @@ export function renderCard(card: Card): Buffer {
     fitTo: { mode: "width", value: IMAGE_WIDTH },
   });
   return resvg.render().asPng();
-}
-
-/** An image URL as a data: URI for embedding, or undefined if it can't be fetched. */
-export async function fetchPhoto(url: string | null | undefined, timeoutMs = 15_000): Promise<string | undefined> {
-  if (!url) return undefined;
-  for (let attempt = 0; attempt < 2; attempt += 1) {
-    try {
-      const res = await fetch(encodeURI(url), { signal: AbortSignal.timeout(timeoutMs) });
-      if (!res.ok) continue;
-      const type = (res.headers.get("content-type") ?? "").split(";")[0];
-      if (!/^image\/(jpeg|png)$/.test(type)) return undefined;
-      return `data:${type};base64,${Buffer.from(await res.arrayBuffer()).toString("base64")}`;
-    } catch {
-      /* try again */
-    }
-  }
-  return undefined;
-}
-
-/** Runs `fn` over `items`, at most `limit` at a time, keeping their order. */
-export async function mapLimit<T, R>(items: T[], limit: number, fn: (item: T) => Promise<R>): Promise<R[]> {
-  const out: R[] = new Array(items.length);
-  let next = 0;
-  const worker = async () => {
-    while (next < items.length) {
-      const i = next++;
-      out[i] = await fn(items[i]);
-    }
-  };
-  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
-  return out;
 }

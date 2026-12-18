@@ -5,6 +5,7 @@ import { useNavigate } from "react-router-dom";
 
 import type { Count } from "@/lib/dvacTracker";
 import { districtPath } from "@/lib/districtPages";
+import { MapCredit } from "@/components/shared/MapCredit";
 import { geoDistrictNameToManifest, tamilNaduMapFeed } from "@/lib/tamilNaduMapFeed";
 
 const WIDTH = 360;
@@ -76,6 +77,7 @@ export function DvacDistrictMap({ rows }: { rows: Count[] }) {
         ))}
         <span>{max}</span>
       </div>
+      <MapCredit />
     </div>
   );
 }

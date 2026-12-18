@@ -105,7 +105,7 @@ The figures are the publishers' own: MoSPI (state accounts, prices, jobs, health
 
 ## 9. Preview images and share text
 
-The images shown when a link is shared are drawn at build time from the same data: a seat's winner, party and margin; a district's population, seats, trap cases and releases naming it; a minister's photo and portfolios. They are as current as the last build. Party colours are the site's own and imply no endorsement.
+The images shown when a link is shared are drawn at build time from the same data: a seat's winner, party and margin; a district's population, seats, trap cases and releases naming it; a minister's post and portfolios. They are as current as the last build. Party colours are the site's own and imply no endorsement.
 
 ## 10. Changes to this page
 

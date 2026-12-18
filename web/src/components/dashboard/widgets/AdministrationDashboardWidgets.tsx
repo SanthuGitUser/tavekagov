@@ -249,7 +249,7 @@ export function MapsMetaWidget() {
         </Button>
         <Button asChild size="sm" variant="ghost">
           <a
-            href="https://github.com/udit-001/india-maps-data"
+            href="https://www.openstreetmap.org/copyright"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1"

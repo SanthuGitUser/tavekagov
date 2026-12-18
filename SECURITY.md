@@ -25,7 +25,7 @@ The following are **expected behavior** for this project and are not treated as 
 ## Secrets and credentials
 
 - Never commit `Sync-Config/.env`, `web/.env.local`, or API keys.
-- No secrets are needed to build or deploy the site. The only optional key, `NEWSDATA_API_KEY` (paused news feed), lives in `Sync-Config/.env` on the machine that runs the sync.
+- No secrets are needed to build, deploy or sync the site.
 - The nightly sync VM pushes with a **deploy key** that can write to this repository only (Settings → Deploy keys). Remove it there if the VM is lost or compromised.
 - Rotate any key that was accidentally committed, even if removed in a later commit.
 

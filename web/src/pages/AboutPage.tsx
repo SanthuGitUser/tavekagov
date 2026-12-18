@@ -98,7 +98,7 @@ export function AboutPage() {
                 <p>Vigilance — dvac.tn.gov.in press releases (daily JSON)</p>
                 <p>Ministers — tn.gov.in minister list; portfolios enriched from Wikipedia</p>
                 <p>Vacant Assembly seats — news reports and Wikipedia</p>
-                <p>Districts — tn.gov.in district profiles; map boundaries from india-maps-data</p>
+                <p>Districts — tn.gov.in district profiles; map borders © OpenStreetMap contributors (ODbL)</p>
                 <p>Constituencies and MLAs — ECI election results</p>
                 <p>Election Results — ECI 2026 round-wise counts and Form 20 booth returns</p>
                 <p>TN in Numbers — MoSPI, the Reserve Bank of India and the state Department of Economics and Statistics</p>

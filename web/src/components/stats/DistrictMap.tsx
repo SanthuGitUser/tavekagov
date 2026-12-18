@@ -1,3 +1,4 @@
+import { MapCredit } from "@/components/shared/MapCredit";
 import { geoMercator, geoPath } from "d3-geo";
 import { useMemo, useRef, useState } from "react";
 
@@ -193,6 +194,7 @@ export function DistrictMap({
           )}
         </ul>
       </figcaption>
+      <MapCredit className="text-center" />
     </figure>
   );
 }

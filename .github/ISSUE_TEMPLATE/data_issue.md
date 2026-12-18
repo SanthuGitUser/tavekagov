@@ -13,7 +13,6 @@ labels: data
 - [ ] Transfers & postings
 - [ ] Departments / ministers / districts
 - [ ] Magazine
-- [ ] News
 
 ## Date or record
 

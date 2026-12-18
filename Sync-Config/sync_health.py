@@ -27,7 +27,6 @@ from sync_state import (
     JOB_MINISTERS,
     JOB_MOSPI_STATS,
     JOB_RBI_STATE_FINANCES,
-    JOB_NEWS,
     JOB_TVA_MAGAZINE,
     find_latest_iso_json_date,
     kolkata_now,
@@ -79,28 +78,6 @@ def _count_daily_items(output_dir: Path, list_keys: tuple[str, ...]) -> int:
                 if isinstance(data, list):
                     total += len(data)
                     break
-    return total
-
-
-def _count_news_articles(output_dir: Path) -> int:
-    if not output_dir.is_dir():
-        return 0
-    total = 0
-    for path in output_dir.glob("*.json"):
-        if not _ISO_JSON_RE.match(path.name):
-            continue
-        payload = _read_json(path)
-        if not payload:
-            continue
-        nested = payload.get("response")
-        if isinstance(nested, dict):
-            results = nested.get("results")
-            if isinstance(results, list):
-                total += len(results)
-                continue
-        results = payload.get("results")
-        if isinstance(results, list):
-            total += len(results)
     return total
 
 
@@ -373,16 +350,6 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
             stale_days=_DISTRICT_INFLATION_STALE_DAYS,
         )
 
-    news_dir = _REPO_ROOT / "TN-News" / "Response-JSON"
-    news_count = _count_news_articles(news_dir)
-    _merge_job_health(
-        jobs,
-        JOB_NEWS,
-        item_count=news_count,
-        synced_through=find_latest_iso_json_date(news_dir),
-        stale_days=stale_days,
-    )
-
     if jobs == jobs_before and state.get("health_refreshed_at"):
         return save_sync_state(state), jobs
 
@@ -408,7 +375,6 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
 # when its section is brought back (see web/src/lib/pausedSections.ts).
 PAUSED_JOBS: frozenset[str] = frozenset(
     {
-        JOB_NEWS,
         JOB_FINANCE_NOTIFICATIONS,
         JOB_GOVERNMENT_ORDERS,
         JOB_IAS_TRANSFERS_POSTINGS,

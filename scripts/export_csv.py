@@ -120,10 +120,6 @@ FEEDS: dict[str, tuple[str, list[str]]] = {
         "TN-Constituencies/manifests/tn_constituencies.json",
         ["constituencies"],
     ),
-    "news": (
-        f"TN-News/Response-JSON/{_DAILY}",
-        ["response", "results"],
-    ),
 }
 
 

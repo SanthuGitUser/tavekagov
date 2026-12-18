@@ -55,7 +55,7 @@ describe("createLazyFeed", () => {
 
 describe("extractIsoDateFromPath", () => {
   it("reads the date from a daily file path", () => {
-    expect(extractIsoDateFromPath("../TN-News/Response-JSON/2026-11-05.json")).toBe("2026-11-05");
+    expect(extractIsoDateFromPath("../TN-TVA-Magazine/Response-JSON/2026-11-05.json")).toBe("2026-11-05");
     expect(extractIsoDateFromPath("../dept.json")).toBeNull();
   });
 });

@@ -11,8 +11,6 @@ import {
 } from "@/components/dashboard/widgets/AdministrationDashboardWidgets";
 import {
   MagazineLatestWidget,
-  NewsFullPagePreviewWidget,
-  NewsHeadlinesWidget,
   TvkManifestoPreviewWidget,
   TvkManifestoSummaryWidget,
 } from "@/components/dashboard/widgets/ContentDashboardWidgets";
@@ -52,7 +50,7 @@ export function DashboardPage() {
     () => fetchDashboardStatsForRange(dateRange),
     [dateRange?.from, dateRange?.to],
   );
-  const asyncCounts = useDashboardAsyncCounts(dateRange);
+  const asyncCounts = useDashboardAsyncCounts();
 
   const loading = statsQuery.loading;
 
@@ -67,7 +65,6 @@ export function DashboardPage() {
         >
           <DashboardKpiGrid
             stats={statsQuery.data ?? undefined}
-            newsCount={asyncCounts.newsCount}
             tvkSectionCount={asyncCounts.tvkSectionCount}
             loading={loading}
             asyncLoading={asyncCounts.loading}
@@ -113,16 +110,14 @@ export function DashboardPage() {
         </DashboardSection>
 
         <DashboardSection
-          title="Magazine & News"
-          description="Tamil Arasu magazine, and Tamil Nadu news previews."
+          title="Magazine"
+          description="Tamil Arasu magazine."
         >
           {loading ? (
             <PageLoading label="Loading magazine…" />
           ) : (
           <div className="grid gap-4 xl:grid-cols-2">
             <MagazineLatestWidget />
-            <NewsHeadlinesWidget dateRange={dateRange} />
-            <NewsFullPagePreviewWidget dateRange={dateRange} />
           </div>
           )}
         </DashboardSection>

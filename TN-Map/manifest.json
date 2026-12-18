@@ -1,12 +1,11 @@
 {
-  "source_url": "https://github.com/udit-001/india-maps-data + OpenStreetMap/MapIt (Mayiladuthurai)",
-  "source_file": "geojson/states/tamil-nadu.geojson + MapIt area/1225592",
-  "source_commit": "2884453",
-  "license": "See upstream repositories",
-  "fetchedAt": "2026-08-06T23:49:11+05:30",
+  "source": "OpenStreetMap, through the Overpass API",
+  "source_url": "https://www.openstreetmap.org/",
+  "license": "Open Database License (ODbL) 1.0, © OpenStreetMap contributors",
+  "license_url": "https://www.openstreetmap.org/copyright",
+  "osm_data_as_of": "2026-12-18T13:48:48Z",
+  "fetchedAt": "2026-12-18T19:20:20+05:30",
   "feature_count": 38,
-  "manifest_district_count": 38,
-  "missing_districts": [],
   "geo_districts": [
     "Ariyalur",
     "Chengalpattu",
@@ -47,5 +46,5 @@
     "Viluppuram",
     "Virudhunagar"
   ],
-  "notes": "Mayiladuthurai boundary from MapIt/OSM (2020 bifurcation). Nagapattinam updated from MapIt."
+  "notes": "Borders simplified to about 400 m. district-name-aliases.json maps these names to tn.gov.in's."
 }

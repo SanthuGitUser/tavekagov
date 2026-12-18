@@ -22,9 +22,7 @@ param(
   [switch]$SkipRetention,
   # Don't generate RSS feeds from synced data
   [switch]$SkipRSS,
-  # Skip fetching news data (News tab)
-  [switch]$SkipNews,
-  # Also sync the paused sections (News, Government administration, Finance, Government Orders, IAS Transfers, Magazines), which are skipped by default
+  # Also sync the paused sections (Government administration, Finance, Government Orders, IAS Transfers, Magazines), which are skipped by default
   [switch]$IncludePaused
 )
 
@@ -194,7 +192,6 @@ if (!$SkipInstall) {
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Map/requirements.txt")
-  Pip-Install $pythonExe (Join-Path $repoRoot "TN-News/Code/requirements.txt")
 }
 
 # Each script resumes from Sync-Config/last-sync.json (and output files) unless overridden.
@@ -260,17 +257,6 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_m
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/build_constituencies.py") @()
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
-
-$newsScript = Join-Path $repoRoot "TN-News/Code/fetch_tamil_nadu_news.py"
-if (!$IncludePaused) {
-  Write-Host "Paused: News sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
-} elseif (!$SkipNews) {
-  if ($env:NEWSDATA_API_KEY -or (Select-String -Quiet -Pattern "^NEWSDATA_API_KEY=." -Path (Join-Path $repoRoot "Sync-Config/.env") -ErrorAction SilentlyContinue)) {
-    $null = Run-Py $pythonExe $newsScript @()
-  } else {
-    Write-Host "WARNING: News sync skipped: NEWSDATA_API_KEY is not set (add it to Sync-Config/.env)." -ForegroundColor Yellow
-  }
-}
 
 if (!$SkipRetention) {
   $null = Run-Py $pythonExe (Join-Path $repoRoot "Sync-Config/data_retention.py") @()

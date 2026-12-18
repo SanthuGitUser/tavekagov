@@ -37,7 +37,6 @@ DAILY_FEEDS = (
     "TN-GOV-Press-Release",
     "TN-DVAC-Press-Release",
     "TN-IAS_Transfers-Postings",
-    "TN-News",
     "TN-TVA-Magazine",
 )
 

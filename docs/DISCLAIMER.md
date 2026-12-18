@@ -37,10 +37,6 @@ Some figures are worked out by this project, not published by the government:
 - **Links between pages:** releases are matched to ministers and districts by name, so a few may be missed or matched wrongly.
 - **Preview images** show the winner and margin from the official round-wise results; check the ECI source for anything formal.
 
-## News feed (paused)
-
-The NewsData.io news feed (`TN-News/`) is no longer shown on the site. If it is turned back on, it is third-party content, not official government communication, and subject to NewsData.io's terms.
-
 ## No warranty
 
 This software and data are provided **"as is"** without warranty of any kind. See the [LICENSE](../LICENSE) for full terms.
@@ -51,7 +47,6 @@ Sync scripts access public endpoints respectfully (delays between requests, dail
 
 - Do not overload source servers
 - Respect robots.txt and site terms where applicable
-- Use your own API keys for NewsData.io (only needed with `-IncludePaused`)
 
 ## Contact
 

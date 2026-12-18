@@ -41,7 +41,6 @@ python tn_dept_sync.py
 | `build_budget.py` | [TN-Budget](../TN-Budget/) | `manifests/budget.json` (state budget by department and scheme, from figures entered by hand each year; `read_demand_books.py` adds last year's and the interim budget's) |
 | `import_2021_results_once.py` | [TN-Election-Results](../TN-Election-Results/) | `manifests/tn_assembly_2021_summary.json` (one-off: 2021 winners, runners-up, turnout from Wikipedia) |
 | `build_constituencies.py` (offline) | [TN-Constituencies](../TN-Constituencies/) | `manifests/tn_constituencies.json` |
-| `fetch_tamil_nadu_news.py` | [TN-News/Code](../TN-News/Code/) | `TN-News/Response-JSON/YYYY-MM-DD.json` |
 
 ## Run everything (recommended)
 
@@ -84,9 +83,8 @@ Sync runs **nightly at 23:00 IST on an Oracle Cloud VM** (cron, with `-SkipInsta
 
 ### Paused sections
 
-Sections hidden on the site (`web/src/lib/pausedSections.ts`) aren't refreshed by default: Finance notifications, Government Orders, IAS transfers, Magazines, Departments and News. Run `.\scripts\sync-all.ps1 -IncludePaused` to sync them too, for example before bringing a section back.
+Sections hidden on the site (`web/src/lib/pausedSections.ts`) aren't refreshed by default: Finance notifications, Government Orders, IAS transfers, Magazines and Departments. Run `.\scripts\sync-all.ps1 -IncludePaused` to sync them too, for example before bringing a section back.
 
-With `-IncludePaused`, the news step is skipped with a warning when `NEWSDATA_API_KEY` is not set in `Sync-Config/.env`.
 Check connectivity first with `python Sync-Config/check_reachable.py`.
 
 ## CLI flags
@@ -185,16 +183,6 @@ The Wikipedia scripts enrich minister portfolios and department cross-references
 
 There is no automated sync for the TVK manifesto. Update `TN-TVK-Manifesto/manifests/tvk_manifesto.json` manually (PDF extraction script in `TN-TVK-Manifesto/`). `sync-all.ps1 -Stage` includes this manifest when committing data updates.
 
-### News (`fetch_tamil_nadu_news.py`)
-
-Requires `NEWSDATA_API_KEY` in `Sync-Config/.env`:
-
-```powershell
-cd TN-News\Code
-python fetch_tamil_nadu_news.py
-python fetch_tamil_nadu_news.py --max-pages 2
-```
-
 ## Utility scripts
 
 | Script | Purpose |
@@ -215,7 +203,6 @@ See [Sync-Config/.env.example](../Sync-Config/.env.example). Key variables:
 | `TN_GOV_BASE_URL` | tn.gov.in scrapers |
 | `TN_PRESS_RELEASE_START_DATE` | DIPR sync first-run default |
 | `TN_GO_START_DATE` | G.O.s, gov PR images, magazine first-run default |
-| `NEWSDATA_API_KEY` | News fetch only |
 
 Checkpoint file: `Sync-Config/last-sync.json` (see `last-sync.json.example`).
 

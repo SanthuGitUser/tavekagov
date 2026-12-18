@@ -30,7 +30,6 @@ DAILY_DIRS = [
     "TN-DVAC-Press-Release/Response-JSON",
     "TN-GOV-Press-Release/Response-JSON",
     "TN-IAS_Transfers-Postings/Response-JSON",
-    "TN-News/Response-JSON",
 ]
 
 
@@ -109,7 +108,7 @@ _CONFORMING_FEEDS: dict[str, tuple[object, str]] = {
     "TN-GOV-Press-Release/Response-JSON": (_DAILY_VALIDATOR, "daily-feed"),
     "TN-IAS_Transfers-Postings/Response-JSON": (_DAILY_VALIDATOR, "daily-feed"),
     "TN-TVA-Magazine/Response-JSON": (_DAILY_VALIDATOR, "daily-feed"),
-    # DIPR and TN-News lack top-level count (different structure) — skip until migrated.
+    # DIPR lacks a top-level count (different structure) — skip until migrated.
     "TN-Government-Orders/Response-JSON": (_GO_ORDER_VALIDATOR, "go-order"),
     "TN-Government-Orders/Response-JSON": (_GO_ORDER_VALIDATOR, "go-order"),
     # Manifest directories:

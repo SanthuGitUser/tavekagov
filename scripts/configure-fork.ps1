@@ -34,4 +34,4 @@ foreach ($file in $files) {
   }
 }
 
-Write-Host "Next: enable GitHub Pages (Actions), set NEWSDATA_API_KEY secret if using news sync."
+Write-Host "Next: enable GitHub Pages (Actions)."

@@ -127,15 +127,5 @@ def get_tn_ias_transfers_postings_start_date() -> str:
     ).strip()
 
 
-def get_newsdata_api_key() -> str:
-    key = (os.getenv("NEWSDATA_API_KEY") or "").strip()
-    if not key:
-        raise ValueError(
-            "NEWSDATA_API_KEY is not set. Copy .env.example to .env and add your API key "
-            "from https://newsdata.io/register"
-        )
-    return key
-
-
 def get_mospi_api_base_url() -> str:
     return (os.getenv("MOSPI_API_BASE_URL") or _DEFAULT_MOSPI_API_BASE_URL).strip().rstrip("/")

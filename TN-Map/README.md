@@ -12,14 +12,14 @@ District boundary GeoJSON for the interactive Tamil Nadu map in the web dashboar
 | `district-constituencies.json` | Assembly constituency count per district (234 total) |
 | `constituency-boundaries-manifest.json` | DataMeet boundary source metadata |
 | `manifest.json` | District boundary source metadata |
+| `fetch_boundaries.py` | Build the district file from OpenStreetMap |
 | `build_constituency_counts.py` | Regenerate `district-constituencies.json` |
 | `fetch_constituency_boundaries.py` | Download DataMeet AC shapefile and build TN GeoJSON |
 
 ## Source
 
-- Base boundaries: [udit-001/india-maps-data](https://github.com/udit-001/india-maps-data)
-- **Mayiladuthurai** (2020 bifurcation from Nagapattinam): [MapIt / OpenStreetMap](https://global.mapit.mysociety.org/area/1225592.html)
-- Updated **Nagapattinam** boundary: [MapIt / OpenStreetMap](https://global.mapit.mysociety.org/area/797093.html)
+- District borders: [OpenStreetMap](https://www.openstreetmap.org/copyright), through the Overpass API. © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/): `tamil-nadu-districts.geojson` stays under that licence, and every map drawn from it must show the credit (`MapCredit.tsx`).
+- Constituency borders: [DataMeet](https://projects.datameet.org/maps/assembly-constituencies/), CC BY 2.5 India.
 
 To refresh:
 

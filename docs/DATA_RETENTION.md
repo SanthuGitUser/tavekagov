@@ -4,7 +4,7 @@ TavekaGov keeps its data as JSON in git. Daily feeds grow every day, and everyth
 
 ## Daily JSON (`Response-JSON/YYYY-MM-DD.json`)
 
-Feeds: DIPR press releases, tn.gov.in press releases, DVAC, IAS transfers, News, Tamil Arasu magazine.
+Feeds: DIPR press releases, tn.gov.in press releases, DVAC, IAS transfers, Tamil Arasu magazine.
 
 | Setting | Default | Where |
 |---------|---------|-------|

@@ -2,8 +2,6 @@ import { format, parseISO } from "date-fns";
 import { FileText } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
-import { groupNewsArticles } from "@/components/news/newsGroupUtils";
-import { NewsStoryCard } from "@/components/news/NewsStoryCard";
 import {
   DashboardEmptyState,
   DashboardWidgetCard,
@@ -12,9 +10,7 @@ import { PageLoading } from "@/components/shared/PageLoading";
 import { Badge } from "@/components/ui/badge";
 import {
   getLatestMagazines,
-  resolveDashboardNewsRange,
 } from "@/lib/dashboardWidgetData";
-import { loadNewsArticlesForDateRange } from "@/lib/tamilNaduNewsFeed";
 import {
   getTVKManifestoCategoriesFrom,
   getTVKManifestoGroupsFrom,
@@ -22,9 +18,6 @@ import {
   type TVKManifestoFeedData,
 } from "@/lib/tvkManifestoFeed";
 import type { Magazine } from "@/types/models";
-import type { NewsStoryGroup } from "@/types/news";
-
-type DateRange = { from: string; to: string } | null;
 
 function formatIssueDate(value: string): string {
   return format(parseISO(value.includes("T") ? value : `${value}T00:00:00`), "MMMM yyyy");
@@ -69,104 +62,6 @@ export function MagazineLatestWidget() {
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           {magazines.map((magazine) => (
             <MagazinePreviewTile key={magazine.id} magazine={magazine} />
-          ))}
-        </div>
-      )}
-    </DashboardWidgetCard>
-  );
-}
-
-export function NewsHeadlinesWidget({ dateRange }: { dateRange: DateRange }) {
-  const [isLoading, setIsLoading] = useState(true);
-  const [storyGroups, setStoryGroups] = useState<NewsStoryGroup[]>([]);
-
-  useEffect(() => {
-    let cancelled = false;
-    setIsLoading(true);
-    const resolved = resolveDashboardNewsRange(dateRange);
-
-    loadNewsArticlesForDateRange(resolved.from, resolved.to)
-      .then((articles) => {
-        if (cancelled) return;
-        setStoryGroups(groupNewsArticles(articles).slice(0, 4));
-      })
-      .finally(() => {
-        if (!cancelled) setIsLoading(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [dateRange?.from, dateRange?.to]);
-
-  return (
-    <DashboardWidgetCard
-      title="News headlines"
-      description="Grouped Tamil Nadu news stories"
-      viewAllTo="/news"
-      className="lg:col-span-2"
-    >
-      {isLoading ? (
-        <PageLoading label="Loading news…" className="min-h-[12rem] border-0" />
-      ) : storyGroups.length === 0 ? (
-        <DashboardEmptyState message="No news articles in this date range." />
-      ) : (
-        <div className="grid gap-3 lg:grid-cols-2">
-          {storyGroups.map((group) => (
-            <NewsStoryCard key={group.primary.article_id} group={group} />
-          ))}
-        </div>
-      )}
-    </DashboardWidgetCard>
-  );
-}
-
-export function NewsFullPagePreviewWidget({ dateRange }: { dateRange: DateRange }) {
-  const [isLoading, setIsLoading] = useState(true);
-  const [storyGroups, setStoryGroups] = useState<NewsStoryGroup[]>([]);
-
-  useEffect(() => {
-    let cancelled = false;
-    setIsLoading(true);
-    const resolved = resolveDashboardNewsRange(dateRange);
-
-    loadNewsArticlesForDateRange(resolved.from, resolved.to)
-      .then((articles) => {
-        if (cancelled) return;
-        setStoryGroups(groupNewsArticles(articles).slice(0, 8));
-      })
-      .finally(() => {
-        if (!cancelled) setIsLoading(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [dateRange?.from, dateRange?.to]);
-
-  return (
-    <DashboardWidgetCard
-      title="News full-page preview"
-      description="Dense list preview of grouped headlines"
-      viewAllTo="/news"
-      className="lg:col-span-2"
-    >
-      {isLoading ? (
-        <PageLoading label="Loading news preview…" className="min-h-[10rem] border-0" />
-      ) : storyGroups.length === 0 ? (
-        <DashboardEmptyState message="No news articles in this date range." />
-      ) : (
-        <div className="space-y-2">
-          {storyGroups.map((group) => (
-            <div
-              key={group.primary.article_id}
-              className="rounded-md border border-border/70 bg-background/40 px-3 py-2.5"
-            >
-              <p className="text-sm font-medium leading-snug">{group.primary.title}</p>
-              <p className="mt-1 text-xs text-muted-foreground">
-                {group.sources.length} source{group.sources.length === 1 ? "" : "s"} · {group.primary.source_name}
-              </p>
-            </div>
           ))}
         </div>
       )}

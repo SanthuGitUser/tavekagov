@@ -50,12 +50,6 @@
       "last_added": 0,
       "health_status": "ok"
     },
-    "news": {
-      "last_sync_at": "2026-12-10T08:54:21+05:30",
-      "synced_through": "2026-12-09",
-      "last_item_count": 339,
-      "health_status": "stale"
-    },
     "gov_press_release_images": {
       "last_sync_at": "2026-12-17T23:00:10+05:30",
       "synced_through": "2026-12-17",

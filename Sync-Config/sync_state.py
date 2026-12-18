@@ -36,7 +36,6 @@ JOB_TVA_MAGAZINE = "tva_magazine"
 JOB_DEPARTMENTS = "departments"
 JOB_MINISTERS = "ministers"
 JOB_DISTRICTS = "districts"
-JOB_NEWS = "news"
 JOB_WIKI_DEPARTMENTS_MINISTERS = "wiki_departments_ministers"
 JOB_MOSPI_STATS = "mospi_stats"
 JOB_RBI_STATE_FINANCES = "rbi_state_finances"
@@ -54,7 +53,6 @@ _ALL_JOBS = (
     JOB_DEPARTMENTS,
     JOB_MINISTERS,
     JOB_DISTRICTS,
-    JOB_NEWS,
     JOB_MOSPI_STATS,
     JOB_RBI_STATE_FINANCES,
     JOB_DISTRICT_INCOME,
@@ -403,7 +401,6 @@ def print_sync_plan(repo_root: Path) -> None:
         (JOB_DEPARTMENTS, "Departments"),
         (JOB_MINISTERS, "Ministers"),
         (JOB_DISTRICTS, "Districts"),
-        (JOB_NEWS, "News"),
     ):
         last = get_job_state(job_key).get("last_sync_at") or "never"
         print(f"  {label}: full refresh (last sync {last})")

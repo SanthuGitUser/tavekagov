@@ -8,7 +8,6 @@ import {
   Landmark,
   Map,
   MapPin,
-  Newspaper,
   ScrollText,
   Users,
 } from "lucide-react";
@@ -18,7 +17,6 @@ import type { DashboardStats } from "@/types/models";
 
 type DashboardKpiGridProps = {
   stats: DashboardStats | undefined;
-  newsCount: number | null;
   tvkSectionCount: number | null;
   loading: boolean;
   asyncLoading?: boolean;
@@ -26,7 +24,6 @@ type DashboardKpiGridProps = {
 
 export function DashboardKpiGrid({
   stats,
-  newsCount,
   tvkSectionCount,
   loading,
   asyncLoading = false,
@@ -95,13 +92,6 @@ export function DashboardKpiGrid({
         icon={BookOpen}
         loading={loading}
         description="Tamil Arasu catalog"
-      />
-      <StatCard
-        title="News articles"
-        value={newsCount ?? 0}
-        icon={Newspaper}
-        loading={loading || asyncLoading}
-        description="Headlines in selected range"
       />
       <StatCard
         title="TVK manifesto sections"
