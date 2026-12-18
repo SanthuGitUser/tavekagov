@@ -40,6 +40,7 @@ import { BarList, LineChart } from "@/components/stats/charts";
 import { BudgetSection } from "@/components/stats/BudgetSection";
 import { DistrictMap } from "@/components/stats/DistrictMap";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
+import { budget } from "@/lib/budget";
 import { downloadCsv } from "@/lib/downloadCsv";
 import { cn } from "@/lib/utils";
 
@@ -382,7 +383,7 @@ function BudgetTable({ finance }: { finance: Finance }) {
     <div className="overflow-x-auto">
       <table className="w-full text-sm">
         <caption className="sr-only">
-          Tamil Nadu budget at a glance, ₹ crore
+          Tamil Nadu budget totals by year, ₹ crore
         </caption>
         <thead>
           <tr className="border-b border-border text-left text-xs text-muted-foreground">
@@ -1067,6 +1068,13 @@ export default function StatsPage() {
       },
     );
   }
+  tiles.splice(tiles.findIndex((t) => t.tab === "prices"), 0, {
+    label: "State budget",
+    icon: Wallet,
+    value: lakhCrore(budget.total_spending / 1e5),
+    note: `${budget.year}, planned spending`,
+    tab: "budget",
+  });
   const imr = health.find((h) => h.label.startsWith("Infant deaths"));
   const secondaryDropout = schools.dropout.find((d) =>
     d.label.startsWith("Secondary"),
@@ -1372,10 +1380,15 @@ export default function StatsPage() {
               />
             </ChartCard>
             <ChartCard
-              title="Budget at a glance"
-              note="Actual accounts, revised estimates and budget estimates."
+              title="Past years (RBI)"
+              note="Totals as the RBI compiled them, before the state's latest budget."
             >
               <BudgetTable finance={finance} />
+              <p className="mt-3 text-xs">
+                <Link to={{ search: "?tab=budget" }} className="text-teal-700 hover:underline dark:text-teal-400">
+                  {budget.year} {budget.stage}, by department and scheme →
+                </Link>
+              </p>
             </ChartCard>
             <ChartCard
               title="How Tamil Nadu compares"

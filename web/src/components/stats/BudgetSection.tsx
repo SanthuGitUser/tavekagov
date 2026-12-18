@@ -1,9 +1,10 @@
-import { Search } from "lucide-react";
+import { Download, Search } from "lucide-react";
 import { useMemo, useState, type ReactNode } from "react";
 
 import { BarList } from "@/components/stats/charts";
 import { Input } from "@/components/ui/input";
-import { budget, demandRows, schemeCategories, schemeRows, type Measure, type SchemeKind } from "@/lib/budget";
+import { budget, demandsCsv, demandRows, schemeCategories, schemeRows, schemesCsv, type Measure, type SchemeKind } from "@/lib/budget";
+import { downloadCsv, type CsvTable } from "@/lib/downloadCsv";
 import { cn } from "@/lib/utils";
 
 const inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
@@ -16,18 +17,34 @@ function Panel({
   title,
   note,
   wide,
+  csv,
   children,
 }: {
   title: string;
   note?: ReactNode;
   wide?: boolean;
+  /** Adds a download button for the whole table, whatever is filtered on screen. */
+  csv?: CsvTable;
   children: ReactNode;
 }) {
   return (
     <section
       className={cn("min-w-0 rounded-xl border border-border bg-card p-4 shadow-card sm:p-5", wide && "lg:col-span-2")}
     >
-      <h3 className="text-sm font-semibold text-foreground">{title}</h3>
+      <div className="flex items-start justify-between gap-3">
+        <h3 className="text-sm font-semibold text-foreground">{title}</h3>
+        {csv ? (
+          <button
+            type="button"
+            onClick={() => downloadCsv(csv)}
+            aria-label={`Download CSV: ${csv.name}`}
+            className="inline-flex shrink-0 items-center gap-1 rounded px-1.5 py-0.5 text-xs font-medium text-teal-700 hover:bg-teal-50 hover:text-teal-800 dark:text-teal-400 dark:hover:bg-teal-950/50"
+          >
+            <Download aria-hidden className="size-3.5" />
+            CSV
+          </button>
+        ) : null}
+      </div>
       {note ? <p className="mt-0.5 text-xs text-muted-foreground">{note}</p> : null}
       <div className="mt-3">{children}</div>
     </section>
@@ -105,6 +122,7 @@ function Departments() {
     <Panel
       wide
       title="Where the money goes, by department"
+      csv={demandsCsv()}
       note={`Each department's budget for ${budget.year}. Percentages are of all spending of that kind, leaving out ${crore(budget.debt_repayment)} to repay debt.`}
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
@@ -165,6 +183,7 @@ function Schemes() {
     <Panel
       wide
       title="Schemes"
+      csv={schemesCsv()}
       note="The major schemes listed in the government's Citizen's Guide, not every scheme. Read the notes: some amounts are total or multi-year costs, not this year's spending."
     >
       <div className="mb-4 flex flex-wrap items-center gap-3">

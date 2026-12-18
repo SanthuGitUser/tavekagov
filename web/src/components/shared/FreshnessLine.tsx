@@ -23,7 +23,7 @@ function summary(f: Freshness, now: Date): string {
   const parts: string[] = [];
   if (f.dataAsOf) parts.push(`Source checked up to ${f.dataAsOf}`);
   if (f.status === "fixed") {
-    parts.push(parts.length ? "not updated" : "Fixed dataset, not updated");
+    parts.push(parts.length ? "not updated" : `${f.source.fixedLabel ?? "Fixed dataset"}, not updated`);
     return parts.join(" · ");
   }
   if (f.lastChecked) parts.push(`checked ${formatAgo(f.lastChecked, now)}`);
@@ -51,7 +51,7 @@ function summary(f: Freshness, now: Date): string {
 function short(f: Freshness, now: Date): string {
   switch (f.status) {
     case "fixed":
-      return "Fixed dataset";
+      return f.source.fixedLabel ?? "Fixed dataset";
     case "paused":
       return "Paused";
     case "delayed":

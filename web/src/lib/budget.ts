@@ -1,4 +1,5 @@
 /** The state budget by department and scheme (built by TN-Budget/build_budget.py). */
+import type { CsvTable } from "@/lib/downloadCsv";
 import manifest from "../../../TN-Budget/manifests/budget.json";
 
 export type Measure = "total" | "revenue" | "capital" | "loan";
@@ -48,4 +49,21 @@ export function schemeRows(query: string, kind: SchemeKind, category = ""): Sche
   return schemes
     .filter((s) => s.kind === kind && (!category || s.category === category) && matches(query, s.name, s.category, s.note))
     .sort((a, b) => (b.crore ?? -1) - (a.crore ?? -1));
+}
+
+/** Every department with its amounts, in ₹ crore. */
+export function demandsCsv(): CsvTable {
+  return {
+    name: `Tamil Nadu budget ${manifest.year} by department`,
+    head: ["Demand", "Name", "Department", "Total", "Running costs", "Building and assets", "Loans given"],
+    rows: demands.map((d) => [d.demand, d.name, d.department, d.total, d.revenue, d.capital, d.loan]),
+  };
+}
+
+export function schemesCsv(): CsvTable {
+  return {
+    name: `Tamil Nadu budget ${manifest.year} schemes`,
+    head: ["Type", "Topic", "Scheme", "₹ crore", "Note"],
+    rows: schemes.map((s) => [s.kind, s.category, s.name, s.crore, s.note]),
+  };
 }

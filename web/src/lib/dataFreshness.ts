@@ -34,6 +34,8 @@ export type FreshnessSource = {
   /** How often the original publisher puts out new data. */
   publishes: string;
   check: CheckCadence;
+  /** For a fixed source: what to call it on pages instead of "Fixed dataset". */
+  fixedLabel?: string;
   /** Extra detail on how it is checked, shown on the freshness page. */
   checkNote?: string;
   /** What one item is called, for counts of new items ("press release", "press releases"). */
@@ -158,6 +160,7 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     source: { name: "Finance Department", href: "https://financedept.tn.gov.in/en/" },
     publishes: "Yearly",
     check: "fixed",
+    fixedLabel: "Revised Budget, August 2026",
   },
   {
     id: "election-results",
@@ -353,9 +356,14 @@ export function getFreshness(
   }
 
   // Allowed age before the source counts as late: a missed nightly run shows after
-  // about a day and a half, a missed monthly check after a week's grace.
+  // about a day and a half. Monthly checks get a week's grace, and so do sources that
+  // publish a new edition about once a year: one missed night says nothing about them.
   const allowedAge =
-    source.check === "monthly" ? (MONTHLY_INTERVAL_DAYS + 7) * DAY : 36 * HOUR;
+    source.check === "monthly"
+      ? (MONTHLY_INTERVAL_DAYS + 7) * DAY
+      : source.check === "manual"
+        ? 7 * DAY
+        : 36 * HOUR;
   const late = !lastChecked || now.getTime() - lastChecked.getTime() > allowedAge;
   const health = job?.health_status;
   const status: FreshnessStatus =
