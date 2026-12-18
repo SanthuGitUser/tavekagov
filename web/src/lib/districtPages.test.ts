@@ -4,16 +4,12 @@ import mentions from "virtual:district-mentions";
 import { districtMatcher, findMentions } from "../../build/districtMentions";
 import {
   districtSeats,
-  seatKey,
   districtPath,
   districtSlug,
   findDistrictBySlug,
-  mlaDistrict,
   neighbouringDistricts,
-  shortAssets,
 } from "@/lib/districtPages";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
-import { tamilNaduMlaFeed } from "@/lib/tamilNaduMlaFeed";
 
 describe("district slugs", () => {
   it("makes readable slugs and finds the district again", () => {
@@ -32,40 +28,11 @@ describe("district slugs", () => {
   });
 });
 
-describe("MLAs by district", () => {
-  it("places every MLA record in a district", () => {
-    const unplaced = tamilNaduMlaFeed.mlas.filter((m) => mlaDistrict(m) === null);
-    expect(unplaced.map((m) => m.district)).toEqual([]);
-  });
-
-  it("lists each district's official seats and matches nearly all to MyNeta", () => {
-    let seats = 0;
-    let matched = 0;
-    const used = new Set<string>();
-    for (const d of tamilNaduDistrictsFeed.districts) {
-      for (const { mla } of districtSeats(d.name)) {
-        seats += 1;
-        if (mla) {
-          matched += 1;
-          expect(used.has(mla.candidate_id), `${mla.constituency_name} matched twice`).toBe(false);
-          used.add(mla.candidate_id);
-        }
-      }
-    }
-    expect(seats).toBe(234);
-    expect(matched).toBeGreaterThanOrEqual(230);
-  });
-
-  it("keeps directions and drops notes in seat keys", () => {
-    expect(seatKey("SALEM (NORTH)")).not.toBe(seatKey("SALEM (SOUTH)"));
-    expect(seatKey("GANGAVALLI (SC) (SALEM)")).toBe(seatKey("GANGAVALLI"));
-    expect(seatKey("PALACODE")).toBe(seatKey("PALACODU"));
-  });
-
-  it("shortens asset text", () => {
-    expect(shortAssets("Rs 35,40,07,224 ~ 35 Crore+")).toBe("35 Crore+");
-    expect(shortAssets("Rs 5,40,84,284 ~5 Crore+")).toBe("5 Crore+");
-    expect(shortAssets("")).toBe("—");
+describe("seats by district", () => {
+  it("puts each of the 234 seats in one district", () => {
+    const seats = tamilNaduDistrictsFeed.districts.flatMap((d) => districtSeats(d.name).map((s) => s.ac_number));
+    expect(seats).toHaveLength(234);
+    expect(new Set(seats).size).toBe(234);
   });
 });
 

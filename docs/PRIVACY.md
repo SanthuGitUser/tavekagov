@@ -30,7 +30,7 @@ The WhatsApp and X buttons are plain links. Nothing is sent to WhatsApp or X unt
 
 ## People named in the data
 
-The site republishes public records about public office holders and official proceedings: ministers, MLAs (including their sworn affidavit declarations as summarised by myneta.info) and officials named in DVAC press releases. Everything comes from official or public sources and is linked to them. An arrest reported by DVAC is an allegation, not a conviction; see [METHODOLOGY.md](METHODOLOGY.md#5-dvac-tracker).
+The site republishes public records about public office holders and official proceedings: ministers, MLAs and officials named in DVAC press releases. Everything comes from official or public sources and is linked to them. An arrest reported by DVAC is an allegation, not a conviction; see [METHODOLOGY.md](METHODOLOGY.md#5-dvac-tracker).
 
 If you are named and something is wrong, out of date or should no longer be shown, open an [issue](https://github.com/santhugituser/tavekagov/issues) or contact the maintainer through GitHub. Please don't post sensitive details in a public issue: ask for a private contact first.
 

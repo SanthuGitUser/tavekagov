@@ -97,7 +97,7 @@ export function AboutPage() {
                 <p>Photo releases — tn.gov.in press release images (daily JSON)</p>
                 <p>Vigilance — dvac.tn.gov.in press releases (daily JSON)</p>
                 <p>Ministers — tn.gov.in minister list; portfolios enriched from Wikipedia</p>
-                <p>MLAs — 17th Tamil Nadu Legislative Assembly roster and myneta.info 2026 declarations</p>
+                <p>MLAs — 17th Tamil Nadu Legislative Assembly members list</p>
                 <p>Districts — tn.gov.in district profiles; map boundaries from india-maps-data</p>
                 <p>Constituencies — assembly.tn.gov.in members list</p>
                 <p>Election Results — ECI 2026 round-wise counts and Form 20 booth returns</p>

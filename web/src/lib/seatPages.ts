@@ -2,12 +2,11 @@
  * Helpers for the constituency pages (/constituencies/:seat) and MLA pages
  * (/mla/:seat): URLs, looking a seat up, and summarising its election results.
  */
-import { districtSlug, seatMla } from "@/lib/districtPages";
+import { districtSlug } from "@/lib/districtPages";
 import { getFinalRound, getRoundCandidatesSorted, partyCodeFromEciName } from "@/lib/electionResultsUtils";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import type { TnForm20ConstituencyData } from "@/lib/tamilNaduElectionForm20Feed";
 import type { TnElectionResultsFeedData } from "@/lib/tamilNaduElectionResultsFeed";
-import type { TnMlaCandidateSummary } from "@/lib/tamilNaduMlaFeed";
 import type { TnConstituency } from "@/types/models";
 
 /** The Assembly's display name without its "(Party) (Seat)" notes, else the plain name. */
@@ -32,20 +31,6 @@ export function findSeatByParam(param: string | undefined): TnConstituency | nul
   const ac = Number.parseInt(param ?? "", 10);
   if (!Number.isFinite(ac)) return null;
   return tamilNaduAssemblyConstituenciesFeed.constituencies.find((c) => c.ac_number === ac) ?? null;
-}
-
-let seatByCandidate: Map<string, TnConstituency> | null = null;
-
-/** The seat a MyNeta record belongs to, when it matches one. */
-export function seatForMla(mla: TnMlaCandidateSummary): TnConstituency | null {
-  if (!seatByCandidate) {
-    seatByCandidate = new Map();
-    for (const seat of tamilNaduAssemblyConstituenciesFeed.constituencies) {
-      const match = seatMla(seat);
-      if (match) seatByCandidate.set(match.candidate_id, seat);
-    }
-  }
-  return seatByCandidate.get(mla.candidate_id) ?? null;
 }
 
 /** Other seats in the same district, in Assembly order. */

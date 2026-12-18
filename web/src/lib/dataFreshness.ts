@@ -171,18 +171,6 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     publishes: "Once, after the election",
     check: "fixed",
   },
-  {
-    id: "mla",
-    label: "MLA profiles",
-    covers: "2026 winners: assets, cases and education",
-    page: { to: "/mla", label: "MLA" },
-    source: {
-      name: "myneta.info",
-      href: "https://myneta.info/tamilnadu2026/",
-    },
-    publishes: "Once, after the election",
-    check: "fixed",
-  },
   // Paused sections: hidden on the site and not refreshed.
   {
     id: "news",

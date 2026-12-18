@@ -24,7 +24,7 @@ The top menu has five sections. Pages under one section are switched with the bu
 | Menu | Pages | Source |
 |------|-------|--------|
 | **TN in Numbers** | State economy, finances, prices, jobs, schools, health, energy; district income | [MoSPI](https://api.mospi.gov.in/), [RBI](https://www.rbi.org.in/), [DES Tamil Nadu](https://des.tn.gov.in/) |
-| **People** | Ministers (with their own pages), MLAs (assets, cases, education; one page each) | [tn.gov.in](https://www.tn.gov.in/minister_list.php), [Wikipedia](https://en.wikipedia.org/) (portfolios), [myneta.info](https://myneta.info/tamilnadu2026/), [assembly.tn.gov.in](https://assembly.tn.gov.in/) |
+| **People** | Ministers (with their own pages), MLAs (contact details and election results; one page each) | [tn.gov.in](https://www.tn.gov.in/minister_list.php), [Wikipedia](https://en.wikipedia.org/) (portfolios), [assembly.tn.gov.in](https://assembly.tn.gov.in/) |
 | **Places** | Districts (map, profiles, one page each), Constituencies (one page each, with booth-level results) | [tn.gov.in](https://www.tn.gov.in/district_list.php), [assembly.tn.gov.in](https://assembly.tn.gov.in/17thassembly_members.php), [india-maps-data](https://github.com/udit-001/india-maps-data) |
 | **Election Results** | 2026 Assembly and October 2026 bye-election: round-by-round counts, margins, Form 20 booth results | ECI round-wise results and Form 20 returns |
 | **News** | All releases (one combined feed), Press releases, Photo releases, Vigilance (DVAC): Releases and Tracker | [dipr.tn.gov.in](https://dipr.tn.gov.in/press-release1.html), [tn.gov.in](https://www.tn.gov.in/press_release.php), [dvac.tn.gov.in](https://www.dvac.tn.gov.in/Press_Release.html) |
@@ -64,7 +64,7 @@ tavekagov/
 ├── TN-DVAC-Press-Release/        # DVAC vigilance press releases (daily JSON)
 ├── TN-GOV_Council-Of-Ministers/  # Council of ministers (+ Wikipedia portfolios)
 ├── TN-GOV_Districts/             # District directory
-├── TN-Constituencies/            # Assembly constituencies and MLA (MyNeta) data
+├── TN-Constituencies/            # Assembly constituencies and their members
 ├── TN-Election-Results/          # 2026 round-wise results and Form 20 returns
 ├── TN-Map/                       # District and constituency boundaries (GeoJSON)
 ├── TN-MoSPI-Stats/               # MoSPI state statistics

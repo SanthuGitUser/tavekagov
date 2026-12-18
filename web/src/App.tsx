@@ -512,12 +512,12 @@ export default function App() {
                 title="MLA"
                 description={
                   <>
-                    Winners analyzed from{" "}
-                    <SourceLink href="https://myneta.info/tamilnadu2026/index.php?action=summary&subAction=winner_analyzed&sort=candidate&page=">
-                      myneta.info
+                    Members of the 17th Assembly, from{" "}
+                    <SourceLink href="https://assembly.tn.gov.in/17thassembly_members.php">
+                      assembly.tn.gov.in
                     </SourceLink>
                     .
-                    <FreshnessLine source="mla" className="mt-0.5" />
+                    <FreshnessLine source="constituencies" className="mt-0.5" />
                   </>
                 }
               />

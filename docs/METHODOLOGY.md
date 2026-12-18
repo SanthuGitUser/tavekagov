@@ -8,7 +8,7 @@ If you quote a figure from TavekaGov, check it against the official source linke
 
 | Step | What happens |
 |---|---|
-| **Sources** | Only public pages and APIs: dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in, assembly.tn.gov.in, results.eci.gov.in (through the Internet Archive), the CEO Tamil Nadu Form 20 PDFs, myneta.info, MoSPI, the RBI, the state Department of Economics and Statistics, Wikipedia (portfolios) and Open-Meteo (weather). Sources are listed per page and in the [README](../README.md#whats-on-the-site). |
+| **Sources** | Only public pages and APIs: dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in, assembly.tn.gov.in, results.eci.gov.in (through the Internet Archive), the CEO Tamil Nadu Form 20 PDFs, MoSPI, the RBI, the state Department of Economics and Statistics, Wikipedia (portfolios) and Open-Meteo (weather). Sources are listed per page and in the [README](../README.md#whats-on-the-site). |
 | **When** | Every night at 23:00 IST, from a server in India (the portals block many cloud and foreign addresses). Each scraper resumes from its last checkpoint up to today. The DIPR scraper re-reads the last 14 days, because DIPR uploads some releases days late under their original date. Statistics that are published yearly are checked monthly or added by hand. |
 | **What is kept** | The source's own fields as JSON, one file per day for daily feeds. Government PDFs and images are **linked, not copied**. |
 | **Checks** | Every run records, per feed, the date it was checked up to and how many items it holds (`Sync-Config/last-sync.json`). A feed is marked **stale** if it hasn't been checked within its window (2 days for daily feeds, 14 for irregular publishers such as DVAC, 45 for monthly ones) or if it is empty. Every morning a GitHub workflow opens an issue if a sync was missed or a feed is stale. CI also checks the committed JSON. |
@@ -89,7 +89,7 @@ Everything in the tracker is read from these titles ([`web/src/lib/dvacParse.ts`
 ## 7. People and places
 
 - **Ministers:** the tn.gov.in council of ministers list. Portfolios come from Wikipedia's list wherever the minister's name matches one there, otherwise from the tn.gov.in text. **"Minister" on an MLA page** comes from the Assembly list.
-- **MLAs:** the Assembly members list (name, party, seat, photo). **Assets, liabilities, criminal cases and education** come from myneta.info's summaries of the candidates' own sworn affidavits. They are **declarations, not findings**, and a declared criminal case isn't a conviction. Names are shown as the Assembly list writes them, which is sometimes jumbled (for example "Kumar Hon. Dr. R.").
+- **MLAs:** the Assembly members list (name, party, seat, photo, contact details). Names are shown as the Assembly list writes them, which is sometimes jumbled (for example "Kumar Hon. Dr. R.").
 - **Districts:** tn.gov.in district profiles (population and area as tn.gov.in states them). Maps use public boundary files; see [DATA_LICENSE.md](DATA_LICENSE.md#map-boundaries).
 - **Weather** on the district map is a live Open-Meteo forecast, fetched by your browser.
 

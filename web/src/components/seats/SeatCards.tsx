@@ -3,7 +3,6 @@ import {
   Mail,
   MapPin,
   Phone,
-  Scale,
   Vote,
   type LucideIcon,
 } from "lucide-react";
@@ -13,9 +12,7 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { getPartyFillColor } from "@/lib/partyColorUtils";
 import { getPartyFlagUrl } from "@/lib/partyFlagUtils";
-import { shortAssets } from "@/lib/districtPages";
 import { seatPath, type BoothSummary, type SeatResult } from "@/lib/seatPages";
-import type { TnMlaCandidateSummary } from "@/lib/tamilNaduMlaFeed";
 import type { TnConstituency } from "@/types/models";
 
 const inr = new Intl.NumberFormat("en-IN");
@@ -284,65 +281,6 @@ export function BoothCard({
           Round-by-round and booth details →
         </Link>
       </p>
-    </SectionCard>
-  );
-}
-
-function Detail({ label, children }: { label: string; children: ReactNode }) {
-  return (
-    <div>
-      <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd className="text-sm text-foreground">{children}</dd>
-    </div>
-  );
-}
-
-/** Assets, liabilities, cases and education from the MLA's election affidavit. */
-export function AffidavitCard({ mla }: { mla: TnMlaCandidateSummary | null }) {
-  return (
-    <SectionCard
-      icon={Scale}
-      title="Election affidavit"
-      note={
-        mla ? (
-          <>
-            Declared by the candidate before the May 2026 election, as summarised by{" "}
-            <a
-              href={mla.candidate_url}
-              target="_blank"
-              rel="noreferrer"
-              className="text-teal-700 hover:underline dark:text-teal-400"
-            >
-              myneta.info
-            </a>
-            .
-          </>
-        ) : undefined
-      }
-    >
-      {mla ? (
-        <dl className="grid grid-cols-2 gap-x-6 gap-y-3">
-          <Detail label="Assets">
-            <span className="font-semibold">{shortAssets(mla.total_assets)}</span>
-            <div className="text-xs text-muted-foreground">{mla.total_assets.split("~")[0].trim()}</div>
-          </Detail>
-          <Detail label="Liabilities">
-            <span className="font-semibold">{shortAssets(mla.liabilities)}</span>
-            <div className="text-xs text-muted-foreground">{mla.liabilities.split("~")[0].trim()}</div>
-          </Detail>
-          <Detail label="Criminal cases">
-            <span className="font-semibold">{mla.criminal_case || "0"}</span>
-          </Detail>
-          <Detail label="Education">
-            <span className="font-semibold">{mla.education_category || "—"}</span>
-            {mla.education && mla.education !== mla.education_category ? (
-              <div className="text-xs text-muted-foreground">{mla.education}</div>
-            ) : null}
-          </Detail>
-        </dl>
-      ) : (
-        <p className="text-sm text-muted-foreground">No MyNeta affidavit summary matches this MLA.</p>
-      )}
     </SectionCard>
   );
 }

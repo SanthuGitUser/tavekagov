@@ -1,10 +1,9 @@
 /**
- * Helpers for the per-district pages (/districts/:slug): URL slugs and the MLA
- * records of a district.
+ * Helpers for the per-district pages (/districts/:slug): URL slugs and the
+ * Assembly seats of a district.
  */
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
-import { tamilNaduMlaFeed, type TnMlaCandidateSummary } from "@/lib/tamilNaduMlaFeed";
 import type { TnConstituency, TnDistrict } from "@/types/models";
 
 /** "The Nilgiris" -> "the-nilgiris". */
@@ -36,71 +35,9 @@ export function neighbouringDistricts(name: string): { previous: TnDistrict; nex
   };
 }
 
-/** MyNeta spells a few districts differently from tn.gov.in. */
-const MLA_DISTRICT_NAMES: Record<string, string> = {
-  THIRUVALLUR: "Tiruvallur",
-  THIRUVARUR: "Tiruvarur",
-  VILLUPPURAM: "Viluppuram",
-};
-
-/**
- * The district (tn.gov.in spelling) a MyNeta record names, or null if unknown.
- * MyNeta uses older district boundaries, so use it only to tell apart seats that
- * share a name, never to decide which seats a district has.
- */
-export function mlaDistrict(mla: TnMlaCandidateSummary): string | null {
-  const raw = mla.district.trim().toUpperCase();
-  if (MLA_DISTRICT_NAMES[raw]) return MLA_DISTRICT_NAMES[raw];
-  return tamilNaduDistrictsFeed.districts.find((d) => d.name.toUpperCase() === raw)?.name ?? null;
-}
-
-/** Seat names spelt differently by MyNeta and the Assembly, after normalising. */
-const SEAT_ALIASES: Record<string, string> = { PALACODE: "PALACODU", SHOLINGHUR: "SHOLINGUR", TALY: "TALI" };
-
-/**
- * A spelling-tolerant key for a seat name: keeps "North"/"South"-style parts, drops
- * "(SC)" and "(Salem)"-style notes, and evens out common transliteration differences.
- */
-export function seatKey(name: string): string {
-  const key = name
-    .toUpperCase()
-    .replace(/\((?!(?:NORTH|SOUTH|EAST|WEST|CENTRAL)\))[^)]*\)/g, "")
-    .replace(/[^A-Z]/g, "")
-    .replace(/TH/g, "T")
-    .replace(/DH/g, "D")
-    .replace(/KH/g, "K")
-    .replace(/ZH/g, "L")
-    .replace(/(.)\1+/g, "$1")
-    .replace(/EE/g, "I")
-    .replace(/OO/g, "U");
-  return SEAT_ALIASES[key] ?? key;
-}
-
-export type DistrictSeat = {
-  seat: TnConstituency;
-  /** MyNeta affidavit summary for the seat's MLA, when one matches. */
-  mla: TnMlaCandidateSummary | null;
-};
-
-/** The district's Assembly seats (official list), each with its MLA's MyNeta record if found. */
-export function districtSeats(name: string): DistrictSeat[] {
-  const seats = tamilNaduAssemblyConstituenciesFeed.constituencies.filter((c) => c.district === name);
-  return seats
-    .map((seat) => ({ seat, mla: seatMla(seat) }))
-    .sort((a, b) => a.seat.name.localeCompare(b.seat.name));
-}
-
-/** The MyNeta record of the seat's MLA, or null when none matches. */
-export function seatMla(seat: TnConstituency): TnMlaCandidateSummary | null {
-  const key = seatKey(seat.name);
-  const candidates = tamilNaduMlaFeed.mlas.filter((m) => seatKey(m.constituency_name) === key);
-  if (candidates.length > 1) return candidates.find((m) => mlaDistrict(m) === seat.district) ?? null;
-  return candidates[0] ?? null;
-}
-
-/** "4 Crore+" style MyNeta asset text, or "Rs 12,34,56,789 ~ 12 Crore+" -> the short part. */
-export function shortAssets(value: string): string {
-  const text = value.replace(/\s+/g, " ").trim();
-  const tilde = text.split("~");
-  return (tilde[1] ?? tilde[0]).trim() || "—";
+/** The district's Assembly seats, by name. */
+export function districtSeats(name: string): TnConstituency[] {
+  return tamilNaduAssemblyConstituenciesFeed.constituencies
+    .filter((c) => c.district === name)
+    .sort((a, b) => a.name.localeCompare(b.name));
 }

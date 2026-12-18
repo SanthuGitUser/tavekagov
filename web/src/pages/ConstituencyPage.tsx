@@ -15,7 +15,7 @@ import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { Card, CardContent } from "@/components/ui/card";
 import { useSeatElection } from "@/hooks/useSeatElection";
 import { districtIncomeRow, shortRupees } from "@/lib/districtIncome";
-import { districtPath, seatMla } from "@/lib/districtPages";
+import { districtPath } from "@/lib/districtPages";
 import { findSeatByParam, memberName, mlaPath, seatPath, seatsInDistrict } from "@/lib/seatPages";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { NotFoundPage } from "@/pages/NotFoundPage";
@@ -23,7 +23,6 @@ import type { TnConstituency } from "@/types/models";
 
 function MemberCard({ seat, currentParty }: { seat: TnConstituency; currentParty: string | null }) {
   const [photoFailed, setPhotoFailed] = useState(false);
-  const mla = seatMla(seat);
   return (
     <SectionCard icon={UserRound} title="Sitting MLA">
       <div className="flex gap-4">
@@ -49,13 +48,6 @@ function MemberCard({ seat, currentParty }: { seat: TnConstituency; currentParty
               </span>
             ) : null}
           </div>
-          {mla ? (
-            <p className="text-xs text-muted-foreground">
-              Declared assets {mla.total_assets.split("~")[1]?.trim() ?? mla.total_assets} ·{" "}
-              {mla.criminal_case || "0"} criminal case{mla.criminal_case === "1" ? "" : "s"} ·{" "}
-              {mla.education_category}
-            </p>
-          ) : null}
           <Link
             to={mlaPath(seat)}
             className="inline-flex items-center gap-1 pt-1 text-sm font-medium text-teal-700 hover:underline dark:text-teal-400"
@@ -191,7 +183,7 @@ export function ConstituencyPage() {
             <ul className="space-y-1 text-sm">
               <li>
                 <Link to={mlaPath(seat)} className="text-teal-700 hover:underline dark:text-teal-400">
-                  MLA profile: affidavit, contact and result
+                  MLA profile: contact and result
                 </Link>
               </li>
               <li>

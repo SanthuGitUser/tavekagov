@@ -279,7 +279,7 @@ Default project start date for backfills: **10 May 2026** (`10-05-2026`), config
 | News → Photo releases | `tamilNaduGovPressReleaseFeed.ts` |
 | News → Vigilance (DVAC), Releases and Tracker | `tamilNaduDvacPressReleaseFeed.ts` (lazy), `dvacTracker.ts` |
 | People → Ministers, minister pages | `tamilNaduMinistersFeed.ts`, `ministerPages.ts` |
-| People → MLAs, MLA pages | `tamilNaduMlaFeed.ts`, `seatPages.ts` |
+| People → MLAs, MLA pages | `tamilNaduAssemblyConstituenciesFeed.ts`, `seatPages.ts` |
 | Places → Districts, district pages | `tamilNaduDistrictsFeed.ts`, `districtPages.ts`, `virtual:district-mentions` |
 | Places → Constituencies, constituency pages | `tamilNaduAssemblyConstituenciesFeed.ts`, `seatPages.ts` |
 | Election Results | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` (lazy) |
