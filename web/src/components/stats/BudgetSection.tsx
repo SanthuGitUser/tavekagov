@@ -3,7 +3,7 @@ import { useMemo, useState, type ReactNode } from "react";
 
 import { BarList } from "@/components/stats/charts";
 import { Input } from "@/components/ui/input";
-import { budget, demandsCsv, demandRows, schemeCategories, schemeRows, schemesCsv, type Measure, type SchemeKind } from "@/lib/budget";
+import { budget, changeRows, demandsCsv, demandRows, schemeCategories, schemeRows, schemesCsv, type Comparison, type Measure, type SchemeKind } from "@/lib/budget";
 import { downloadCsv, type CsvTable } from "@/lib/downloadCsv";
 import { cn } from "@/lib/utils";
 
@@ -110,11 +110,68 @@ const MEASURES: { id: Measure; label: string }[] = [
   { id: "loan", label: "Loans given" },
 ];
 
+const VIEWS: { id: Comparison | "now"; label: string }[] = [
+  { id: "now", label: budget.year },
+  { id: "last_year", label: "Change from 2025-26" },
+  { id: "interim", label: "Change from the interim budget" },
+];
+
+const VIEW_NOTES: Record<Comparison, string> = {
+  last_year:
+    "This year's plan against the 2025-26 revised estimate (what the state then expected to spend, not final accounts). Biggest changes first, not adjusted for inflation. One-off payments in either year can cause large swings.",
+  interim:
+    "The revised budget, presented after the May 2026 election, against the interim budget presented before it. Both are for 2026-27. Biggest changes first.",
+};
+
+const signed = (v: number, text: string) => `${v < 0 ? "−" : "+"}${text}`;
+
+function Changes({ rows }: { rows: ReturnType<typeof changeRows> }) {
+  const max = Math.max(...rows.map((r) => Math.abs(r.change)), 1);
+  return (
+    <ul className="grid gap-x-8 gap-y-3 lg:grid-cols-2">
+      {rows.map((d) => {
+        const same = Math.abs(d.change) < 0.5;
+        return (
+          <li key={d.name} className="min-w-0">
+            <div className="flex items-baseline justify-between gap-3 text-sm">
+              <span className="min-w-0 text-foreground">
+                {d.name}
+                <span className="block text-xs tabular-nums text-muted-foreground">
+                  {crore(d.before)} → {crore(d.now)}
+                </span>
+              </span>
+              <span className="shrink-0 text-right tabular-nums">
+                <span className="font-semibold text-foreground">
+                  {same ? "No real change" : signed(d.change, crore(Math.abs(d.change)))}
+                </span>
+                {same || d.percent === null ? null : (
+                  <span className="block text-xs text-muted-foreground">
+                    {signed(d.percent, dec1.format(Math.abs(d.percent)))}%
+                  </span>
+                )}
+              </span>
+            </div>
+            <div className="mt-1 h-1.5 rounded-full bg-muted">
+              <div
+                className={cn("h-1.5 rounded-full", d.change < 0 ? "bg-amber-500" : "bg-teal-500")}
+                style={{ width: `${same ? 0 : Math.max(0.5, (Math.abs(d.change) / max) * 100)}%` }}
+              />
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 function Departments() {
+  const [view, setView] = useState<Comparison | "now">("now");
   const [query, setQuery] = useState("");
   const [measure, setMeasure] = useState<Measure>("total");
   const [all, setAll] = useState(false);
   const rows = useMemo(() => demandRows(query, measure), [query, measure]);
+  const changes = useMemo(() => (view === "now" ? [] : changeRows(query, measure, view)), [query, measure, view]);
+  const count = view === "now" ? rows.length : changes.length;
   const searching = query.trim() !== "";
   const shown = all || searching ? rows : rows.slice(0, TOP);
   const max = rows[0]?.value || 1;
@@ -123,38 +180,49 @@ function Departments() {
       wide
       title="Where the money goes, by department"
       csv={demandsCsv()}
-      note={`Each department's budget for ${budget.year}. Percentages are of all spending of that kind, leaving out ${crore(budget.debt_repayment)} to repay debt.`}
+      note={
+        view === "now"
+          ? `Each department's budget for ${budget.year}. Percentages are of all spending of that kind, leaving out ${crore(budget.debt_repayment)} to repay debt.`
+          : VIEW_NOTES[view]
+      }
     >
+      <div className="mb-3">
+        <Choices label="Show" options={VIEWS} value={view} onChange={setView} />
+      </div>
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <Choices label="Kind of spending" options={MEASURES} value={measure} onChange={setMeasure} />
         <SearchBox label="Find a department" value={query} onChange={setQuery} />
       </div>
-      {shown.length === 0 ? <p className="text-sm text-muted-foreground">No department matches.</p> : null}
-      <ul className="grid gap-x-8 gap-y-3 lg:grid-cols-2">
-        {shown.map((d) => (
-          <li key={d.name} className="min-w-0">
-            <div className="flex items-baseline justify-between gap-3 text-sm">
-              <span className="min-w-0 text-foreground">
-                {d.name}
-                {d.department ? <span className="block text-xs text-muted-foreground">{d.department}</span> : null}
-              </span>
-              <span className="shrink-0 tabular-nums">
-                <span className="font-semibold text-foreground">{crore(d.value)}</span>{" "}
-                <span className="text-xs text-muted-foreground">{d.share < 0.1 ? "<0.1" : dec1.format(d.share)}%</span>
-              </span>
-            </div>
-            <div className="mt-1 h-1.5 rounded-full bg-muted">
-              <div
-                className="h-1.5 rounded-full bg-teal-500"
-                style={{ width: `${Math.max(0.5, (d.value / max) * 100)}%` }}
-              />
-            </div>
-          </li>
-        ))}
-      </ul>
-      {!searching && rows.length > TOP ? (
+      {count === 0 ? <p className="text-sm text-muted-foreground">No department matches.</p> : null}
+      {view === "now" ? (
+        <ul className="grid gap-x-8 gap-y-3 lg:grid-cols-2">
+          {shown.map((d) => (
+            <li key={d.name} className="min-w-0">
+              <div className="flex items-baseline justify-between gap-3 text-sm">
+                <span className="min-w-0 text-foreground">
+                  {d.name}
+                  {d.department ? <span className="block text-xs text-muted-foreground">{d.department}</span> : null}
+                </span>
+                <span className="shrink-0 tabular-nums">
+                  <span className="font-semibold text-foreground">{crore(d.value)}</span>{" "}
+                  <span className="text-xs text-muted-foreground">{d.share < 0.1 ? "<0.1" : dec1.format(d.share)}%</span>
+                </span>
+              </div>
+              <div className="mt-1 h-1.5 rounded-full bg-muted">
+                <div
+                  className="h-1.5 rounded-full bg-teal-500"
+                  style={{ width: `${Math.max(0.5, (d.value / max) * 100)}%` }}
+                />
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <Changes rows={all || searching ? changes : changes.slice(0, TOP)} />
+      )}
+      {!searching && count > TOP ? (
         <button type="button" onClick={() => setAll((v) => !v)} className={cn("mt-4 text-xs font-medium", linkClass)}>
-          {all ? `Show top ${TOP}` : `Show all ${rows.length}`}
+          {all ? `Show top ${TOP}` : `Show all ${count}`}
         </button>
       ) : null}
       <p className="mt-3 text-xs text-muted-foreground">
@@ -163,6 +231,7 @@ function Departments() {
         <a href={budget.sources.act.url} target="_blank" rel="noreferrer" className={linkClass}>
           {budget.sources.act.name}
         </a>
+        {view === "now" ? null : " and the department demand books"}
         .
       </p>
     </Panel>

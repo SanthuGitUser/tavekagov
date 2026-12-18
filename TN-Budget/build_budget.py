@@ -2,8 +2,8 @@
 Build manifests/budget.json from the figures typed in from the state's budget documents.
 
 The Appropriation Act is a scan and the Citizen's Guide is a designed brochure, so their
-figures are entered by hand in raw/<year>/ (see README.md). This script checks them against
-the totals printed in the documents and refuses to write anything that doesn't add up.
+figures are entered by hand in raw/<year>/ (see README.md). Last year's and the interim
+budget's figures come from read_demand_books.py. This script checks them all against the totals printed in the documents and refuses to write anything that doesn't add up.
 
 Usage:
   python build_budget.py            # newest folder in raw/
@@ -25,6 +25,8 @@ KINDS = ("revenue", "capital", "loan")
 COLUMNS = tuple(f"{source}_{kind}" for source in ("voted", "charged") for kind in KINDS)
 CRORE = 10_000_000
 DEBT_REPAYMENT = "Public Debt Repayment"
+#: Earlier figures shown next to this year's, as columns of demand_books.csv.
+COMPARISONS = ("last_year", "interim")
 
 
 def _crore(rupees: int) -> float:
@@ -47,6 +49,24 @@ def check_act(rows: list[dict[str, str]], totals: dict[str, int]) -> None:
         raise ValueError("Demand numbers are not consecutive")
 
 
+def read_books(path: Path, rows: list[dict[str, str]]) -> dict[tuple[str, str], dict[str, int]]:
+    """Demand totals in rupees by (name, kind). This year's column must equal the Act's amounts."""
+    books = {
+        (b["name"], b["kind"]): {c: int(b[c]) * 1000 for c in (*COMPARISONS, "budget")}
+        for b in read_csv(path)
+    }
+    expected = {(r["name"], k): int(r[f"voted_{k}"]) + int(r[f"charged_{k}"]) for r in rows for k in KINDS}
+    for key in books.keys() | expected.keys():
+        found = books.get(key, {}).get("budget", 0)
+        if found != expected.get(key, 0):
+            raise ValueError(f"{key}: the demand book says {found}, the Act {expected.get(key, 0)}")
+    return books
+
+
+def _amounts(rupees: dict[str, int]) -> dict[str, float]:
+    return {"total": _crore(sum(rupees.values())), **{k: _crore(v) for k, v in rupees.items()}}
+
+
 def check_summary(summary: dict[str, Any]) -> None:
     glance = {r["label"]: r["values"] for r in summary["glance"]["rows"]}
     for i, column in enumerate(summary["glance"]["columns"]):
@@ -67,6 +87,7 @@ def build(raw: Path) -> dict[str, Any]:
     rows = read_csv(raw / "demands.csv")
     check_act(rows, summary.pop("act_totals"))
     check_summary(summary)
+    books = read_books(raw / "demand_books.csv", rows)
     demands = []
     repayment = 0.0
     for r in rows:
@@ -79,8 +100,11 @@ def build(raw: Path) -> dict[str, Any]:
                 "demand": int(r["demand"]) if r["demand"] else None,
                 "name": r["name"],
                 "department": r["department"] or None,
-                "total": _crore(sum(amounts.values())),
-                **{k: _crore(v) for k, v in amounts.items()},
+                **_amounts(amounts),
+                **{
+                    c: _amounts({k: books.get((r["name"], k), {}).get(c, 0) for k in KINDS})
+                    for c in COMPARISONS
+                },
             }
         )
     demands.sort(key=lambda d: -d["total"])

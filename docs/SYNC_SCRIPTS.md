@@ -38,7 +38,7 @@ python tn_dept_sync.py
 | `tn_dept_sync.py` | [TN-GOV_Departments](../TN-GOV_Departments/) | `manifests/tn_departments.json` |
 | `tn_ministers_sync.py` | [TN-GOV_Council-Of-Ministers](../TN-GOV_Council-Of-Ministers/) | `manifests/tn_ministers.json` |
 | `tn_districts_sync.py` | [TN-GOV_Districts](../TN-GOV_Districts/) | `manifests/tn_districts.json` |
-| `build_budget.py` | [TN-Budget](../TN-Budget/) | `manifests/budget.json` (state budget by department and scheme, from figures entered by hand each year) |
+| `build_budget.py` | [TN-Budget](../TN-Budget/) | `manifests/budget.json` (state budget by department and scheme, from figures entered by hand each year; `read_demand_books.py` adds last year's and the interim budget's) |
 | `import_2021_results_once.py` | [TN-Election-Results](../TN-Election-Results/) | `manifests/tn_assembly_2021_summary.json` (one-off: 2021 winners, runners-up, turnout from Wikipedia) |
 | `tn_constituencies_sync.py` | [TN-Constituencies](../TN-Constituencies/) | `manifests/tn_constituencies.json` |
 | `tn_govt_schemes_sync.py` | [TN-Govt-Schemes](../TN-Govt-Schemes/) | `manifests/tn_govt_schemes.json` |

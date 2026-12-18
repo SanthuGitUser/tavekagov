@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { budget, demandRows, schemeCategories, schemeRows } from "@/lib/budget";
+import { budget, changeRows, demandRows, demandsCsv, schemeCategories, schemeRows } from "@/lib/budget";
 
 describe("budget", () => {
   it("lists every demand, largest first, with shares of the whole", () => {
@@ -20,6 +20,24 @@ describe("budget", () => {
     expect(police[0].share).toBeLessThan(5);
     expect(demandRows("home excise", "total").length).toBeGreaterThan(3);
     expect(demandRows("zzz", "total")).toEqual([]);
+  });
+
+  it("compares departments with last year and the interim budget", () => {
+    const police = changeRows("police", "total", "last_year")[0];
+    expect(police.before).toBeCloseTo(12476.23, 1);
+    expect(police.change).toBeCloseTo(2075.81, 1);
+    expect(police.percent).toBeCloseTo(16.6, 1);
+    const rows = changeRows("", "total", "interim");
+    expect(rows[0].name).toBe("Pension and Other Retirement Benefits");
+    expect(rows[0].change).toBeLessThan(0);
+    for (let i = 1; i < rows.length; i++)
+      expect(Math.abs(rows[i].change)).toBeLessThanOrEqual(Math.abs(rows[i - 1].change));
+  });
+
+  it("exports every department", () => {
+    const csv = demandsCsv();
+    expect(csv.rows).toHaveLength(56);
+    expect(csv.rows[0]).toHaveLength(csv.head.length);
   });
 
   it("finds schemes and puts those without an amount last", () => {
