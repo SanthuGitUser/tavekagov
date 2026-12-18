@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import { SectionCard } from "@/components/seats/SeatCards";
+import { MinisterBudgetCard } from "@/components/ministers/MinisterBudgetCard";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import {
   dvacMatchesMinister,
@@ -85,7 +86,7 @@ export function MinisterPage() {
   const name = ministerDisplayName(minister);
 
   return (
-    <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 pb-6">
+    <div className="mx-auto flex w-full max-w-[112rem] flex-col gap-4 pb-6">
       <Link to="/ministers" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
         <ArrowLeft className="h-4 w-4" />
         All ministers
@@ -142,6 +143,7 @@ export function MinisterPage() {
               <p className="text-sm text-muted-foreground">Not listed on tn.gov.in.</p>
             )}
           </SectionCard>
+          <MinisterBudgetCard minister={minister} />
           <SectionCard
             icon={FileText}
             title="Press releases"

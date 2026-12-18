@@ -99,6 +99,10 @@ The figures are the publishers' own: MoSPI (state accounts, prices, jobs, health
 
 **Budget tab.** Department figures are the demands in the Tamil Nadu Appropriation (No. 3) Act, 2026, typed in from the scanned Act and checked to the rupee against its printed totals. They are gross, so they add up to slightly more than the total in the Citizen's Guide. Repayment of debt is left out of the list. Scheme amounts come from the Citizen's Guide; some are total costs, multi-year costs or loan targets rather than this year's spending, and are noted where the Guide says so. All are plans, not money spent.
 
+**Changes by department** compare this year's revised budget with two earlier figures from the Finance Department's demand books: the 2025-26 revised estimate and the 2026-27 interim budget. The books are read by a script, and their figures for this year match the Act exactly. Amounts are gross and not adjusted for inflation.
+
+**Budgets on minister pages** link each demand to the minister whose portfolios name it ([`ministerBudget.ts`](../web/src/lib/ministerBudget.ts)). The link is our reading of the portfolio list, not an official table. Where one demand covers several ministers' portfolios (for example youth welfare and sports), it is listed as shared and left out of the minister's total, because the Act gives no split. Debt charges and the demand for the Governor and Council of Ministers are not linked to anyone.
+
 ## 9. Preview images and share text
 
 The images shown when a link is shared are drawn at build time from the same data: a seat's winner, party and margin; a district's population, seats, trap cases and releases naming it; a minister's photo and portfolios. They are as current as the last build. Party colours are the site's own and imply no endorsement.
