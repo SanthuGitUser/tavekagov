@@ -11,7 +11,6 @@ import {
   Newspaper,
   ScrollText,
   Users,
-  Wallet,
 } from "lucide-react";
 
 import { StatCard } from "@/components/dashboard/StatCard";
@@ -89,13 +88,6 @@ export function DashboardKpiGrid({
         icon={Landmark}
         loading={loading}
         description="17th assembly seats"
-      />
-      <StatCard
-        title="Government schemes"
-        value={stats?.govtSchemes ?? 0}
-        icon={Wallet}
-        loading={loading}
-        description={`${stats?.govtSchemesState ?? 0} state · ${stats?.govtSchemesHousing ?? 0} housing · ${stats?.govtSchemesScholarships ?? 0} scholarships`}
       />
       <StatCard
         title="Magazine issues"

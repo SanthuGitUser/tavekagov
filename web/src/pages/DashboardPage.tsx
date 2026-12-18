@@ -10,8 +10,6 @@ import {
   MinistersChiefMinisterWidget,
 } from "@/components/dashboard/widgets/AdministrationDashboardWidgets";
 import {
-  GovtSchemesPopularWidget,
-  GovtSchemesRecentWidget,
   MagazineLatestWidget,
   NewsFullPagePreviewWidget,
   NewsHeadlinesWidget,
@@ -115,15 +113,13 @@ export function DashboardPage() {
         </DashboardSection>
 
         <DashboardSection
-          title="Schemes, Magazine & News"
-          description="Government schemes, Tamil Arasu magazine, and Tamil Nadu news previews."
+          title="Magazine & News"
+          description="Tamil Arasu magazine, and Tamil Nadu news previews."
         >
           {loading ? (
-            <PageLoading label="Loading schemes and magazine…" />
+            <PageLoading label="Loading magazine…" />
           ) : (
           <div className="grid gap-4 xl:grid-cols-2">
-            <GovtSchemesPopularWidget />
-            <GovtSchemesRecentWidget />
             <MagazineLatestWidget />
             <NewsHeadlinesWidget dateRange={dateRange} />
             <NewsFullPagePreviewWidget dateRange={dateRange} />

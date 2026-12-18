@@ -21,7 +21,7 @@ Your browser sends a request, which includes your IP address and browser details
 
 - **GitHub Pages**, which hosts the site. GitHub may log these requests; see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). TavekaGov can't see these logs.
 - **Open-Meteo** (`api.open-meteo.com`, `air-quality-api.open-meteo.com`), for the weather on district pages and the district map. The request contains the coordinates of Tamil Nadu's districts, **not your location**: the site never asks for your location. See the [Open-Meteo terms](https://open-meteo.com/en/terms).
-- **Government websites** whose images appear on the site: tn.gov.in and cms.tn.gov.in (photo releases, minister and district photos) and assembly.tn.gov.in (MLA photos). Their own policies apply.
+- **Government websites** whose images appear on the site: tn.gov.in and cms.tn.gov.in (photo releases, minister and district photos). Their own policies apply.
 - **Any site you open from a link**, such as a press release PDF on dipr.tn.gov.in or dvac.tn.gov.in.
 
 ## Share buttons

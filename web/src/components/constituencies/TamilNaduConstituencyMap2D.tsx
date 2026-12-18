@@ -332,7 +332,7 @@ function ConstituencyMapPanel({
           >
             DataMeet
           </a>
-          . MLA data from assembly.tn.gov.in.
+          . MLAs from the 2026 election results.
         </p>
       </CardContent>
     </Card>

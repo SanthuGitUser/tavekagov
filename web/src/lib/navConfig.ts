@@ -196,7 +196,6 @@ export const primaryNav: NavPrimaryItem[] = [
       { to: "/finance-notifications", label: "Finance" },
       { to: "/government-orders", label: "Government Orders" },
       { to: "/transfers-postings", label: "IAS Transfers" },
-      { to: "/govt-schemes", label: "Schemes" },
       { to: "/magazine", label: "Magazines" },
     ],
   },

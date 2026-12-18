@@ -32,7 +32,6 @@ const PREFETCHERS: Record<string, Loader[]> = {
     () => import("@/pages/TransfersPostingsPage"),
     () => feeds().then((m) => m.ensureTransfersPostingsPageFeedsLoaded()),
   ],
-  "/govt-schemes": [() => import("@/pages/GovtSchemesPage")],
   "/magazine": [
     () => import("@/pages/MagazinePage"),
     () => feeds().then((m) => m.ensureMagazinePageFeedsLoaded()),

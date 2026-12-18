@@ -1,9 +1,10 @@
-import { ChevronDown, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { mlaPath, seatPath } from "@/lib/seatPages";
 
 import { ConstituencyMapPanel } from "@/components/constituencies/TamilNaduConstituencyMap2D";
+import { VacancyNote } from "@/components/seats/VacancyNote";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { useConstituencySearch } from "@/context/ConstituencySearchContext";
@@ -91,16 +92,6 @@ function ConstituencyTile({
 
         <div className="flex shrink-0 items-start gap-2">
           <div className="flex flex-col items-end gap-1.5">
-            {constituency.photo_url ? (
-              <div className="h-20 w-16 overflow-hidden rounded-md bg-muted">
-                <img
-                  src={constituency.photo_url}
-                  alt={constituency.member_name}
-                  className="h-full w-full object-cover"
-                  loading="lazy"
-                />
-              </div>
-            ) : null}
             <p
               className="whitespace-nowrap text-right text-xs font-medium"
               title={constituency.member_name}
@@ -119,37 +110,7 @@ function ConstituencyTile({
 
       {expanded ? (
         <CardContent className="space-y-4 border-t border-border pt-4">
-          <div className="space-y-3 text-sm">
-            {constituency.member_display_name ? (
-              <p className="leading-relaxed text-muted-foreground">
-                {constituency.member_display_name}
-              </p>
-            ) : null}
-            {constituency.email ? (
-              <p className="flex items-start gap-2">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
-                <a
-                  href={`mailto:${constituency.email}`}
-                  className="break-all text-primary hover:underline"
-                  onClick={(event) => event.stopPropagation()}
-                >
-                  {constituency.email}
-                </a>
-              </p>
-            ) : null}
-            {constituency.phone ? (
-              <p className="flex items-start gap-2">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
-                <span>{constituency.phone}</span>
-              </p>
-            ) : null}
-            {constituency.address ? (
-              <p className="flex items-start gap-2">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
-                <span className="leading-relaxed">{constituency.address}</span>
-              </p>
-            ) : null}
-          </div>
+          {constituency.vacancy ? <VacancyNote vacancy={constituency.vacancy} /> : null}
           <div className="flex flex-wrap gap-x-4 gap-y-2">
             <Link
               to={seatPath(constituency)}
@@ -163,18 +124,6 @@ function ConstituencyTile({
             >
               MLA profile →
             </Link>
-            {tamilNaduAssemblyConstituenciesFeed.sourceUrls.map((url) => (
-              <a
-                key={url}
-                href={url}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
-                onClick={(event) => event.stopPropagation()}
-              >
-                Source <ExternalLink className="h-3 w-3" />
-              </a>
-            ))}
           </div>
         </CardContent>
       ) : null}

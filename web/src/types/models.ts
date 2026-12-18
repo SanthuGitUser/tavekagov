@@ -66,17 +66,13 @@ export type TnConstituency = {
   ac_number: number;
   name: string;
   district: string | null;
+  reserved_category: string | null;
+  /** The sitting MLA, or "Vacant". */
   member_name: string;
   party: string | null;
-  email: string | null;
-  member_display_name: string | null;
-  address: string | null;
-  phone: string | null;
-  photo_url: string | null;
   is_minister: boolean;
-  reserved_category: string | null;
-  profile_url: string;
-  display_order: number;
+  /** Set when the seat is empty; `reason` says what happened to the last MLA. */
+  vacancy: { since: string; reason: string } | null;
 };
 
 export type TnGoDept = {
@@ -98,18 +94,6 @@ export type Magazine = {
   url: string;
   created_at?: string;
   updated_at?: string;
-};
-
-export type TnGovtScheme = {
-  id: string;
-  title: string;
-  category: string;
-  benefit_summary: string;
-  updated_label: string | null;
-  is_popular: boolean;
-  detail_url: string;
-  display_order: number;
-  section: "state" | "housing" | "scholarships";
 };
 
 export type GovPressRelease = {
@@ -179,10 +163,6 @@ export type DashboardStats = {
   ministers: number;
   districts: number;
   constituencies: number;
-  govtSchemes: number;
-  govtSchemesState: number;
-  govtSchemesHousing: number;
-  govtSchemesScholarships: number;
   magazineIssues: number;
   mapDistricts: number;
   mapConstituencies: number;

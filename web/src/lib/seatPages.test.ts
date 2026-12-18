@@ -4,7 +4,6 @@ import {
   boothsMatchResult,
   closenessRank,
   findSeatByParam,
-  memberName,
   mlaPath,
   seatPath,
   seatResult,
@@ -53,10 +52,10 @@ describe("seat URLs", () => {
     expect(findSeatByParam(undefined)).toBeNull();
   });
 
-  it("strips the party and seat notes from member names", () => {
-    for (const seat of tamilNaduAssemblyConstituenciesFeed.constituencies) {
-      expect(memberName(seat)).not.toMatch(/\)$/);
-    }
+  it("marks empty seats as vacant, without a party", () => {
+    const vacant = tamilNaduAssemblyConstituenciesFeed.constituencies.filter((s) => s.vacancy);
+    expect(vacant.length).toBeGreaterThan(0);
+    for (const seat of vacant) expect(seat).toMatchObject({ member_name: "Vacant", party: null, is_minister: false });
   });
 
   it("lists the district's seats including this one", () => {

@@ -3,7 +3,6 @@ import { loadSearchDocuments } from "virtual:search-index";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
-import { tamilNaduGovtSchemesFeed } from "@/lib/tamilNaduGovtSchemesFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import { districtPath } from "@/lib/districtPages";
 import { ministerDisplayName, ministerPath } from "@/lib/ministerPages";
@@ -66,10 +65,6 @@ export function staticSearchDocuments(): SearchDocument[] {
 
   for (const dept of tamilNaduDepartmentsFeed.departments) {
     docs.push({ id: `dept-${dept.id}`, title: dept.name, subtitle: dept.minister_name ?? "", href: "/departments", dataset: "Departments" });
-  }
-
-  for (const scheme of tamilNaduGovtSchemesFeed.schemes.slice(0, 400)) {
-    docs.push({ id: `scheme-${scheme.id}`, title: scheme.title, subtitle: scheme.category ?? "", href: "/govt-schemes", dataset: "Government Schemes" });
   }
 
   for (const [tab, title, subtitle] of STATS_TOPICS) {

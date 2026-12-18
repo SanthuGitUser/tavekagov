@@ -92,16 +92,15 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
   },
   {
     id: "constituencies",
-    job: "constituencies",
     label: "Constituencies",
-    covers: "17th Legislative Assembly constituencies and members",
+    covers: "Assembly seats and their MLAs",
     page: { to: "/constituencies", label: "Constituencies" },
-    source: {
-      name: "assembly.tn.gov.in",
-      href: "https://assembly.tn.gov.in/17thassembly_members.php",
-    },
-    publishes: "Rarely",
-    check: "nightly",
+    source: { name: "ECI", href: "https://results.eci.gov.in/" },
+    publishes: "After each election",
+    check: "fixed",
+    fixedLabel: "2026 election results; vacant seats as of 18 December 2026",
+    checkNote:
+      "MLAs are the winners of the May 2026 election and the October 2026 bye-elections. Vacant seats are added by hand.",
   },
   {
     id: "mospi",
@@ -206,15 +205,6 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
     covers: "Finance Department notifications",
     source: { name: "financedept.tn.gov.in", href: "https://www.financedept.tn.gov.in/" },
     publishes: "Weekly",
-    check: "paused",
-  },
-  {
-    id: "schemes",
-    job: "govt_schemes",
-    label: "Government schemes",
-    covers: "State welfare schemes",
-    source: { name: "myScheme", href: "https://www.myscheme.gov.in/" },
-    publishes: "Occasionally",
     check: "paused",
   },
   {

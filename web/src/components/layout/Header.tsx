@@ -11,7 +11,6 @@ import { useConstituencySearch } from "@/context/ConstituencySearchContext";
 import { useDistrictSearch } from "@/context/DistrictSearchContext";
 import { useGovPressReleaseSearch } from "@/context/GovPressReleaseSearchContext";
 import { useGovPressReleaseView } from "@/context/GovPressReleaseViewContext";
-import { useGovtSchemesSearch } from "@/context/GovtSchemesSearchContext";
 import { useGovernmentOrdersSearch } from "@/context/GovernmentOrdersSearchContext";
 import { useGovernmentOrdersView } from "@/context/GovernmentOrdersViewContext";
 import { useMagazineSearch } from "@/context/MagazineSearchContext";
@@ -33,9 +32,6 @@ const LazyConstituencyHeader = lazy(() =>
 );
 const LazyMlaHeader = lazy(() =>
   import("@/components/layout/DirectoryHeaders").then((m) => ({ default: m.MlaHeader })),
-);
-const LazyGovtSchemesHeader = lazy(() =>
-  import("@/components/layout/DirectoryHeaders").then((m) => ({ default: m.GovtSchemesHeader })),
 );
 
 type HeaderProps = {
@@ -126,7 +122,6 @@ export function Header({ title, description }: HeaderProps) {
   const constituencySearch = useConstituencySearch();
   const districtSearch = useDistrictSearch();
   const governmentSearch = useGovernmentSearch();
-  const govtSchemesSearch = useGovtSchemesSearch();
   const governmentOrdersView = useGovernmentOrdersView();
   const transfersPostingsSearch = useTransfersPostingsSearch();
   const tvkManifestoSearch = useTVKManifestoSearch();
@@ -141,8 +136,7 @@ export function Header({ title, description }: HeaderProps) {
     ?? magazineSearch
     ?? districtSearch
     ?? constituencySearch
-    ?? governmentSearch
-    ?? govtSchemesSearch;
+    ?? governmentSearch;
 
   const isMinistersPage = location.pathname === "/ministers";
   const isDepartmentsPage = location.pathname === "/departments";
@@ -157,9 +151,7 @@ export function Header({ title, description }: HeaderProps) {
         : isMinistersPage
           ? "Search ministers…"
           : "Search ministers or departments…"
-        : govtSchemesSearch
-          ? "Search schemes…"
-          : magazineSearch
+        : magazineSearch
           ? "Search magazines…"
           : governmentOrdersSearch
               ? "Search all government orders…"
@@ -179,9 +171,7 @@ export function Header({ title, description }: HeaderProps) {
         : isMinistersPage
           ? "Search ministers"
           : "Search ministers and departments"
-        : govtSchemesSearch
-          ? "Search schemes"
-          : magazineSearch
+        : magazineSearch
           ? "Search magazines"
           : governmentOrdersSearch
               ? "Search government orders"
@@ -310,12 +300,8 @@ export function Header({ title, description }: HeaderProps) {
     );
   }
 
-  if (constituencySearch || mlaSearch || govtSchemesSearch) {
-    const DirectoryHeader = constituencySearch
-      ? LazyConstituencyHeader
-      : mlaSearch
-        ? LazyMlaHeader
-        : LazyGovtSchemesHeader;
+  if (constituencySearch || mlaSearch) {
+    const DirectoryHeader = constituencySearch ? LazyConstituencyHeader : LazyMlaHeader;
     return (
       <Suspense
         fallback={

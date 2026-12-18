@@ -31,7 +31,7 @@ The menu ([`src/lib/navConfig.ts`](src/lib/navConfig.ts)) has five sections. Pag
 
 Also `/` (home), `/search`, `/data-freshness` and `/about`. `/government` redirects to `/ministers`; unknown URLs show a 404 page.
 
-**Paused sections** (Dashboard, Departments, TVK manifesto, Finance, Government Orders, IAS transfers, Schemes, Magazine) are listed in [`src/lib/pausedSections.ts`](src/lib/pausedSections.ts). They're hidden from the menu and search, and their URLs redirect home. Remove a path there to bring a section back.
+**Paused sections** (Dashboard, Departments, TVK manifesto, Finance, Government Orders, IAS transfers, Magazine) are listed in [`src/lib/pausedSections.ts`](src/lib/pausedSections.ts). They're hidden from the menu and search, and their URLs redirect home. Remove a path there to bring a section back.
 
 Pages are code-split with `lazy()`; hovering a menu link preloads its code and data ([`src/lib/routePrefetch.ts`](src/lib/routePrefetch.ts)).
 

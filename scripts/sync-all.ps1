@@ -24,7 +24,7 @@ param(
   [switch]$SkipRSS,
   # Skip fetching news data (News tab)
   [switch]$SkipNews,
-  # Also sync the paused sections (News, Government administration, Finance, Government Orders, IAS Transfers, Magazines, Schemes), which are skipped by default
+  # Also sync the paused sections (News, Government administration, Finance, Government Orders, IAS Transfers, Magazines), which are skipped by default
   [switch]$IncludePaused
 )
 
@@ -194,8 +194,6 @@ if (!$SkipInstall) {
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-Map/requirements.txt")
-  Pip-Install $pythonExe (Join-Path $repoRoot "TN-Constituencies/requirements.txt")
-  Pip-Install $pythonExe (Join-Path $repoRoot "TN-Govt-Schemes/requirements.txt")
   Pip-Install $pythonExe (Join-Path $repoRoot "TN-News/Code/requirements.txt")
 }
 
@@ -229,7 +227,7 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "Sync-Config/check_new_editions.p
 # so their data is not refreshed unless -IncludePaused is given. The Dashboard has no
 # fetcher of its own, and the TVK manifesto is a fixed file with no fetcher.
 if ($IncludePaused) {
-  # Publications: Finance, Government Orders, IAS Transfers, Magazines, Schemes
+  # Publications: Finance, Government Orders, IAS Transfers, Magazines
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Finance-Notifications/tn_finance_notifications_sync.py") @()
   $goArgs = @("--from-existing") + $dateOverrideArgs
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Government-Orders/tn_government_orders_sync.py") $goArgs
@@ -245,13 +243,12 @@ if ($IncludePaused) {
     }
   }
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-TVA-Magazine/tn_magazine_sync.py") $magazineOverrideArgs
-  $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Govt-Schemes/tn_govt_schemes_sync.py") @()
 
   # Government administration
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_dept_sync.py") @()
   $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Departments/tn_wiki_departments_ministers_sync.py") @()
 } else {
-  Write-Host "Paused: Finance, Government Orders, IAS Transfers, Magazines, Schemes and Departments sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
+  Write-Host "Paused: Finance, Government Orders, IAS Transfers, Magazines and Departments sync skipped (use -IncludePaused to run it)." -ForegroundColor Yellow
 }
 
 # Council of ministers (live again on the site, with a page per minister)
@@ -259,9 +256,9 @@ $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_m
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_wikipedia_portfolios_sync.py") @()
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Council-Of-Ministers/tn_ministers_merge_wiki_portfolios.py") @()
 
-# District profiles and constituencies (live again on the site)
+# District profiles, and the seats and MLAs (built offline from election results and the ministers above)
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-GOV_Districts/tn_districts_sync.py") @()
-$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/tn_constituencies_sync.py") @()
+$null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Constituencies/build_constituencies.py") @()
 $null = Run-Py $pythonExe (Join-Path $repoRoot "TN-Map/fetch_constituency_boundaries.py") @()
 
 $newsScript = Join-Path $repoRoot "TN-News/Code/fetch_tamil_nadu_news.py"

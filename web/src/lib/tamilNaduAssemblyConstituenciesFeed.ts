@@ -2,25 +2,12 @@ import type { TnConstituency } from "@/types/models";
 
 import constituenciesManifest from "../../../TN-Constituencies/manifests/tn_constituencies.json";
 
-type ConstituenciesManifest = {
-  source_urls?: string[];
-  fetchedAt?: string;
-  count?: number;
-  constituencies: TnConstituency[];
-};
+const constituencies: TnConstituency[] = constituenciesManifest.constituencies;
 
-const manifest = constituenciesManifest as ConstituenciesManifest;
-
+/** Each seat and its sitting MLA, in seat order (TN-Constituencies/build_constituencies.py). */
 export const tamilNaduAssemblyConstituenciesFeed = {
-  sourceUrls: manifest.source_urls ?? [
-    "https://assembly.tn.gov.in/17thassembly_members.php",
-    "https://assembly.tn.gov.in/17thassembly/members.php",
-  ],
-  fetchedAt: manifest.fetchedAt ?? "",
-  totalResults: manifest.count ?? manifest.constituencies.length,
-  constituencies: [...manifest.constituencies].sort(
-    (left, right) => left.display_order - right.display_order,
-  ),
+  totalResults: constituencies.length,
+  constituencies,
 };
 
 export function getConstituenciesByDistrict(): Map<string, TnConstituency[]> {

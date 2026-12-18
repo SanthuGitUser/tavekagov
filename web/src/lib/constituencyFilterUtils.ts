@@ -17,11 +17,7 @@ export function matchesConstituency(constituency: TnConstituency, query: string)
     constituency.name,
     constituency.district,
     constituency.member_name,
-    constituency.member_display_name,
     constituency.party,
-    constituency.email,
-    constituency.phone,
-    constituency.address,
     constituency.ac_number,
     constituency.reserved_category,
   ]

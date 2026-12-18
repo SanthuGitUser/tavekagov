@@ -1,6 +1,5 @@
 import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, Landmark, MapPinned, UserRound } from "lucide-react";
 import { ShareButtons, shareUrl } from "@/components/shared/ShareButtons";
-import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import {
@@ -11,50 +10,41 @@ import {
   SectionCard,
 } from "@/components/seats/SeatCards";
 import { SeatSwingCard } from "@/components/seats/HistoryCards";
+import { VacancyNote } from "@/components/seats/VacancyNote";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { Card, CardContent } from "@/components/ui/card";
 import { useSeatElection } from "@/hooks/useSeatElection";
 import { districtIncomeRow, shortRupees } from "@/lib/districtIncome";
 import { districtPath } from "@/lib/districtPages";
-import { findSeatByParam, memberName, mlaPath, seatPath, seatsInDistrict } from "@/lib/seatPages";
+import { findSeatByParam, mlaPath, seatPath, seatsInDistrict } from "@/lib/seatPages";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 import type { TnConstituency } from "@/types/models";
 
-function MemberCard({ seat, currentParty }: { seat: TnConstituency; currentParty: string | null }) {
-  const [photoFailed, setPhotoFailed] = useState(false);
+function MemberCard({ seat }: { seat: TnConstituency }) {
   return (
     <SectionCard icon={UserRound} title="Sitting MLA">
-      <div className="flex gap-4">
-        {seat.photo_url && !photoFailed ? (
-          <img
-            src={seat.photo_url}
-            alt=""
-            className="h-24 w-20 shrink-0 rounded-lg object-cover"
-            onError={() => setPhotoFailed(true)}
-          />
-        ) : (
-          <div className="flex h-24 w-20 shrink-0 items-center justify-center rounded-lg bg-muted text-muted-foreground">
-            <UserRound className="size-8" aria-hidden />
-          </div>
-        )}
-        <div className="min-w-0 space-y-1">
-          <div className="text-lg font-semibold leading-tight text-foreground">{memberName(seat)}</div>
+      <div className="space-y-1">
+        <div className="text-lg font-semibold leading-tight text-foreground">{seat.member_name}</div>
+        {seat.vacancy ? <VacancyNote vacancy={seat.vacancy} /> : null}
+        {seat.party ? (
           <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-            <PartyBadge code={currentParty ?? seat.party ?? "—"} />
+            <PartyBadge code={seat.party} />
             {seat.is_minister ? (
               <span className="rounded-full bg-teal-500/10 px-2 py-0.5 text-xs font-medium text-teal-700 dark:text-teal-300">
                 Minister
               </span>
             ) : null}
           </div>
+        ) : null}
+        {seat.vacancy ? null : (
           <Link
             to={mlaPath(seat)}
             className="inline-flex items-center gap-1 pt-1 text-sm font-medium text-teal-700 hover:underline dark:text-teal-400"
           >
             Full MLA profile <ArrowRight className="size-3.5" aria-hidden />
           </Link>
-        </div>
+        )}
       </div>
     </SectionCard>
   );
@@ -99,7 +89,6 @@ export function ConstituencyPage() {
   const canonical = seatPath(seat);
   if (`/constituencies/${param}` !== canonical) return <Navigate to={canonical} replace />;
   const { previous, next } = neighbours(seat);
-  const latest = election.bye ?? election.may;
   const partyChanged =
     election.bye && election.may && election.bye.winner.code !== election.may.winner.code;
 
@@ -136,7 +125,13 @@ export function ConstituencyPage() {
                   {" · "}
                 </>
               ) : null}
-              Held by {latest ? <PartyBadge code={latest.winner.code} /> : seat.party ?? "—"}
+              {seat.party ? (
+                <>
+                  Held by <PartyBadge code={seat.party} />
+                </>
+              ) : (
+                "Vacant"
+              )}
             </div>
             <FreshnessLine source="constituencies" className="mt-1" />
           </div>
@@ -149,7 +144,7 @@ export function ConstituencyPage() {
 
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="min-w-0 space-y-4">
-          <MemberCard seat={seat} currentParty={latest?.winner.code ?? null} />
+          <MemberCard seat={seat} />
           {election.bye ? (
             <SeatResultCard
               title="October 2026 bye-election"
@@ -183,7 +178,7 @@ export function ConstituencyPage() {
             <ul className="space-y-1 text-sm">
               <li>
                 <Link to={mlaPath(seat)} className="text-teal-700 hover:underline dark:text-teal-400">
-                  MLA profile: contact and result
+                  MLA profile and result
                 </Link>
               </li>
               <li>
@@ -192,8 +187,8 @@ export function ConstituencyPage() {
                 </Link>
               </li>
               <li>
-                <a href={seat.profile_url} target="_blank" rel="noreferrer" className="text-teal-700 hover:underline dark:text-teal-400">
-                  Assembly member profile
+                <a href="https://assembly.tn.gov.in/17thassembly_members.php" target="_blank" rel="noreferrer" className="text-teal-700 hover:underline dark:text-teal-400">
+                  Contact details: official Assembly members list
                 </a>
               </li>
             </ul>

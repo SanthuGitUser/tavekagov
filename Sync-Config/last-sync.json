@@ -56,25 +56,12 @@
       "last_item_count": 339,
       "health_status": "stale"
     },
-    "constituencies": {
-      "last_sync_at": "2026-12-17T23:06:21+05:30",
-      "previous_item_count": 234,
-      "last_item_count": 234,
-      "last_added": 0,
-      "health_status": "ok"
-    },
     "gov_press_release_images": {
       "last_sync_at": "2026-12-17T23:00:10+05:30",
       "synced_through": "2026-12-17",
       "previous_item_count": 967,
       "last_item_count": 972,
       "last_added": 5,
-      "health_status": "ok"
-    },
-    "govt_schemes": {
-      "last_sync_at": "2026-12-11T20:54:31+05:30",
-      "count": 57,
-      "last_item_count": 57,
       "health_status": "ok"
     },
     "dvac_press_releases": {

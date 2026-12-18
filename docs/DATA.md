@@ -26,7 +26,7 @@ Some feeds defer loading until their page is opened, reducing the initial bundle
 | DIPR / Gov PR / DVAC / G.O.s / IAS / Magazine | `tamilNadu*Feed.ts` | Lazy `import.meta.glob` + `ensure*FeedLoaded()` |
 | Election results / Form 20 | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` | Final-round file for most pages; one round-wise chunk per seat (`virtual:election-rounds`) and Form 20 per AC, fetched on demand |
 
-Directory manifests (departments, ministers, districts, schemes, constituencies) use static JSON imports.
+Directory manifests (departments, ministers, districts, constituencies) use static JSON imports.
 
 ## Storage patterns
 
@@ -67,7 +67,6 @@ Single rolling snapshot, replaced or merged on each sync. Used for directory-sty
 | `TN-GOV_Districts/manifests/tn_districts.json` | `districts` |
 | `TN-TVA-Magazine/manifests/magazine.json` | `magazines` |
 | `TN-Constituencies/manifests/tn_constituencies.json` | `constituencies` |
-| `TN-Govt-Schemes/manifests/tn_govt_schemes.json` | `schemes` |
 | `TN-TVK-Manifesto/manifests/tvk_manifesto.json` | nested `section` rows (manual PDF extract) |
 | `TN-GOV_Council-Of-Ministers/manifests/tn_ministers_wikipedia_portfolios.json` | Wikipedia portfolio enrichment |
 | `TN-GOV_Departments/manifests/tn_wiki_departments_ministers.json` | Wikipedia department cross-reference |
@@ -240,15 +239,9 @@ Extracted from the TVK manifesto PDF (manual refresh; not part of automated dail
 
 Frontend: `tvkManifestoFeed.ts` (dynamic import on page load).
 
-### Government schemes
-
-Path: `TN-Govt-Schemes/manifests/tn_govt_schemes.json`
-
-Frontend: `tamilNaduGovtSchemesFeed.ts`.
-
 ### Assembly constituencies
 
-Path: `TN-Constituencies/manifests/tn_constituencies.json`
+Path: `TN-Constituencies/manifests/tn_constituencies.json`, built offline by `build_constituencies.py` from `seats.csv`, `vacancies.csv`, the election results and the ministers list. When an MLA dies or resigns, add a row to `vacancies.csv`, and delete it once the bye-election result is in.
 
 Frontend: `tamilNaduAssemblyConstituenciesFeed.ts`.
 
@@ -286,7 +279,7 @@ Default project start date for backfills: **10 May 2026** (`10-05-2026`), config
 | TN in Numbers | `virtual:tn-stats`, `virtual:tn-district-income` |
 | Site search | `virtual:search-index`, `siteSearchDocuments.ts`, `/search` page |
 | Data freshness | `dataFreshness.ts` (reads `Sync-Config/last-sync.json`) |
-| Paused: Government Orders, Transfers, Departments, Magazine, Schemes, Finance, TVK manifesto, Dashboard | `tamilNaduGovernmentOrdersFeed.ts`, `tamilNaduTransfersPostingsFeed.ts`, `tamilNaduDepartmentsFeed.ts`, `tamilNaduMagazineFeed.ts`, `tamilNaduGovtSchemesFeed.ts`, `tamilNaduFinanceNotificationsFeed.ts`, `tvkManifestoFeed.ts`, `tamilNaduNewsFeed.ts` |
+| Paused: Government Orders, Transfers, Departments, Magazine, Finance, TVK manifesto, Dashboard | `tamilNaduGovernmentOrdersFeed.ts`, `tamilNaduTransfersPostingsFeed.ts`, `tamilNaduDepartmentsFeed.ts`, `tamilNaduMagazineFeed.ts`, `tamilNaduFinanceNotificationsFeed.ts`, `tvkManifestoFeed.ts`, `tamilNaduNewsFeed.ts` |
 
 ## Data prepared at build time
 

@@ -43,11 +43,10 @@ type Constituency = {
   name: string;
   district: string | null;
   member_name: string;
-  member_display_name: string | null;
   party: string | null;
-  photo_url: string | null;
   reserved_category: string | null;
   is_minister: boolean;
+  vacancy: { since: string; reason: string } | null;
 };
 type District = { name: string; population?: string; area_size?: string };
 type Minister = {
@@ -65,12 +64,6 @@ export function slug(name: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-}
-
-/** Same rule as memberName in src/lib/seatPages.ts. */
-export function memberName(seat: Pick<Constituency, "member_name" | "member_display_name">): string {
-  const display = (seat.member_display_name ?? "").split("(")[0].trim();
-  return display || seat.member_name;
 }
 
 /** Same rule as ministerDisplayName in src/lib/ministerPages.ts. */
@@ -132,7 +125,7 @@ const STATIC_PAGES: PagePreview[] = [
   },
   { path: "/stats", title: "Tamil Nadu in numbers", description: "Tamil Nadu's economy, districts, state finances, prices, jobs, schools, health and energy, from MoSPI, the RBI and the state DES." },
   { path: "/ministers", title: "Tamil Nadu council of ministers", description: "Every Tamil Nadu minister with their portfolios, press releases and the DVAC cases in their departments." },
-  { path: "/mla", title: "Tamil Nadu MLAs", description: "All 234 members of the Tamil Nadu Assembly, with party, seat and contact details." },
+  { path: "/mla", title: "Tamil Nadu MLAs", description: "All 234 members of the Tamil Nadu Assembly, with party, seat and election result." },
   { path: "/districts", title: "Tamil Nadu districts", description: "Profiles of Tamil Nadu's districts: population, economy, constituencies, MLAs and the news that names them." },
   { path: "/constituencies", title: "Tamil Nadu assembly constituencies", description: "All 234 Tamil Nadu assembly constituencies with their MLA, party and election results." },
   { path: "/releases", title: "Tamil Nadu government press and photo releases", description: "DIPR press releases and tn.gov.in photo releases together, day by day, searchable by department and minister." },
@@ -198,7 +191,7 @@ export function buildPagePreviews(): PagePreview[] {
 
   for (const s of seats) {
     const seatName = titleCase(s.name);
-    const mla = memberName(s);
+    const mla = s.member_name;
     const reserved = s.reserved_category ? ` (${s.reserved_category})` : "";
     const result = winners.get(s.ac_number);
     const imageFile = result ? `og/seat/${s.ac_number}.png` : undefined;
@@ -213,14 +206,16 @@ export function buildPagePreviews(): PagePreview[] {
     pages.push({
       path: `/constituencies/${s.ac_number}-${slug(s.name)}`,
       title: `${seatName}${reserved} constituency${s.district ? `, ${s.district}` : ""}: MLA and 2026 results`,
-      description: `${seatName} (AC ${s.ac_number}${s.district ? `, ${s.district} district` : ""}): MLA ${mla}${s.party ? ` (${s.party})` : ""}${result ? `, ${result.margin}` : ""}. 2026 round-by-round and booth-level results.`,
+      description: `${seatName} (AC ${s.ac_number}${s.district ? `, ${s.district} district` : ""}): ${s.vacancy ? "vacant seat" : `MLA ${mla}`}${s.party ? ` (${s.party})` : ""}${result ? `, ${result.margin}` : ""}. 2026 round-by-round and booth-level results.`,
       card,
       imageFile,
     });
     pages.push({
       path: `/mla/${s.ac_number}-${slug(mla)}`,
-      title: `${mla}, MLA for ${seatName}`,
-      description: `${mla}${s.party ? ` (${s.party})` : ""}, MLA for ${seatName}${s.district ? ` in ${s.district} district` : ""}${s.is_minister ? ", a minister" : ""}: contact details and 2026 election result.`,
+      title: s.vacancy ? `${seatName}: vacant Assembly seat` : `${mla}, MLA for ${seatName}`,
+      description: s.vacancy
+        ? `${seatName} has no sitting MLA: ${s.vacancy.reason}. 2026 election result.`
+        : `${mla}${s.party ? ` (${s.party})` : ""}, MLA for ${seatName}${s.district ? ` in ${s.district} district` : ""}${s.is_minister ? ", a minister" : ""}: 2026 election result.`,
       card,
       imageFile,
     });

@@ -40,8 +40,7 @@ python tn_dept_sync.py
 | `tn_districts_sync.py` | [TN-GOV_Districts](../TN-GOV_Districts/) | `manifests/tn_districts.json` |
 | `build_budget.py` | [TN-Budget](../TN-Budget/) | `manifests/budget.json` (state budget by department and scheme, from figures entered by hand each year; `read_demand_books.py` adds last year's and the interim budget's) |
 | `import_2021_results_once.py` | [TN-Election-Results](../TN-Election-Results/) | `manifests/tn_assembly_2021_summary.json` (one-off: 2021 winners, runners-up, turnout from Wikipedia) |
-| `tn_constituencies_sync.py` | [TN-Constituencies](../TN-Constituencies/) | `manifests/tn_constituencies.json` |
-| `tn_govt_schemes_sync.py` | [TN-Govt-Schemes](../TN-Govt-Schemes/) | `manifests/tn_govt_schemes.json` |
+| `build_constituencies.py` (offline) | [TN-Constituencies](../TN-Constituencies/) | `manifests/tn_constituencies.json` |
 | `fetch_tamil_nadu_news.py` | [TN-News/Code](../TN-News/Code/) | `TN-News/Response-JSON/YYYY-MM-DD.json` |
 
 ## Run everything (recommended)
@@ -85,7 +84,7 @@ Sync runs **nightly at 23:00 IST on an Oracle Cloud VM** (cron, with `-SkipInsta
 
 ### Paused sections
 
-Sections hidden on the site (`web/src/lib/pausedSections.ts`) aren't refreshed by default: Finance notifications, Government Orders, IAS transfers, Magazines, Schemes, Departments and News. Run `.\scripts\sync-all.ps1 -IncludePaused` to sync them too, for example before bringing a section back.
+Sections hidden on the site (`web/src/lib/pausedSections.ts`) aren't refreshed by default: Finance notifications, Government Orders, IAS transfers, Magazines, Departments and News. Run `.\scripts\sync-all.ps1 -IncludePaused` to sync them too, for example before bringing a section back.
 
 With `-IncludePaused`, the news step is skipped with a warning when `NEWSDATA_API_KEY` is not set in `Sync-Config/.env`.
 Check connectivity first with `python Sync-Config/check_reachable.py`.
@@ -177,8 +176,7 @@ python tn_ministers_sync.py
 python tn_ministers_wikipedia_portfolios_sync.py
 python tn_ministers_merge_wiki_portfolios.py
 python tn_districts_sync.py
-python tn_constituencies_sync.py
-python tn_govt_schemes_sync.py
+python build_constituencies.py
 ```
 
 The Wikipedia scripts enrich minister portfolios and department cross-references. `sync-all.ps1` runs them after the base tn.gov.in syncs.

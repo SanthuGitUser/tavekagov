@@ -9,13 +9,6 @@ import type { TnForm20ConstituencyData } from "@/lib/tamilNaduElectionForm20Feed
 import type { TnElectionResultsFeedData } from "@/lib/tamilNaduElectionResultsFeed";
 import type { TnConstituency } from "@/types/models";
 
-/** The Assembly's display name without its "(Party) (Seat)" notes, else the plain name. */
-export function memberName(seat: TnConstituency): string {
-  // Names never contain brackets, so everything from the first "(" is notes.
-  const display = (seat.member_display_name ?? "").split("(")[0].trim();
-  return display || seat.member_name;
-}
-
 /** "/constituencies/26-mylapore" */
 export function seatPath(seat: TnConstituency): string {
   return `/constituencies/${seat.ac_number}-${districtSlug(seat.name)}`;
@@ -23,7 +16,7 @@ export function seatPath(seat: TnConstituency): string {
 
 /** "/mla/26-dr-ravi-m-s": keyed by seat, as each seat has one MLA. */
 export function mlaPath(seat: TnConstituency): string {
-  return `/mla/${seat.ac_number}-${districtSlug(memberName(seat))}`;
+  return `/mla/${seat.ac_number}-${districtSlug(seat.member_name)}`;
 }
 
 /** The seat for a "26-mylapore" style URL part (only the number counts). */

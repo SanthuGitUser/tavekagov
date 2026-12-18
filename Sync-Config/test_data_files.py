@@ -22,7 +22,6 @@ BASE_MANIFEST_DIRS = [
     "TN-GOV_Council-Of-Ministers/manifests",
     "TN-GOV_Departments/manifests",
     "TN-GOV_Districts/manifests",
-    "TN-Govt-Schemes/manifests",
 ]
 
 # Daily feeds: every file must be named YYYY-MM-DD.json.
@@ -117,7 +116,6 @@ _CONFORMING_FEEDS: dict[str, tuple[object, str]] = {
     "TN-GOV_Departments/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-GOV_Council-Of-Ministers/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-GOV_Districts/manifests": (_MANIFEST_VALIDATOR, "manifest"),
-    "TN-Govt-Schemes/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-Finance-Notifications/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-TVA-Magazine/manifests": (_MANIFEST_VALIDATOR, "manifest"),
 }

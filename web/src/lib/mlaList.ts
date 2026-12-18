@@ -1,4 +1,3 @@
-import { memberName } from "@/lib/seatPages";
 import type { TnConstituency } from "@/types/models";
 
 /** Assembly members matching the MLA page's search box and filters ("all" = no filter). */
@@ -11,6 +10,6 @@ export function filterMembers(
     (s) =>
       (party === "all" || s.party === party) &&
       (district === "all" || s.district === district) &&
-      [memberName(s), s.name, s.party, s.district].some((text) => (text ?? "").toLowerCase().includes(query)),
+      [s.member_name, s.name, s.party, s.district].some((text) => (text ?? "").toLowerCase().includes(query)),
   );
 }

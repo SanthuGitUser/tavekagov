@@ -1,5 +1,5 @@
 import { format, parseISO } from "date-fns";
-import { ExternalLink, FileText, Flame } from "lucide-react";
+import { FileText } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
 import { groupNewsArticles } from "@/components/news/newsGroupUtils";
@@ -10,11 +10,8 @@ import {
 } from "@/components/dashboard/DashboardWidgetCard";
 import { PageLoading } from "@/components/shared/PageLoading";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import {
   getLatestMagazines,
-  getPopularSchemes,
-  getRecentSchemes,
   resolveDashboardNewsRange,
 } from "@/lib/dashboardWidgetData";
 import { loadNewsArticlesForDateRange } from "@/lib/tamilNaduNewsFeed";
@@ -24,42 +21,13 @@ import {
   loadTVKManifestoFeed,
   type TVKManifestoFeedData,
 } from "@/lib/tvkManifestoFeed";
-import type { Magazine, TnGovtScheme } from "@/types/models";
+import type { Magazine } from "@/types/models";
 import type { NewsStoryGroup } from "@/types/news";
 
 type DateRange = { from: string; to: string } | null;
 
 function formatIssueDate(value: string): string {
   return format(parseISO(value.includes("T") ? value : `${value}T00:00:00`), "MMMM yyyy");
-}
-
-function SchemePreviewCard({ scheme }: { scheme: TnGovtScheme }) {
-  return (
-    <div className="rounded-md border border-border/70 bg-background/40 p-3">
-      <div className="flex items-start justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-1">
-          <Badge variant="secondary" className="px-1.5 py-0 text-[10px]">
-            {scheme.category}
-          </Badge>
-          {scheme.is_popular ? (
-            <Badge className="gap-0.5 bg-amber-500/15 px-1.5 py-0 text-[10px] text-amber-700 dark:text-amber-300">
-              <Flame className="h-2.5 w-2.5" />
-              Popular
-            </Badge>
-          ) : null}
-        </div>
-        <Button type="button" variant="ghost" size="icon" className="h-7 w-7 shrink-0" asChild>
-          <a href={scheme.detail_url} target="_blank" rel="noreferrer" aria-label={`Open ${scheme.title}`}>
-            <ExternalLink className="h-3.5 w-3.5" />
-          </a>
-        </Button>
-      </div>
-      <h3 className="mt-2 text-sm font-semibold leading-snug">{scheme.title}</h3>
-      {scheme.benefit_summary ? (
-        <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{scheme.benefit_summary}</p>
-      ) : null}
-    </div>
-  );
 }
 
 function MagazinePreviewTile({ magazine }: { magazine: Magazine }) {
@@ -83,50 +51,6 @@ function MagazinePreviewTile({ magazine }: { magazine: Magazine }) {
         <p className="text-[10px] text-muted-foreground">{formatIssueDate(magazine.issue_date)}</p>
       </div>
     </a>
-  );
-}
-
-export function GovtSchemesPopularWidget() {
-  const schemes = getPopularSchemes(4);
-
-  return (
-    <DashboardWidgetCard
-      title="Popular government schemes"
-      description="Schemes marked popular in the manifest"
-      viewAllTo="/govt-schemes"
-    >
-      {schemes.length === 0 ? (
-        <DashboardEmptyState message="No popular schemes found." />
-      ) : (
-        <div className="grid gap-2 sm:grid-cols-2">
-          {schemes.map((scheme) => (
-            <SchemePreviewCard key={scheme.id} scheme={scheme} />
-          ))}
-        </div>
-      )}
-    </DashboardWidgetCard>
-  );
-}
-
-export function GovtSchemesRecentWidget() {
-  const schemes = getRecentSchemes(4);
-
-  return (
-    <DashboardWidgetCard
-      title="Recently updated schemes"
-      description="Latest scheme updates"
-      viewAllTo="/govt-schemes"
-    >
-      {schemes.length === 0 ? (
-        <DashboardEmptyState message="No schemes found." />
-      ) : (
-        <div className="grid gap-2 sm:grid-cols-2">
-          {schemes.map((scheme) => (
-            <SchemePreviewCard key={scheme.id} scheme={scheme} />
-          ))}
-        </div>
-      )}
-    </DashboardWidgetCard>
   );
 }
 

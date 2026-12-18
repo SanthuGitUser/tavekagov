@@ -8,7 +8,7 @@ If you quote a figure from TavekaGov, check it against the official source linke
 
 | Step | What happens |
 |---|---|
-| **Sources** | Only public pages and APIs: dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in, assembly.tn.gov.in, results.eci.gov.in (through the Internet Archive), the CEO Tamil Nadu Form 20 PDFs, MoSPI, the RBI, the state Department of Economics and Statistics, Wikipedia (portfolios) and Open-Meteo (weather). Sources are listed per page and in the [README](../README.md#whats-on-the-site). |
+| **Sources** | Only public pages and APIs: dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in, results.eci.gov.in (through the Internet Archive), the CEO Tamil Nadu Form 20 PDFs, MoSPI, the RBI, the state Department of Economics and Statistics, Wikipedia (portfolios) and Open-Meteo (weather). Sources are listed per page and in the [README](../README.md#whats-on-the-site). |
 | **When** | Every night at 23:00 IST, from a server in India (the portals block many cloud and foreign addresses). Each scraper resumes from its last checkpoint up to today. The DIPR scraper re-reads the last 14 days, because DIPR uploads some releases days late under their original date. Statistics that are published yearly are checked monthly or added by hand. |
 | **What is kept** | The source's own fields as JSON, one file per day for daily feeds. Government PDFs and images are **linked, not copied**. |
 | **Checks** | Every run records, per feed, the date it was checked up to and how many items it holds (`Sync-Config/last-sync.json`). A feed is marked **stale** if it hasn't been checked within its window (2 days for daily feeds, 14 for irregular publishers such as DVAC, 45 for monthly ones) or if it is empty. Every morning a GitHub workflow opens an issue if a sync was missed or a feed is stale. CI also checks the committed JSON. |
@@ -48,7 +48,7 @@ Each match has a confidence level. The `district_id` field exists but is empty i
 | **Minister ↔ press and photo releases** | The minister match above (`minister_id`). |
 | **Minister ↔ DVAC cases** | Not by name. The accused official's post in the title points to a department (see section 5), which is matched to the minister's portfolios. These are cases **in the minister's departments, never cases against the minister**. |
 | **District ↔ releases and cases** | A release is linked to a district when its title names the district as a whole word, or one of its other spellings (Trichy for Tiruchirappalli, Tuticorin for Thoothukudi, Nilgiris or Ooty for The Nilgiris; [`web/src/lib/districtMatcher.ts`](../web/src/lib/districtMatcher.ts)). A title naming a place inside a district but not the district isn't linked. A district page shows the 12 latest matches and the total. |
-| **Constituency ↔ MLA ↔ district** | From the Assembly members list, which gives each seat's number, district and member. |
+| **Constituency ↔ MLA ↔ district** | Seat numbers join the election results, the district list and the map. The member is the latest election winner. |
 
 ## 5. DVAC tracker
 
@@ -89,7 +89,7 @@ Everything in the tracker is read from these titles ([`web/src/lib/dvacParse.ts`
 ## 7. People and places
 
 - **Ministers:** the tn.gov.in council of ministers list. Portfolios come from Wikipedia's list wherever the minister's name matches one there, otherwise from the tn.gov.in text. **"Minister" on an MLA page** comes from the Assembly list.
-- **MLAs:** the Assembly members list (name, party, seat, photo, contact details). Names are shown as the Assembly list writes them, which is sometimes jumbled (for example "Kumar Hon. Dr. R.").
+- **MLAs:** the winners of the May 2026 election, replaced by the October 2026 bye-election winners, from ECI results. Names are put in one style, initials first ("VIGNESH K" becomes "K. Vignesh"). Ministers are matched to their seats by name. Vacant seats are listed by hand in `TN-Constituencies/vacancies.csv` from news reports and Wikipedia, so a new vacancy can take time to appear. Phone numbers, addresses and photos from the Assembly website were removed in December 2026, because its terms ask for permission first.
 - **Districts:** tn.gov.in district profiles (population and area as tn.gov.in states them). Maps use public boundary files; see [DATA_LICENSE.md](DATA_LICENSE.md#map-boundaries).
 - **Weather** on the district map is a live Open-Meteo forecast, fetched by your browser.
 

@@ -32,7 +32,7 @@ import {
   formatTemperature,
 } from "@/lib/districtWeatherUtils";
 import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
-import { memberName, mlaPath, seatPath } from "@/lib/seatPages";
+import { mlaPath, seatPath } from "@/lib/seatPages";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 import type { TnDistrict } from "@/types/models";
 
@@ -162,7 +162,7 @@ function MlaCard({ name }: { name: string }) {
             to={`/constituencies?district=${encodeURIComponent(name)}`}
             className="text-teal-700 hover:underline dark:text-teal-400"
           >
-            Constituency contacts →
+            All constituencies →
           </Link>
         </p>
       </CardHeader>
@@ -186,7 +186,7 @@ function MlaCard({ name }: { name: string }) {
                 </td>
                 <td className="py-2 pr-3">
                   <Link to={mlaPath(seat)} className="font-medium text-foreground hover:underline">
-                    {memberName(seat)}
+                    {seat.member_name}
                   </Link>
                   {seat.is_minister ? (
                     <span className="ml-1.5 rounded-full bg-teal-500/10 px-1.5 py-0.5 text-[10px] font-medium text-teal-700 dark:text-teal-300">

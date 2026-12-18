@@ -11,7 +11,7 @@ const messages = {
   "nav.about": "About",
   "nav.search": "Search",
   "search.title": "Search all datasets",
-  "search.placeholder": "Search press releases, G.O.s, schemes…",
+  "search.placeholder": "Search press releases, ministers, MLAs…",
   "search.empty": "Type at least two characters to search indexed content.",
 } as const;
 

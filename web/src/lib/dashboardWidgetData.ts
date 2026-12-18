@@ -1,4 +1,3 @@
-import { sortGovtSchemesByUpdated } from "@/lib/govtSchemeFilterUtils";
 import {
   buildMinisterDepartmentGroups,
   type MinisterDepartmentGroup,
@@ -8,7 +7,6 @@ import { tamilNaduConstituencyMeta } from "@/lib/tamilNaduConstituencies";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
 import { getGovPressReleases, tamilNaduGovPressReleaseFeed } from "@/lib/tamilNaduGovPressReleaseFeed";
-import { getGovtSchemes, tamilNaduGovtSchemesFeed } from "@/lib/tamilNaduGovtSchemesFeed";
 import { getGovernmentOrders, tamilNaduGovernmentOrdersFeed } from "@/lib/tamilNaduGovernmentOrdersFeed";
 import { getMagazines, tamilNaduMagazineFeed } from "@/lib/tamilNaduMagazineFeed";
 import { getChiefMinister, tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
@@ -35,7 +33,6 @@ import type {
   TnDept,
   TnDistrict,
   TnGoDept,
-  TnGovtScheme,
   TnTransfersPosting,
   TnTransfersPostingRow,
 } from "@/types/models";
@@ -164,16 +161,6 @@ export function getReservedCategoryCounts(): { category: string; seats: number }
     .map((category) => ({ category, seats: counts.get(category) ?? 0 }));
 }
 
-export function getPopularSchemes(limit = 4): TnGovtScheme[] {
-  return getGovtSchemes()
-    .filter((scheme) => scheme.is_popular)
-    .slice(0, limit);
-}
-
-export function getRecentSchemes(limit = 4): TnGovtScheme[] {
-  return sortGovtSchemesByUpdated(getGovtSchemes()).slice(0, limit);
-}
-
 export function getLatestMagazines(limit = 4): Magazine[] {
   return getMagazines().slice(0, limit);
 }
@@ -187,7 +174,6 @@ export {
   tamilNaduMinistersFeed,
   tamilNaduDistrictsFeed,
   tamilNaduAssemblyConstituenciesFeed,
-  tamilNaduGovtSchemesFeed,
   tamilNaduMagazineFeed,
   tamilNaduConstituencyMeta,
 };

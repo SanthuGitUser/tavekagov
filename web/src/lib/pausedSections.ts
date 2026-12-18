@@ -16,6 +16,7 @@ export const PAUSED_PATHS: readonly string[] = [
   "/finance-notifications",
   "/government-orders",
   "/transfers-postings",
+  // Removed in December 2026 (its source bans copying); kept so old links go home.
   "/govt-schemes",
   "/magazine",
 ];

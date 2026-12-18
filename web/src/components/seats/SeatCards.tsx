@@ -1,8 +1,6 @@
 import {
   ExternalLink,
-  Mail,
   MapPin,
-  Phone,
   Vote,
   type LucideIcon,
 } from "lucide-react";
@@ -281,45 +279,6 @@ export function BoothCard({
           Round-by-round and booth details →
         </Link>
       </p>
-    </SectionCard>
-  );
-}
-
-/** The MLA's contact details from the Assembly. */
-export function ContactCard({ seat }: { seat: TnConstituency }) {
-  const rows: { icon: LucideIcon; label: string; value: ReactNode }[] = [];
-  if (seat.phone) rows.push({ icon: Phone, label: "Phone", value: <a href={`tel:${seat.phone.replace(/[^\d+]/g, "")}`} className="hover:underline">{seat.phone}</a> });
-  if (seat.email) rows.push({ icon: Mail, label: "Email", value: <a href={`mailto:${seat.email}`} className="break-all hover:underline">{seat.email}</a> });
-  if (seat.address) rows.push({ icon: MapPin, label: "Address", value: seat.address });
-  return (
-    <SectionCard
-      icon={Phone}
-      title="Contact"
-      note={
-        <>
-          From the{" "}
-          <a href={seat.profile_url} target="_blank" rel="noreferrer" className="text-teal-700 hover:underline dark:text-teal-400">
-            Legislative Assembly profile
-          </a>
-          .
-        </>
-      }
-    >
-      {rows.length ? (
-        <dl className="space-y-2">
-          {rows.map(({ icon: Icon, label, value }) => (
-            <div key={label} className="flex gap-2 text-sm">
-              <Icon className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden />
-              <div className="min-w-0">
-                <dt className="sr-only">{label}</dt>
-                <dd className="text-foreground">{value}</dd>
-              </div>
-            </div>
-          ))}
-        </dl>
-      ) : (
-        <p className="text-sm text-muted-foreground">No contact details published.</p>
-      )}
     </SectionCard>
   );
 }

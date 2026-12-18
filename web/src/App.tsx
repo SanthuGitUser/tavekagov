@@ -13,7 +13,6 @@ import { DvacPressReleaseSearchProvider } from "@/context/DvacPressReleaseSearch
 import { GovPressReleaseSearchProvider } from "@/context/GovPressReleaseSearchContext";
 import { GovPressReleaseViewProvider } from "@/context/GovPressReleaseViewContext";
 import { MlaSearchProvider } from "@/context/MlaSearchContext";
-import { GovtSchemesSearchProvider } from "@/context/GovtSchemesSearchProvider";
 import { GovernmentOrdersSearchProvider } from "@/context/GovernmentOrdersSearchContext";
 import { GovernmentOrdersViewProvider } from "@/context/GovernmentOrdersViewContext";
 import { MagazineSearchProvider } from "@/context/MagazineSearchContext";
@@ -90,9 +89,6 @@ const MlaPage = lazy(() =>
 );
 const MagazinePage = lazy(() =>
   import("@/pages/MagazinePage").then((module) => ({ default: module.MagazinePage })),
-);
-const GovtSchemesPage = lazy(() =>
-  import("@/pages/GovtSchemesPage").then((module) => ({ default: module.GovtSchemesPage })),
 );
 const TVKManifestoPage = lazy(() =>
   import("@/pages/TVKManifestoPage").then((module) => ({ default: module.TVKManifestoPage })),
@@ -482,9 +478,9 @@ export default function App() {
                 title="Constituencies"
                 description={
                   <>
-                    17th Tamil Nadu Legislative Assembly constituencies from{" "}
-                    <SourceLink href="https://assembly.tn.gov.in/17thassembly_members.php">
-                      assembly.tn.gov.in
+                    17th Tamil Nadu Legislative Assembly seats and their MLAs, from{" "}
+                    <SourceLink href="https://results.eci.gov.in/">
+                      Election Commission results
                     </SourceLink>
                     .
                     <FreshnessLine source="constituencies" className="mt-0.5" />
@@ -513,8 +509,8 @@ export default function App() {
                 description={
                   <>
                     Members of the 17th Assembly, from{" "}
-                    <SourceLink href="https://assembly.tn.gov.in/17thassembly_members.php">
-                      assembly.tn.gov.in
+                    <SourceLink href="https://results.eci.gov.in/">
+                      Election Commission results
                     </SourceLink>
                     .
                     <FreshnessLine source="constituencies" className="mt-0.5" />
@@ -558,35 +554,6 @@ export default function App() {
             element={
               <LazyRoute>
                 <MagazinePage />
-              </LazyRoute>
-            }
-          />
-        </Route>
-        <Route
-          path="/govt-schemes"
-          element={
-            <GovtSchemesSearchProvider>
-              <AppLayout
-                fillViewport
-                title="Govt Schemes"
-                description={
-                  <>
-                    Tamil Nadu state government schemes, housing, and scholarships from{" "}
-                    <SourceLink href="https://schemesinindia.in/schemes/tamil-nadu">
-                      Schemes in India
-                    </SourceLink>
-                    .
-                  </>
-                }
-              />
-            </GovtSchemesSearchProvider>
-          }
-        >
-          <Route
-            index
-            element={
-              <LazyRoute>
-                <GovtSchemesPage />
               </LazyRoute>
             }
           />

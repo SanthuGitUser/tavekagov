@@ -24,7 +24,6 @@ from typing import Any
 
 from sync_health import refresh_sync_health, unhealthy_jobs
 from sync_state import (
-    JOB_CONSTITUENCIES,
     JOB_DIPR_PRESS_RELEASES,
     JOB_DISTRICT_INCOME,
     JOB_DISTRICT_INFLATION,
@@ -44,7 +43,6 @@ NIGHTLY_JOBS = (
     JOB_GOV_PRESS_RELEASE_IMAGES,
     JOB_DVAC_PRESS_RELEASES,
     JOB_DISTRICTS,
-    JOB_CONSTITUENCIES,
     JOB_DISTRICT_INCOME,
     JOB_DISTRICT_INFLATION,
     JOB_RBI_STATE_FINANCES,

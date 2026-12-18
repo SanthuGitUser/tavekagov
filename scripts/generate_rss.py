@@ -248,16 +248,6 @@ FEEDS: dict[str, dict[str, Any]] = {
         "link_field": "profile_url",
         "desc_field": "minister_name",
     },
-    "govt_schemes": {
-        "glob": "TN-Govt-Schemes/manifests/tn_govt_schemes.json",
-        "pointer": ["schemes"],
-        "title": "Tamil Nadu Government Schemes",
-        "description": "Tamil Nadu state government schemes and welfare programs",
-        "title_field": "title",
-        "date_field": None,
-        "link_field": None,
-        "desc_field": "benefit_summary",
-    },
 }
 
 

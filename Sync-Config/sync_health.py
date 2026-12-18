@@ -14,7 +14,6 @@ from pathlib import Path
 from typing import Any
 
 from sync_state import (
-    JOB_CONSTITUENCIES,
     JOB_DEPARTMENTS,
     JOB_DISTRICT_INCOME,
     JOB_DISTRICT_INFLATION,
@@ -24,7 +23,6 @@ from sync_state import (
     JOB_FINANCE_NOTIFICATIONS,
     JOB_GOVERNMENT_ORDERS,
     JOB_GOV_PRESS_RELEASE_IMAGES,
-    JOB_GOVT_SCHEMES,
     JOB_IAS_TRANSFERS_POSTINGS,
     JOB_MINISTERS,
     JOB_MOSPI_STATS,
@@ -303,22 +301,6 @@ def refresh_sync_health(*, stale_days: int = 2) -> tuple[Path, dict[str, Any]]:
             "districts",
         ),
     )
-    _merge_job_health(
-        jobs,
-        JOB_CONSTITUENCIES,
-        item_count=_count_manifest_items(
-            _REPO_ROOT / "TN-Constituencies" / "manifests" / "tn_constituencies.json",
-            "constituencies",
-        ),
-    )
-    _merge_job_health(
-        jobs,
-        JOB_GOVT_SCHEMES,
-        item_count=_count_manifest_items(
-            _REPO_ROOT / "TN-Govt-Schemes" / "manifests" / "tn_govt_schemes.json",
-            "schemes",
-        ),
-    )
 
     mospi_dir = _REPO_ROOT / "TN-MoSPI-Stats" / "manifests"
     mospi_counts = {
@@ -431,7 +413,6 @@ PAUSED_JOBS: frozenset[str] = frozenset(
         JOB_GOVERNMENT_ORDERS,
         JOB_IAS_TRANSFERS_POSTINGS,
         JOB_TVA_MAGAZINE,
-        JOB_GOVT_SCHEMES,
     }
 )
 

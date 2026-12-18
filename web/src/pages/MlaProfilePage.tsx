@@ -1,18 +1,17 @@
 import { ArrowLeft, ArrowRight, Trophy, UserRound, Users } from "lucide-react";
 import { ShareButtons, shareUrl } from "@/components/shared/ShareButtons";
-import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import {
-  ContactCard,
   PartyBadge,
   SectionCard,
 } from "@/components/seats/SeatCards";
+import { VacancyNote } from "@/components/seats/VacancyNote";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { Card, CardContent } from "@/components/ui/card";
 import { useSeatElection } from "@/hooks/useSeatElection";
 import { districtPath } from "@/lib/districtPages";
-import { findSeatByParam, memberName, mlaPath, seatPath, seatsInDistrict, type SeatResult } from "@/lib/seatPages";
+import { findSeatByParam, mlaPath, seatPath, seatsInDistrict, type SeatResult } from "@/lib/seatPages";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 
 const inr = new Intl.NumberFormat("en-IN");
@@ -68,11 +67,8 @@ export function MlaProfilePage() {
   const { seat: param } = useParams();
   const seat = findSeatByParam(param);
   const election = useSeatElection(seat?.ac_number ?? 0, false);
-  const [photoFailed, setPhotoFailed] = useState(false);
   if (!seat) return <NotFoundPage />;
   if (`/mla/${param}` !== mlaPath(seat)) return <Navigate to={mlaPath(seat)} replace />;
-  const latest = election.bye ?? election.may;
-  const party = latest?.winner.code ?? seat.party ?? "—";
   const colleagues = seatsInDistrict(seat).filter((s) => s.ac_number !== seat.ac_number);
 
   return (
@@ -85,25 +81,16 @@ export function MlaProfilePage() {
 
       <Card>
         <CardContent className="flex flex-col gap-4 p-4 sm:flex-row sm:items-start">
-          {seat.photo_url && !photoFailed ? (
-            <img
-              src={seat.photo_url}
-              alt=""
-              className="h-36 w-28 shrink-0 rounded-lg object-cover"
-              onError={() => setPhotoFailed(true)}
-            />
-          ) : (
-            <div className="flex h-36 w-28 shrink-0 items-center justify-center rounded-lg bg-muted text-muted-foreground">
-              <UserRound className="size-10" aria-hidden />
-            </div>
-          )}
+          <div className="flex size-16 shrink-0 items-center justify-center rounded-lg bg-muted text-muted-foreground">
+            <UserRound className="size-8" aria-hidden />
+          </div>
           <div className="min-w-0 space-y-1">
             <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
               Member of the Legislative Assembly
             </div>
-            <h1 className="text-2xl font-bold tracking-tight">{memberName(seat)}</h1>
+            <h1 className="text-2xl font-bold tracking-tight">{seat.member_name}</h1>
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
-              <PartyBadge code={party} />
+              {seat.party ? <PartyBadge code={seat.party} /> : null}
               {seat.is_minister ? (
                 <span className="rounded-full bg-teal-500/10 px-2 py-0.5 text-xs font-medium text-teal-700 dark:text-teal-300">
                   Minister
@@ -124,11 +111,12 @@ export function MlaProfilePage() {
                 ) : null}
               </span>
             </div>
+            {seat.vacancy ? <VacancyNote vacancy={seat.vacancy} /> : null}
             <FreshnessLine source="constituencies" className="mt-1" />
           </div>
           <ShareButtons
             className="sm:ml-auto"
-            text={`${memberName(seat)}, MLA for ${titleCase(seat.name)}: contact details and 2026 election result`}
+            text={`${seat.vacancy ? "Vacant seat" : `${seat.member_name}, MLA for`} ${titleCase(seat.name)}: 2026 election result`}
             url={shareUrl(mlaPath(seat))}
           />
         </CardContent>
@@ -138,9 +126,9 @@ export function MlaProfilePage() {
         <div className="min-w-0 space-y-4">
           <SectionCard
             icon={Trophy}
-            title="How they won"
+            title={seat.vacancy ? "Last election result" : "How they won"}
             note={
-              election.bye && election.may && election.bye.winner.code !== election.may.winner.code
+              !seat.vacancy && election.bye && election.may && election.bye.winner.code !== election.may.winner.code
                 ? `Elected for ${election.may.winner.code} in May 2026, then re-elected for ${election.bye.winner.code} in the October 2026 bye-election.`
                 : undefined
             }
@@ -166,14 +154,13 @@ export function MlaProfilePage() {
           </SectionCard>
         </div>
         <div className="min-w-0 space-y-4">
-          <ContactCard seat={seat} />
           {colleagues.length > 0 && seat.district ? (
             <SectionCard icon={Users} title={`Other MLAs from ${seat.district}`}>
               <ul className="divide-y divide-border">
                 {colleagues.map((s) => (
                   <li key={s.ac_number} className="flex items-center justify-between gap-3 py-1.5 text-sm">
                     <Link to={mlaPath(s)} className="min-w-0 truncate text-foreground hover:underline">
-                      {memberName(s)}
+                      {s.member_name}
                     </Link>
                     <span className="shrink-0 text-xs text-muted-foreground">
                       {s.name} · {s.party ?? "—"}

@@ -1,20 +1,16 @@
 /**
- * Page headers for the directory pages (Constituencies, MLAs, Schemes). Kept out of
- * Header.tsx and loaded on demand, because their filters need the constituency, MLA
- * and scheme datasets (~300 KB) that no other page uses.
+ * Page headers for the directory pages (Constituencies, MLAs). Kept out of
+ * Header.tsx and loaded on demand, because their filters need the constituency
+ * dataset that no other page uses.
  */
 import type { ReactNode } from "react";
 import { FilterX, Search } from "lucide-react";
 import { PartyFilterSelect } from "@/components/constituencies/PartyFilterSelect";
 import { useConstituencySearch } from "@/context/ConstituencySearchContext";
-import { useGovtSchemesSearch } from "@/context/GovtSchemesSearchContext";
-import { filterGovtSchemes, getGovtSchemesForSection } from "@/lib/govtSchemeFilterUtils";
-import { getGovtSchemeCategories, getGovtSchemes, tamilNaduGovtSchemesFeed } from "@/lib/tamilNaduGovtSchemesFeed";
 import { getConstituencyCategories, getConstituencyDistricts, getConstituencyParties, tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { filterConstituencies } from "@/lib/constituencyFilterUtils";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
 import { useMlaSearch } from "@/context/MlaSearchContext";
 import { headerInnerClassName, HeaderShell, HeaderTitleBlock } from "@/components/layout/headerParts";
 
@@ -212,91 +208,6 @@ export function MlaHeader({ title, description }: HeaderProps) {
                 {constituencies.length} total
               </p>
             </div>
-          </div>
-        </div>
-      </HeaderShell>
-    );
-  }
-
-export function GovtSchemesHeader({ title, description }: HeaderProps) {
-  const govtSchemesSearch = useGovtSchemesSearch();
-  if (!govtSchemesSearch) return null;
-  const searchField = (
-    <div className="relative w-full max-w-sm">
-      <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-      <Input
-        type="search"
-        placeholder="Search schemes…"
-        value={govtSchemesSearch.search}
-        onChange={(event) => govtSchemesSearch.setSearch(event.target.value)}
-        className="h-9 pl-8"
-        aria-label="Search schemes"
-      />
-    </div>
-  );
-
-    const schemes = getGovtSchemes();
-    const sectionSchemes = getGovtSchemesForSection(schemes, govtSchemesSearch.sectionFilter);
-    const categories = getGovtSchemeCategories(sectionSchemes);
-    const filteredCount = filterGovtSchemes(schemes, {
-      search: govtSchemesSearch.search,
-      sectionFilter: govtSchemesSearch.sectionFilter,
-      categoryFilter: govtSchemesSearch.categoryFilter,
-    }).length;
-    const filterSelectClassName =
-      "h-9 max-w-[11rem] shrink-0 rounded-md border border-input bg-background px-2.5 text-sm text-foreground shadow-xs outline-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/50";
-
-    return (
-      <HeaderShell>
-        <div className={headerInnerClassName}>
-          <HeaderTitleBlock title={title} description={description} />
-          <div className="flex w-full min-w-0 flex-wrap items-center gap-2 sm:w-auto sm:flex-1 sm:justify-end">
-            <div className="inline-flex shrink-0 rounded-full bg-muted/80 p-1 shadow-inner">
-              {(
-                [
-                  { value: "state", label: `Schemes (${tamilNaduGovtSchemesFeed.stateCount})` },
-                  { value: "housing", label: `Housing (${tamilNaduGovtSchemesFeed.housingCount})` },
-                  {
-                    value: "scholarships",
-                    label: `Scholarships (${tamilNaduGovtSchemesFeed.scholarshipsCount})`,
-                  },
-                ] as const
-              ).map((option) => (
-                <button
-                  key={option.value}
-                  type="button"
-                  onClick={() => govtSchemesSearch.setSectionFilter(option.value)}
-                  className={cn(
-                    "rounded-full px-3 py-1.5 text-xs font-medium transition-all",
-                    govtSchemesSearch.sectionFilter === option.value
-                      ? "bg-card text-foreground shadow-sm ring-1 ring-border/60"
-                      : "text-muted-foreground hover:bg-card/50 hover:text-foreground",
-                  )}
-                >
-                  {option.label}
-                </button>
-              ))}
-            </div>
-            <label className="sr-only" htmlFor="govt-scheme-category-filter">
-              Filter by category
-            </label>
-            <select
-              id="govt-scheme-category-filter"
-              value={govtSchemesSearch.categoryFilter}
-              onChange={(event) => govtSchemesSearch.setCategoryFilter(event.target.value)}
-              className={filterSelectClassName}
-            >
-              <option value="all">All categories</option>
-              {categories.map((category) => (
-                <option key={category} value={category}>
-                  {category}
-                </option>
-              ))}
-            </select>
-            <p className="shrink-0 whitespace-nowrap text-sm tabular-nums text-muted-foreground">
-              {filteredCount} of {sectionSchemes.length} schemes
-            </p>
-            <div className="relative min-w-0 flex-1 sm:max-w-sm">{searchField}</div>
           </div>
         </div>
       </HeaderShell>
