@@ -18,6 +18,7 @@ It prints a Markdown report and exits 1 when anything is wrong, 0 otherwise.
 from __future__ import annotations
 
 import argparse
+import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -102,6 +103,24 @@ def quality_problems(jobs: dict[str, Any]) -> tuple[dict[str, str], list[str]]:
     return problems, notes
 
 
+def seat_problems() -> tuple[dict[str, str], list[str]]:
+    """Seats where Wikipedia disagrees with us: a death, a resignation, a bye-election.
+
+    If Wikipedia can't be read, that is a note: it isn't a fault in our data.
+    """
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "TN-Constituencies"))
+    try:
+        import check_wikipedia
+
+        found = check_wikipedia.check()
+    except Exception as exc:  # the rest of the report must still go out
+        return {}, [f"Seats could not be compared with Wikipedia ({exc.__class__.__name__}: {exc})."]
+    if not found:
+        return {}, []
+    steps = "Check the news, then update TN-Constituencies/vacancies.csv and run build_constituencies.py"
+    return {"constituencies": f"differs from Wikipedia: {'; '.join(found)}. {steps}"}, []
+
+
 def build_report(
     missed: dict[str, str],
     unhealthy: dict[str, str],
@@ -154,6 +173,9 @@ def main() -> int:
     missed = missed_jobs(jobs, now)
     unhealthy = unhealthy_jobs(jobs)
     quality, notes = quality_problems(jobs)
+    seats, seat_notes = seat_problems()
+    quality |= seats
+    notes += seat_notes
     report = build_report(missed, unhealthy, now, quality, notes)
 
     print(report)

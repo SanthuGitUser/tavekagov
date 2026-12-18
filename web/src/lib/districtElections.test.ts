@@ -22,9 +22,9 @@ describe("virtual:tn-district-elections", () => {
     }
   });
 
-  it("gives Madurai its 8 seats and a closest contest with a positive margin", () => {
+  it("gives Madurai its 10 seats and a closest contest with a positive margin", () => {
     const m = d.districts["Madurai"];
-    expect(m.seats.reduce((s, x) => s + x.seats, 0)).toBe(8);
+    expect(m.seats.reduce((s, x) => s + x.seats, 0)).toBe(10);
     expect(m.closest!.margin).toBeGreaterThan(0);
   });
 });

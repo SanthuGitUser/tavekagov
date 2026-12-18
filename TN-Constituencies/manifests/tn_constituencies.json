@@ -84,7 +84,7 @@
     {
       "ac_number": 9,
       "name": "MADAVARAM",
-      "district": "Tiruvallur",
+      "district": "Chennai",
       "reserved_category": null,
       "member_name": "M.L. Vijayprabhu",
       "party": "TVK",
@@ -277,7 +277,7 @@
     {
       "ac_number": 28,
       "name": "ALANDUR",
-      "district": "Kancheepuram",
+      "district": "Chennai",
       "reserved_category": null,
       "member_name": "M. Harish",
       "party": "TVK",
@@ -417,7 +417,7 @@
     {
       "ac_number": 42,
       "name": "ARCOT",
-      "district": "Vellore",
+      "district": "Ranipet",
       "reserved_category": null,
       "member_name": "S.M. Sukumar",
       "party": "AIADMK",
@@ -757,7 +757,7 @@
     {
       "ac_number": 76,
       "name": "TIRUKKOYILUR",
-      "district": "Kallakurichi",
+      "district": "Viluppuram",
       "reserved_category": null,
       "member_name": "S. Palanisamy",
       "party": "AIADMK",
@@ -867,7 +867,7 @@
     {
       "ac_number": 87,
       "name": "SANKARI",
-      "district": "Namakkal",
+      "district": "Salem",
       "reserved_category": null,
       "member_name": "S. Vetrivel",
       "party": "AIADMK",
@@ -967,7 +967,7 @@
     {
       "ac_number": 97,
       "name": "KUMARAPALAYAM",
-      "district": "Erode",
+      "district": "Namakkal",
       "reserved_category": null,
       "member_name": "C. Vijayalakshmi",
       "party": "TVK",
@@ -1070,7 +1070,7 @@
     {
       "ac_number": 107,
       "name": "BHAVANISAGAR",
-      "district": "The Nilgiris",
+      "district": "Erode",
       "reserved_category": "SC",
       "member_name": "V.P. Tamilselvi",
       "party": "TVK",
@@ -1150,7 +1150,7 @@
     {
       "ac_number": 115,
       "name": "PALLADAM",
-      "district": "Coimbatore",
+      "district": "Tiruppur",
       "reserved_category": null,
       "member_name": "K. Ramkumar",
       "party": "TVK",
@@ -1373,7 +1373,7 @@
     {
       "ac_number": 137,
       "name": "KULITHALAI",
-      "district": "Perambalur",
+      "district": "Karur",
       "reserved_category": null,
       "member_name": "Suriyanur A. Chandran",
       "party": "DMK",
@@ -1436,7 +1436,7 @@
     {
       "ac_number": 143,
       "name": "LALGUDI",
-      "district": "Perambalur",
+      "district": "Tiruchirappalli",
       "reserved_category": null,
       "member_name": "Leemarose Martin",
       "party": "AIADMK",
@@ -1486,7 +1486,7 @@
     {
       "ac_number": 148,
       "name": "KUNNAM",
-      "district": "Ariyalur",
+      "district": "Perambalur",
       "reserved_category": null,
       "member_name": "S.S. Sivasankar",
       "party": "DMK",
@@ -1676,7 +1676,7 @@
     {
       "ac_number": 167,
       "name": "MANNARGUDI",
-      "district": "Thanjavur",
+      "district": "Tiruvarur",
       "reserved_category": null,
       "member_name": "S. Kamaraj",
       "party": "AMMK",
@@ -1839,7 +1839,7 @@
     {
       "ac_number": 183,
       "name": "ARANTHANGI",
-      "district": "Ramanathapuram",
+      "district": "Pudukkottai",
       "reserved_category": null,
       "member_name": "J. Mohamed Farvas",
       "party": "TVK",
@@ -1909,7 +1909,7 @@
     {
       "ac_number": 190,
       "name": "SHOLAVANDAN",
-      "district": "Theni",
+      "district": "Madurai",
       "reserved_category": "SC",
       "member_name": "M.V. Karuppaiah",
       "party": "TVK",
@@ -1979,7 +1979,7 @@
     {
       "ac_number": 197,
       "name": "USILAMPATTI",
-      "district": "Theni",
+      "district": "Madurai",
       "reserved_category": null,
       "member_name": "M. Vijay",
       "party": "TVK",
@@ -2089,7 +2089,7 @@
     {
       "ac_number": 208,
       "name": "TIRUCHULI",
-      "district": "Ramanathapuram",
+      "district": "Virudhunagar",
       "reserved_category": null,
       "member_name": "Thangam Thenarasu",
       "party": "DMK",
@@ -2239,7 +2239,7 @@
     {
       "ac_number": 223,
       "name": "ALANGULAM",
-      "district": "Tirunelveli",
+      "district": "Tenkasi",
       "reserved_category": null,
       "member_name": "Paul Manoj Pandian",
       "party": "DMK",
