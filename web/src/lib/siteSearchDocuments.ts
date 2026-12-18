@@ -17,6 +17,7 @@ const STATS_TOPICS: [tab: string, title: string, subtitle: string][] = [
   ["economy", "Economy: GSDP and growth", "State GDP, GSDP growth rate, per capita income, NSDP, output by sector"],
   ["districts", "Districts: income and output", "District GDP, GDDP, district domestic product, per capita income by district, richest districts, district economy, Chennai, Coimbatore, Chengalpattu"],
   ["finance", "State finances: budget and debt", "Debt, outstanding liabilities, deficit, fiscal deficit, revenue, GST, tax, spending, interest, pensions, RBI budget"],
+  ["budget", "State budget: departments and schemes", "Budget 2026-27, department allocation, scheme spending, Magalir Urimai Thittam, police, education, health, highways, crop loan waiver"],
   ["prices", "Prices: inflation", "Inflation, consumer price index, CPI, food prices"],
   ["jobs", "Jobs: unemployment", "Unemployment rate, labour force participation, PLFS, employment"],
   ["industries", "Industries: factories", "Factories, industrial workers, manufacturing, value added, ASI"],

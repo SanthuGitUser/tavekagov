@@ -27,6 +27,13 @@ def test_des_income_newer_year_is_reported():
     assert "raw/2024-25/" in cne.des_notice(newer, "2023-24")
 
 
+def test_newer_citizen_budget_is_reported():
+    html = '<a href="/x/CITIZEN-BUDGET-2026-27-ENGLISH.pdf">Guide</a>'
+    assert cne.budget_notice(html, "2026-27") is None
+    assert "raw/2027-28/" in cne.budget_notice(html + '<a href="CITIZEN-BUDGET-2027-28-ENGLISH.pdf">', "2026-27")
+
+
 def test_pages_without_listings_give_no_notice():
+    assert cne.budget_notice("<html></html>", "2026-27") is None
     assert cne.rbi_notice("<html></html>", "2026-01") is None
     assert cne.des_notice("<html></html>", "2023-24") is None

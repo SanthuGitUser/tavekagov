@@ -8,7 +8,7 @@ If you quote a figure from TavekaGov, check it against the official source linke
 
 | Step | What happens |
 |---|---|
-| **Sources** | Only public pages and APIs: dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in, assembly.tn.gov.in, results.eci.gov.in (through the Internet Archive), the CEO Tamil Nadu Form 20 PDFs, myneta.info, MoSPI, the RBI, the state Department of Economics and Statistics, Wikipedia (portfolios) and Open-Meteo (weather). Sources are listed per page and in the [README](../README.md#whats-on-the-site). |
+| **Sources** | Only public pages and APIs: dipr.tn.gov.in, tn.gov.in, dvac.tn.gov.in, assembly.tn.gov.in, results.eci.gov.in (through the Internet Archive), the CEO Tamil Nadu Form 20 PDFs, MoSPI, the RBI, the state Department of Economics and Statistics, Wikipedia (portfolios) and Open-Meteo (weather). Sources are listed per page and in the [README](../README.md#whats-on-the-site). |
 | **When** | Every night at 23:00 IST, from a server in India (the portals block many cloud and foreign addresses). Each scraper resumes from its last checkpoint up to today. The DIPR scraper re-reads the last 14 days, because DIPR uploads some releases days late under their original date. Statistics that are published yearly are checked monthly or added by hand. |
 | **What is kept** | The source's own fields as JSON, one file per day for daily feeds. Government PDFs and images are **linked, not copied**. |
 | **Checks** | Every run records, per feed, the date it was checked up to and how many items it holds (`Sync-Config/last-sync.json`). A feed is marked **stale** if it hasn't been checked within its window (2 days for daily feeds, 14 for irregular publishers such as DVAC, 45 for monthly ones) or if it is empty. Every morning a GitHub workflow opens an issue if a sync was missed or a feed is stale. CI also checks the committed JSON. |
@@ -83,18 +83,25 @@ Everything in the tracker is read from these titles ([`web/src/lib/dvacParse.ts`
 | **Margin %** and **vote share** | Divided by the total votes in ECI's "Total" row, which includes NOTA. |
 | **Bye-elections** | For seats with a bye-election (AC 35 and AC 101, October 2026), the bye-election result is shown as the current one, next to the May result. |
 | **Booth results (Form 20)** | Read from the CEO Tamil Nadu Form 20 PDFs. The parser uses the vote totals to line up each row's columns, and every text-based PDF was checked against the official count. Seats 151–159 were published as scanned images and were read with OCR; booths whose numbers didn't add up were left out, so those seats may miss a few booths. |
+| **2021 to 2026** | 2021 winners, runners-up and turnout come from Wikipedia's results table, because the ECI's 2021 result pages are offline. Margins are recalculated from the votes: six seats' printed margins didn't match, and Dindigul's winning vote was corrected from the seat's own article. Change is in percentage points of vote share, between the two general elections (not bye-elections). Parties are by the symbol contested on, so allies on the DMK symbol count as DMK. Only the top two of 2021 are known. |
 | **Source note** | Round-wise counts come from the ECI results site as archived by the Internet Archive (each seat's record keeps its archive link). |
 
 ## 7. People and places
 
 - **Ministers:** the tn.gov.in council of ministers list. Portfolios come from Wikipedia's list wherever the minister's name matches one there, otherwise from the tn.gov.in text. **"Minister" on an MLA page** comes from the Assembly list.
-- **MLAs:** the Assembly members list (name, party, seat, photo). **Assets, liabilities, criminal cases and education** come from myneta.info's summaries of the candidates' own sworn affidavits. They are **declarations, not findings**, and a declared criminal case isn't a conviction. Names are shown as the Assembly list writes them, which is sometimes jumbled (for example "Kumar Hon. Dr. R.").
+- **MLAs:** the Assembly members list (name, party, seat, photo, contact details). Names are shown as the Assembly list writes them, which is sometimes jumbled (for example "Kumar Hon. Dr. R.").
 - **Districts:** tn.gov.in district profiles (population and area as tn.gov.in states them). Maps use public boundary files; see [DATA_LICENSE.md](DATA_LICENSE.md#map-boundaries).
 - **Weather** on the district map is a live Open-Meteo forecast, fetched by your browser.
 
 ## 8. TN in Numbers
 
 The figures are the publishers' own: MoSPI (state accounts, prices, jobs, health, energy), the RBI (state finances) and the state Department of Economics and Statistics (district income and inflation). The site picks series and converts units for display (for example ₹ crore to ₹ lakh crore). Growth rates are the publisher's own series, not calculated here. Each chart names its source, year and base year. Budget estimates (BE) and revised estimates (RE) are labelled as such and are not actual spending.
+
+**Budget tab.** Department figures are the demands in the Tamil Nadu Appropriation (No. 3) Act, 2026, typed in from the scanned Act and checked to the rupee against its printed totals. They are gross, so they add up to slightly more than the total in the Citizen's Guide. Repayment of debt is left out of the list. Scheme amounts come from the Citizen's Guide; some are total costs, multi-year costs or loan targets rather than this year's spending, and are noted where the Guide says so. All are plans, not money spent.
+
+**Changes by department** compare this year's revised budget with two earlier figures from the Finance Department's demand books: the 2025-26 revised estimate and the 2026-27 interim budget. The books are read by a script, and their figures for this year match the Act exactly. Amounts are gross and not adjusted for inflation.
+
+**Budgets on minister pages** link each demand to the minister whose portfolios name it ([`ministerBudget.ts`](../web/src/lib/ministerBudget.ts)). The link is our reading of the portfolio list, not an official table. Where one demand covers several ministers' portfolios (for example youth welfare and sports), it is listed as shared and left out of the minister's total, because the Act gives no split. Debt charges and the demand for the Governor and Council of Ministers are not linked to anyone.
 
 ## 9. Preview images and share text
 

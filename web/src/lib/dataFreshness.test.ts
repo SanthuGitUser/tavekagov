@@ -61,6 +61,13 @@ describe("getFreshness", () => {
     expect(f.status).toBe("delayed");
   });
 
+  it("gives yearly editions a week before calling them delayed", () => {
+    const rbi = (last_sync_at: string) =>
+      getFreshness(source("rbi"), now, { rbi_state_finances: { last_sync_at, health_status: "ok" } }).status;
+    expect(rbi("2026-12-12T23:00:00+05:30")).toBe("ok");
+    expect(rbi("2026-12-07T23:00:00+05:30")).toBe("delayed");
+  });
+
   it("reports a problem when the sync's own health check says so", () => {
     const f = getFreshness(source("dipr"), now, {
       dipr_press_releases: { last_sync_at: "2026-12-15T11:00:00+05:30", health_status: "stale" },

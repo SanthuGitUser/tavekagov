@@ -26,7 +26,6 @@ import {
   districtPath,
   findDistrictBySlug,
   neighbouringDistricts,
-  shortAssets,
 } from "@/lib/districtPages";
 import {
   europeanAqiToColor,
@@ -35,8 +34,7 @@ import {
 import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
 import { memberName, mlaPath, seatPath } from "@/lib/seatPages";
 import { NotFoundPage } from "@/pages/NotFoundPage";
-import type { TnMlaCandidateSummary } from "@/lib/tamilNaduMlaFeed";
-import type { TnConstituency, TnDistrict } from "@/types/models";
+import type { TnDistrict } from "@/types/models";
 
 type MentionSource = "dipr" | "gov" | "dvac";
 
@@ -148,11 +146,6 @@ function DistrictHero({ district }: { district: TnDistrict }) {
   );
 }
 
-/** MyNeta's name for the MLA, else the Assembly's (see memberName). */
-function mlaName(seat: TnConstituency, mla: TnMlaCandidateSummary | null): string {
-  return mla?.candidate_name || memberName(seat);
-}
-
 function MlaCard({ name }: { name: string }) {
   const seats = districtSeats(name);
   if (seats.length === 0) return null;
@@ -164,17 +157,7 @@ function MlaCard({ name }: { name: string }) {
           {seats.length} Assembly seats and their MLAs
         </CardTitle>
         <p className="text-xs text-muted-foreground">
-          Seats and members from the Legislative Assembly. Declared assets, criminal cases and
-          education from the 2026 candidates' affidavits on{" "}
-          <a
-            href="https://myneta.info/tamilnadu2026/"
-            target="_blank"
-            rel="noreferrer"
-            className="text-teal-700 hover:underline dark:text-teal-400"
-          >
-            myneta.info
-          </a>
-          .{" "}
+          Seats and members from the Legislative Assembly.{" "}
           <Link
             to={`/constituencies?district=${encodeURIComponent(name)}`}
             className="text-teal-700 hover:underline dark:text-teal-400"
@@ -184,20 +167,17 @@ function MlaCard({ name }: { name: string }) {
         </p>
       </CardHeader>
       <CardContent className="overflow-x-auto">
-        <table className="w-full min-w-[36rem] text-left text-sm">
+        <table className="w-full text-left text-sm">
           <caption className="sr-only">MLAs from {name}</caption>
           <thead>
             <tr className="text-xs text-muted-foreground">
               <th scope="col" className="pb-2 pr-3 font-medium">Constituency</th>
               <th scope="col" className="pb-2 pr-3 font-medium">MLA</th>
               <th scope="col" className="pb-2 pr-3 font-medium">Party</th>
-              <th scope="col" className="pb-2 pr-3 text-right font-medium">Assets</th>
-              <th scope="col" className="pb-2 pr-3 text-right font-medium">Cases</th>
-              <th scope="col" className="pb-2 font-medium">Education</th>
             </tr>
           </thead>
           <tbody>
-            {seats.map(({ seat, mla }) => (
+            {seats.map((seat) => (
               <tr key={seat.ac_number} className="border-t border-border align-top">
                 <td className="py-2 pr-3">
                   <Link to={seatPath(seat)} className="text-foreground hover:underline">
@@ -206,7 +186,7 @@ function MlaCard({ name }: { name: string }) {
                 </td>
                 <td className="py-2 pr-3">
                   <Link to={mlaPath(seat)} className="font-medium text-foreground hover:underline">
-                    {mlaName(seat, mla)}
+                    {memberName(seat)}
                   </Link>
                   {seat.is_minister ? (
                     <span className="ml-1.5 rounded-full bg-teal-500/10 px-1.5 py-0.5 text-[10px] font-medium text-teal-700 dark:text-teal-300">
@@ -214,14 +194,7 @@ function MlaCard({ name }: { name: string }) {
                     </span>
                   ) : null}
                 </td>
-                <td className="py-2 pr-3">{seat.party ?? mla?.party ?? "—"}</td>
-                <td className="whitespace-nowrap py-2 pr-3 text-right tabular-nums">
-                  {mla ? shortAssets(mla.total_assets) : "—"}
-                </td>
-                <td className="py-2 pr-3 text-right tabular-nums">{mla?.criminal_case || "—"}</td>
-                <td className="py-2 text-muted-foreground">
-                  {mla ? mla.education_category || mla.education || "—" : "—"}
-                </td>
+                <td className="py-2 pr-3">{seat.party ?? "—"}</td>
               </tr>
             ))}
           </tbody>
@@ -293,7 +266,7 @@ export function DistrictPage() {
   const around = neighbouringDistricts(name);
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-4 pb-6">
+    <div className="mx-auto w-full max-w-[112rem] space-y-4 pb-6">
       <nav className="flex flex-wrap items-center justify-between gap-2 text-sm" aria-label="Districts">
         <Link
           to="/districts"

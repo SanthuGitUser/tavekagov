@@ -143,7 +143,7 @@ export function DataFreshnessPage() {
   }, [hash]);
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-6 pb-6">
+    <div className="mx-auto w-full max-w-[112rem] space-y-6 pb-6">
       <Card>
         <CardContent className="space-y-2 pt-6 text-sm leading-relaxed text-muted-foreground">
           <p>

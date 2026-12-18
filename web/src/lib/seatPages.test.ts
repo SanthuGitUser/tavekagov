@@ -6,7 +6,6 @@ import {
   findSeatByParam,
   memberName,
   mlaPath,
-  seatForMla,
   seatPath,
   seatResult,
   seatsInDistrict,
@@ -14,7 +13,6 @@ import {
 } from "@/lib/seatPages";
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import type { TnElectionResultsFeedData } from "@/lib/tamilNaduElectionResultsFeed";
-import { tamilNaduMlaFeed } from "@/lib/tamilNaduMlaFeed";
 
 const feed = (results: { ac: number; votes: [string, string, number][] }[]): TnElectionResultsFeedData => ({
   electionId: "t",
@@ -145,12 +143,5 @@ describe("booths", () => {
     expect(boothsMatchResult(booths(30), result)).toBe(false);
     expect(boothsMatchResult(booths(5_000_000), result)).toBe(false);
     expect(boothsMatchResult(null, result)).toBe(false);
-  });
-});
-
-describe("MLA to seat", () => {
-  it("finds the seat for nearly every MyNeta record", () => {
-    const found = tamilNaduMlaFeed.mlas.filter((m) => seatForMla(m) !== null).length;
-    expect(found).toBeGreaterThanOrEqual(230);
   });
 });

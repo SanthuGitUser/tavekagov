@@ -117,8 +117,6 @@ _CONFORMING_FEEDS: dict[str, tuple[object, str]] = {
     "TN-GOV_Departments/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-GOV_Council-Of-Ministers/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-GOV_Districts/manifests": (_MANIFEST_VALIDATOR, "manifest"),
-    # TN-Constituencies/manifests: tn_mla_myneta.json uses generated_at/source instead of
-    # fetchedAt/source_url — skip until migrated to the manifest schema.
     "TN-Govt-Schemes/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-Finance-Notifications/manifests": (_MANIFEST_VALIDATOR, "manifest"),
     "TN-TVA-Magazine/manifests": (_MANIFEST_VALIDATOR, "manifest"),

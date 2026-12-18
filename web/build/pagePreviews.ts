@@ -132,7 +132,7 @@ const STATIC_PAGES: PagePreview[] = [
   },
   { path: "/stats", title: "Tamil Nadu in numbers", description: "Tamil Nadu's economy, districts, state finances, prices, jobs, schools, health and energy, from MoSPI, the RBI and the state DES." },
   { path: "/ministers", title: "Tamil Nadu council of ministers", description: "Every Tamil Nadu minister with their portfolios, press releases and the DVAC cases in their departments." },
-  { path: "/mla", title: "Tamil Nadu MLAs: assets, cases and education", description: "All 234 Tamil Nadu MLAs with declared assets, liabilities, criminal cases and education." },
+  { path: "/mla", title: "Tamil Nadu MLAs", description: "All 234 members of the Tamil Nadu Assembly, with party, seat and contact details." },
   { path: "/districts", title: "Tamil Nadu districts", description: "Profiles of Tamil Nadu's districts: population, economy, constituencies, MLAs and the news that names them." },
   { path: "/constituencies", title: "Tamil Nadu assembly constituencies", description: "All 234 Tamil Nadu assembly constituencies with their MLA, party and election results." },
   { path: "/releases", title: "Tamil Nadu government press and photo releases", description: "DIPR press releases and tn.gov.in photo releases together, day by day, searchable by department and minister." },
@@ -220,7 +220,7 @@ export function buildPagePreviews(): PagePreview[] {
     pages.push({
       path: `/mla/${s.ac_number}-${slug(mla)}`,
       title: `${mla}, MLA for ${seatName}`,
-      description: `${mla}${s.party ? ` (${s.party})` : ""}, MLA for ${seatName}${s.district ? ` in ${s.district} district` : ""}${s.is_minister ? ", a minister" : ""}: declared assets, liabilities, criminal cases and education.`,
+      description: `${mla}${s.party ? ` (${s.party})` : ""}, MLA for ${seatName}${s.district ? ` in ${s.district} district` : ""}${s.is_minister ? ", a minister" : ""}: contact details and 2026 election result.`,
       card,
       imageFile,
     });

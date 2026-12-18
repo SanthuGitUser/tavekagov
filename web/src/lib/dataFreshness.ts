@@ -34,6 +34,8 @@ export type FreshnessSource = {
   /** How often the original publisher puts out new data. */
   publishes: string;
   check: CheckCadence;
+  /** For a fixed source: what to call it on pages instead of "Fixed dataset". */
+  fixedLabel?: string;
   /** Extra detail on how it is checked, shown on the freshness page. */
   checkNote?: string;
   /** What one item is called, for counts of new items ("press release", "press releases"). */
@@ -151,23 +153,21 @@ export const FRESHNESS_SOURCES: readonly FreshnessSource[] = [
       "RBI blocks automated downloads, so the files are saved by hand. The nightly sync checks whether a newer edition is listed.",
   },
   {
+    id: "budget",
+    label: "State budget",
+    covers: "2026-27 Revised Budget by department and scheme",
+    page: { to: "/stats?tab=budget", label: "Tamil Nadu in numbers: Budget" },
+    source: { name: "Finance Department", href: "https://financedept.tn.gov.in/en/" },
+    publishes: "Yearly",
+    check: "fixed",
+    fixedLabel: "Revised Budget, August 2026",
+  },
+  {
     id: "election-results",
     label: "Election results",
     covers: "2026 Assembly election: round-wise counts and Form 20",
     page: { to: "/election-results", label: "Election Results" },
     source: { name: "ECI", href: "https://results.eci.gov.in/" },
-    publishes: "Once, after the election",
-    check: "fixed",
-  },
-  {
-    id: "mla",
-    label: "MLA profiles",
-    covers: "2026 winners: assets, cases and education",
-    page: { to: "/mla", label: "MLA" },
-    source: {
-      name: "myneta.info",
-      href: "https://myneta.info/tamilnadu2026/",
-    },
     publishes: "Once, after the election",
     check: "fixed",
   },
@@ -344,9 +344,14 @@ export function getFreshness(
   }
 
   // Allowed age before the source counts as late: a missed nightly run shows after
-  // about a day and a half, a missed monthly check after a week's grace.
+  // about a day and a half. Monthly checks get a week's grace, and so do sources that
+  // publish a new edition about once a year: one missed night says nothing about them.
   const allowedAge =
-    source.check === "monthly" ? (MONTHLY_INTERVAL_DAYS + 7) * DAY : 36 * HOUR;
+    source.check === "monthly"
+      ? (MONTHLY_INTERVAL_DAYS + 7) * DAY
+      : source.check === "manual"
+        ? 7 * DAY
+        : 36 * HOUR;
   const late = !lastChecked || now.getTime() - lastChecked.getTime() > allowedAge;
   const health = job?.health_status;
   const status: FreshnessStatus =

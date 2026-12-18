@@ -36,9 +36,8 @@ To cite TavekaGov in research, give the site URL, the date you accessed it and, 
 | Tamil Nadu Legislative Assembly, [assembly.tn.gov.in](https://assembly.tn.gov.in/) | Members list, MLA photos | |
 | Election Commission of India, [results.eci.gov.in](https://results.eci.gov.in/), via the [Internet Archive](https://web.archive.org/) | 2026 round-wise counts | |
 | Chief Electoral Officer, Tamil Nadu | Form 20 booth-level returns | |
-| [myneta.info](https://myneta.info/) (Association for Democratic Reforms) | Summaries of candidates' affidavits | Check ADR's terms before reusing these fields |
 | [MoSPI](https://www.mospi.gov.in/) eSankhyiki API, [RBI](https://www.rbi.org.in/), Department of Economics and Statistics, Tamil Nadu | Statistics | Credit the publisher and the publication or table |
-| [Wikipedia](https://en.wikipedia.org/) | Minister portfolios | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit Wikipedia, and share adaptations of these fields under the same licence |
+| [Wikipedia](https://en.wikipedia.org/) | Minister portfolios; 2021 Assembly results | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit Wikipedia, and share adaptations of these fields under the same licence |
 | [Open-Meteo](https://open-meteo.com/) | Weather on the district map (fetched live, not stored) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Schemes in India](https://schemesinindia.in/), Tamil Digital Library, [NewsData.io](https://newsdata.io/), TVK manifesto | Paused sections | Their own terms |
 

@@ -29,6 +29,8 @@ CHECK_TIMEOUT = (15, 30)
 REPO_ROOT = _SYNC_CONFIG.parent
 RBI_PAGE = "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State%20Finances%20:%20A%20Study%20of%20Budgets"
 DES_PAGE = "https://des.tn.gov.in/node/346"
+BUDGET_PAGE = "https://financedept.tn.gov.in/en/"
+CITIZEN_BUDGET_RE = re.compile(r"CITIZEN[-_]BUDGET[-_](\d{4}-\d{2})", re.I)
 RBI_TITLE_RE = re.compile(r"State\s+Finances\s*:\s*A\s+Study\s+of\s+Budgets\s+of\s+(\d{4})-(\d{2})", re.I)
 DES_INCOME_RE = re.compile(r"District\s+Income\s+Estimates\s*-\s*\d{4}-\d{2}\s+to\s+(\d{4}-\d{2})", re.I)
 
@@ -72,6 +74,22 @@ def des_notice(page_html: str, converted_year: str | None) -> str | None:
     )
 
 
+def latest_citizen_budget_year(page_html: str) -> str | None:
+    """"2026-27" from the newest CITIZEN-BUDGET-2026-27-ENGLISH.pdf style link."""
+    return max(CITIZEN_BUDGET_RE.findall(page_html), default=None)
+
+
+def budget_notice(page_html: str, entered_year: str | None) -> str | None:
+    listed = latest_citizen_budget_year(page_html)
+    if listed is None or (entered_year and listed <= entered_year):
+        return None
+    return (
+        f"State budget: the Finance Department lists the {listed} Citizen's Guide "
+        f"(entered: {entered_year or 'none'}). Enter its figures from {BUDGET_PAGE} "
+        f"in TN-Budget/raw/{listed}/ (see TN-Budget/README.md)."
+    )
+
+
 def _read_json(path: Path) -> dict:
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
@@ -83,11 +101,13 @@ def _read_json(path: Path) -> dict:
 def main() -> int:
     rbi_edition = _read_json(REPO_ROOT / "TN-RBI-State-Finances" / "manifests" / "statements.json").get("edition")
     income_years = _read_json(REPO_ROOT / "TN-District-Income" / "manifests" / "district_income.json").get("years") or []
+    budget_year = _read_json(REPO_ROOT / "TN-Budget" / "manifests" / "budget.json").get("year")
     # Short timeouts and one retry: a notice is nice to have and must not slow the sync down.
     session = build_retry_session(headers={"User-Agent": "tavekagov-sync (open data)"}, total_retries=1, backoff_factor=1)
     checks = (
         ("RBI State Finances", RBI_PAGE, lambda html: rbi_notice(html, rbi_edition)),
         ("DES District Income", DES_PAGE, lambda html: des_notice(html, income_years[-1] if income_years else None)),
+        ("State budget", BUDGET_PAGE, lambda html: budget_notice(html, budget_year)),
     )
     for name, url, notice_for in checks:
         try:

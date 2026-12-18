@@ -1,0 +1,48 @@
+{
+  "year": "2026-27",
+  "stage": "Revised Budget",
+  "presented": "2026-08-05",
+  "sources": {
+    "guide": {
+      "name": "Citizen's Guide, Revised Budget 2026-27",
+      "url": "https://financedept.tn.gov.in/en/my-documents/2020/07/CITIZEN-BUDGET-2026-27-ENGLISH.pdf"
+    },
+    "act": {
+      "name": "Tamil Nadu Appropriation (No. 3) Act, 2026 (G.O. 188, Finance)",
+      "url": "https://financedept.tn.gov.in/en/my-documents/2020/07/G.O.188_Main-Appropriation-Act.pdf"
+    }
+  },
+  "act_totals": {
+    "voted_revenue": 3303509043000,
+    "voted_capital": 570069309000,
+    "voted_loan": 97975422000,
+    "charged_revenue": 775644482000,
+    "charged_capital": 191807000,
+    "charged_loan": 519705834000
+  },
+  "total_spending": 472585,
+  "revenue_sources": [
+    { "label": "State's own taxes", "value": 226740 },
+    { "label": "Share in central taxes", "value": 62531 },
+    { "label": "Grants from the Union government", "value": 32921 },
+    { "label": "State's own non-tax revenue", "value": 27835 }
+  ],
+  "revenue_spending": [
+    { "label": "Subsidies and grants", "value": 174494 },
+    { "label": "Salaries", "value": 91032 },
+    { "label": "Interest payments", "value": 78682 },
+    { "label": "Pensions and retirement benefits", "value": 41846 },
+    { "label": "Operation and maintenance", "value": 19748 }
+  ],
+  "glance": {
+    "columns": ["2024-25 actual", "2025-26 revised", "2026-27 interim", "2026-27 revised budget"],
+    "rows": [
+      { "label": "Revenue receipts", "values": [282829, 309698, 344575, 350027] },
+      { "label": "Revenue expenditure", "values": [328669, 378917, 393272, 405802] },
+      { "label": "Revenue deficit", "values": [45840, 69219, 48696, 55775] },
+      { "label": "Capital expenditure", "values": [47108, 51443, 59562, 56985] },
+      { "label": "Net loans and advances", "values": [8439, 3360, 13708, 9075] },
+      { "label": "Fiscal deficit", "values": [101344, 124007, 121949, 121819] }
+    ]
+  }
+}

@@ -4,7 +4,6 @@ import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import {
-  AffidavitCard,
   ContactCard,
   PartyBadge,
   SectionCard,
@@ -12,7 +11,7 @@ import {
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { Card, CardContent } from "@/components/ui/card";
 import { useSeatElection } from "@/hooks/useSeatElection";
-import { districtPath, seatMla } from "@/lib/districtPages";
+import { districtPath } from "@/lib/districtPages";
 import { findSeatByParam, memberName, mlaPath, seatPath, seatsInDistrict, type SeatResult } from "@/lib/seatPages";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 
@@ -72,13 +71,12 @@ export function MlaProfilePage() {
   const [photoFailed, setPhotoFailed] = useState(false);
   if (!seat) return <NotFoundPage />;
   if (`/mla/${param}` !== mlaPath(seat)) return <Navigate to={mlaPath(seat)} replace />;
-  const mla = seatMla(seat);
   const latest = election.bye ?? election.may;
   const party = latest?.winner.code ?? seat.party ?? "—";
   const colleagues = seatsInDistrict(seat).filter((s) => s.ac_number !== seat.ac_number);
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-4 pb-6">
+    <div className="mx-auto w-full max-w-[112rem] space-y-4 pb-6">
       <nav aria-label="MLAs">
         <Link to="/mla" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
           <ArrowLeft className="size-4" aria-hidden /> All MLAs
@@ -126,11 +124,11 @@ export function MlaProfilePage() {
                 ) : null}
               </span>
             </div>
-            <FreshnessLine source="mla" className="mt-1" />
+            <FreshnessLine source="constituencies" className="mt-1" />
           </div>
           <ShareButtons
             className="sm:ml-auto"
-            text={`${memberName(seat)}, MLA for ${titleCase(seat.name)}: declared assets, criminal cases and education`}
+            text={`${memberName(seat)}, MLA for ${titleCase(seat.name)}: contact details and 2026 election result`}
             url={shareUrl(mlaPath(seat))}
           />
         </CardContent>
@@ -166,7 +164,6 @@ export function MlaProfilePage() {
               </div>
             )}
           </SectionCard>
-          <AffidavitCard mla={mla} />
         </div>
         <div className="min-w-0 space-y-4">
           <ContactCard seat={seat} />

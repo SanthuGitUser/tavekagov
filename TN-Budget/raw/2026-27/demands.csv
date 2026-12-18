@@ -1,0 +1,58 @@
+demand,name,department,voted_revenue,voted_capital,voted_loan,charged_revenue,charged_capital,charged_loan
+1,State Legislature,,815101000,6000,10000000,5365000,0,0
+2,Governor and Council of Ministers,,755070000,0,0,233448000,6000,0
+3,Administration of Justice,,20372141000,8000,0,4492764000,2000,0
+4,Social Justice,,30162499000,9003397000,10000000,200053000,0,0
+5,Agriculture and Farmer's Welfare,,147807116000,2017469000,20002000,1488000,0,0
+6,Animal Husbandry,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",18063126000,1867021000,10000000,7000,0,0
+7,Fisheries and Fishermen Welfare,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",7996195000,7361402000,0,2408000,0,0
+8,Dairy Development,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",2503070000,6000009000,5000001000,1000,0,0
+9,"Backward Classes, Most Backward Classes and Minorities Welfare",,14150400000,2807894000,9400000,30005000,0,0
+10,Commercial Taxes,"Commercial Taxes, Registration and Religious Endowments",6504029000,6000,10000000,3000,0,0
+11,Stamps and Registration,"Commercial Taxes, Registration and Religious Endowments",4746696000,7000,0,1000,0,0
+12,Co-operation,"Co-operation, Food and Consumer Protection",80265955000,12000,20000000,933000,0,0
+13,Food and Consumer Protection,"Co-operation, Food and Consumer Protection",145297971000,3000008000,0,3000,0,0
+14,Energy,,151107197000,928008000,6249503000,1000,0,0
+15,Environment and Climate Change,"Environment, Climate Change and Forests",1024448000,720008000,50000000,1000,0,0
+16,Finance,,51842715000,153661000,2265718000,17000,0,0
+17,Handlooms and Textiles,"Handlooms, Handicrafts, Textiles and Khadi",16672060000,100008000,5004000,2000,0,0
+18,"Khadi, Village Industries and Handicrafts","Handlooms, Handicrafts, Textiles and Khadi",2513011000,6000,1000,2000,0,0
+19,Health and Family Welfare,,224368419000,9184193000,10000000,12170000,1000,0
+20,Higher Education,,77341062000,6585503000,5000000,2000,2000,0
+21,Highways and Minor Ports,,22808252000,192315511000,5000000,1473000,105041000,0
+22,Police,"Home, Prohibition and Excise",139557507000,5665801000,235001000,62009000,0,0
+23,Fire and Rescue Services,"Home, Prohibition and Excise",5875053000,870117000,0,495000,0,0
+24,Prisons and Correctional Services,"Home, Prohibition and Excise",5708845000,3000007000,0,502000,0,0
+25,Motor Vehicles Acts - Administration,"Home, Prohibition and Excise",8483344000,6000,0,1000,0,0
+26,Housing and Urban Development,,33631072000,10000,54890003000,1000,0,0
+27,"Industries, Investment Promotion and Commerce",,22167435000,15158375000,6605192000,205483000,1000,0
+28,Information and Publicity,Tamil Development and Information,2927694000,8000,0,1000,0,0
+29,"Tourism, Art and Culture","Tourism, Culture and Special Initiatives",3754337000,3976131000,20000000,7000,0,0
+30,Stationery and Printing,Tamil Development and Information,1837253000,8000,0,1004000,0,0
+31,Information Technology and Digital Services,,2883959000,1090655000,5000000,1000,0,0
+32,Labour Welfare and Skill Development,,18009875000,2193252000,22000000,4000,1000,0
+33,Law,,1227990000,10000,20000000,0,0,0
+34,Municipal Administration and Water Supply,,172465985000,113312018000,12847903000,2928000,0,0
+35,Human Resources Management,,2022796000,530583000,30000000,1658796000,0,0
+36,Planning and Development,,3656891000,992507000,10000000,8000,0,0
+37,Prohibition and Excise,"Home, Prohibition and Excise",3439813000,1448000,0,2000,0,0
+38,Public Department,,17433558000,1331529000,102500000,55207000,0,0
+39,Buildings,Public Works,5216406000,13940775000,8000000,1000,0,0
+40,Water Resources,,50067557000,42476224000,10000000,2000,86506000,0
+41,Revenue and Disaster Management,,88169757000,7000,17882000,3004000,246000,0
+42,Rural Development and Panchayat Raj,,339703257000,56380915000,10000000,4000,0,0
+43,School Education,,429806352000,15452925000,12000000,2467000,1000,0
+44,"Micro, Small and Medium Enterprises",,21418561000,9000,5001000,1000,0,0
+45,Social Welfare and Women Empowerment,,97941273000,234019000,10000000,0,0,0
+46,Tamil Development,Tamil Development and Information,1380596000,6000,10000000,3000,0,0
+47,Hindu Religious and Charitable Endowments,"Commercial Taxes, Registration and Religious Endowments",6653339000,250561000,0,180000000,0,0
+48,Transport,,86735655000,39463607000,9415309000,1000,0,0
+49,Youth Welfare and Sports Development,,6973620000,3535942000,5000000,1000,0,0
+50,Pension and Other Retirement Benefits,,471726963000,0,0,670503000,0,0
+51,Relief on Account of Natural Calamities,,27131364000,0,0,2000,0,0
+52,Welfare of Differently Abled Persons,,14818316000,33438000,1000,1000,0,0
+53,Special Programme Implementation,,171405514000,100006000,0,0,0,0
+54,Forests,"Environment, Climate Change and Forests",7819621000,8004266000,1000,264000,0,0
+55,Natural Resources,,4340952000,30007000,5000000,1000,0,0
+,Debt Charges,,0,0,0,767821631000,0,0
+,Public Debt Repayment,,0,0,0,0,0,519705834000
