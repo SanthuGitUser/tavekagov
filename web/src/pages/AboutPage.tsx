@@ -2,6 +2,40 @@ import { Link } from "react-router-dom";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
+/** Files written by scripts/generate_rss.py and scripts/export_csv.py before the build. */
+const RSS_FEEDS = [
+  ["Press releases (DIPR)", "rss/dipr_press_releases.xml"],
+  ["Photo releases (tn.gov.in)", "rss/gov_press_release_images.xml"],
+  ["Vigilance releases (DVAC)", "rss/dvac_press_releases.xml"],
+] as const;
+
+const CSV_FILES = [
+  ["Press releases", "csv/dipr_press_releases.csv"],
+  ["Photo releases", "csv/gov_press_release_images.csv"],
+  ["Vigilance releases", "csv/dvac_press_releases.csv"],
+  ["Ministers", "csv/ministers.csv"],
+  ["Districts", "csv/districts.csv"],
+  ["Constituencies and MLAs", "csv/constituencies.csv"],
+] as const;
+
+function FileLinks({ files, download }: { files: typeof RSS_FEEDS | typeof CSV_FILES; download?: boolean }) {
+  return (
+    <ul className="space-y-1">
+      {files.map(([label, path]) => (
+        <li key={path}>
+          <a
+            href={`${import.meta.env.BASE_URL}${path}`}
+            className="text-primary hover:underline"
+            download={download}
+          >
+            {label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export function AboutPage() {
   return (
     <div className="flex min-h-0 flex-1 flex-col">
@@ -85,6 +119,37 @@ export function AboutPage() {
                 <p>Election Results — 2026 Assembly and bye-election results, round by round and booth by booth</p>
                 <p>News — All releases together, press releases, photo releases, and Vigilance (DVAC) releases with a tracker</p>
                 <p>Search, Data freshness and About — the icons on the right of the menu</p>
+              </CardContent>
+            </Card>
+
+            <Card className="lg:col-span-2">
+              <CardHeader>
+                <CardTitle>Follow or download the data</CardTitle>
+              </CardHeader>
+              <CardContent className="grid gap-6 text-sm text-muted-foreground sm:grid-cols-2">
+                <div className="space-y-2">
+                  <h3 className="font-medium text-foreground">RSS feeds</h3>
+                  <p>The latest 50 releases. Copy a link into any feed reader.</p>
+                  <FileLinks files={RSS_FEEDS} />
+                </div>
+                <div className="space-y-2">
+                  <h3 className="font-medium text-foreground">CSV files</h3>
+                  <p>Open in Excel, Google Sheets or any data tool.</p>
+                  <FileLinks files={CSV_FILES} download />
+                </div>
+                <p className="sm:col-span-2">
+                  Both are rebuilt every night. Please credit TavekaGov and the original source; some fields
+                  have their own terms. See the{" "}
+                  <a
+                    href="https://github.com/santhugituser/tavekagov/blob/main/docs/DATA_LICENSE.md"
+                    className="text-primary hover:underline"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    data licence
+                  </a>
+                  .
+                </p>
               </CardContent>
             </Card>
 

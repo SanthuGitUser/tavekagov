@@ -102,6 +102,8 @@ export default defineConfig(({ mode }) => {
           ],
           // Relative to the service worker scope, so it works under /tavekagov/.
           navigateFallback: "index.html",
+          // Real files, not app pages: let the browser fetch them.
+          navigateFallbackDenylist: [/\/(?:rss|csv)\//, /\/sitemap\.xml$/],
           maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
           runtimeCaching: [
             {

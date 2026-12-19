@@ -45,7 +45,7 @@ Official sources ──▶ Python sync scripts ──▶ JSON in this repo ─�
 - **No database or server.** The site is static. Feeds are bundled or split into chunks at build time and loaded when a page needs them.
 - **Nightly sync.** An Oracle Cloud VM in India runs `scripts/sync-all.ps1` at 23:00 IST, commits the new data as `tavekagov-sync-bot` and pushes it, which starts the deploy. (Tamil Nadu government portals block GitHub's own runners.) A GitHub workflow checks every morning that the sync ran and opens an issue if it didn't. See [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md).
 - **Build-time extras** (in [`web/build/`](web/build/)): a search index, the home page summary, district mentions, per-seat election chunks, and for link previews an HTML page per district, constituency, MLA and minister with its own title and a 1200×630 preview image, plus `sitemap.xml`.
-- **Open data outputs:** RSS feeds in [`web/public/rss/`](web/public/rss/) (rebuilt every sync) and CSV exports in [`exports/`](exports/) (`python scripts/export_csv.py`).
+- **Open data outputs:** RSS feeds and CSV files, rebuilt on every deploy and linked from the [About page](https://santhugituser.github.io/tavekagov/about). They are generated, not committed: run `python scripts/generate_rss.py` and `python scripts/export_csv.py` to get them locally (in `web/public/rss/` and `web/public/csv/`).
 
 See [docs/DATA.md](docs/DATA.md) for file formats and how each page loads its data.
 
@@ -58,7 +58,6 @@ tavekagov/
 ├── Sync-Config/                  # Shared sync settings, checkpoints, health, alerts, tests
 ├── scripts/                      # sync-all.ps1, election import, RSS, CSV export, deploy helpers
 ├── docs/                         # Project documentation
-├── exports/                      # CSV exports of the data
 ├── TN-DIPR-Press-Release/        # DIPR press releases (daily JSON)
 ├── TN-GOV-Press-Release/         # tn.gov.in photo releases (daily JSON)
 ├── TN-DVAC-Press-Release/        # DVAC vigilance press releases (daily JSON)
@@ -130,7 +129,7 @@ Every push to `main` runs [`.github/workflows/deploy-web.yml`](.github/workflows
 
 1. Fork the repository and enable **Settings → Pages → Source: GitHub Actions**.
 2. If your repository isn't called `tavekagov`, run `pwsh scripts/configure-fork.ps1 -RepoName your-repo-name` (it updates `VITE_BASE_PATH`). Use `/` for a user site at `username.github.io`.
-3. Set `SITE_ORIGIN` in the deploy workflow if your site isn't on `santhugituser.github.io`; the preview pages and sitemap use it for absolute URLs.
+3. Set `SITE_ORIGIN` in the deploy workflow if your site isn't on `santhugituser.github.io`; the preview pages, sitemap and RSS feeds use it for absolute URLs.
 4. Push to `main`.
 
 For nightly data on a fork you need a machine in India that can reach the portals; see [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md#data-sync-nightly-on-an-oracle-cloud-vm).

@@ -62,7 +62,7 @@ Each night at 23:00 IST:
 2. `git pull --ff-only` picks up anything pushed from elsewhere.
 3. The scrapers fetch from each feed's checkpoint in `Sync-Config/last-sync.json` up to today. Paused sections are skipped (see [SYNC_SCRIPTS.md](SYNC_SCRIPTS.md)).
 4. Old daily files are archived, sync health is refreshed and the RSS feeds are rebuilt.
-5. Only data outputs are staged and committed as `chore: sync data through <date>` by `tavekagov-sync-bot`. These are `TN-*/Response-JSON`, `manifests` and `archive` (except `TN-Election-Results`), `Sync-Config/last-sync.json`, `data-version.json`, map manifests and `web/public/rss/`. If nothing changed, nothing is committed.
+5. Only data outputs are staged and committed as `chore: sync data through <date>` by `tavekagov-sync-bot`. These are `TN-*/Response-JSON`, `manifests` and `archive` (except `TN-Election-Results`), `Sync-Config/last-sync.json`, `data-version.json` and map manifests. The RSS feeds and CSV files are not committed; the deploy generates them. If nothing changed, nothing is committed.
 6. The push uses a **deploy key** with write access to this repo only (Settings → Deploy keys → `oracle-sync`). A push made with an SSH key starts [deploy-web.yml](../.github/workflows/deploy-web.yml), so the site updates a few minutes later. Ignore the "start deploy manually" hint in the log: it appears because `gh` isn't installed on the VM.
 
 `-FailOnError` makes the script exit non-zero when any scraper failed. It does this at the very end, so whatever did sync is still committed and pushed, and a `SYNC FAILED` line is written to the log.

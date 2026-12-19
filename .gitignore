@@ -26,7 +26,8 @@ dist-ssr/
 # Scheduled sync logs
 logs/
 
-# Generated open-data exports (CSV)
+# Generated open-data exports (CSV); exports/ is the old output folder
+web/public/csv/
 exports/
 
 # Generated RSS feeds

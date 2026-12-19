@@ -190,8 +190,8 @@ There is no automated sync for the TVK manifesto. Update `TN-TVK-Manifesto/manif
 | `TN-DIPR-Press-Release/dipr_press_release_download.py` | Download PDFs locally (Windows helper) |
 | `TN-GOV-Press-Release/tn_gov_press_release_parse_titles.py` | Title parsing audit CLI |
 | `TN-*/migrate_manifests_to_daily_json.py` | One-off manifest → daily JSON migration (where present) |
-| `scripts/export_csv.py` | Export committed JSON data to CSV in `exports/` (`--feed dipr` for one feed) |
-| `scripts/generate_rss.py` | Rebuild the RSS feeds in `web/public/rss/` (run by every sync) |
+| `scripts/export_csv.py` | Export committed JSON data to CSV in `web/public/csv/` (`--feed dipr_press_releases` for one feed). Run by the deploy workflow; output is not committed |
+| `scripts/generate_rss.py` | Rebuild the RSS feeds in `web/public/rss/` (run by the deploy workflow and every sync; output is not committed) |
 | `scripts/trigger-deploy.ps1` | Start the deploy workflow by hand (needs the GitHub CLI) |
 
 ## Environment variables

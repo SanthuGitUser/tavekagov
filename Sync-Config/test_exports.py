@@ -107,7 +107,7 @@ def test_csv_dvac_exports_releases(export, tmp_path: Path) -> None:
     ])
     count, out = export.export_feed("dvac_press_releases")
     assert count == 1
-    with open(out, encoding="utf-8", newline="") as f:
+    with open(out, encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
     assert rows[0]["title"] == "V&AC PR-144"
 
@@ -127,7 +127,7 @@ def test_csv_sorts_dipr_by_pr_date(export, tmp_path: Path) -> None:
         ]},
     })
     _, out = export.export_feed("dipr_press_releases")
-    with open(out, encoding="utf-8", newline="") as f:
+    with open(out, encoding="utf-8-sig", newline="") as f:
         names = [r["press_name"] for r in csv.DictReader(f)]
     assert names == ["earlier", "later"]
 
@@ -141,3 +141,57 @@ def test_every_feed_table_entry_has_glob_and_pointer(export) -> None:
 def test_rss_pubdate_always_has_timezone(rss) -> None:
     for value in ("2026-12-09", "09-12-2026", "2026-12-09T10:30:00", "2026-12-09T10:30:00Z"):
         assert rss._format_rfc2822(value).endswith("+0000"), value
+
+
+def test_csv_dipr_has_full_pdf_links(export, tmp_path: Path) -> None:
+    _write(tmp_path / "TN-DIPR-Press-Release/Response-JSON/2026-12-09.json", {
+        "response": {"data": [{"press_name": "a", "pr_date": "2026-12-09", "press_file_name": "/uploads/a b.pdf"}]},
+    })
+    _, out = export.export_feed("dipr_press_releases")
+    with open(out, encoding="utf-8-sig", newline="") as f:
+        assert next(csv.DictReader(f))["pdf_url"] == "https://dipr.tn.gov.in/dipr_api/v1/uploads/a%20b.pdf"
+
+
+def test_rss_links_with_spaces_are_encoded_once(rss, tmp_path: Path) -> None:
+    _dvac(tmp_path, "2026-12-08.json", [
+        {"title": "a", "release_date": "2026-12-08", "pdf_url": "https://x/Press Release-1.pdf"},
+        {"title": "b", "release_date": "2026-12-07", "pdf_url": "https://x/Press%20Release-2.pdf"},
+    ])
+    _, out = rss.generate_rss("dvac_press_releases")
+    items = _rss_items(out)
+    assert [i.findtext("link") for i in items] == [
+        "https://x/Press%20Release-1.pdf",
+        "https://x/Press%20Release-2.pdf",
+    ]
+    assert items[0].findtext("guid") == items[0].findtext("link")
+
+
+def test_rss_hides_internal_fields_and_unknown_dates(rss, tmp_path: Path) -> None:
+    _dvac(tmp_path, "2026-12-08.json", [{"title": "a", "pdf_url": "https://x/1.pdf", "uploaded_by": "459"}])
+    _, out = rss.generate_rss("dvac_press_releases")
+    item = _rss_items(out)[0]
+    assert item.findtext("description") == "a"
+    assert item.find("pubDate") is None
+
+
+def test_paused_sections_are_not_published(rss, export) -> None:
+    paused = {
+        "departments", "finance_notifications", "government_orders",
+        "ias_transfers_postings", "tva_magazine",
+    }
+    assert not paused & set(rss.FEEDS)
+    assert not paused & set(export.FEEDS)
+
+
+def test_empty_output_fails_the_build(rss, export, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr("sys.argv", ["script"])
+    assert rss.main() == 1
+    assert export.main() == 1
+
+
+def test_about_page_links_every_file(rss, export) -> None:
+    page = (_SCRIPTS.parent / "web/src/pages/AboutPage.tsx").read_text(encoding="utf-8")
+    for key in rss.FEEDS:
+        assert f'"rss/{key}.xml"' in page, key
+    for key in export.FEEDS:
+        assert f'"csv/{key}.csv"' in page, key

@@ -2,12 +2,15 @@
 """Export committed TN government JSON data to CSV for open-data consumption.
 
 Reads JSON files committed under TN-*/ and writes flattened CSV files to
-exports/. One CSV per feed/dataset so the data can be consumed by spreadsheets,
-data tools, or uploaded to open-data portals.
+web/public/csv/. One CSV per feed/dataset so the data can be consumed by
+spreadsheets and data tools. The deploy workflow runs this before the build, so
+the files are served at <site>/csv/<name>.csv (linked from the About page).
+
+Paused sections (web/src/lib/pausedSections.ts) are left out.
 
 Usage:
   python scripts/export_csv.py              # export all feeds
-  python scripts/export_csv.py --feed dipr  # export a single feed
+  python scripts/export_csv.py --feed dipr_press_releases  # export a single feed
 """
 
 from __future__ import annotations
@@ -17,9 +20,10 @@ import json
 import sys
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-_EXPORTS_DIR = _REPO_ROOT / "exports"
+_EXPORTS_DIR = _REPO_ROOT / "web" / "public" / "csv"
 
 
 def _flatten(value: Any, prefix: str = "") -> dict[str, Any]:
@@ -46,7 +50,8 @@ def _write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         for k in row:
             if k not in fieldnames:
                 fieldnames.append(k)
-    with open(path, "w", newline="", encoding="utf-8") as f:
+    # BOM so Excel reads Tamil and other non-ASCII text as UTF-8.
+    with open(path, "w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
@@ -76,6 +81,9 @@ def _extract_common_metadata(payload: dict[str, Any]) -> dict[str, Any]:
 # Feed definitions: (output name, directory glob, JSON pointer to items array)
 # ---------------------------------------------------------------------------
 
+# Same base the web app uses for these PDFs (pressReleaseParseUtils.ts).
+_DIPR_BASE = "https://dipr.tn.gov.in/dipr_api/v1"
+
 # Daily files of any year (not just 2026), e.g. 2027-01-05.json.
 _DAILY = "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"
 
@@ -91,22 +99,6 @@ FEEDS: dict[str, tuple[str, list[str]]] = {
     "dvac_press_releases": (
         f"TN-DVAC-Press-Release/Response-JSON/{_DAILY}",
         ["releases"],
-    ),
-    "ias_transfers_postings": (
-        f"TN-IAS_Transfers-Postings/Response-JSON/{_DAILY}",
-        ["postings"],
-    ),
-    "tva_magazine": (
-        f"TN-TVA-Magazine/Response-JSON/{_DAILY}",
-        ["magazines"],
-    ),
-    "government_orders": (
-        "TN-Government-Orders/Response-JSON/*.json",
-        ["orders"],
-    ),
-    "departments": (
-        "TN-GOV_Departments/manifests/tn_departments.json",
-        ["departments"],
     ),
     "ministers": (
         "TN-GOV_Council-Of-Ministers/manifests/tn_ministers.json",
@@ -150,6 +142,9 @@ def export_feed(key: str) -> tuple[int, Path]:
 
         for item in items:
             flat = _flatten(item)
+            if key == "dipr_press_releases" and item.get("press_file_name"):
+                # The source gives a path on its own site; add the full link.
+                flat["pdf_url"] = _DIPR_BASE + quote("/" + item["press_file_name"].lstrip("/"), safe="/%")
             row = {**meta, **flat}
             all_rows.append(row)
 
@@ -190,8 +185,11 @@ def main() -> int:
         except KeyError as exc:
             print(f"  {key}: {exc}", file=sys.stderr)
             return 1
+        if not count:
+            print(f"  {key}: no rows, refusing to publish an empty file", file=sys.stderr)
+            return 1
 
-    print(f"\nExported {total} total row(s) across {len(keys)} feed(s) to exports/")
+    print(f"\nExported {total} total row(s) across {len(keys)} feed(s) to {_EXPORTS_DIR.relative_to(_REPO_ROOT)}")
     return 0
 
 

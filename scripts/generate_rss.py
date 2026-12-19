@@ -3,26 +3,36 @@
 
 Reads JSON files committed under TN-*/ and writes RSS feed XML files to
 the web/public/rss/ directory. One RSS feed per data source so users can
-subscribe to updates via any RSS reader.
+subscribe to updates via any RSS reader. The deploy workflow runs this before the
+build, so the feeds are served at <site>/rss/<name>.xml.
+
+Paused sections (web/src/lib/pausedSections.ts) are left out.
 
 Usage:
   python scripts/generate_rss.py              # generate all feeds
-  python scripts/generate_rss.py --feed dipr  # generate a single feed
+  python scripts/generate_rss.py --feed dipr_press_releases  # generate a single feed
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _RSS_DIR = _REPO_ROOT / "web" / "public" / "rss"
-_SITE_URL = "https://santhugituser.github.io/tavekagov"
+# Same settings as the web build (web/build/pagePreviews.ts), so forks get their own links.
+_SITE_URL = (
+    os.environ.get("SITE_ORIGIN", "https://santhugituser.github.io").rstrip("/")
+    + "/"
+    + os.environ.get("VITE_BASE_PATH", "/tavekagov/").strip("/")
+).rstrip("/")
 
 
 def _escape_xml(value: str) -> str:
@@ -54,8 +64,10 @@ def _parse_date(date_str: str | None) -> datetime | None:
 
 
 def _format_rfc2822(date_str: str | None) -> str:
-    """Convert a date string to RFC 2822 format for RSS pubDate (always with a zone)."""
-    dt = _parse_date(date_str) or datetime.now(timezone.utc)
+    """RFC 2822 date for RSS pubDate (always with a zone); "" if missing or unknown."""
+    dt = _parse_date(date_str)
+    if dt is None:
+        return ""
     return dt.strftime("%a, %d %b %Y %H:%M:%S %z")
 
 
@@ -93,43 +105,25 @@ def _build_rss_item(
         # Relative file paths belong to the source site, not to this site.
         link_base = config.get("link_base") or base_url
         link = link_base.rstrip("/") + "/" + link.lstrip("/")
-
-    description_parts: list[str] = []
-    desc_field = config.get("desc_field")
-    if desc_field:
-        desc_val = _clean_text(item.get(desc_field, ""))
-        if desc_val:
-            description_parts.append(desc_val)
-
-    skip_fields = {
-        config["title_field"],
-        config.get("date_field", ""),
-        config.get("link_field", ""),
-        desc_field or "",
-    }
-    for key in sorted(item.keys()):
-        if key in skip_fields:
-            continue
-        val = item[key]
-        if val is not None and val != "" and key not in ("id",):
-            description_parts.append(f"{key}: {_clean_text(val)}")
-
-    description = " | ".join(description_parts) if description_parts else title
+    # DVAC file names contain spaces; "%" stays as it is so encoded links aren't encoded twice.
+    link = quote(link, safe=":/?#[]@!$&'()*+,;=%~")
 
     pub_date = ""
     date_field = config.get("date_field")
     if date_field:
         pub_date = _format_rfc2822(_clean_text(item.get(date_field, "")))
 
-    guid = link or title or str(item.get("id", ""))
-
-    return f"""  <item>
-    <title>{_escape_xml(title)}</title>
-    <link>{_escape_xml(link)}</link>
-    <description>{_escape_xml(description)}</description>
-    <pubDate>{_escape_xml(pub_date)}</pubDate>
-    <guid>{_escape_xml(guid)}</guid>
-  </item>"""
+    lines = [f"    <title>{_escape_xml(title)}</title>"]
+    if link:
+        lines.append(f"    <link>{_escape_xml(link)}</link>")
+    lines.append(f"    <description>{_escape_xml(title)}</description>")
+    if pub_date:
+        lines.append(f"    <pubDate>{_escape_xml(pub_date)}</pubDate>")
+    if link:
+        lines.append(f"    <guid>{_escape_xml(link)}</guid>")
+    else:
+        lines.append(f'    <guid isPermaLink="false">{_escape_xml(title)}</guid>')
+    return "\n  <item>\n" + "\n".join(lines) + "\n  </item>"
 
 
 def generate_rss(feed_key: str) -> tuple[int, Path]:
@@ -206,7 +200,6 @@ FEEDS: dict[str, dict[str, Any]] = {
         "link_field": "press_file_name",
         # Same base the web app uses for these PDFs (pressReleaseParseUtils.ts).
         "link_base": "https://dipr.tn.gov.in/dipr_api/v1",
-        "desc_field": None,
     },
     "dvac_press_releases": {
         "glob": f"TN-DVAC-Press-Release/Response-JSON/{_DAILY}",
@@ -216,37 +209,15 @@ FEEDS: dict[str, dict[str, Any]] = {
         "title_field": "title",
         "date_field": "release_date",
         "link_field": "pdf_url",
-        "desc_field": None,
     },
-    "government_orders": {
-        "glob": "TN-Government-Orders/Response-JSON/*.json",
-        "pointer": ["orders"],
-        "title": "Tamil Nadu Government Orders",
-        "description": "Tamil Nadu Government Orders (G.O.s) by department",
-        "title_field": "go_name",
-        "date_field": "go_date",
-        "link_field": "pdf_url",
-        "desc_field": "department_name",
-    },
-    "ministers": {
-        "glob": "TN-GOV_Council-Of-Ministers/manifests/tn_ministers.json",
-        "pointer": ["ministers"],
-        "title": "Tamil Nadu Council of Ministers",
-        "description": "Tamil Nadu Council of Ministers - minister portfolios and assignments",
-        "title_field": "name",
-        "date_field": None,
-        "link_field": None,
-        "desc_field": "designation",
-    },
-    "departments": {
-        "glob": "TN-GOV_Departments/manifests/tn_departments.json",
-        "pointer": ["departments"],
-        "title": "Tamil Nadu Government Departments",
-        "description": "Tamil Nadu government departments directory",
-        "title_field": "name",
-        "date_field": None,
-        "link_field": "profile_url",
-        "desc_field": "minister_name",
+    "gov_press_release_images": {
+        "glob": f"TN-GOV-Press-Release/Response-JSON/{_DAILY}",
+        "pointer": ["releases"],
+        "title": "Tamil Nadu Government Photo Releases",
+        "description": "Photo releases from tn.gov.in",
+        "title_field": "title",
+        "date_field": "release_date",
+        "link_field": "image_url",
     },
 }
 
@@ -275,6 +246,9 @@ def main() -> int:
         try:
             count, path = generate_rss(key)
             print(f"  {key}: {count} item(s) -> {path.relative_to(_REPO_ROOT)}")
+            if not count:
+                print(f"  {key}: no items, refusing to publish an empty feed", file=sys.stderr)
+                return 1
             total += count
         except Exception as exc:  # noqa: BLE001
             print(f"  {key}: error - {exc}", file=sys.stderr)

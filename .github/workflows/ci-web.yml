@@ -8,6 +8,8 @@ on:
       # The build bundles data from these folders, so data changes can break it.
       - "TN-*/**"
       - "Sync-Config/*.json"
+      - "scripts/generate_rss.py"
+      - "scripts/export_csv.py"
       - ".github/workflows/ci-web.yml"
   pull_request:
     paths:
@@ -15,6 +17,8 @@ on:
       # The build bundles data from these folders, so data changes can break it.
       - "TN-*/**"
       - "Sync-Config/*.json"
+      - "scripts/generate_rss.py"
+      - "scripts/export_csv.py"
       - ".github/workflows/ci-web.yml"
 
 permissions:
@@ -41,6 +45,14 @@ jobs:
 
       - name: Lint
         run: npm run lint
+
+      # Not committed: written to web/public/rss and web/public/csv, which the build copies.
+      - name: Generate RSS feeds and CSV files
+        env:
+          VITE_BASE_PATH: /tavekagov/
+        run: |
+          python3 ../scripts/generate_rss.py
+          python3 ../scripts/export_csv.py
 
       - name: Build
         env:
