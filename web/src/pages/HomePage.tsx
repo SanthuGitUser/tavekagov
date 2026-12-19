@@ -16,7 +16,7 @@ import summary from "virtual:home-summary";
 import headline from "virtual:tn-stats-headline";
 
 import { openCommandPalette } from "@/lib/commandPalette";
-import { formatAgo, formatDateTimeIst, whatsNew } from "@/lib/dataFreshness";
+import { formatAgo, formatDateIst, formatDateTimeIst, whatsNew } from "@/lib/dataFreshness";
 import { cn } from "@/lib/utils";
 
 type Feed = (typeof summary)["dipr"];
@@ -107,6 +107,7 @@ const SOURCES: {
   },
 ];
 
+/** Date of the newest release, which can be older than the last sync when nothing new was published. */
 function latestOverall(): string {
   return [summary.dipr.latestDate, summary.gov.latestDate, summary.dvac.latestDate].sort().at(-1) ?? "";
 }
@@ -120,7 +121,8 @@ function IconTile({ icon: Icon, tone, className }: { icon: LucideIcon; tone: Ton
 }
 
 function Hero() {
-  const updated = latestOverall();
+  const latest = latestOverall();
+  const { runAt } = whatsNew();
   const total = summary.dipr.total + summary.gov.total + summary.dvac.total;
   return (
     <section className="relative overflow-hidden rounded-2xl border border-border/70 bg-card px-6 py-8 shadow-card sm:px-10 sm:py-12">
@@ -135,7 +137,7 @@ function Hero() {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60 motion-reduce:hidden" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
           </span>
-          Updated {formatDay(updated, "EEEE, d MMMM yyyy")}
+          {runAt ? `Updated ${formatDateIst(runAt)} · ` : ""}Latest release {formatDay(latest)}
         </p>
         <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
           Tamil Nadu government updates,{" "}
