@@ -2,23 +2,21 @@
   "version": 1,
   "jobs": {
     "dipr_press_releases": {
-      "last_sync_at": "2026-12-19T23:00:09+05:30",
-      "synced_through": "2026-12-19",
+      "last_sync_at": "2026-12-20T23:00:09+05:30",
+      "synced_through": "2026-12-20",
       "quality": {
-        "checked_through": "2026-12-19",
-        "missing_numbers": 24,
+        "checked_through": "2026-12-20",
+        "missing_numbers": 25,
         "recent_missing_numbers": [
-          1183,
-          1191
+          1191,
+          1249
         ],
-        "recent_empty_weekdays": [
-          "2026-12-18"
-        ],
+        "recent_empty_weekdays": [],
         "duplicates": 0
       },
       "previous_item_count": 1457,
-      "last_item_count": 1457,
-      "last_added": 0,
+      "last_item_count": 1469,
+      "last_added": 12,
       "health_status": "ok"
     },
     "government_orders": {
@@ -39,25 +37,25 @@
       "health_status": "ok"
     },
     "ministers": {
-      "last_sync_at": "2026-12-19T23:04:37+05:30",
+      "last_sync_at": "2026-12-20T23:02:36+05:30",
       "previous_item_count": 35,
       "last_item_count": 35,
       "last_added": 0,
       "health_status": "ok"
     },
     "districts": {
-      "last_sync_at": "2026-12-19T23:04:54+05:30",
+      "last_sync_at": "2026-12-20T23:02:55+05:30",
       "previous_item_count": 38,
       "last_item_count": 38,
       "last_added": 0,
       "health_status": "ok"
     },
     "gov_press_release_images": {
-      "last_sync_at": "2026-12-19T23:00:10+05:30",
-      "synced_through": "2026-12-19",
+      "last_sync_at": "2026-12-20T23:00:11+05:30",
+      "synced_through": "2026-12-20",
       "previous_item_count": 972,
-      "last_item_count": 972,
-      "last_added": 0,
+      "last_item_count": 980,
+      "last_added": 8,
       "health_status": "ok"
     },
     "dvac_press_releases": {
@@ -95,7 +93,7 @@
       "health_status": "ok"
     },
     "rbi_state_finances": {
-      "last_sync_at": "2026-12-19T23:00:13+05:30",
+      "last_sync_at": "2026-12-20T23:00:13+05:30",
       "edition": "2026-01",
       "values": 1042,
       "previous_item_count": 1042,
@@ -105,7 +103,7 @@
       "health_status": "ok"
     },
     "district_income": {
-      "last_sync_at": "2026-12-19T23:00:44+05:30",
+      "last_sync_at": "2026-12-20T23:00:44+05:30",
       "edition": "2023-24",
       "values": 1716,
       "previous_item_count": 1716,
@@ -115,7 +113,7 @@
       "health_status": "ok"
     },
     "district_inflation": {
-      "last_sync_at": "2026-12-19T23:04:35+05:30",
+      "last_sync_at": "2026-12-20T23:01:35+05:30",
       "latest_month": "2026-05",
       "previous_item_count": 32,
       "previous_latest_month": "2026-05",
@@ -124,5 +122,5 @@
       "health_status": "ok"
     }
   },
-  "health_refreshed_at": "2026-12-19"
+  "health_refreshed_at": "2026-12-20"
 }

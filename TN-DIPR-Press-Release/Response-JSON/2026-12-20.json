@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20T23:00:09.519905+05:30",
+  "lastFetchedAt": "2026-12-20T23:00:09.519905+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-20"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23240,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1260_-_Hon_ble_Minister_for_Rural_Development_and_Water_Resources_Press_Release_-_Date.20.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1260 - Hon'ble Minister for Rural Development and Water Resources Press Release - Date.20.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-20",
+        "language": "en"
+      }
+    ]
+  }
+}

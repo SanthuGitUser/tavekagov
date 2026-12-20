@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-20T23:00:09.294575+05:30",
+  "lastFetchedAt": "2026-12-20T23:00:09.294575+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-19"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23233,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1257_-_Hon_ble_Minister_for_Rural_Development_and_Water_Resources_D.O.Letter_to_Hon_ble_Union_Minister_Press_Release_-_Date.19.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1257 - Hon'ble Minister for Rural Development and Water Resources D.O.Letter to Hon'ble Union Minister Press Release - Date.19.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-19",
+        "language": "en"
+      },
+      {
+        "id": 23238,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1258_-_Hon_ble_CM_Press_Release_-_CMRL_Peacock_Tunnel_Opening_at_Boat_Club_Station_-_Date_19.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1258 - Hon'ble CM Press Release - CMRL Peacock Tunnel Opening at Boat Club Station - Date 19.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-19",
+        "language": "en"
+      },
+      {
+        "id": 23239,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No_1259._Hon_ble_CM_Press_Release_-_Date_-_19.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No 1259. Hon'ble CM Press Release - Date - 19.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-19",
+        "language": "en"
+      }
+    ]
+  }
+}

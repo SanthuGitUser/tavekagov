@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-18",
+  "fetchedAt": "2026-12-20T23:00:09.068176+05:30",
+  "lastFetchedAt": "2026-12-20T23:00:09.068176+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-18"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23221,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.N.o.1249_-_Hon_ble_CM_Press_Release_-_Nilgiri_Dist_Govt_function_-_Inauguration._laying_foundation_and_welfare_schemes_-_Date_-_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.N.o.1249 - Hon'ble CM Press Release - Nilgiri Dist Govt function - Inauguration. laying foundation and welfare schemes - Date - 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23222,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1250-Dept_of_Children_Welfare_and_Special_Services-Apptmt_of_Chairperson___Member_for_CWC-Press_Release-English-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1250-Dept of Children Welfare and Special Services-Apptmt of Chairperson & Member for CWC-Press Release-English-Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23224,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1251-Dept_of_Children_Welfare_and_Special_Services-Apptmt_of_Social_Worker_Member_for_JJB-Press_Release-English-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1251-Dept of Children Welfare and Special Services-Apptmt of Social Worker Member for JJB-Press Release-English-Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23226,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1252-Finance_Dept-Press_Release-English-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1252-Finance Dept-Press Release-English-Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23228,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1253-Hon_ble_Minister_for_School_Education__Tamil_Development__Information_and_Publicity-_Press_Release_-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1253-Hon'ble Minister for School Education, Tamil Development, Information and Publicity- Press Release -Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23229,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1254-Indian_Medicine___Homeopathy_Dept-Press_Release-English-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1254-Indian Medicine & Homeopathy Dept-Press Release-English-Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23236,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1255-Hon_ble_Minister_for_Public_Works_and_Sports_Development-Press_Release-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1255-Hon'ble Minister for Public Works and Sports Development-Press Release-Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      },
+      {
+        "id": 23237,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1256-Hon_ble_CM_Press_Release_-_HCM_visit_to_Nilagiri_Dist._Sundapatti_Village_-Date_18.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-20",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1256-Hon'ble CM Press Release - HCM visit to Nilagiri Dist. Sundapatti Village -Date 18.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-18",
+        "language": "en"
+      }
+    ]
+  }
+}
