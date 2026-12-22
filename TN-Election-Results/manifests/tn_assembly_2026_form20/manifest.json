@@ -189,7 +189,7 @@
     {
       "ac_number": 27,
       "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt35/AC027.pdf",
-      "booth_count": 701,
+      "booth_count": 700,
       "candidate_count": 27,
       "layout": "sum-anchored"
     },
@@ -210,7 +210,7 @@
     {
       "ac_number": 30,
       "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt35/AC030.pdf",
-      "booth_count": 469,
+      "booth_count": 468,
       "candidate_count": 23,
       "layout": "sum-anchored"
     },
@@ -238,14 +238,14 @@
     {
       "ac_number": 34,
       "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt35/AC034.pdf",
-      "booth_count": 288,
+      "booth_count": 287,
       "candidate_count": 13,
       "layout": "sum-anchored"
     },
     {
       "ac_number": 35,
       "source_url": "https://www.elections.tn.gov.in/Form20_TNLA2026/dt35/AC035.pdf",
-      "booth_count": 286,
+      "booth_count": 285,
       "candidate_count": 9,
       "layout": "sum-anchored"
     },

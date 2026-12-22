@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/constituencies.schema.json",
+  "title": "Assembly constituencies",
+  "description": "TN-Constituencies/manifests/tn_constituencies.json: all 234 seats and their sitting members. A vacant seat has no party and a vacancy note.",
+  "type": "object",
+  "required": [
+    "count",
+    "constituencies"
+  ],
+  "properties": {
+    "count": {
+      "const": 234
+    },
+    "constituencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ac_number",
+          "name",
+          "district",
+          "member_name",
+          "party",
+          "is_minister",
+          "vacancy"
+        ],
+        "properties": {
+          "ac_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 234
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "district": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reserved_category": {
+            "anyOf": [
+              {
+                "enum": [
+                  "SC",
+                  "ST"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "member_name": {
+            "type": "string"
+          },
+          "party": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "is_minister": {
+            "type": "boolean"
+          },
+          "vacancy": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "since",
+                  "reason"
+                ],
+                "properties": {
+                  "since": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": true
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 234,
+      "maxItems": 234
+    }
+  },
+  "additionalProperties": true
+}

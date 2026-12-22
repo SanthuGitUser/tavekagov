@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/geojson-map.schema.json",
+  "title": "Map boundaries",
+  "description": "TN-Map/*.geojson: a FeatureCollection of district or constituency polygons.",
+  "type": "object",
+  "required": [
+    "type",
+    "features"
+  ],
+  "properties": {
+    "type": {
+      "const": "FeatureCollection"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "geometry",
+          "properties"
+        ],
+        "properties": {
+          "type": {
+            "const": "Feature"
+          },
+          "geometry": {
+            "type": "object",
+            "required": [
+              "type",
+              "coordinates"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "Polygon",
+                  "MultiPolygon"
+                ]
+              }
+            },
+            "additionalProperties": true
+          },
+          "properties": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 30
+    }
+  },
+  "additionalProperties": true
+}

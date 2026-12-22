@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/ministers-wikipedia.schema.json",
+  "title": "Ministers' portfolios from Wikipedia",
+  "description": "TN-GOV_Council-Of-Ministers/manifests/tn_ministers_wikipedia_portfolios.json.",
+  "type": "object",
+  "required": [
+    "source_url",
+    "fetchedAt",
+    "count",
+    "ministers"
+  ],
+  "properties": {
+    "source_url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "fetchedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ministers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "minister_name",
+          "portfolios"
+        ],
+        "properties": {
+          "minister_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "portfolios": {
+            "type": "array",
+            "items": {},
+            "minItems": 1
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 10,
+      "maxItems": 60
+    }
+  },
+  "additionalProperties": true
+}

@@ -626,7 +626,8 @@ def _finish(layout: str, candidates: list[str], all_booths: list[dict[str, Any]]
     unique_booths: list[dict[str, Any]] = []
     for booth in sorted(all_booths, key=lambda item: item["polling_station_serial"]):
         serial = booth["polling_station_serial"]
-        if serial in seen:
+        # A blank row of zeros passes the sum check (0 == 0); booths start at 1.
+        if not serial or serial < 1 or serial in seen:
             continue
         seen.add(serial)
         unique_booths.append(booth)

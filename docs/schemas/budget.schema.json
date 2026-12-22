@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/budget.schema.json",
+  "title": "State budget",
+  "description": "TN-Budget/manifests/budget.json: one year's budget by demand (department) and the main schemes, in crore rupees.",
+  "type": "object",
+  "required": [
+    "year",
+    "stage",
+    "total_spending",
+    "count",
+    "demands",
+    "schemes"
+  ],
+  "properties": {
+    "year": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}$"
+    },
+    "stage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "total_spending": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "demands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "total",
+          "revenue",
+          "capital"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "total": {
+            "type": "number"
+          },
+          "revenue": {
+            "type": "number"
+          },
+          "capital": {
+            "type": "number"
+          },
+          "loan": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 20
+    },
+    "schemes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "name",
+          "crore"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "crore": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Null when the budget gives no amount."
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 0
+    }
+  },
+  "additionalProperties": true
+}

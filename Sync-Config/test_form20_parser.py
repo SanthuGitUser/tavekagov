@@ -99,3 +99,13 @@ def test_apply_official_names_refuses_a_mismatch() -> None:
     official = [{"name": "A", "party": "P", "total": 5000}, {"name": "B", "party": "Q", "total": 4000}]
     assert not f20.apply_official_names(parsed, official)
     assert parsed["candidates"] == ["xx", "yy"]
+
+
+def test_finish_drops_blank_zero_rows_and_duplicates() -> None:
+    def booth(serial: int, votes: list[int]) -> dict:
+        return {"polling_station_serial": serial, "votes": votes, "valid_votes": sum(votes)}
+
+    finished = f20._finish("sum-anchored", ["A", "B"], [booth(0, [0, 0]), booth(2, [3, 4]), booth(1, [1, 2]), booth(2, [9, 9])], False)
+    assert [b["polling_station_serial"] for b in finished["booths"]] == [1, 2]
+    assert finished["booths"][1]["votes"] == [3, 4]
+    assert finished["booth_count"] == 2

@@ -286,7 +286,29 @@ Vite plugins in `web/build/` read the JSON when the site is built, so pages don'
 
 Details are in [web/README.md](../web/README.md#what-the-build-adds).
 
-JSON Schema drafts: [docs/schemas/manifest-base.schema.json](schemas/manifest-base.schema.json). Python validation helper: `Sync-Config/json_validate.py`.
+## Schemas
+
+Every data file has a JSON Schema in [docs/schemas/](schemas/), and CI checks each committed file against it (`Sync-Config/test_data_files.py`). The schemas check the items, not only the envelope: a release needs a title, a date and a working link, a seat number is 1 to 234, a booth's votes are whole numbers. The same test file checks what a schema can't: each `count` equals the number of items, seat numbers run 1 to 234 once each, there is one chief minister, and each Form 20 booth has one vote figure per candidate.
+
+| Schema | Files |
+|--------|-------|
+| `dipr-daily` | `TN-DIPR-Press-Release/Response-JSON/*.json` |
+| `dvac-daily` | `TN-DVAC-Press-Release/Response-JSON/*.json` |
+| `gov-photo-daily` | `TN-GOV-Press-Release/Response-JSON/*.json` |
+| `ministers`, `ministers-wikipedia` | `TN-GOV_Council-Of-Ministers/manifests/` |
+| `districts` | `TN-GOV_Districts/manifests/tn_districts.json` |
+| `constituencies` | `TN-Constituencies/manifests/tn_constituencies.json` |
+| `election-2021-summary` | `TN-Election-Results/manifests/tn_assembly_2021_summary.json` |
+| `election-roundwise` | `TN-Election-Results/manifests/*_roundwise.json`, `*_final_round.json` |
+| `form20-index`, `form20-seat` | `TN-Election-Results/manifests/*_form20/` |
+| `mospi` | `TN-MoSPI-Stats/manifests/*.json` |
+| `rbi-statements` | `TN-RBI-State-Finances/manifests/statements.json` |
+| `district-series` | `TN-District-Income/manifests/*.json` |
+| `budget` | `TN-Budget/manifests/budget.json` |
+| `geojson-map` | `TN-Map/*.geojson` |
+| `daily-feed`, `go-order`, `manifest` | Paused feeds (envelope only) |
+
+To add a feed, write its schema and add its file pattern to `FEED_SCHEMAS` in the test. A pattern that matches no file fails the test, as does a schema file that no pattern uses. The sync's own check of the base fields is in `Sync-Config/json_validate.py`.
 
 ## Related docs
 

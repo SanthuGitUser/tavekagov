@@ -18,33 +18,8 @@
     "RAJA. K",
     "JEGAN. M"
   ],
-  "booth_count": 288,
+  "booth_count": 287,
   "booths": [
-    {
-      "polling_station_serial": 0,
-      "location": null,
-      "electors": null,
-      "votes": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "valid_votes": 0,
-      "rejected_votes": 0,
-      "nota": 0,
-      "total": 0,
-      "tendered_votes": 0
-    },
     {
       "polling_station_serial": 1,
       "location": null,

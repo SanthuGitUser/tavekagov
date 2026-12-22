@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/form20-index.schema.json",
+  "title": "Form 20 import index",
+  "description": "TN-Election-Results/manifests/*_form20/manifest.json: which seats' Form 20 returns were imported, and errors for the rest.",
+  "type": "object",
+  "required": [
+    "election_id",
+    "fetchedAt",
+    "count",
+    "constituencies",
+    "errors"
+  ],
+  "properties": {
+    "election_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fetchedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "constituencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ac_number",
+          "booth_count",
+          "candidate_count"
+        ],
+        "properties": {
+          "ac_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 234
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^(https?://.*)?$",
+            "description": "Empty for seats read from a scanned copy (OCR)."
+          },
+          "booth_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "candidate_count": {
+            "type": "integer",
+            "minimum": 2
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 0
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ac_number",
+          "error"
+        ],
+        "properties": {
+          "ac_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 234
+          },
+          "error": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 0
+    }
+  },
+  "additionalProperties": true
+}

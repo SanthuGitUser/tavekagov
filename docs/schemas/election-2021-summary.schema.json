@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tavekagov.local/schemas/election-2021-summary.schema.json",
+  "title": "2021 Assembly results, one row per seat",
+  "description": "TN-Election-Results/manifests/tn_assembly_2021_summary.json.",
+  "type": "object",
+  "required": [
+    "election_id",
+    "source_url",
+    "fetchedAt",
+    "count",
+    "results"
+  ],
+  "properties": {
+    "election_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "fetchedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ac_number",
+          "name",
+          "winner",
+          "runner_up",
+          "margin"
+        ],
+        "properties": {
+          "ac_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 234
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "turnout": {
+            "type": "number"
+          },
+          "winner": {
+            "type": "object",
+            "required": [
+              "name",
+              "party",
+              "votes",
+              "share"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "party": {
+                "type": "string",
+                "minLength": 1
+              },
+              "votes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "share": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              }
+            },
+            "additionalProperties": true
+          },
+          "runner_up": {
+            "type": "object",
+            "required": [
+              "name",
+              "party",
+              "votes",
+              "share"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "party": {
+                "type": "string",
+                "minLength": 1
+              },
+              "votes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "share": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              }
+            },
+            "additionalProperties": true
+          },
+          "margin": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 234,
+      "maxItems": 234
+    }
+  },
+  "additionalProperties": true
+}
