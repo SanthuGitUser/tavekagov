@@ -1,10 +1,10 @@
 {
   "date": "2026-12-21",
   "fetchedAt": "2026-12-21T23:00:11.515881+05:30",
-  "lastFetchedAt": "2026-12-21T23:00:11.515881+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-22T23:00:09.878357+05:30",
+  "fetchCount": 2,
   "source_url": "https://www.tn.gov.in/press_release.php",
-  "count": 3,
+  "count": 4,
   "releases": [
     {
       "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_6.jpg",
@@ -74,6 +74,29 @@
       "others": false,
       "inspection": false,
       "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr211226_8.jpg",
+      "release_date": "2026-12-21",
+      "title": "Hon’ble Chief Minister of Tamil Nadu Chairs Review Meeting to Assess Progress and Expenditure of Key Schemes Announced by 15 Government Departments",
+      "file_name": "pr211226_8.jpg",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": "Mudalvarin Mugavari Department",
+      "minister_id": 1,
+      "department_id": 43,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "medium",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "medium",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": true,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
     }
   ],
   "ministers": [
@@ -97,5 +120,15 @@
       "is_chief_minister": true
     }
   ],
-  "departments": []
+  "departments": [
+    {
+      "id": 43,
+      "name": "Mudalvarin Mugavari Department",
+      "dep_id_encoded": "NDM=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=NDM=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "display_order": 23
+    }
+  ]
 }
