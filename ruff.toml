@@ -1,5 +1,5 @@
 # Python lint settings for the sync scripts. CI runs `ruff check .`.
-target-version = "py312"
+target-version = "py310"  # GitHub's ubuntu-22.04 python3 is 3.10
 line-length = 120
 extend-exclude = ["web", "docs/archive", "**/__pycache__"]
 
