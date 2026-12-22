@@ -37,6 +37,16 @@ python tn_dept_sync.py
 
 Check the portals answer from your machine first: `python Sync-Config/check_reachable.py`. They block many non-Indian and cloud IPs.
 
+### Pre-push hook
+
+Turn on the repo's pre-push hook once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+Before every `git push` it runs `ruff check .`, `python -m pytest -q` in `Sync-Config/`, and `npm run lint`, `test`, `build` and `size` in `web/`. If any check fails, the push stops. A push takes about 1–2 minutes longer. It needs `ruff` and `pytest` installed (`python -m pip install ruff pytest jsonschema`) and `npm install` run in `web/`. To skip it in an emergency, use `git push --no-verify`.
+
 ## What to contribute
 
 - **Bug fixes** — parsing errors, UI issues, broken links
