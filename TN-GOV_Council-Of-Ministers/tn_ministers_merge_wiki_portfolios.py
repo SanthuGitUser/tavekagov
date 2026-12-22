@@ -25,7 +25,6 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
-
 _HONORIFICS_RE = re.compile(
     r"\b(?:thiru|tmt|selvi|smt|shri|dr|prof|mr|mrs|ms|kumari)\b\.?",
     re.IGNORECASE,
@@ -48,7 +47,7 @@ def _tokenize(value: str) -> list[str]:
     return [t for t in _clean_name(value).split(" ") if len(t) >= 2]
 
 
-def _best_wiki_match(official_name: str, wiki_by_compact: dict[str, "WikiEntry"]) -> "WikiEntry | None":
+def _best_wiki_match(official_name: str, wiki_by_compact: dict[str, WikiEntry]) -> WikiEntry | None:
     official_compact = _compact_key(official_name)
     if not official_compact:
         return None

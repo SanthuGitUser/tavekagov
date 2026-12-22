@@ -285,7 +285,7 @@ def _parse_transposed_table(table: list[list[Any]]) -> tuple[list[str], list[dic
         return [], []
 
     booths: list[dict[str, Any]] = []
-    for booth_index, (col_index, booth_no) in enumerate(booth_columns):
+    for booth_index, (_col_index, booth_no) in enumerate(booth_columns):
         per_candidate = [vote_rows[cand_index][booth_index] for cand_index in range(len(candidates))]
         booths.append(
             {
@@ -321,7 +321,7 @@ def _parse_grid_table(table: list[list[Any]]) -> tuple[str, list[str], list[dict
         return layout.kind, [], []
 
     booths: list[dict[str, Any]] = []
-    for row_index, row in enumerate(table[layout.header_row + 1 :], start=layout.header_row + 1):
+    for row in table[layout.header_row + 1 :]:
         first = _cell(row[0]) if row else None
         if _is_total_row(first):
             break
@@ -516,9 +516,10 @@ def _parse_sum_table(
         votes = [at(row, c) for c in candidate_cols]
         valid = at(row, layout.end)
         nota_in_span = layout.nota_col is not None and layout.start <= layout.nota_col < layout.end
-        if sum(votes) + (at(row, layout.nota_col) if nota_in_span else 0) != valid:
-            if not (nota_in_span and layout.nota_col == layout.end - 1 and sum(votes) == valid):
-                continue
+        # A NOTA column just before "valid" may already be counted in it.
+        nota_is_last = nota_in_span and layout.nota_col == layout.end - 1 and sum(votes) == valid
+        if sum(votes) + (at(row, layout.nota_col) if nota_in_span else 0) != valid and not nota_is_last:
+            continue
         location = None
         electors = None
         for col in range(_serial_col(layout.start) + 1, layout.start):
@@ -572,8 +573,9 @@ def _parse_by_sums(document: Any) -> dict[str, Any] | None:
 
 def pdf_has_extractable_grid(pdf_bytes: bytes) -> bool:
     """True if the PDF has text or tables pdfplumber can read (false for pure scan pages)."""
-    import pdfplumber
     from io import BytesIO
+
+    import pdfplumber
 
     with pdfplumber.open(BytesIO(pdf_bytes)) as document:
         for page in document.pages[:5]:
@@ -585,8 +587,9 @@ def pdf_has_extractable_grid(pdf_bytes: bytes) -> bool:
 
 
 def parse_form20_pdf(pdf_bytes: bytes) -> dict[str, Any]:
-    import pdfplumber
     from io import BytesIO
+
+    import pdfplumber
 
     all_booths: list[dict[str, Any]] = []
     candidates: list[str] = []

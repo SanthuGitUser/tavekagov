@@ -324,7 +324,7 @@ def write_manifest(rows: list[WikiDepartmentMinister], *, output_dir: Path) -> P
         "count": len(rows),
         "departments": [asdict(r) for r in rows],
     }
-    if str((_REPO_ROOT / "Sync-Config")) not in sys.path:
+    if str(_REPO_ROOT / "Sync-Config") not in sys.path:
         sys.path.insert(0, str(_REPO_ROOT / "Sync-Config"))
     from write_utils import write_json_if_changed
 
@@ -344,7 +344,7 @@ def main() -> int:
     args = parser.parse_args()
 
     # Reuse repo retry session if available.
-    if str((_REPO_ROOT / "Sync-Config")) not in sys.path:
+    if str(_REPO_ROOT / "Sync-Config") not in sys.path:
         sys.path.insert(0, str(_REPO_ROOT / "Sync-Config"))
     try:
         from http_client import DEFAULT_CONNECT_READ_TIMEOUT, build_retry_session

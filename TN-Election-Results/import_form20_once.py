@@ -31,7 +31,6 @@ from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 from curl_cffi import requests
-
 from form20_parser import apply_official_names, parse_form20_pdf, pdf_has_extractable_grid
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent

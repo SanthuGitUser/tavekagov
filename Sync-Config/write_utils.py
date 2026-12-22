@@ -32,9 +32,10 @@ def write_json_if_changed(
         except (OSError, json.JSONDecodeError):
             existing = None
 
-        if isinstance(existing, dict):
-            if _strip_volatile_fields(existing, volatile) == _strip_volatile_fields(payload, volatile):
-                return False
+        if isinstance(existing, dict) and _strip_volatile_fields(existing, volatile) == _strip_volatile_fields(
+            payload, volatile
+        ):
+            return False
 
     path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",

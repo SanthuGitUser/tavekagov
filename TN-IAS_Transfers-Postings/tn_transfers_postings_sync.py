@@ -15,7 +15,6 @@ from __future__ import annotations
 import argparse
 import re
 import sys
-import warnings
 from dataclasses import asdict, dataclass
 from datetime import date, datetime
 from html import unescape
@@ -25,7 +24,6 @@ from zoneinfo import ZoneInfo
 
 import requests
 import urllib3
-
 from tn_ias_transfer_pdf_parse import TransferOfficer, parse_transfer_pdf
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -251,7 +249,7 @@ def main() -> int:
 
     if str(_SYNC_CONFIG) not in sys.path:
         sys.path.insert(0, str(_SYNC_CONFIG))
-    from http_client import DEFAULT_CONNECT_READ_TIMEOUT, build_retry_session
+    from http_client import build_retry_session
     from sync_state import JOB_IAS_TRANSFERS_POSTINGS, record_date_range_sync, resolve_date_range
 
     start_date, end_date = resolve_date_range(

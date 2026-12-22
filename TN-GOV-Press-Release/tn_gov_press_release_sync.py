@@ -19,7 +19,7 @@ import re
 import sys
 import time
 from dataclasses import asdict, dataclass
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from html import unescape
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -101,7 +101,7 @@ def _encode_year(year: int) -> str:
 
 
 def _encode_month(month: int) -> str:
-    return base64.b64encode(f"{month:02d}".encode("utf-8")).decode("utf-8")
+    return base64.b64encode(f"{month:02d}".encode()).decode("utf-8")
 
 
 def _archive_url(base_url: str, year: int, month: int) -> str:
@@ -372,7 +372,7 @@ def main() -> int:
 
     if str(_SYNC_CONFIG) not in sys.path:
         sys.path.insert(0, str(_SYNC_CONFIG))
-    from http_client import DEFAULT_CONNECT_READ_TIMEOUT, build_retry_session
+    from http_client import build_retry_session
     from sync_state import JOB_GOV_PRESS_RELEASE_IMAGES, record_date_range_sync, resolve_date_range
 
     start_date, end_date = resolve_date_range(

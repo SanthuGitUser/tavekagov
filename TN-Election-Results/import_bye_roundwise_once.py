@@ -20,7 +20,6 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from curl_cffi import requests
-
 from import_roundwise_once import (
     _DEFAULT_HEADERS,
     parse_roundwise_html,

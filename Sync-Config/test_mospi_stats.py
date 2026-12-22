@@ -9,7 +9,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 import sync_health
 from sync_state import JOB_MOSPI_STATS, kolkata_now
 

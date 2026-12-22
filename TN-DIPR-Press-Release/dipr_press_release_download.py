@@ -10,7 +10,6 @@ from urllib.parse import quote, unquote, urlsplit, urlunsplit
 
 import requests
 
-
 BASE_API_URL = "https://dipr.tn.gov.in/dipr_api/v1"
 START_PAGE_URL = "https://dipr.tn.gov.in/press-release1.html"
 

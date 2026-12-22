@@ -5,7 +5,6 @@ import re
 from pathlib import Path
 
 import pytest
-
 from json_validate import validate_manifest_base
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -84,7 +83,6 @@ def test_sync_state_job_keys_are_values_not_constant_names() -> None:
 # ---------------------------------------------------------------------------
 
 try:
-    import jsonschema  # noqa: E402
     from jsonschema import Draft202012Validator
 
     _SCHEMA_DIR = REPO_ROOT / "docs" / "schemas"
@@ -109,7 +107,6 @@ _CONFORMING_FEEDS: dict[str, tuple[object, str]] = {
     "TN-IAS_Transfers-Postings/Response-JSON": (_DAILY_VALIDATOR, "daily-feed"),
     "TN-TVA-Magazine/Response-JSON": (_DAILY_VALIDATOR, "daily-feed"),
     # DIPR lacks a top-level count (different structure) — skip until migrated.
-    "TN-Government-Orders/Response-JSON": (_GO_ORDER_VALIDATOR, "go-order"),
     "TN-Government-Orders/Response-JSON": (_GO_ORDER_VALIDATOR, "go-order"),
     # Manifest directories:
     "TN-GOV_Departments/manifests": (_MANIFEST_VALIDATOR, "manifest"),

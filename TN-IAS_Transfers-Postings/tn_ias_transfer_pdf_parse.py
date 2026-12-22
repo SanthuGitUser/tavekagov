@@ -11,8 +11,8 @@ import io
 import os
 import re
 import shutil
+from collections.abc import Iterable
 from dataclasses import dataclass
-from typing import Iterable
 
 try:
     import fitz  # PyMuPDF
@@ -371,7 +371,7 @@ def _words_to_lines(
     words: list[tuple[float, float, float, float, str, int, int, int]],
 ) -> list[str]:
     by_key: dict[tuple[int, int], list[tuple[int, float, str]]] = {}
-    for x0, y0, _x1, _y1, w, block_no, line_no, word_no in words:
+    for x0, _y0, _x1, _y1, w, block_no, line_no, word_no in words:
         by_key.setdefault((block_no, line_no), []).append((word_no, x0, w))
     lines: list[tuple[int, int, str]] = []
     for (block_no, line_no), items in by_key.items():
@@ -384,7 +384,7 @@ def _words_to_lines(
     return [t[2] for t in lines]
 
 
-def _paddle_ocr_lines(image: "Image.Image") -> list[str]:
+def _paddle_ocr_lines(image: Image.Image) -> list[str]:
     ocr = _get_paddle_ocr()
     if ocr is None or np is None:
         return []
@@ -427,7 +427,7 @@ def _paddle_ocr_lines(image: "Image.Image") -> list[str]:
     return [line for line in lines if line]
 
 
-def _page_text_from_ocr(page: "fitz.Page") -> str:
+def _page_text_from_ocr(page: fitz.Page) -> str:
     if pytesseract is None or Image is None:
         return ""
 

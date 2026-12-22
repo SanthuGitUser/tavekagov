@@ -64,7 +64,6 @@ def _render(pdf_path: Path, page: int, dpi: int = 300) -> np.ndarray:
 
 def _line_mask(bw: np.ndarray, horizontal: bool, frac: float) -> np.ndarray:
     import cv2
-    import numpy as np
 
     h, w = bw.shape
     size = (max(1, int(w * frac)), 1) if horizontal else (1, max(1, int(h * frac)))
@@ -391,8 +390,7 @@ def main() -> int:
     links: dict[int, str] = {}
     if args.pdf_dir is None:
         from curl_cffi import requests
-
-        from import_form20_once import GENERAL_INDEX, _DEFAULT_HEADERS, fetch_index_links
+        from import_form20_once import _DEFAULT_HEADERS, GENERAL_INDEX, fetch_index_links
 
         session = requests.Session()
         session.headers.update(_DEFAULT_HEADERS)

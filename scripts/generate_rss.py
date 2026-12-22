@@ -20,7 +20,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
@@ -52,12 +52,12 @@ def _parse_date(date_str: str | None) -> datetime | None:
         return None
     try:
         dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
-        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+        return dt if dt.tzinfo else dt.replace(tzinfo=UTC)
     except (ValueError, TypeError):
         pass
     for fmt in ("%d-%m-%Y", "%Y-%m-%d"):
         try:
-            return datetime.strptime(date_str, fmt).replace(tzinfo=timezone.utc)
+            return datetime.strptime(date_str, fmt).replace(tzinfo=UTC)
         except (ValueError, TypeError):
             pass
     return None
@@ -166,7 +166,7 @@ def generate_rss(feed_key: str) -> tuple[int, Path]:
     items.sort(key=lambda pair: pair[0], reverse=True)
     rendered = [xml for _, xml in items[:50]]
 
-    last_build_date = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S %z")
+    last_build_date = datetime.now(UTC).strftime("%a, %d %b %Y %H:%M:%S %z")
 
     rss = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -183,7 +183,7 @@ def generate_rss(feed_key: str) -> tuple[int, Path]:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(rss, encoding="utf-8")
     return len(rendered), out_path
-_OLDEST = datetime.min.replace(tzinfo=timezone.utc)
+_OLDEST = datetime.min.replace(tzinfo=UTC)
 
 # Daily files of any year (not just 2026), e.g. 2027-01-05.json.
 _DAILY = "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"
@@ -250,7 +250,7 @@ def main() -> int:
                 print(f"  {key}: no items, refusing to publish an empty feed", file=sys.stderr)
                 return 1
             total += count
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             print(f"  {key}: error - {exc}", file=sys.stderr)
             return 1
 

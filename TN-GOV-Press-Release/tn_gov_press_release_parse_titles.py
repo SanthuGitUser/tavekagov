@@ -103,13 +103,13 @@ def _is_posting_title(title: str | None) -> bool:
     if not any(signal in lowered for signal in posting_signals):
         return False
 
-    if _CM_SUBJECT_RE.search(title) and re.search(
-        r"called on|chaired|inaugurated|inspected|extended warm|paid floral|speech delivered|flagged off",
-        lowered,
-    ):
-        return False
-
-    return True
+    return not (
+        _CM_SUBJECT_RE.search(title)
+        and re.search(
+            r"called on|chaired|inaugurated|inspected|extended warm|paid floral|speech delivered|flagged off",
+            lowered,
+        )
+    )
 
 
 def _is_review_meeting_title(title: str | None) -> bool:
@@ -142,9 +142,7 @@ def _is_others_title(title: str | None) -> bool:
         return True
     if "presented awards" in lowered and "state level" in lowered:
         return True
-    if "public awareness" in lowered and "observed" in lowered:
-        return True
-    return False
+    return "public awareness" in lowered and "observed" in lowered
 
 
 def _is_inspection_title(title: str | None) -> bool:
@@ -166,9 +164,7 @@ def _is_cm_visit_title(title: str | None) -> bool:
         return False
     if _CHAIRMANSHIP_RE.search(normalized):
         return False
-    if _CALLED_ON_MINISTER_RE.search(normalized):
-        return False
-    return True
+    return not _CALLED_ON_MINISTER_RE.search(normalized)
 
 
 def _is_portfolio_release(
@@ -691,9 +687,7 @@ def enrich_gov_press_release(
                 confidence=parsed.confidence,
             )
 
-    if is_posting:
-        pass
-    elif is_review_meeting:
+    if is_posting or is_review_meeting:
         pass
     elif is_cm_visit:
         chief = _chief_minister(ministers)

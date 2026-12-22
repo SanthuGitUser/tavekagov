@@ -16,13 +16,11 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import sys
 import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote, unquote, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 import requests
@@ -254,10 +252,9 @@ def main() -> int:
 
     if str(_SYNC_CONFIG) not in sys.path:
         sys.path.insert(0, str(_SYNC_CONFIG))
+    from dipr_quality import LOOKBACK_DAYS, quality_report
     from http_client import DEFAULT_CONNECT_READ_TIMEOUT, build_retry_session
     from sync_state import JOB_DIPR_PRESS_RELEASES, kolkata_today, record_date_range_sync, resolve_date_range
-
-    from dipr_quality import LOOKBACK_DAYS, quality_report
 
     start_date, end_date = resolve_date_range(
         JOB_DIPR_PRESS_RELEASES,

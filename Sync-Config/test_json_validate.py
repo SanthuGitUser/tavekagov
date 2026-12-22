@@ -1,4 +1,3 @@
-import pytest
 
 from json_validate import validate_manifest_base
 
