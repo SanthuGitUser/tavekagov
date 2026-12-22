@@ -6,11 +6,10 @@ import { visualizer } from "rollup-plugin-visualizer";
 import { VitePWA } from "vite-plugin-pwa";
 import { defineConfig, loadEnv, type Plugin } from "vite";
 
-import { dailyJsonBundlePlugin, homeSummaryPlugin } from "./build/dailyJsonBundlePlugin.ts";
-import { districtMentionsPlugin } from "./build/districtMentions.ts";
+import { homeSummaryPlugin } from "./build/dailyJsonBundlePlugin.ts";
 import { tnStatsPlugin } from "./build/tnStatsPlugin.ts";
-import { searchIndexPlugin } from "./build/searchIndexPlugin.ts";
 import { electionRoundsPlugin } from "./build/electionRoundsPlugin.ts";
+import { runtimeDataPlugin } from "./build/runtimeData.ts";
 import { pagePreviewsPlugin } from "./build/pagePreviews.ts";
 
 function geojsonPlugin(): Plugin {
@@ -71,11 +70,9 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
       geojsonPlugin(),
       jsonAssetPlugin(),
-      dailyJsonBundlePlugin(),
+      runtimeDataPlugin(),
       homeSummaryPlugin(),
-      districtMentionsPlugin(),
       tnStatsPlugin(),
-      searchIndexPlugin(),
       electionRoundsPlugin(),
       pagePreviewsPlugin(),
       VitePWA({
@@ -103,9 +100,20 @@ export default defineConfig(({ mode }) => {
           // Relative to the service worker scope, so it works under /tavekagov/.
           navigateFallback: "index.html",
           // Real files, not app pages: let the browser fetch them.
-          navigateFallbackDenylist: [/\/(?:rss|csv)\//, /\/sitemap\.xml$/],
+          navigateFallbackDenylist: [/\/(?:rss|csv|data)\//, /\/sitemap\.xml$/],
           maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
           runtimeCaching: [
+            {
+              // data/ keeps fixed names and changes nightly (build/runtimeData.ts): always
+              // ask the network, and fall back to the cached copy only when offline.
+              urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/data\/[^/]+\.json$/.test(url.pathname),
+              handler: "NetworkFirst",
+              options: {
+                cacheName: "tavekagov-runtime-data",
+                networkTimeoutSeconds: 10,
+                expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              },
+            },
             {
               urlPattern: ({ url, sameOrigin }) =>
                 sameOrigin && /\/assets\/.+\.(?:js|json)$/.test(url.pathname),

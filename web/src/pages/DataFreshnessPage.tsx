@@ -11,6 +11,7 @@ import {
   getAllFreshness,
   type Freshness,
   type FreshnessStatus,
+  useSyncJobs,
 } from "@/lib/dataFreshness";
 import { cn } from "@/lib/utils";
 
@@ -131,7 +132,8 @@ function SourceTable({ rows, now, label }: { rows: Freshness[]; now: Date; label
 
 export function DataFreshnessPage() {
   const now = new Date();
-  const all = getAllFreshness(now);
+  const jobs = useSyncJobs();
+  const all = getAllFreshness(now, jobs);
   const live = all.filter((f) => f.source.check !== "paused");
   const paused = all.filter((f) => f.source.check === "paused");
   const { hash } = useLocation();

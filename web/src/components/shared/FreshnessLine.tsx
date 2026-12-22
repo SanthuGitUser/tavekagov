@@ -8,6 +8,7 @@ import {
   getFreshnessById,
   type Freshness,
   type FreshnessStatus,
+  useSyncJobs,
 } from "@/lib/dataFreshness";
 import { cn } from "@/lib/utils";
 
@@ -78,10 +79,11 @@ export function FreshnessLine({
   showLabel?: boolean;
   className?: string;
 }) {
+  const jobs = useSyncJobs();
   const entry = getFreshnessById(source);
   if (!entry) return null;
   const now = new Date();
-  const f = getFreshness(entry, now);
+  const f = getFreshness(entry, now, jobs);
   return (
     <span className={cn("block text-xs text-muted-foreground", className)}>
       <Link

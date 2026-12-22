@@ -63,9 +63,8 @@ Vite plugins in [`build/`](build/) prepare data at build time:
 
 | Plugin | Output |
 |--------|--------|
-| `dailyJsonBundlePlugin.ts` | Daily feeds bundled into chunks; home page summary (`virtual:home-summary`) |
-| `searchIndexPlugin.ts` | Site search index (`virtual:search-index`) |
-| `districtMentions.ts` | Releases and DVAC cases naming each district (`virtual:district-mentions`) |
+| `runtimeData.ts` | The nightly data at fixed URLs under `data/`: daily feeds, home summary, search index (`searchIndexPlugin.ts`), district mentions (`districtMentions.ts`) and sync status. Fetched while the site runs, so a data-only deploy can update them ([docs/DATA.md](../docs/DATA.md#data-fetched-at-run-time)) |
+| `dailyJsonBundlePlugin.ts` | Home page summary bundled for the first paint (`virtual:home-summary`) |
 | `electionRoundsPlugin.ts` | One small round-wise chunk per seat (`virtual:election-rounds`) |
 | `tnStatsPlugin.ts` (with `districtElections.ts`) | TN in Numbers data and per-district election summaries (`virtual:tn-stats`, `virtual:tn-stats-headline`, `virtual:tn-district-income`, `virtual:tn-district-elections`) |
 | `pagePreviews.ts` + `previewImages.ts` | Link previews, see below |

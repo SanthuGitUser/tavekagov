@@ -4,56 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import type { Plugin } from "vite";
 
-const DAILY_JSON_PREFIX = "virtual:daily-json/";
 const DAILY_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
-
-/**
- * `import { loadDailyFiles } from "virtual:daily-json/<Feed>/Response-JSON"` merges
- * every YYYY-MM-DD.json in that repo folder into one minified JSON asset, so a page
- * makes one request instead of one per day (200+ and growing). Keys are the
- * repo-relative paths, values the parsed files.
- */
-export function dailyJsonBundlePlugin(): Plugin {
-  const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-  let isBuild = false;
-  return {
-    name: "daily-json-bundle",
-    configResolved(config) {
-      isBuild = config.command === "build";
-    },
-    resolveId(id) {
-      return id.startsWith(DAILY_JSON_PREFIX) ? `\0${id}` : null;
-    },
-    load(id) {
-      if (!id.startsWith(`\0${DAILY_JSON_PREFIX}`)) return null;
-      const folder = id.slice(`\0${DAILY_JSON_PREFIX}`.length);
-      const dir = path.resolve(repoRoot, folder);
-      if (!dir.startsWith(repoRoot)) throw new Error(`daily-json: folder outside repo: ${folder}`);
-
-      const merged: Record<string, unknown> = {};
-      for (const name of readdirSync(dir).filter((n) => DAILY_FILE_RE.test(n)).sort()) {
-        const file = path.join(dir, name);
-        this.addWatchFile(file);
-        merged[`${folder}/${name}`] = JSON.parse(readFileSync(file, "utf-8"));
-      }
-      const json = JSON.stringify(merged);
-
-      if (!isBuild) {
-        return `export async function loadDailyFiles() { return JSON.parse(${JSON.stringify(json)}); }`;
-      }
-      const referenceId = this.emitFile({
-        type: "asset",
-        name: `${folder.split("/")[0]}-daily.json`,
-        source: json,
-      });
-      return `export async function loadDailyFiles() {
-  const response = await fetch(import.meta.ROLLUP_FILE_URL_${referenceId});
-  if (!response.ok) throw new Error("Failed to load data (" + response.status + ")");
-  return response.json();
-}`;
-    },
-  };
-}
 
 const HOME_SUMMARY_ID = "virtual:home-summary";
 const DIPR_PDF_BASE = "https://dipr.tn.gov.in/dipr_api/v1";
@@ -178,6 +129,8 @@ export function readPublicationFeeds(watch: (file: string) => void): {
 /**
  * `import summary from "virtual:home-summary"`: totals and the latest few items per
  * feed, worked out at build time (a few KB), so the home page needn't load any feed.
+ * The page shows it at once, then swaps in data/home-summary.json (build/runtimeData.ts),
+ * which a data-only deploy keeps current.
  */
 export function homeSummaryPlugin(): Plugin {
   return {

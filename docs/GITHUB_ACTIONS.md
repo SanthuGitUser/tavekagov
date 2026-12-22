@@ -8,7 +8,7 @@ This repository uses GitHub Actions to **test**, **sync data**, **build**, and *
 |----------|---------|--------|
 | [ci-web.yml](../.github/workflows/ci-web.yml) | Lint, build, size budget, tests, Lighthouse | — |
 | [ci-sync.yml](../.github/workflows/ci-sync.yml) | Compile every scraper, parse-check PowerShell, Python tests + committed-data checks | — |
-| [deploy-web.yml](../.github/workflows/deploy-web.yml) | Build `web/dist` and deploy GitHub Pages | — |
+| [deploy-web.yml](../.github/workflows/deploy-web.yml) | Build `web/dist` (or only its data, after a nightly sync) and deploy GitHub Pages | — |
 | [sync-alert.yml](../.github/workflows/sync-alert.yml) | Every morning at 07:00 IST: open an issue if the nightly sync failed or a feed is stale | `GITHUB_TOKEN` (issues) |
 
 ## Deploy workflow
@@ -21,6 +21,17 @@ This repository uses GitHub Actions to **test**, **sync data**, **build**, and *
 - **Manual** — Actions → Deploy Web Dashboard → Run workflow
 - **`repository_dispatch`** — event type `deploy-web` (e.g. from `scripts/trigger-deploy.ps1` or another automation)
 - **CLI** — `pwsh scripts/trigger-deploy.ps1` (requires [GitHub CLI](https://cli.github.com/) and `gh auth login`)
+- **Weekly** — Monday 07:00 IST, a full build
+
+### Data-only deploys
+
+The site fetches the nightly data from fixed URLs under `data/` (the three daily press-release feeds, the home page summary, the search index, district mentions and the sync status; see [`web/build/runtimeData.ts`](../web/build/runtimeData.ts)). When a push changes nothing else, the workflow skips the build:
+
+1. [`scripts/deploy_scope.py`](../scripts/deploy_scope.py) compares the push with the commit before it. It answers `data` when every changed file is a daily feed file, `Sync-Config/last-sync.json` or `data-version.json`, or a JSON file whose only change is its fetch time (`fetchedAt` and similar). Anything else, and manual, dispatched or scheduled runs, get a full build.
+2. The workflow downloads the site uploaded by the last successful deploy (Pages artifacts are kept 7 days), writes the new `data/`, RSS and CSV files into it, and deploys that.
+3. If no earlier site can be downloaded, it builds in full.
+
+A data-only deploy leaves the link-preview pages and images, and `sitemap.xml`, as they were; the weekly full build brings them up to date. To force a full build, run the workflow by hand.
 
 ### Push did not start a deploy?
 
@@ -146,7 +157,7 @@ Ensure **Settings → Actions → General** allows workflow runs on the default 
 |----------|------------|-------|
 | CI Web | `read` | — |
 | CI Sync | `read` | — |
-| Deploy | `read` | `pages: write`, `id-token: write` |
+| Deploy | `read` | `pages: write`, `id-token: write`, `actions: read` (to download the last deployed site) |
 | Sync alert | `read` | `issues: write` |
 
 ## Related docs

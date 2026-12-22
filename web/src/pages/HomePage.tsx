@@ -12,14 +12,15 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import summary from "virtual:home-summary";
 import headline from "virtual:tn-stats-headline";
 
 import { openCommandPalette } from "@/lib/commandPalette";
-import { formatAgo, formatDateIst, formatDateTimeIst, whatsNew } from "@/lib/dataFreshness";
+import { formatAgo, formatDateIst, formatDateTimeIst, useSyncJobs, whatsNew } from "@/lib/dataFreshness";
+import { useHomeSummary } from "@/lib/homeSummary";
+import type { HomeSummary } from "@/lib/runtimeData";
 import { cn } from "@/lib/utils";
 
-type Feed = (typeof summary)["dipr"];
+type Feed = HomeSummary["dipr"];
 type Item = Feed["latest"][number];
 
 function formatDay(iso: string, pattern = "d MMM yyyy"): string {
@@ -108,7 +109,7 @@ const SOURCES: {
 ];
 
 /** Date of the newest release, which can be older than the last sync when nothing new was published. */
-function latestOverall(): string {
+function latestOverall(summary: HomeSummary): string {
   return [summary.dipr.latestDate, summary.gov.latestDate, summary.dvac.latestDate].sort().at(-1) ?? "";
 }
 
@@ -121,8 +122,9 @@ function IconTile({ icon: Icon, tone, className }: { icon: LucideIcon; tone: Ton
 }
 
 function Hero() {
-  const latest = latestOverall();
-  const { runAt } = whatsNew();
+  const summary = useHomeSummary();
+  const latest = latestOverall(summary);
+  const { runAt } = whatsNew(useSyncJobs());
   const total = summary.dipr.total + summary.gov.total + summary.dvac.total;
   return (
     <section className="relative overflow-hidden rounded-2xl border border-border/70 bg-card px-6 py-8 shadow-card sm:px-10 sm:py-12">
@@ -163,7 +165,7 @@ function Hero() {
 
 /** What the latest nightly sync added, from Sync-Config/last-sync.json. */
 function WhatsNew() {
-  const { runAt, items } = whatsNew();
+  const { runAt, items } = whatsNew(useSyncJobs());
   if (!runAt) return null;
   return (
     <section
@@ -223,6 +225,7 @@ function WhatsNew() {
 }
 
 function Stats() {
+  const summary = useHomeSummary();
   const tiles = SOURCES.map((source) => ({ ...source, feed: summary[source.key] }));
   return (
     <section aria-label="At a glance" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -308,7 +311,7 @@ function LatestList({ items, tone, withImages }: { items: Item[]; tone: Tone; wi
 }
 
 function SourceCard({ source }: { source: (typeof SOURCES)[number] }) {
-  const feed = summary[source.key];
+  const feed = useHomeSummary()[source.key];
   const tone = TONES[source.tone];
   return (
     <article className="flex min-w-0 flex-col rounded-xl border border-border/70 bg-card shadow-card">

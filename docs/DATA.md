@@ -1,6 +1,6 @@
 # Data architecture
 
-TavekaGov uses a **JSON-first** pipeline: Python sync scripts write JSON into this repository; the React dashboard bundles that JSON at build time via Vite. There is no runtime database.
+TavekaGov uses a **JSON-first** pipeline: Python sync scripts write JSON into this repository; the React dashboard bundles most of that JSON at build time via Vite, and fetches the data that changes nightly from fixed URLs under `data/` while it runs (see [below](#data-fetched-at-run-time)). There is no runtime database.
 
 ## End-to-end flow
 
@@ -22,7 +22,8 @@ Some feeds defer loading until their page is opened, reducing the initial bundle
 | Feed | Module | Pattern |
 |------|--------|---------|
 | TVK Manifesto | `tvkManifestoFeed.ts` | Dynamic `import()` of manifest JSON |
-| DIPR / Gov PR / DVAC / G.O.s / IAS / Magazine | `tamilNadu*Feed.ts` | Lazy `import.meta.glob` + `ensure*FeedLoaded()` |
+| DIPR / Gov PR / DVAC | `tamilNadu*Feed.ts` | `data/*-daily.json` fetched by `ensure*FeedLoaded()` |
+| G.O.s / IAS / Magazine (paused) | `tamilNadu*Feed.ts` | Lazy `import.meta.glob` + `ensure*FeedLoaded()` |
 | Election results / Form 20 | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` | Final-round file for most pages; one round-wise chunk per seat (`virtual:election-rounds`) and Form 20 per AC, fetched on demand |
 
 Directory manifests (departments, ministers, districts, constituencies) use static JSON imports.
@@ -263,12 +264,12 @@ Default project start date for backfills: **10 May 2026** (`10-05-2026`), config
 | News → Vigilance (DVAC), Releases and Tracker | `tamilNaduDvacPressReleaseFeed.ts` (lazy), `dvacTracker.ts` |
 | People → Ministers, minister pages | `tamilNaduMinistersFeed.ts`, `ministerPages.ts` |
 | People → MLAs, MLA pages | `tamilNaduAssemblyConstituenciesFeed.ts`, `seatPages.ts` |
-| Places → Districts, district pages | `tamilNaduDistrictsFeed.ts`, `districtPages.ts`, `virtual:district-mentions` |
+| Places → Districts, district pages | `tamilNaduDistrictsFeed.ts`, `districtPages.ts`, `data/district-mentions.json` |
 | Places → Constituencies, constituency pages | `tamilNaduAssemblyConstituenciesFeed.ts`, `seatPages.ts` |
 | Election Results | `tamilNaduElectionResultsFeed.ts`, `tamilNaduElectionForm20Feed.ts` (lazy) |
 | TN in Numbers | `virtual:tn-stats`, `virtual:tn-district-income` |
-| Site search | `virtual:search-index`, `siteSearchDocuments.ts`, `/search` page |
-| Data freshness | `dataFreshness.ts` (reads `Sync-Config/last-sync.json`) |
+| Site search | `data/search-index.json`, `siteSearchDocuments.ts`, `/search` page |
+| Data freshness | `dataFreshness.ts` (bundled `Sync-Config/last-sync.json`, then `data/last-sync.json`) |
 | Paused: Government Orders, Transfers, Departments, Magazine, Finance, TVK manifesto, Dashboard | `tamilNaduGovernmentOrdersFeed.ts`, `tamilNaduTransfersPostingsFeed.ts`, `tamilNaduDepartmentsFeed.ts`, `tamilNaduMagazineFeed.ts`, `tamilNaduFinanceNotificationsFeed.ts`, `tvkManifestoFeed.ts` |
 
 ## Data prepared at build time
@@ -277,14 +278,28 @@ Vite plugins in `web/build/` read the JSON when the site is built, so pages don'
 
 | Plugin | Gives |
 |--------|-------|
-| `dailyJsonBundlePlugin.ts` | Daily feeds in chunks, and `virtual:home-summary` (latest items for the home page) |
-| `searchIndexPlugin.ts` | `virtual:search-index` |
-| `districtMentions.ts` | `virtual:district-mentions`: the latest 12 releases or DVAC cases whose title names each district, and the total |
+| `dailyJsonBundlePlugin.ts` | `virtual:home-summary` (latest items for the home page, replaced by `data/home-summary.json` once it loads) |
 | `electionRoundsPlugin.ts` | `virtual:election-rounds`: one round-wise chunk per seat |
 | `tnStatsPlugin.ts` (with `districtElections.ts`) | `virtual:tn-stats`, `virtual:tn-stats-headline`, `virtual:tn-district-income`, `virtual:tn-district-elections` |
 | `pagePreviews.ts`, `previewImages.ts` | After the build: an `index.html` with its own title and preview tags for every district, constituency, MLA and minister page, 307 preview images in `og/`, and `sitemap.xml` |
 
 Details are in [web/README.md](../web/README.md#what-the-build-adds).
+
+## Data fetched at run time
+
+What the nightly sync changes is published at fixed URLs under `data/` (for example `/tavekagov/data/dipr-daily.json`), written by [`web/build/runtimeData.ts`](../web/build/runtimeData.ts) and read through [`web/src/lib/runtimeData.ts`](../web/src/lib/runtimeData.ts):
+
+| File | Contents |
+|------|----------|
+| `dipr-daily.json`, `gov-daily.json`, `dvac-daily.json` | Every daily file of the feed, keyed by repo path |
+| `home-summary.json` | Totals and the latest items per feed |
+| `search-index.json` | Search documents for every release |
+| `district-mentions.json` | The latest 12 releases or DVAC cases whose title names each district, and the total |
+| `last-sync.json`, `data-version.json` | Sync status, copied from `Sync-Config/` |
+
+Because the names never change, a deploy can replace these files without rebuilding the app (see [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md#data-only-deploys)). The browser revalidates them on every load (`cache: "no-cache"`), and the service worker fetches them network-first. The home page and freshness lines show the bundled copy at once and switch to the fetched one when it arrives. A tab left open checks `data-version.json` every 10 minutes and reloads the feeds after a sync.
+
+On the dev server and in tests the same data is served inline from the repository, so neither needs a build. To write the folder by hand: `node --experimental-strip-types web/build/runtimeData.ts <site dir>`.
 
 ## Schemas
 

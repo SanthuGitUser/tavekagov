@@ -12,13 +12,13 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import mentions from "virtual:district-mentions";
 
 import { DistrictEconomyCard } from "@/components/districts/DistrictEconomyCard";
 import { DistrictElectionCard } from "@/components/districts/DistrictElectionCard";
 import { DistrictWeatherIcon } from "@/components/districts/DistrictWeatherIcon";
 import { FreshnessLine } from "@/components/shared/FreshnessLine";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { useAsyncData } from "@/hooks/useAsyncData";
 import { useDistrictWeather } from "@/hooks/useDistrictWeather";
 import { getDistrictImageUrl } from "@/lib/districtImageUtils";
 import {
@@ -32,6 +32,7 @@ import {
   formatTemperature,
 } from "@/lib/districtWeatherUtils";
 import { getDistrictConstituencyCount } from "@/lib/tamilNaduConstituencies";
+import { loadDistrictMentions } from "@/lib/runtimeData";
 import { mlaPath, seatPath } from "@/lib/seatPages";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 import type { TnDistrict } from "@/types/models";
@@ -205,7 +206,8 @@ function MlaCard({ name }: { name: string }) {
 }
 
 function NewsCard({ name }: { name: string }) {
-  const entry = mentions[name];
+  const { data: mentions, loading } = useAsyncData(loadDistrictMentions, []);
+  const entry = mentions?.[name];
   return (
     <Card>
       <CardHeader className="pb-2">
@@ -214,7 +216,9 @@ function NewsCard({ name }: { name: string }) {
           Press releases naming {name}
         </CardTitle>
         <p className="text-xs text-muted-foreground">
-          {entry && entry.total > 0
+          {loading && !mentions
+            ? "Loading press releases…"
+            : entry && entry.total > 0
             ? `${entry.total} release${entry.total === 1 ? "" : "s"} name the district in their title; the latest ${Math.min(entry.total, entry.latest.length)} are shown.`
             : "No recent press release names this district in its title."}
         </p>

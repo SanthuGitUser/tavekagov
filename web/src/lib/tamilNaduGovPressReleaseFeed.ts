@@ -1,7 +1,7 @@
 import { normalizeToIsoDate, stableIdFromKey } from "@/lib/jsonFeedUtils";
 import { createLazyFeed, loadDailyBundle } from "@/lib/lazyDailyJsonFeed";
-// Every TN-GOV-Press-Release/Response-JSON/YYYY-MM-DD.json, merged into one request at build time.
-import { loadDailyFiles } from "virtual:daily-json/TN-GOV-Press-Release/Response-JSON";
+import { loadGovDailyFiles } from "@/lib/runtimeData";
+// Every TN-GOV-Press-Release/Response-JSON/YYYY-MM-DD.json in one file, fetched from data/ (src/lib/runtimeData.ts).
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import type { GovPressRelease, TnDept, TnMinister } from "@/types/models";
@@ -151,7 +151,7 @@ async function mergeDailyFiles(): Promise<{
   const departmentsById = new Map<number, TnDept>();
   let sourceUrl = "https://www.tn.gov.in/press_release.php";
 
-  const sortedDailyFiles = await loadDailyBundle<DailyResponseFile>(loadDailyFiles);
+  const sortedDailyFiles = await loadDailyBundle<DailyResponseFile>(loadGovDailyFiles);
 
   for (const { file } of sortedDailyFiles) {
     sourceUrl = file.source_url ?? sourceUrl;

@@ -44,7 +44,8 @@ Official sources ──▶ Python sync scripts ──▶ JSON in this repo ─�
 
 - **No database or server.** The site is static. Feeds are bundled or split into chunks at build time and loaded when a page needs them.
 - **Nightly sync.** An Oracle Cloud VM in India runs `scripts/sync-all.ps1` at 23:00 IST, commits the new data as `tavekagov-sync-bot` and pushes it, which starts the deploy. (Tamil Nadu government portals block GitHub's own runners.) A GitHub workflow checks every morning that the sync ran and opens an issue if it didn't. See [docs/GITHUB_ACTIONS.md](docs/GITHUB_ACTIONS.md).
-- **Build-time extras** (in [`web/build/`](web/build/)): a search index, the home page summary, district mentions, per-seat election chunks, and for link previews an HTML page per district, constituency, MLA and minister with its own title and a 1200×630 preview image, plus `sitemap.xml`.
+- **Nightly data at fixed URLs.** The daily feeds, home page summary, search index, district mentions and sync status are published under `data/` and fetched while the site runs. A push with only nightly data skips the build: the deploy reuses the last built site and replaces those files.
+- **Build-time extras** (in [`web/build/`](web/build/)): per-seat election chunks, TN in Numbers data, and for link previews an HTML page per district, constituency, MLA and minister with its own title and a 1200×630 preview image, plus `sitemap.xml`.
 - **Open data outputs:** RSS feeds and CSV files, rebuilt on every deploy and linked from the [About page](https://santhugituser.github.io/tavekagov/about). They are generated, not committed: run `python scripts/generate_rss.py` and `python scripts/export_csv.py` to get them locally (in `web/public/rss/` and `web/public/csv/`).
 
 See [docs/DATA.md](docs/DATA.md) for file formats and how each page loads its data.

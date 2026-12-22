@@ -4,9 +4,11 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { loadDailyBundle } from "@/lib/lazyDailyJsonFeed";
-import { loadDailyFiles as loadDipr } from "virtual:daily-json/TN-DIPR-Press-Release/Response-JSON";
-import { loadDailyFiles as loadDvac } from "virtual:daily-json/TN-DVAC-Press-Release/Response-JSON";
-import { loadDailyFiles as loadGov } from "virtual:daily-json/TN-GOV-Press-Release/Response-JSON";
+import {
+  loadDiprDailyFiles as loadDipr,
+  loadDvacDailyFiles as loadDvac,
+  loadGovDailyFiles as loadGov,
+} from "@/lib/runtimeData";
 
 const repoRoot = path.resolve(__dirname, "../../..");
 

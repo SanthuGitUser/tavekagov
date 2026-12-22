@@ -1,3 +1,4 @@
+import { loadDataVersion } from "@/lib/runtimeData";
 import { resetTamilNaduDvacPressReleaseFeedCache } from "@/lib/tamilNaduDvacPressReleaseFeed";
 import { resetTamilNaduGovPressReleaseFeedCache } from "@/lib/tamilNaduGovPressReleaseFeed";
 import { resetTamilNaduGovernmentOrdersFeedCache } from "@/lib/tamilNaduGovernmentOrdersFeed";
@@ -21,12 +22,11 @@ import {
   ensureTamilNaduTransfersPostingsFeedLoaded,
 } from "@/lib/tamilNaduTransfersPostingsFeed";
 
-const dataVersionLoaders = import.meta.glob(
-  "../../../Sync-Config/data-version.json",
-  { import: "default" },
-) as Record<string, () => Promise<{ version?: string }>>;
+/** How often an open tab asks whether the data has changed. */
+const VERSION_CHECK_INTERVAL_MS = 10 * 60 * 1000;
 
 let appliedDataVersion = "";
+let lastVersionCheck = 0;
 
 export function resetAllPublicationFeedCaches(): void {
   resetTamilNaduPressReleaseFeedCache();
@@ -37,17 +37,23 @@ export function resetAllPublicationFeedCaches(): void {
   resetTamilNaduDvacPressReleaseFeedCache();
 }
 
+/**
+ * A tab left open across a nightly sync would keep showing the feeds it loaded first.
+ * Every few minutes, ask data/data-version.json (a few bytes) whether the sync has run
+ * since, and if so drop the cached feeds so the next page loads the new ones.
+ */
 async function applyDataVersionIfNeeded(): Promise<void> {
-  const loader = Object.values(dataVersionLoaders)[0];
-  if (!loader) return;
+  const now = Date.now();
+  if (now - lastVersionCheck < VERSION_CHECK_INTERVAL_MS) return;
+  lastVersionCheck = now;
   try {
-    const payload = await loader();
-    const version = payload?.version ?? "";
+    const version = (await loadDataVersion()).version ?? "";
     if (!version || version === appliedDataVersion) return;
+    // The first answer only records the version the loaded feeds belong to.
+    if (appliedDataVersion) resetAllPublicationFeedCaches();
     appliedDataVersion = version;
-    resetAllPublicationFeedCaches();
   } catch {
-    // Manifest missing before first sync — ignore.
+    // Offline or no data/ folder: keep what is loaded.
   }
 }
 

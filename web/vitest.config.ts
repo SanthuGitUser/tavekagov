@@ -1,14 +1,13 @@
 import { defineConfig } from "vitest/config";
 import path from "node:path";
 
-import { dailyJsonBundlePlugin, homeSummaryPlugin } from "./build/dailyJsonBundlePlugin.ts";
-import { districtMentionsPlugin } from "./build/districtMentions.ts";
+import { homeSummaryPlugin } from "./build/dailyJsonBundlePlugin.ts";
 import { tnStatsPlugin } from "./build/tnStatsPlugin.ts";
-import { searchIndexPlugin } from "./build/searchIndexPlugin.ts";
 import { electionRoundsPlugin } from "./build/electionRoundsPlugin.ts";
+import { runtimeDataPlugin } from "./build/runtimeData.ts";
 
 export default defineConfig({
-  plugins: [dailyJsonBundlePlugin(), homeSummaryPlugin(), districtMentionsPlugin(), tnStatsPlugin(), searchIndexPlugin(), electionRoundsPlugin()],
+  plugins: [runtimeDataPlugin(), homeSummaryPlugin(), tnStatsPlugin(), electionRoundsPlugin()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

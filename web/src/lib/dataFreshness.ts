@@ -1,11 +1,15 @@
 /**
  * When each data source was last checked, how often it updates, and when it is next
  * checked. Timestamps come from Sync-Config/last-sync.json, which every sync rewrites
- * (the nightly sync on the Oracle Cloud VM, see docs/GITHUB_ACTIONS.md), so a deploy
- * always carries the latest checkpoints. Times relative to "now" are worked out in the
- * browser so they stay right between deploys.
+ * (the nightly sync on the Oracle Cloud VM, see docs/GITHUB_ACTIONS.md). The copy
+ * bundled at build time is shown first; components that call useSyncJobs() then switch
+ * to data/last-sync.json, which a data-only deploy keeps current. Times relative to
+ * "now" are worked out in the browser so they stay right between deploys.
  */
 import lastSync from "../../../Sync-Config/last-sync.json";
+
+import { loadSyncState } from "@/lib/runtimeData";
+import { createRuntimeStore } from "@/lib/runtimeStore";
 
 /** How often our sync looks at the source. */
 export type CheckCadence =
@@ -240,7 +244,13 @@ export type SyncJob = {
   previous_latest_month?: string;
 };
 
-const JOBS = (lastSync as { jobs: Record<string, SyncJob> }).jobs;
+const syncJobs = createRuntimeStore<Record<string, SyncJob>>(
+  (lastSync as { jobs: Record<string, SyncJob> }).jobs,
+  async () => ((await loadSyncState()).jobs ?? {}) as Record<string, SyncJob>,
+);
+
+/** The sync jobs, re-rendering when the latest copy arrives. Pass them on to getFreshness or whatsNew. */
+export const useSyncJobs = syncJobs.use;
 
 export type FreshnessStatus = "ok" | "delayed" | "stale" | "paused" | "fixed";
 
@@ -309,7 +319,7 @@ export function formatEdition(edition: string): string {
 export function getFreshness(
   source: FreshnessSource,
   now: Date = new Date(),
-  jobs: Record<string, SyncJob> = JOBS,
+  jobs: Record<string, SyncJob> = syncJobs.get(),
 ): Freshness {
   const job = source.job ? jobs[source.job] : undefined;
   const lastChecked = parseDate(job?.last_sync_at);
@@ -341,8 +351,8 @@ export function getFreshness(
   return { ...base, nextCheck, status };
 }
 
-export function getAllFreshness(now: Date = new Date()): Freshness[] {
-  return FRESHNESS_SOURCES.map((s) => getFreshness(s, now));
+export function getAllFreshness(now: Date = new Date(), jobs: Record<string, SyncJob> = syncJobs.get()): Freshness[] {
+  return FRESHNESS_SOURCES.map((s) => getFreshness(s, now, jobs));
 }
 
 export function getFreshnessById(id: string): FreshnessSource | undefined {
@@ -422,7 +432,7 @@ const RUN_WINDOW_MS = 3 * HOUR;
  * What the latest sync run added: new items in the daily feeds, and new months or
  * editions of the statistics. Paused and fixed sources are left out.
  */
-export function whatsNew(jobs: Record<string, SyncJob> = JOBS): WhatsNew {
+export function whatsNew(jobs: Record<string, SyncJob> = syncJobs.get()): WhatsNew {
   const live = FRESHNESS_SOURCES.filter(
     (s) => s.job && s.check !== "paused" && s.check !== "fixed" && jobs[s.job],
   );

@@ -35,9 +35,9 @@ interface ImportMeta {
   readonly env: ImportMetaEnv;
 }
 
-// All YYYY-MM-DD.json files of a repo folder, merged into one asset (see vite.config.ts).
-declare module "virtual:daily-json/*" {
-  export function loadDailyFiles(): Promise<Record<string, unknown>>;
+// Data fetched at run time from data/ (see build/runtimeData.ts and src/lib/runtimeData.ts).
+declare module "virtual:runtime-data" {
+  export function fetchRuntimeData(name: string): Promise<unknown>;
 }
 
 // Build-time home page summary: totals and latest items per feed (see build/dailyJsonBundlePlugin.ts).
@@ -65,21 +65,9 @@ declare module "virtual:tn-district-income" {
   export default districts;
 }
 
-// Latest press releases naming each district (see build/districtMentions.ts).
-declare module "virtual:district-mentions" {
-  const mentions: import("../build/districtMentions").DistrictMentions;
-  export default mentions;
-}
-
 declare module "virtual:tn-district-elections" {
   const elections: import("../build/districtElections").DistrictElections | null;
   export default elections;
-}
-
-// Build-time search index of all press releases (see build/searchIndexPlugin.ts).
-declare module "virtual:search-index" {
-  type SearchDocument = { id: string; title: string; subtitle: string; href: string; dataset: string };
-  export function loadSearchDocuments(): Promise<SearchDocument[]>;
 }
 
 // One seat's round-wise election result, split per seat at build time (see build/electionRoundsPlugin.ts).

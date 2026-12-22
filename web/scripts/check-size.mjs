@@ -37,7 +37,10 @@ const js = files.filter((f) => f.name.endsWith(".js") && !isSeatBooths(f.name));
 const seatBooths = files.filter((f) => isSeatBooths(f.name));
 const css = files.filter((f) => f.name.endsWith(".css"));
 const seatRounds = files.filter((f) => f.name.startsWith("rounds-"));
-const data = files.filter((f) => /\.(json|geojson)$/.test(f.name) && !f.name.startsWith("rounds-"));
+// Data in assets/ and the nightly data at fixed names in data/ (build/runtimeData.ts).
+const runtimeDir = path.join(dist, "data");
+const runtime = readdirSync(runtimeDir).map((name) => ({ name: `data/${name}`, size: gz(path.join(runtimeDir, name)) }));
+const data = [...files, ...runtime].filter((f) => /\.(json|geojson)$/.test(f.name) && !f.name.startsWith("rounds-"));
 const largest = (list) => list.reduce((max, f) => (f.size > max.size ? f : max), { name: "-", size: 0 });
 
 const checks = [

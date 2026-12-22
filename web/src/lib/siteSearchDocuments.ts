@@ -1,8 +1,7 @@
-import { loadSearchDocuments } from "virtual:search-index";
-
 import { tamilNaduAssemblyConstituenciesFeed } from "@/lib/tamilNaduAssemblyConstituenciesFeed";
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduDistrictsFeed } from "@/lib/tamilNaduDistrictsFeed";
+import { loadSearchDocuments } from "@/lib/runtimeData";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import { districtPath } from "@/lib/districtPages";
 import { ministerDisplayName, ministerPath } from "@/lib/ministerPages";

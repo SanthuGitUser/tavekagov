@@ -1,8 +1,8 @@
 import { enrichPressReleases } from "@/lib/pressReleaseNameParser";
 import { parseRawPressReleaseItems } from "@/lib/pressReleaseParseUtils";
 import { createLazyFeed, loadDailyBundle } from "@/lib/lazyDailyJsonFeed";
-// Every TN-DIPR-Press-Release/Response-JSON/YYYY-MM-DD.json, merged into one request at build time.
-import { loadDailyFiles } from "virtual:daily-json/TN-DIPR-Press-Release/Response-JSON";
+import { loadDiprDailyFiles } from "@/lib/runtimeData";
+// Every TN-DIPR-Press-Release/Response-JSON/YYYY-MM-DD.json in one file, fetched from data/ (src/lib/runtimeData.ts).
 import { tamilNaduDepartmentsFeed } from "@/lib/tamilNaduDepartmentsFeed";
 import { tamilNaduMinistersFeed } from "@/lib/tamilNaduMinistersFeed";
 import type { PressRelease } from "@/types/models";
@@ -47,7 +47,7 @@ function emptyFeed(): PressReleaseFeedResponse {
 export let tamilNaduPressReleaseFeed: PressReleaseFeedResponse = emptyFeed();
 
 async function buildFeedAsync(): Promise<PressReleaseFeedResponse> {
-  const loadedFiles = await loadDailyBundle<PressReleaseResponseFile>(loadDailyFiles);
+  const loadedFiles = await loadDailyBundle<PressReleaseResponseFile>(loadDiprDailyFiles);
   const files = loadedFiles.map((entry) => entry.file);
 
   const seen = new Set<number>();

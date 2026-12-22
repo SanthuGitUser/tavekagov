@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import mentions from "virtual:district-mentions";
 
 import { districtMatcher, findMentions } from "../../build/districtMentions";
+import { loadDistrictMentions } from "@/lib/runtimeData";
 import {
   districtSeats,
   districtPath,
@@ -54,7 +54,8 @@ describe("district mentions", () => {
     expect(result.Madurai.latest.map((m) => m.source)).toEqual(["dvac", "dipr"]);
   });
 
-  it("builds an entry for every district", () => {
+  it("builds an entry for every district", async () => {
+    const mentions = await loadDistrictMentions();
     for (const d of tamilNaduDistrictsFeed.districts) {
       expect(mentions[d.name]).toBeDefined();
     }

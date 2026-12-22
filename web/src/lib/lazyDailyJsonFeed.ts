@@ -21,7 +21,7 @@ export async function loadJsonModules<T>(
 }
 
 /**
- * Like loadJsonModules, for a merged daily bundle (`virtual:daily-json/...`):
+ * Like loadJsonModules, for a merged daily file (`data/*-daily.json`, src/lib/runtimeData.ts):
  * one request returns every file, keyed by path.
  */
 export async function loadDailyBundle<T>(
