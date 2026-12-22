@@ -1,0 +1,25 @@
+#!/bin/sh
+# Runs the fast CI checks before a push, so a broken change fails here, not in CI.
+# Enable once per clone:  git config core.hooksPath .githooks
+# Skip in an emergency:   git push --no-verify
+set -e
+
+root=$(git rev-parse --show-toplevel)
+# Vitest fails to read its config from a lowercase drive path (d:/...) on Windows.
+case "$root" in
+  [a-z]:*) root="$(printf '%s' "$root" | cut -c1 | tr a-z A-Z)$(printf '%s' "$root" | cut -c2-)" ;;
+esac
+cd "$root"
+
+if command -v python >/dev/null 2>&1; then py=python; else py=python3; fi
+
+echo "pre-push: ruff"
+"$py" -m ruff check .
+
+echo "pre-push: Python tests (Sync-Config)"
+(cd Sync-Config && "$py" -m pytest -q)
+
+echo "pre-push: web lint, tests, build and size"
+(cd web && npm run --silent lint && npm run --silent test && npm run --silent build && npm run --silent size)
+
+echo "pre-push: all checks passed"
