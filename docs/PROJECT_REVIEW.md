@@ -148,11 +148,11 @@ Option A + B from the UI review: a left sidebar replacing the two top rows, and 
 ### Other backlog
 
 - Fixture tests for each parser (saved HTML page → expected JSON).
-- Per-feed JSON Schemas (only `manifest-base.schema.json` exists).
+- ~~Per-feed JSON Schemas~~ Done in round 6.
 - Constituencies page (920 KB, mostly GeoJSON) and main bundle (670 KB) could be split further.
 - Lighthouse/axe checks in CI.
 - Open data exports: CSV via `scripts/export_csv.py` (+ CI check), cross-entity links, alerts.
-- Decide on `curl_cffi` browser impersonation in the election importers.
+- ~~Decide on `curl_cffi` browser impersonation~~ Removed in round 6.
 
 ---
 
@@ -179,7 +179,7 @@ Tests: `Sync-Config/test_exports.py` (9 tests). Seven of them fail on the old co
 - ~~**Hidden pages are still live.**~~ Done: hidden sections are listed in `web/src/lib/pausedSections.ts`, left out of search and redirected home; the News (NewsData.io) page was removed on 16 Dec 2026.
 - **Lint warnings:** missing hook dependencies in `MlaPage.tsx:91` and `TVKManifestoPage.tsx:83` can show stale results; the other eight warnings are minor.
 - **Large components:** `Header.tsx` (1,014 lines) and several dashboard widgets (400–750 lines) should be split up.
-- **Python lint in CI** is still disabled (88 existing issues).
+- ~~**Python lint in CI**~~ Enabled in round 6.
 
 ### SWOT (Dec 2026)
 
@@ -243,3 +243,22 @@ Tests: `Sync-Config/test_exports.py` (9 tests). Seven of them fail on the old co
 - **Garbled MLA names** in previews and pages (for example "Kumar Hon. Dr. R.") come from the Assembly roster's display names.
 - **Minister photos at build time** depend on tn.gov.in answering GitHub's runners; a missing photo only drops it from the card.
 - **Build time** went up by about a minute for the preview images.
+
+---
+
+## 7. Round 6: runtime data, schemas, lint and tests (22 Dec 2026)
+
+### Data
+- **Nightly data at run time.** The three daily feeds, the home summary, search index, district mentions and sync status are published at fixed URLs under `data/` and fetched while the site runs ([DATA.md](DATA.md#data-fetched-at-run-time)). A push that only brings nightly data skips the build: the deploy reuses the last built site and rewrites `data/`, RSS and CSV ([GITHUB_ACTIONS.md](GITHUB_ACTIONS.md#data-only-deploys)). A weekly full build refreshes the preview pages and sitemap. Open tabs pick up a sync within 10 minutes.
+- **A JSON schema for every feed**, checking items, not only the envelope, plus checks of counts, seat numbers, the chief minister and Form 20 vote columns ([DATA.md](DATA.md#schemas)). They found a phantom all-zero "booth 0" in the Form 20 results of AC 27, 30, 34 and 35; the parser now drops it and the files are corrected.
+- **No browser impersonation.** The election importers use plain `requests` and a user agent that names the project; `curl_cffi` is gone.
+
+### Code
+- **Python lint in CI:** `ruff.toml` and a `ruff check` step; the existing issues are fixed. Deliberate `except Exception` catches and `zip(strict=)` are not flagged.
+- **Smaller components:** `StatsPage.tsx` 1,767 → 690 lines (modules in `components/stats/`), `ElectionDashboardWidgets.tsx` 746 → 249 (modules in `widgets/election/`).
+- **Web tests:** 22 → 31 files, 122 → 174 tests. A paused-sections test found that the TVK manifesto sub-menu skipped the paused filter; fixed.
+- **TVK manifesto:** already paused (redirected, out of menus, search, sitemap and sync); unchanged.
+
+### Still open after round 6
+- Tamil interface, Search Console and garbled MLA names, as in round 5.
+- The first data-only deploy needs an earlier artifact kept 7 days; runs before this change kept theirs for 1 day, so the first nightly push after merging may build in full.
