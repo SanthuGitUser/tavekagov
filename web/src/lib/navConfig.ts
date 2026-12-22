@@ -346,14 +346,11 @@ export function resolveSubItems(
   pathname: string,
   activePrimaryId: string | null,
 ): NavItem[] {
-  if (
+  const items =
     activePrimaryId === "tvk-manifesto" &&
     isActivePath(pathname, "/tvk-manifesto")
-  ) {
-    return tvkManifestoSubNav;
-  }
-  const items =
-    primaryNav.find((item) => item.id === activePrimaryId)?.items ?? [];
+      ? tvkManifestoSubNav
+      : (primaryNav.find((item) => item.id === activePrimaryId)?.items ?? []);
   return items.filter((sub) => !isPausedPath(sub.to.split("?")[0] ?? sub.to));
 }
 
