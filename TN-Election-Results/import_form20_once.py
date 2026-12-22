@@ -29,8 +29,8 @@ from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import requests
 from bs4 import BeautifulSoup
-from curl_cffi import requests
 from form20_parser import apply_official_names, parse_form20_pdf, pdf_has_extractable_grid
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -44,10 +44,8 @@ GENERAL_INDEX = "Form20_TNLA2026.aspx"
 BYE_INDEX = "Form20_BE2026_35_101.aspx"
 
 _DEFAULT_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-    ),
+    # Say who we are instead of posing as a browser.
+    "User-Agent": "tavekagov-election-import/1.0 (+https://github.com/santhugituser/tavekagov)",
 }
 
 
@@ -67,7 +65,7 @@ def ac_from_href(href: str) -> int | None:
 
 def fetch_index_links(session: requests.Session, index_path: str, timeout: tuple[float, float]) -> dict[int, str]:
     url = urljoin(CEO_BASE, index_path)
-    response = session.get(url, timeout=timeout, impersonate="chrome120")
+    response = session.get(url, timeout=timeout)
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     by_ac: dict[int, str] = {}
@@ -185,7 +183,7 @@ def main() -> int:
 
             pdf_url = links[ac]
             try:
-                response = session.get(pdf_url, timeout=timeout, impersonate="chrome120")
+                response = session.get(pdf_url, timeout=timeout)
                 response.raise_for_status()
                 parsed = parse_form20_pdf(response.content)
                 if not parsed["booths"]:

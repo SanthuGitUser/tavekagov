@@ -20,8 +20,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import requests
 from bs4 import BeautifulSoup
-from curl_cffi import requests
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _SYNC_CONFIG = _REPO_ROOT / "Sync-Config"
@@ -35,10 +35,8 @@ TN_AC_MAX = 234
 DEFAULT_ARCHIVE_SNAPSHOT = "20260505000000"
 
 _DEFAULT_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-    ),
+    # Say who we are instead of posing as a browser.
+    "User-Agent": "tavekagov-election-import/1.0 (+https://github.com/santhugituser/tavekagov)",
 }
 
 ROUND_STATUS_RE = re.compile(r"Status of EVM Round:\s*(\d+)\s*/\s*(\d+)", re.I)
@@ -123,9 +121,9 @@ def _get_html(
     url: str,
     timeout: tuple[float, float],
 ) -> str:
-    response = session.get(url, timeout=timeout, impersonate="chrome120")
+    response = session.get(url, timeout=timeout)
     if response.status_code == 404:
-        raise requests.RequestsError(f"404 Not Found for url: {url}")
+        raise requests.HTTPError(f"404 Not Found for url: {url}")
     response.raise_for_status()
     return response.text
 
@@ -147,7 +145,7 @@ def fetch_ac(
     source_url = live_url
     try:
         html = _get_html(session, live_url, timeout)
-    except requests.RequestsError:
+    except requests.RequestException:
         if not archive_snapshot:
             raise
         source_url = roundwise_archive_url(ac, archive_snapshot)
@@ -160,7 +158,7 @@ def live_results_available(session: requests.Session, timeout: tuple[float, floa
     try:
         _get_html(session, roundwise_live_url(TN_AC_MIN), timeout)
         return True
-    except requests.RequestsError:
+    except requests.RequestException:
         return False
 
 

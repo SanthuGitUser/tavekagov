@@ -19,7 +19,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from curl_cffi import requests
+import requests
 from import_roundwise_once import (
     _DEFAULT_HEADERS,
     parse_roundwise_html,
@@ -45,7 +45,7 @@ def fetch_bye_ac(
     timeout: tuple[float, float],
 ) -> dict:
     live_url = roundwise_live_url(ac)
-    response = session.get(live_url, timeout=timeout, impersonate="chrome120")
+    response = session.get(live_url, timeout=timeout)
     response.raise_for_status()
     return parse_roundwise_html(response.text, ac, live_url)
 

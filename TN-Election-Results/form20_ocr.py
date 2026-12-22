@@ -389,7 +389,7 @@ def main() -> int:
 
     links: dict[int, str] = {}
     if args.pdf_dir is None:
-        from curl_cffi import requests
+        import requests
         from import_form20_once import _DEFAULT_HEADERS, GENERAL_INDEX, fetch_index_links
 
         session = requests.Session()
@@ -403,7 +403,7 @@ def main() -> int:
             source_url = by_ac.get(ac, {}).get("source_url") or ""
         else:
             source_url = links[ac]
-            response = session.get(source_url, timeout=(15, 300), impersonate="chrome120")
+            response = session.get(source_url, timeout=(15, 300))
             response.raise_for_status()
             pdf_path = output_dir / f".ocr-AC{ac:03d}.pdf"
             pdf_path.write_bytes(response.content)
