@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T23:00:10.954190+05:30",
+  "lastFetchedAt": "2026-12-23T23:00:10.954190+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.tn.gov.in/press_release.php",
+  "count": 3,
+  "releases": [
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_5.jpeg",
+      "release_date": "2026-12-23",
+      "title": "Communist Party of India National and Tamil Nadu Leaders Meet Hon’ble Chief Minister of Tamil Nadu to Discuss Various Demands at the Secretariat",
+      "file_name": "pr231226_5.jpeg",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": null,
+      "minister_id": 1,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": null,
+      "cm_visits": true,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_4.JPG",
+      "release_date": "2026-12-23",
+      "title": "Hon’ble Chief Minister of Tamil Nadu Chairs Review Meeting to Ensure Uninterrupted Drinking Water Supply Across Tamil Nadu During Summer",
+      "file_name": "pr231226_4.JPG",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": "Mudalvarin Mugavari Department",
+      "minister_id": 1,
+      "department_id": 43,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "medium",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "medium",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": true,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr231226_1.jpg",
+      "release_date": "2026-12-23",
+      "title": "Chennai to Host Inaugural Round of ‘Total Chess World Championship’ in March 2027 – FIDE Vice President Viswanathan Anand Meets Hon’ble Chief Minister of Tamil Nadu",
+      "file_name": "pr231226_1.jpg",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": null,
+      "minister_id": 1,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": null,
+      "cm_visits": true,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    }
+  ],
+  "ministers": [
+    {
+      "id": 1,
+      "name": "Thiru C. Joseph Vijay",
+      "designation": "Honourable Chief Minister",
+      "portfolios": [
+        "Public, General Administration, Indian Administrative Service, Indian Police Service, Indian Forest Service, District Revenue Officers",
+        "Police",
+        "Home",
+        "Special Programme Implementation, Poverty Alleviation and Rural Indebtedness",
+        "Special Initiatives",
+        "Youth Welfare",
+        "Welfare of Children, Aged",
+        "Differently Abled Persons",
+        "Municipal Administration, Urban and Water Supply"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/cm_new.jpg",
+      "display_order": 1,
+      "is_chief_minister": true
+    }
+  ],
+  "departments": [
+    {
+      "id": 43,
+      "name": "Mudalvarin Mugavari Department",
+      "dep_id_encoded": "NDM=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=NDM=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "display_order": 23
+    }
+  ]
+}

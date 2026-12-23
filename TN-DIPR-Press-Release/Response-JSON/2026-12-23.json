@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T23:00:09.344219+05:30",
+  "lastFetchedAt": "2026-12-23T23:00:09.344219+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-23"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23249,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.NO-1269-Hon_ble_CM_Press_Release_-_Districtwise_Drought_Declaration____Date__23.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.NO-1269-Hon'ble CM Press Release - Districtwise Drought Declaration –Date  23.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-23",
+        "language": "en"
+      },
+      {
+        "id": 23250,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1270-Hon_ble_CM_Social_Media_Message_on_National_Farmers_Day_-Date_23.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1270-Hon'ble CM Social Media Message on National Farmers Day -Date 23.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-23",
+        "language": "en"
+      },
+      {
+        "id": 23251,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No_-_1271-_Sports_Development_Authority_-_Press_Release_-_English_-Date_23.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No - 1271- Sports Development Authority - Press Release - English -Date 23.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-23",
+        "language": "en"
+      },
+      {
+        "id": 23252,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No_-_1271-_Sports_Development_Authority_-_Press_Release_-_Tamil_-Date_23.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-23",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No - 1271- Sports Development Authority - Press Release - Tamil -Date 23.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-23",
+        "language": "en"
+      },
+      {
+        "id": 23253,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1272_-_Hon_ble_CM_Press_Release_-_Sports_Dept_-_Total_Chess_World_Championship_Tour_-_Date_-_23.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-23",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1272 - Hon'ble CM Press Release - Sports Dept - Total Chess World Championship Tour - Date - 23.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-23",
+        "language": "en"
+      },
+      {
+        "id": 23254,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1273_-_Hon_ble_CM_Press_Release_-_Review_Meeting_on_Drinking_water_supply_-_Date_-_23.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-23",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1273 - Hon'ble CM Press Release - Review Meeting on Drinking water supply - Date - 23.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-23",
+        "language": "en"
+      }
+    ]
+  }
+}

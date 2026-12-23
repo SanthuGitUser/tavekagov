@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-23T23:00:10.954190+05:30",
+  "lastFetchedAt": "2026-12-23T23:00:10.954190+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.tn.gov.in/press_release.php",
+  "count": 1,
+  "releases": [
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr221226_11.jpg",
+      "release_date": "2026-12-22",
+      "title": "Tamil Nadu Government to Disburse ₹4.52 Crore as Monsoon Maintenance Allowance to 9,049 Potters for 2026–2027",
+      "file_name": "pr221226_11.jpg",
+      "minister_name": null,
+      "department_name": null,
+      "minister_id": null,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": false,
+      "parse_confidence": "low",
+      "minister_match_confidence": null,
+      "department_match_confidence": null,
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    }
+  ],
+  "ministers": [],
+  "departments": []
+}

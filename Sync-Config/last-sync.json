@@ -2,20 +2,23 @@
   "version": 1,
   "jobs": {
     "dipr_press_releases": {
-      "last_sync_at": "2026-12-22T23:00:09+05:30",
-      "synced_through": "2026-12-22",
+      "last_sync_at": "2026-12-23T23:00:09+05:30",
+      "synced_through": "2026-12-23",
       "quality": {
-        "checked_through": "2026-12-22",
-        "missing_numbers": 25,
+        "checked_through": "2026-12-23",
+        "missing_numbers": 26,
         "recent_missing_numbers": [
-          1249
+          1249,
+          1268
         ],
-        "recent_empty_weekdays": [],
+        "recent_empty_weekdays": [
+          "2026-12-22"
+        ],
         "duplicates": 0
       },
       "previous_item_count": 1477,
-      "last_item_count": 1477,
-      "last_added": 0,
+      "last_item_count": 1483,
+      "last_added": 6,
       "health_status": "ok"
     },
     "government_orders": {
@@ -36,33 +39,33 @@
       "health_status": "ok"
     },
     "ministers": {
-      "last_sync_at": "2026-12-22T23:00:49+05:30",
+      "last_sync_at": "2026-12-23T23:01:26+05:30",
       "previous_item_count": 35,
       "last_item_count": 35,
       "last_added": 0,
       "health_status": "ok"
     },
     "districts": {
-      "last_sync_at": "2026-12-22T23:01:06+05:30",
+      "last_sync_at": "2026-12-23T23:01:44+05:30",
       "previous_item_count": 38,
       "last_item_count": 38,
       "last_added": 0,
       "health_status": "ok"
     },
     "gov_press_release_images": {
-      "last_sync_at": "2026-12-22T23:00:09+05:30",
-      "synced_through": "2026-12-22",
-      "previous_item_count": 983,
-      "last_item_count": 984,
-      "last_added": 1,
+      "last_sync_at": "2026-12-23T23:00:10+05:30",
+      "synced_through": "2026-12-23",
+      "previous_item_count": 984,
+      "last_item_count": 988,
+      "last_added": 4,
       "health_status": "ok"
     },
     "dvac_press_releases": {
-      "last_sync_at": "2026-12-21T23:00:12+05:30",
-      "synced_through": "2026-12-20",
-      "previous_item_count": 116,
-      "last_item_count": 118,
-      "last_added": 2,
+      "last_sync_at": "2026-12-23T23:00:12+05:30",
+      "synced_through": "2026-12-22",
+      "previous_item_count": 118,
+      "last_item_count": 119,
+      "last_added": 1,
       "health_status": "ok"
     },
     "finance_notifications": {
@@ -92,7 +95,7 @@
       "health_status": "ok"
     },
     "rbi_state_finances": {
-      "last_sync_at": "2026-12-22T23:00:12+05:30",
+      "last_sync_at": "2026-12-23T23:00:14+05:30",
       "edition": "2026-01",
       "values": 1042,
       "previous_item_count": 1042,
@@ -102,7 +105,7 @@
       "health_status": "ok"
     },
     "district_income": {
-      "last_sync_at": "2026-12-22T23:00:43+05:30",
+      "last_sync_at": "2026-12-23T23:00:45+05:30",
       "edition": "2023-24",
       "values": 1716,
       "previous_item_count": 1716,
@@ -112,7 +115,7 @@
       "health_status": "ok"
     },
     "district_inflation": {
-      "last_sync_at": "2026-12-22T23:00:47+05:30",
+      "last_sync_at": "2026-12-23T23:01:09+05:30",
       "latest_month": "2026-05",
       "previous_item_count": 32,
       "previous_latest_month": "2026-05",
@@ -121,5 +124,5 @@
       "health_status": "ok"
     }
   },
-  "health_refreshed_at": "2026-12-22"
+  "health_refreshed_at": "2026-12-23"
 }
