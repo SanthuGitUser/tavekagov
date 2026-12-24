@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-24",
+  "fetchedAt": "2026-12-24T23:00:08.723894+05:30",
+  "lastFetchedAt": "2026-12-24T23:00:08.723894+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-24"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23255,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1274_-_Hon_ble_CM_Social_Media_Message_on_the_Death_Anniversary_of_E.V.R._Periyar_-_Date_-_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1274 - Hon'ble CM Social Media Message on the Death Anniversary of E.V.R. Periyar - Date - 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23256,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1275_-_Hon_ble_CM_Social_Message_on_the_Death_Anniversary_of_Puratchi_Thalaivar_M.G.R._-_Date_-_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1275 - Hon'ble CM Social Message on the Death Anniversary of Puratchi Thalaivar M.G.R. - Date - 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23257,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1276_-_Hon_ble_CM_Press_Release_-_Health_Dept_-_Inauguration_of_MMC_PG_Students_Hostel_and_Dentist_Students_Hostel_-_Date_-_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1276 - Hon'ble CM Press Release - Health Dept - Inauguration of MMC PG Students Hostel and Dentist Students Hostel - Date - 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23258,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1277_-_Transport_dept_Press_Release_-_Date_-_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1277 - Transport dept Press Release - Date - 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23259,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_PR_No.1278_-_Hon_ble_CM_Press_Release_-_Cabinet_Meeting_-_New_Industries_Projects_approved_-__Date_-_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR PR No.1278 - Hon'ble CM Press Release - Cabinet Meeting - New Industries Projects approved -  Date - 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23260,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-PR.NO.1279_-_SDAT_Department_Press_Release_Date-24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR -PR.NO.1279 - SDAT Department Press Release Date-24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23261,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1280-Finance_Dept_Press_Release-English_-Date_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1280-Finance Dept Press Release-English -Date 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23262,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1280-Finance_Dept_Press_Release-Tamil-Date_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1280-Finance Dept Press Release-Tamil-Date 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23263,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1281-Hon_ble_MSME_Minister_Press_Release-Poompuhar_New_Show_Room_-Date_24.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1281-Hon'ble MSME Minister Press Release-Poompuhar New Show Room -Date 24.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      },
+      {
+        "id": 23264,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1282_-Hon_ble_Food_Minister_Press_Release-_Date_24.12.2026_.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-24",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1282 -Hon'ble Food Minister Press Release- Date 24.12.2026 .pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-24",
+        "language": "en"
+      }
+    ]
+  }
+}
