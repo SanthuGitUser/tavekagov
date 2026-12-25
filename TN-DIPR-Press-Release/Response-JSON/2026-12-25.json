@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25T23:00:10.049585+05:30",
+  "lastFetchedAt": "2026-12-25T23:00:10.049585+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-25"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23265,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1283_-_Hon_ble_CM_Social_Media_Message_-_Christmas_-_Date_-_25.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-25",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1283 - Hon'ble CM Social Media Message - Christmas - Date - 25.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-25",
+        "language": "en"
+      },
+      {
+        "id": 23266,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1284_-_Hon_ble_CM_Social_Media_Message_-_Veera_Mangai_VeluNackiyar_Death_Anniversary_Day_-_Date.25.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-25",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1284 - Hon'ble CM Social Media Message - Veera Mangai VeluNackiyar Death Anniversary Day - Date.25.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-25",
+        "language": "en"
+      },
+      {
+        "id": 23267,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-PR_No.1285_-_School_Education_Dept_Press_Release-Uniforms_-_Date.25.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-25",
+        "press_release_no": null,
+        "press_name": "DIPR-PR No.1285 - School Education Dept Press Release-Uniforms - Date.25.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-25",
+        "language": "en"
+      },
+      {
+        "id": 23268,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1286-Paddy_and_Rice_Control_Order_Amendment_Press_Release-Date_25.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-25",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1286-Paddy and Rice Control Order Amendment Press Release-Date 25.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-25",
+        "language": "en"
+      }
+    ]
+  }
+}
