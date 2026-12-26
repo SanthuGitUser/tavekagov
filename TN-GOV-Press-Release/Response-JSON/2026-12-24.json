@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "fetchedAt": "2026-12-24T23:00:09.899949+05:30",
-  "lastFetchedAt": "2026-12-24T23:00:09.899949+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-26T23:00:10.478412+05:30",
+  "fetchCount": 2,
   "source_url": "https://www.tn.gov.in/press_release.php",
-  "count": 4,
+  "count": 5,
   "releases": [
     {
       "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_7.jpeg",
@@ -97,6 +97,29 @@
       "others": false,
       "inspection": false,
       "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr241226_13.jpeg",
+      "release_date": "2026-12-24",
+      "title": "National Consumer Day 2026 was celebrated today under the leadership of the Hon’ble Minister for Food and Civil Supplies.",
+      "file_name": "pr241226_13.jpeg",
+      "minister_name": "Thiru P. Venkataramanan",
+      "department_name": "Co-operation, Food and Consumer Protection Department",
+      "minister_id": 6,
+      "department_id": 5,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": true
     }
   ],
   "ministers": [
@@ -120,6 +143,17 @@
       "is_chief_minister": true
     },
     {
+      "id": 6,
+      "name": "Thiru P. Venkataramanan",
+      "designation": "Minister for Food and Civil Supplies",
+      "portfolios": [
+        "Food and Civil Supplies, Consumer Protection and Price Control"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/025_Venkataramanan.png",
+      "display_order": 6,
+      "is_chief_minister": false
+    },
+    {
       "id": 28,
       "name": "Thiru P. Mathan Raja",
       "designation": "Minister for Micro, Small and Medium Enterprises",
@@ -132,6 +166,15 @@
     }
   ],
   "departments": [
+    {
+      "id": 5,
+      "name": "Co-operation, Food and Consumer Protection Department",
+      "dep_id_encoded": "NQ==",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=NQ==",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru V. Gandhiraj",
+      "display_order": 6
+    },
     {
       "id": 29,
       "name": "Micro , Small and Medium Enterprises Department",
