@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29T23:00:10.314933+05:30",
+  "lastFetchedAt": "2026-12-29T23:00:10.314933+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.tn.gov.in/press_release.php",
+  "count": 2,
+  "releases": [
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr291226_19.jpeg",
+      "release_date": "2026-12-29",
+      "title": "Hon’ble Minister for Public Works and Sports Development welcomed and congratulated the Tamil Nadu women’s and men’s basketball teams today for their historic achievement in winning the gold medals at the 76th Senior National Basketball Championship.",
+      "file_name": "pr291226_19.jpeg",
+      "minister_name": "Thiru Aadhav Arjuna",
+      "department_name": "Public Works Department",
+      "minister_id": 3,
+      "department_id": 42,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": true
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr291226_1.jpeg",
+      "release_date": "2026-12-29",
+      "title": "Hon’ble Chief Minister of Tamil Nadu, at a government function in Tirunelveli Inaugurated Various welfare Schemes.",
+      "file_name": "pr291226_1.jpeg",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": null,
+      "minister_id": 1,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": null,
+      "cm_visits": true,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    }
+  ],
+  "ministers": [
+    {
+      "id": 1,
+      "name": "Thiru C. Joseph Vijay",
+      "designation": "Honourable Chief Minister",
+      "portfolios": [
+        "Public, General Administration, Indian Administrative Service, Indian Police Service, Indian Forest Service, District Revenue Officers",
+        "Police",
+        "Home",
+        "Special Programme Implementation, Poverty Alleviation and Rural Indebtedness",
+        "Special Initiatives",
+        "Youth Welfare",
+        "Welfare of Children, Aged",
+        "Differently Abled Persons",
+        "Municipal Administration, Urban and Water Supply"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/cm_new.jpg",
+      "display_order": 1,
+      "is_chief_minister": true
+    },
+    {
+      "id": 3,
+      "name": "Thiru Aadhav Arjuna",
+      "designation": "Minister for Public Works and Sports Development",
+      "portfolios": [
+        "Public Works (Buildings)",
+        "Highways and Minor Ports",
+        "Sports Development"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/014_Aadhav_Arjuna.png",
+      "display_order": 3,
+      "is_chief_minister": false
+    }
+  ],
+  "departments": [
+    {
+      "id": 42,
+      "name": "Public Works Department",
+      "dep_id_encoded": "NDI=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=NDI=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru Aadhav Arjuna",
+      "display_order": 29
+    }
+  ]
+}

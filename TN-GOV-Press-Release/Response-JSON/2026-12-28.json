@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
   "fetchedAt": "2026-12-28T23:00:09.983324+05:30",
-  "lastFetchedAt": "2026-12-28T23:00:09.983324+05:30",
-  "fetchCount": 1,
+  "lastFetchedAt": "2026-12-29T23:00:10.314933+05:30",
+  "fetchCount": 2,
   "source_url": "https://www.tn.gov.in/press_release.php",
-  "count": 5,
+  "count": 6,
   "releases": [
     {
       "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr281226_5.jpeg",
@@ -120,6 +120,29 @@
       "others": false,
       "inspection": false,
       "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr281226_9.jpeg",
+      "release_date": "2026-12-28",
+      "title": "Under the leadership of the Hon’ble Minister for Transport, discussions were held today at the Secretariat between the government and representatives from the federation of private bus operators associations regarding their demands, including a hike in bus fares.",
+      "file_name": "pr281226_9.jpeg",
+      "minister_name": "Thiru A. Vijay Tamilan Parthiban",
+      "department_name": "Transport Department",
+      "minister_id": 15,
+      "department_id": 33,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": true
     }
   ],
   "ministers": [
@@ -154,6 +177,17 @@
       "is_chief_minister": false
     },
     {
+      "id": 15,
+      "name": "Thiru A. Vijay Tamilan Parthiban",
+      "designation": "Minister for Transpor",
+      "portfolios": [
+        "Motor Vehicle Acts – Administration, Transport, Nationalised Transport and Motor Vehicles Act"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/090_Vijay_Tamilan_ Parthiban.png",
+      "display_order": 15,
+      "is_chief_minister": false
+    },
+    {
       "id": 33,
       "name": "Thiru R.V. Ranjithkumar",
       "designation": "Minister for Forests",
@@ -183,6 +217,15 @@
       "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
       "minister_name": "Dr. K.G. Arunraj",
       "display_order": 11
+    },
+    {
+      "id": 33,
+      "name": "Transport Department",
+      "dep_id_encoded": "MzM=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=MzM=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru A. Vijay Tamilan Parthiban",
+      "display_order": 39
     }
   ]
 }

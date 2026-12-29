@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29T23:00:08.700945+05:30",
+  "lastFetchedAt": "2026-12-29T23:00:08.700945+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-29"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23276,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No_-_1293_-_Hon_ble_CM_Social_Media_Message_For_Congratulating_Grandmaster_Pranav_Venkatesh_for_winning_the_title_at_the_FIDE_World_Rapid_Chess_Championship_-_D.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No - 1293 - Hon'ble CM Social Media Message For Congratulating Grandmaster Pranav Venkatesh for winning the title at the FIDE World Rapid Chess Championship - D.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23277,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1294_-_Hon_ble_CM_Press_Release_-_Drought_Declaration_for_14_Additional_Districts_-_Date_-_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1294 - Hon'ble CM Press Release - Drought_Declaration for 14 Additional Districts - Date - 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23278,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1295_-_Hon_ble_CM_Press_Release_-Tirunelveli_Govt.__Function_-__Inauguration__laying_foundation_and_welfare_schemes_-_Date_-_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1295 - Hon'ble CM Press Release -Tirunelveli Govt., Function -  Inauguration, laying foundation and welfare schemes - Date - 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23279,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1296_-_Hon_ble_Minister_for_Public_Works_and_Sports_Development_Press_Release_-_Date-29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1296 - Hon'ble Minister for Public Works and Sports Development Press Release - Date-29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23280,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1297-_Hon_ble_CM_Press_Release_-_HCM_visit_to_Tirunelveli_Dist_-_Kaani_Tribal_people_-_welfare_schemes_-_Date__29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1297- Hon'ble CM Press Release - HCM visit to Tirunelveli Dist - Kaani Tribal people - welfare schemes - Date  29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23281,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.P.R.No.1298-_Hon_ble_Ministers_-_National_Handloom_Expo_Press_Release_-_Date_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR.P.R.No.1298- Hon'ble Ministers - National Handloom Expo Press Release - Date 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23282,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1299-Tamil_Development_Dept_-__kanini_Tamil_Virudhu-Press_Release_-Date_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1299-Tamil Development Dept -  kanini Tamil Virudhu-Press Release -Date 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23283,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1300-Tamil_Development_Dept_-Tamil_Chemmal_Virudhu-Press_Release_-Date_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1300-Tamil Development Dept -Tamil Chemmal Virudhu-Press Release -Date 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23284,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-P.R.No.1301-WRD_Dept-Azhiyar_Dam-Water_Release-Press_Release-Date_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR-P.R.No.1301-WRD Dept-Azhiyar Dam-Water Release-Press Release-Date 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      },
+      {
+        "id": 23285,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR.P.R.No.1302-_Hon_ble_Minister_for_Fisheries_-_Fishermen_Welfare_Dept_-_Press_Release_-_Date_29.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-29",
+        "press_release_no": null,
+        "press_name": "DIPR.P.R.No.1302- Hon'ble Minister for Fisheries - Fishermen Welfare Dept - Press Release - Date 29.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-29",
+        "language": "en"
+      }
+    ]
+  }
+}
