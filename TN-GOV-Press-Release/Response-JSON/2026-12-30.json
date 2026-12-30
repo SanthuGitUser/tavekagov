@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30T23:00:10.075586+05:30",
+  "lastFetchedAt": "2026-12-30T23:00:10.075586+05:30",
+  "fetchCount": 1,
+  "source_url": "https://www.tn.gov.in/press_release.php",
+  "count": 4,
+  "releases": [
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr301226_9.jpeg",
+      "release_date": "2026-12-30",
+      "title": "TWAD Board and Jal Jeevan Mission officials met the Hon’ble Chief Minister of Tamil Nadu to showcase the 7th National Water Award.",
+      "file_name": "pr301226_9.jpeg",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": null,
+      "minister_id": 1,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": null,
+      "cm_visits": true,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr301226_5.jpeg",
+      "release_date": "2026-12-30",
+      "title": "The Hon’ble Chief Minister of Tamil Nadu presented cheques for Rs. 30 lakh each as a substantial incentive to the Tamil Nadu women’s and men’s basketball teams, who achieved a historic feat by winning gold medals at the 76th Senior National Basketball Championship.",
+      "file_name": "pr301226_5.jpeg",
+      "minister_name": "Thiru C. Joseph Vijay",
+      "department_name": null,
+      "minister_id": 1,
+      "department_id": null,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": null,
+      "cm_visits": true,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr301226_4.jpeg",
+      "release_date": "2026-12-30",
+      "title": "A comprehensive review meeting—conducted via video conference by the Hon’ble Minister for Rural Development and Water Resources with all District Collectors—regarding the various development schemes and initiatives currently being implemented by the Department of Rural Development and Panchayat Raj, including drought relief, VB GRAM, the Vetri Veedu scheme, TN VETRI, and rural drinking water supply.",
+      "file_name": "pr301226_4.jpeg",
+      "minister_name": "Thiru N. Anand",
+      "department_name": "Rural Development and Panchayat Raj Department",
+      "minister_id": 2,
+      "department_id": 27,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": true,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": false
+    },
+    {
+      "image_url": "https://cms.tn.gov.in/cms_migrated/document/press_release/pr301226_1.jpeg",
+      "release_date": "2026-12-30",
+      "title": "The Hon’ble Minister for Minorities Welfare, the Hon’ble Minister for Backward Classes Welfare, and the Hon’ble Minister for Labour Welfare and Skill Development distributed welfare assistance and business loans worth ₹2.36 crore to 50 beneficiaries.",
+      "file_name": "pr301226_1.jpeg",
+      "minister_name": "Thiru J. Mohamed Farvas",
+      "department_name": "BC, MBC & Minorities Welfare Department",
+      "minister_id": 21,
+      "department_id": 4,
+      "district_id": null,
+      "title_parsed": true,
+      "parse_confidence": "high",
+      "minister_match_confidence": "high",
+      "department_match_confidence": "high",
+      "cm_visits": false,
+      "postings": false,
+      "review_meetings": false,
+      "budget": false,
+      "tributes": false,
+      "others": false,
+      "inspection": false,
+      "portfolio": true
+    }
+  ],
+  "ministers": [
+    {
+      "id": 1,
+      "name": "Thiru C. Joseph Vijay",
+      "designation": "Honourable Chief Minister",
+      "portfolios": [
+        "Public, General Administration, Indian Administrative Service, Indian Police Service, Indian Forest Service, District Revenue Officers",
+        "Police",
+        "Home",
+        "Special Programme Implementation, Poverty Alleviation and Rural Indebtedness",
+        "Special Initiatives",
+        "Youth Welfare",
+        "Welfare of Children, Aged",
+        "Differently Abled Persons",
+        "Municipal Administration, Urban and Water Supply"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/cm_new.jpg",
+      "display_order": 1,
+      "is_chief_minister": true
+    },
+    {
+      "id": 2,
+      "name": "Thiru N. Anand",
+      "designation": "Minister for Rural Development and Water Resources",
+      "portfolios": [
+        "Rural Development, Panchayats and Panchayat Union",
+        "Irrigation, Irrigation Projects including Small Irrigation"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/024_Anand.png",
+      "display_order": 2,
+      "is_chief_minister": false
+    },
+    {
+      "id": 21,
+      "name": "Thiru J. Mohamed Farvas",
+      "designation": "Minister for Labour Welfare and Skill Development",
+      "portfolios": [
+        "Labour Welfare, Population, Employment and Training, Urban and Rural Employment and Bonded Labour Welfare",
+        "Census"
+      ],
+      "photo_url": "https://cms.tn.gov.in/cms_migrated/document/ministers_list/183_Mohamed_Farvas.png",
+      "display_order": 21,
+      "is_chief_minister": false
+    }
+  ],
+  "departments": [
+    {
+      "id": 4,
+      "name": "BC, MBC & Minorities Welfare Department",
+      "dep_id_encoded": "NA==",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=NA==",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru A.M. Shahjahan",
+      "display_order": 4
+    },
+    {
+      "id": 27,
+      "name": "Rural Development and Panchayat Raj Department",
+      "dep_id_encoded": "Mjc=",
+      "profile_url": "https://www.tn.gov.in/dept_profile.php?dep_id=Mjc=",
+      "icon_url": "https://www.tn.gov.in/sites/default/depart-list.png",
+      "minister_name": "Thiru N. Anand",
+      "display_order": 31
+    }
+  ]
+}

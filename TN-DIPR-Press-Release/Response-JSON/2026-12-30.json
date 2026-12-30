@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30T23:00:08.867045+05:30",
+  "lastFetchedAt": "2026-12-30T23:00:08.867045+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-30"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23287,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR__-PR.NO.1303_-_Hon_ble_CM_Social_media_message_-_Death_of_Tuticorin_Dist_Sailor___-_Date_-_30.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-30",
+        "press_release_no": null,
+        "press_name": "DIPR  -PR.NO.1303 - Hon'ble CM Social media message - Death of Tuticorin Dist Sailor   - Date - 30.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-30",
+        "language": "en"
+      },
+      {
+        "id": 23288,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR-_P.R.No_-_1304_-_Hon_ble_Ministers_Press_Release_-Minister_for_Backward_Classes_Welfare_Dept_-_Date-30.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-30",
+        "press_release_no": null,
+        "press_name": "DIPR- P.R.No - 1304 - Hon'ble Ministers Press Release -Minister for Backward Classes Welfare Dept - Date-30.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-30",
+        "language": "en"
+      },
+      {
+        "id": 23289,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-P.R.No.1305_-_Hon_ble_Minister_for_Rural_Development_and_Water_Resources_Press_Release_-_Date-30.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-30",
+        "press_release_no": null,
+        "press_name": "DIPR -P.R.No.1305 - Hon'ble Minister for Rural Development and Water Resources Press Release - Date-30.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-30",
+        "language": "en"
+      },
+      {
+        "id": 23290,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_P.R.No.1306_-_Hon_ble_CM_Press_Release_-_Sports_Dept_-_76th_Senior_National_Basketball_Championship_TN_Gold_Medal_winners_-_Date_-_30.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-30",
+        "press_release_no": null,
+        "press_name": "DIPR - P.R.No.1306 - Hon'ble CM Press Release - Sports Dept - 76th Senior National Basketball Championship TN Gold Medal winners - Date - 30.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-30",
+        "language": "en"
+      },
+      {
+        "id": 23291,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_PR_No.1307_-_Hon_ble_CM_Press_Release_Pongal_Gift__2027_-_30.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-30",
+        "press_release_no": null,
+        "press_name": "DIPR PR No.1307 - Hon'ble CM Press Release Pongal Gift  2027 - 30.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-30",
+        "language": "en"
+      }
+    ]
+  }
+}
