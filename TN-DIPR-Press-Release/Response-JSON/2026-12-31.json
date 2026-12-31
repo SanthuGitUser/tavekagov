@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T23:00:10.401562+05:30",
+  "lastFetchedAt": "2026-12-31T23:00:10.401562+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2026-12-31"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23292,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1308_-_Hon_ble_CM_Press_Release_-_Home_Dept_-_Vehicles_to_Police_and_Forensic_Depts_-_Date_-_31.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-31",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1308 - Hon'ble CM Press Release - Home Dept - Vehicles to Police and Forensic Depts - Date - 31.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-31",
+        "language": "en"
+      },
+      {
+        "id": 23293,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.1309_-_Hon_ble_CM_DO_Letter_to_Hon_ble_Minister_of_External_Affairs_regarding_fishermen_arrest_-_Date_-_31.12.2026.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2026-12-31",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.1309 - Hon'ble CM DO Letter to Hon'ble Minister of External Affairs regarding fishermen arrest - Date - 31.12.2026.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2026-12-31",
+        "language": "en"
+      }
+    ]
+  }
+}
