@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-02T23:00:09.063673+05:30",
+  "lastFetchedAt": "2027-01-02T23:00:09.063673+05:30",
+  "fetchCount": 1,
+  "request": {
+    "method": "GET",
+    "url": "https://dipr.tn.gov.in/dipr_api/v1/general/pressReleases/press_release",
+    "params": {
+      "date": "2027-01-01"
+    }
+  },
+  "response": {
+    "success": 1,
+    "data": [
+      {
+        "id": 23301,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.001_Hon_ble_CM_Press_Release_-_DO_Letter_to_Hon_ble_PM_Reg_Drought_Relief_-_Date_-_01.01.2027.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2027-01-02",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.001 Hon'ble CM Press Release - DO Letter to Hon'ble PM Reg Drought Relief - Date - 01.01.2027.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2027-01-01",
+        "language": "en"
+      },
+      {
+        "id": 23302,
+        "press_file_name": "/uploads/tn_govt_press_release/DIPR_-_PR.NO.002_-_Hon_ble_CM_Press_Release_-_Pongal_Bonus_C_and_D_Employees_-_Date_-_01.01.2027.pdf",
+        "uploaded_by": "459",
+        "uploaded_date": "2027-01-02",
+        "press_release_no": null,
+        "press_name": "DIPR - PR.NO.002 - Hon'ble CM Press Release - Pongal Bonus C and D Employees - Date - 01.01.2027.pdf",
+        "mimetype": "application/pdf",
+        "pr_date": "2027-01-01",
+        "language": "en"
+      }
+    ]
+  }
+}
